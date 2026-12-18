@@ -1,0 +1,70 @@
+{
+  "id": "0006_internet",
+  "title": "Which countries have the most people online? #internet #data",
+  "description": "Share of people using the internet in 2024: Bahrain leads at 100.0%, the world figure is 71.2%, and Burundi is lowest at 8.6%.\n\nSources:\n- The World Bank: World Development Indicators: Individuals using the Internet (% of population), indicator IT.NET.USER.ZS, data for 2024 (ITU data). License: CC BY 4.0.\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #internet #data #maps",
+  "hashtags": [
+    "#Shorts",
+    "#internet",
+    "#data",
+    "#maps"
+  ],
+  "pillar": "tech_economy",
+  "sources_used": [
+    "world_bank_wdi",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "How many people are online in each country? The gap is enormous.",
+    "In 2024, about 71.2 percent of the world's people used the internet.",
+    "At the top: Bahrain, Saudi Arabia and United Arab Emirates, all close to everyone online.",
+    "At the other end is Burundi, where just 8.6 percent of people are online.",
+    "Is your country above or below the world average? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Who's online?",
+    "Internet users, 2024",
+    "8.6%",
+    "100.0%",
+    "share of people online",
+    "Worldwide",
+    "8.6%",
+    "100.0%",
+    "share of people online",
+    "71.2%",
+    "of people worldwide",
+    "Most connected",
+    "Internet users, % of people, 2024",
+    "%",
+    "Bahrain",
+    "100.0",
+    "Saudi Arabia",
+    "100.0",
+    "United Arab Emirates",
+    "100.0",
+    "Denmark",
+    "99.8",
+    "Kuwait",
+    "99.7",
+    "Least connected",
+    "Burundi: 8.6%",
+    "8.6%",
+    "100.0%",
+    "share of people online",
+    "Burundi",
+    "Your turn",
+    "Above or below 71.2%?",
+    "8.6%",
+    "100.0%",
+    "share of people online"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

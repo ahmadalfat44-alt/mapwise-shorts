@@ -1,0 +1,57 @@
+{
+  "id": "0004_alaska",
+  "title": "Is Alaska really that big? #alaska #maps",
+  "description": "On a Web Mercator map Alaska looks about 60% the size of the lower 48 states. On an equal-area map it is about 19%, yet still bigger than Texas, California and Montana combined.\n\nSources:\n- Map data: Natural Earth (public domain), Admin 1 States/Provinces 1:50m - naturalearthdata.com\n- Areas calculated by Mapwise using an equal-area projection (EPSG:6933); apparent areas measured in Web Mercator (EPSG:3857).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #alaska #maps #geography",
+  "hashtags": [
+    "#Shorts",
+    "#alaska",
+    "#maps",
+    "#geography"
+  ],
+  "pillar": "map_distortion",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Is Alaska really that big? On a web map, it looks about 60 percent the size of the lower 48 states.",
+    "But Alaska sits far to the north, where the Mercator projection stretches everything.",
+    "Slide it down to the middle of the country at true scale, and watch it shrink.",
+    "Measured on an equal-area map, Alaska is about 19 percent of the lower 48.",
+    "Still, it is huge: bigger than Texas, California and Montana combined.",
+    "Which state did you think was bigger? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Is Alaska that big?",
+    "Alaska",
+    "Lower 48",
+    "Far north = stretched",
+    "Grid lines show latitude",
+    "True size",
+    "Alaska moved south, real scale",
+    "Real share",
+    "19%",
+    "of the lower 48, not 60%",
+    "Still enormous",
+    "Area, million km² (equal-area)",
+    "Alaska",
+    "1.50",
+    "Texas + California + Montana",
+    "1.48",
+    "Texas",
+    "0.69",
+    "Your turn",
+    "Equal-area view: true proportions",
+    "Alaska",
+    "Texas"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

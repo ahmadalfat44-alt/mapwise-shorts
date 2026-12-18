@@ -1,0 +1,83 @@
+# Mapwise Short 0008. Luas negara berdaulat dari Natural Earth 1:50m (equal-area EPSG:6933), tanpa Antartika & wilayah sengketa.
+id: 0008_russia_fit
+title: "How many countries fit inside Russia?"
+youtube_title: "How many countries could fit inside Russia? #russia #maps"
+pillar: size_comparison
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, inter_font, kokoro_tts]
+facts:
+  type: fit_count
+  big: Russia
+  compare: {germany: Germany, uk: United Kingdom}
+description: >
+  Russia covers about {big_mkm2} million km², roughly {land_share_pct}% of the land of all countries outside Antarctica.
+  The {n_fit} smallest of the {n_sovereign} countries on our map, combined, are still smaller than Russia.
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com"
+  - "Areas calculated by Mapwise using an equal-area projection (EPSG:6933); disputed areas and Antarctica excluded."
+hashtags: ["#Shorts", "#russia", "#maps", "#geography"]
+scenes:
+  - narration: "How many countries could fit inside Russia?"
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "How many fit?"
+      highlight:
+        - {select: {sovereign: Russia}, color: accent, label: Russia, label_color: accent, label_dy: -70}
+  - narration: "Russia covers about {big_mkm2} million square kilometers, roughly {land_share_pct} percent of all the land outside Antarctica."
+    visual:
+      type: map
+      proj: eurasia_laea
+      view: eurasia
+      headline: "Russia"
+      subhead: "about {big_mkm2} million km²"
+      highlight:
+        - {select: {sovereign: Russia}, color: accent}
+      big_text: "{land_share_pct}%"
+      big_sub: "of land outside Antarctica"
+      big_text_at: 2.5
+  - narration: "Now take the {n_fit} smallest countries on our map and put them together."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "The {n_fit} smallest"
+      subhead: "highlighted in blue"
+      highlight_extra:
+        - {extra: fit_iso3, color: accent2}
+      highlight:
+        - {select: {sovereign: Russia}, color: accent}
+  - narration: "Combined, they are still smaller than Russia. That's {n_fit} of the {n_sovereign} countries."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Still smaller"
+      highlight_extra:
+        - {extra: fit_iso3, color: accent2}
+      highlight:
+        - {select: {sovereign: Russia}, color: accent}
+      big_text: "{n_fit}"
+      big_sub: "countries fit inside Russia"
+  - narration: "Russia could hold Germany about {germany_times} times, or the United Kingdom about {uk_times} times."
+    visual:
+      type: ranking
+      headline: "How many fit?"
+      subhead: "Times each country fits inside Russia"
+      reveal: 1.5
+      axis_min: 0
+      unit: "×"
+      items:
+        - {label: United Kingdom, value: "{uk_times}", highlight: true}
+        - {label: Germany, value: "{germany_times}"}
+  - narration: "How many times does your country fit inside Russia? Tell me in the comments."
+    visual:
+      type: map
+      proj: eurasia_laea
+      view: eurasia
+      headline: "Your turn"
+      subhead: "How many of yours fit?"
+      highlight:
+        - {select: {sovereign: Russia}, color: accent}

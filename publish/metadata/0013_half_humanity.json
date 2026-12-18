@@ -1,0 +1,68 @@
+{
+  "id": "0013_half_humanity",
+  "title": "Just 7 countries hold 51% of all people #population #maps",
+  "description": "Population in 2025 (World Bank estimates): the 7 most populous countries together hold about 51% of the world's 8.2 billion people. India (1.46 billion) and China (1.41 billion) lead; Tuvalu is the smallest in the data at about 9.5 thousand.\n\nSources:\n- The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for 2025. License: CC BY 4.0.\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #population #maps #data",
+  "hashtags": [
+    "#Shorts",
+    "#population",
+    "#maps",
+    "#data"
+  ],
+  "pillar": "people_data",
+  "sources_used": [
+    "world_bank_wdi",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Just 7 countries are home to about 51 percent of all people on Earth.",
+    "India has about 1.46 billion people, and China about 1.41 billion.",
+    "Then come the United States, Indonesia, Pakistan, Nigeria and Brazil.",
+    "Together, they hold about 51 percent of the world's 8.2 billion people.",
+    "At the other end, Tuvalu has only about 9.5 thousand people.",
+    "Is your country in the top 7? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "7 countries",
+    "Most populous countries, 2025",
+    "Most people, 2025",
+    "Population, billions",
+    "India",
+    "1.46",
+    "China",
+    "1.41",
+    "United States",
+    "0.34",
+    "Indonesia",
+    "0.29",
+    "Pakistan",
+    "0.26",
+    "Nigeria",
+    "0.24",
+    "Brazil",
+    "0.21",
+    "Next in line",
+    "Population, 2025",
+    "United States",
+    "Indonesia",
+    "Pakistan",
+    "Nigeria",
+    "Brazil",
+    "Together",
+    "51%",
+    "of 8.2 billion people",
+    "Smallest",
+    "Tuvalu: about 9.5 thousand people",
+    "Tuvalu",
+    "Your turn"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

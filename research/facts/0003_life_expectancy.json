@@ -1,0 +1,240 @@
+{
+  "id": "0003_life_expectancy",
+  "generated_at": "2026-12-12T13:14:05+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2024,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2024",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 95% ekonomi",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 217,
+      "scale": 1,
+      "decimals": 0,
+      "display": "217",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "Monaco",
+      "display": "Monaco",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 86.497,
+      "scale": 1,
+      "decimals": 1,
+      "display": "86.5",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "San Marino",
+      "display": "San Marino",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 85.817,
+      "scale": 1,
+      "decimals": 1,
+      "display": "85.8",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "Hong Kong",
+      "display": "Hong Kong",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 85.3926829268293,
+      "scale": 1,
+      "decimals": 1,
+      "display": "85.4",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top4_name": {
+      "kind": "text",
+      "raw": "Kuwait",
+      "display": "Kuwait",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top4_value": {
+      "kind": "number",
+      "raw": 84.580487804878,
+      "scale": 1,
+      "decimals": 1,
+      "display": "84.6",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top5_name": {
+      "kind": "text",
+      "raw": "Switzerland",
+      "display": "Switzerland",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "top5_value": {
+      "kind": "number",
+      "raw": 84.4073170731707,
+      "scale": 1,
+      "decimals": 1,
+      "display": "84.4",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Nigeria",
+      "display": "Nigeria",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 54.635,
+      "scale": 1,
+      "decimals": 1,
+      "display": "54.6",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "Chad",
+      "display": "Chad",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 55.238,
+      "scale": 1,
+      "decimals": 1,
+      "display": "55.2",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Central African Rep.",
+      "display": "Central African Rep.",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 57.671,
+      "scale": 1,
+      "decimals": 1,
+      "display": "57.7",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low4_name": {
+      "kind": "text",
+      "raw": "South Sudan",
+      "display": "South Sudan",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low4_value": {
+      "kind": "number",
+      "raw": 57.738,
+      "scale": 1,
+      "decimals": 1,
+      "display": "57.7",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low5_name": {
+      "kind": "text",
+      "raw": "Lesotho",
+      "display": "Lesotho",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "low5_value": {
+      "kind": "number",
+      "raw": 57.798,
+      "scale": 1,
+      "decimals": 1,
+      "display": "57.8",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "world_value": {
+      "kind": "number",
+      "raw": 73.4818184164654,
+      "scale": 1,
+      "decimals": 1,
+      "display": "73.5",
+      "unit": "tahun",
+      "method": "WDI SP.DYN.LE00.IN, tahun 2024, agregat WLD",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 31.862000000000002,
+      "scale": 1,
+      "decimals": 0,
+      "display": "32",
+      "unit": "tahun",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-12"
+    }
+  }
+}

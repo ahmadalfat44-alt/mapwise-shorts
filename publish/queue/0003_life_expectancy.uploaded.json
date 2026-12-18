@@ -1,0 +1,18 @@
+{
+  "id": "0003_life_expectancy",
+  "youtube_video_id": "nwIA5sYpjgo",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/nwIA5sYpjgo/edit",
+  "uploaded_at": "2026-12-13T10:56:04+00:00",
+  "sha256": "76050245dd6ebd32be63591f01ac6043ccd72dab3cc36c5fcb974f492305a11d"
+}

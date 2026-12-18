@@ -1,0 +1,61 @@
+# Kata kunci topik sensitif (default, versi repo). Salinan yang bisa diedit pemilik: D:\ShortsFactory\config\sensitive_terms.yaml
+# Bila salah satu frasa muncul di judul, narasi, teks layar atau ringkasan deskripsi, QC GAGAL kecuali pemilik membuat
+# qc\approvals\<id>.sensitive_ok. Pencocokan: tanpa beda huruf besar/kecil, per kata/frasa utuh.
+# Daftar ini sengaja konservatif dan perlu ditinjau berkala (konflik & pemilu berubah).
+war_conflict:
+  - war
+  - invasion
+  - invaded
+  - occupation
+  - occupied
+  - annexation
+  - annexed
+  - ceasefire
+  - airstrike
+  - genocide
+  - insurgency
+  - terrorism
+  - civil war
+  - military operation
+  - frontline
+  - Gaza
+  - Hamas
+  - Hezbollah
+  - Donbas
+  - Donetsk
+  - Luhansk
+  - Houthi
+elections:
+  - election
+  - elections
+  - presidential race
+  - ballot
+  - campaign rally
+  - polling station
+disputed_territories:
+  - Kashmir
+  - Taiwan
+  - Crimea
+  - West Bank
+  - Western Sahara
+  - Kosovo
+  - Golan
+  - Golan Heights
+  - South China Sea
+  - Spratly
+  - Paracel
+  - Arunachal
+  - Aksai Chin
+  - Nagorno-Karabakh
+  - Abkhazia
+  - South Ossetia
+  - Transnistria
+  - Northern Cyprus
+  - Falklands
+  - Malvinas
+  - Senkaku
+  - Diaoyu
+  - Kuril
+  - Somaliland
+  - Palestine
+  - Essequibo

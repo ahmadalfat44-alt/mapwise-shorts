@@ -1,0 +1,72 @@
+{
+  "id": "0009_children",
+  "title": "Where are children the biggest share of the population? #data #maps",
+  "description": "Share of the population aged 14 or younger in 2025 (World Bank estimates): Central African Republic is highest at 48.7%, the world figure is 24.4%, and South Korea is lowest at 10.2%.\n\nSources:\n- The World Bank: World Development Indicators: Population ages 0-14 (% of total population), indicator SP.POP.0014.TO.ZS, data for 2025. License: CC BY 4.0.\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #population #data #maps",
+  "hashtags": [
+    "#Shorts",
+    "#population",
+    "#data",
+    "#maps"
+  ],
+  "pillar": "people_data",
+  "sources_used": [
+    "world_bank_wdi",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "In Central African Republic, about 48.7 percent of all people are children aged 14 or younger.",
+    "On a map, the youngest countries cluster in Africa, south of the Sahara.",
+    "Worldwide, the figure is about 24.4 percent.",
+    "At the other end are South Korea and Hong Kong, at only about 10.2 percent.",
+    "Is your country young or old? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Youngest countries",
+    "Children's share of population, 2025",
+    "%",
+    "Central African Republic",
+    "48.7",
+    "Somalia",
+    "46.6",
+    "Niger",
+    "46.2",
+    "Chad",
+    "46.0",
+    "DR Congo",
+    "45.9",
+    "A young continent",
+    "Children's share of population, 2025",
+    "10.2%",
+    "48.7%",
+    "share aged 14 or younger",
+    "Central African Republic",
+    "Worldwide",
+    "10.2%",
+    "48.7%",
+    "share aged 14 or younger",
+    "24.4%",
+    "of people are children",
+    "Fewest children",
+    "South Korea: 10.2% · Hong Kong: 10.3%",
+    "10.2%",
+    "48.7%",
+    "share aged 14 or younger",
+    "South Korea",
+    "Hong Kong",
+    "Your turn",
+    "Young or old?",
+    "10.2%",
+    "48.7%",
+    "share aged 14 or younger"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

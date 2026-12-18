@@ -1,0 +1,119 @@
+"""Satu putaran produksi di GitHub Actions: build -> QC -> (opsional) upload PRIVAT -> catat hasil.
+
+    python tools/ci_run.py --max 1 [--upload] [--id 0015_xxx]
+
+Urutan antrean: spec di scripts/approved/ (urut nama) yang belum punya publish/queue/<id>.uploaded.json
+dan tidak ditahan (qc/hold/<id>.hold). Video panjang (L...) dilewati di jalur otomatis.
+
+Aturan upload (di atas semua gerbang uploader.py yang tetap berlaku):
+- --upload hanya dipakai workflow bila secret YOUTUBE_TOKEN_JSON ada DAN variabel repo UPLOAD_ENABLED=true;
+- persetujuan: qc/approvals/<id>.approved dari pemilik, ATAU persetujuan tetap pemilik lewat variabel repo
+  AUTO_APPROVE_PRIVATE=true, yang hanya berlaku bila QC 0 gagal DAN 0 peringatan;
+- video dengan peringatan QC tidak diupload: dibuatkan qc/hold/<id>.hold untuk dicek pemilik;
+- status selalu private (uploader menolak public tanpa .public_ok, dan jalur ini tidak pernah membuatnya).
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(os.environ.get("SHORTS_ROOT", Path(__file__).resolve().parents[1]))
+SPECS = ROOT / "scripts" / "approved"
+QUEUE = ROOT / "publish" / "queue"
+APPROVALS = ROOT / "qc" / "approvals"
+HOLD = ROOT / "qc" / "hold"
+QC_REPORTS = ROOT / "qc" / "reports"
+PY = sys.executable
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def pending() -> list[str]:
+    out = []
+    for p in sorted(SPECS.glob("*.yaml")):
+        vid = p.stem
+        if vid.startswith("L"):
+            continue
+        if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
+            continue
+        out.append(vid)
+    return out
+
+
+def hold(vid: str, reason: str):
+    HOLD.mkdir(parents=True, exist_ok=True)
+    (HOLD / f"{vid}.hold").write_text(f"{now()} {reason}\n", encoding="utf-8")
+
+
+def run_one(vid: str, do_upload: bool, auto_ok: bool) -> dict:
+    res = {"id": vid, "build": None, "qc": None, "upload": None}
+    b = subprocess.run([PY, "-m", "mapwise.build", str(SPECS / f"{vid}.yaml"), "--encoder", "x264"], cwd=ROOT)
+    qc_p = QC_REPORTS / f"{vid}.json"
+    if b.returncode != 0 or not qc_p.exists():
+        res["build"] = f"GAGAL (exit {b.returncode})"
+        hold(vid, f"build gagal exit {b.returncode}; lihat log Actions")
+        return res
+    res["build"] = "OK"
+    qc = json.loads(qc_p.read_text(encoding="utf-8"))
+    res["qc"] = f"{qc['n_checks'] - qc['n_failed']}/{qc['n_checks']} lolos, {qc['n_warnings']} peringatan"
+    if not qc.get("passed_automatic") or qc.get("n_failed"):
+        hold(vid, f"QC gagal: {res['qc']}")
+        res["upload"] = "ditahan: QC gagal"
+        return res
+    if not do_upload:
+        res["upload"] = "tidak (upload belum diaktifkan)"
+        return res
+    appr = APPROVALS / f"{vid}.approved"
+    if not appr.exists():
+        if qc.get("n_warnings"):
+            hold(vid, f"QC ada peringatan ({qc['n_warnings']}); butuh cek pemilik")
+            res["upload"] = "ditahan: ada peringatan QC"
+            return res
+        if not auto_ok:
+            res["upload"] = "menunggu persetujuan pemilik (.approved)"
+            return res
+        APPROVALS.mkdir(parents=True, exist_ok=True)
+        appr.write_text(f"auto-approved {now()} under owner's standing approval (repo variable "
+                        f"AUTO_APPROVE_PRIVATE=true): private upload only, QC 0 failed / 0 warnings\n",
+                        encoding="utf-8")
+    u = subprocess.run([PY, "-m", "mapwise.publish.uploader", vid], cwd=ROOT)
+    rec_p = QUEUE / f"{vid}.uploaded.json"
+    if u.returncode == 0 and rec_p.exists():
+        rec = json.loads(rec_p.read_text(encoding="utf-8"))
+        res["upload"] = f"{rec['privacy']} {rec['studio']}"
+    else:
+        res["upload"] = f"GAGAL (exit {u.returncode})"
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--max", type=int, default=1)
+    ap.add_argument("--upload", action="store_true")
+    ap.add_argument("--id", default="")
+    a = ap.parse_args()
+    auto_ok = os.environ.get("AUTO_APPROVE_PRIVATE", "").lower() == "true"
+    ids = [a.id] if a.id else pending()[: a.max]
+    results = [run_one(v, a.upload, auto_ok) for v in ids]
+    lines = ["| id | build | QC | upload |", "|---|---|---|---|"]
+    lines += [f"| {r['id']} | {r['build']} | {r['qc']} | {r['upload']} |" for r in results]
+    if not ids:
+        lines = ["Antrean kosong: tidak ada spec baru di scripts/approved."]
+    left = len(pending())
+    lines.append(f"\nSisa antrean: {left} video.")
+    text = "\n".join(lines)
+    print(text)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("## Mapwise produksi\n\n" + text + "\n")
+    bad = [r for r in results if (r["build"] or "").startswith("GAGAL") or (r["upload"] or "").startswith("GAGAL")]
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

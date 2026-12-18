@@ -1,0 +1,91 @@
+# Mapwise Short 0007. Negara terkurung dihitung dari Natural Earth 1:10m; luas resmi dari World Bank (AG.SRF.TOTL.K2).
+id: 0007_italy_enclaves
+title: "Why is there a country inside Italy?"
+youtube_title: "Why is there a country inside Italy? #maps #italy"
+pillar: map_quirks
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, world_bank_wdi, inter_font, kokoro_tts]
+facts:
+  type: enclaves
+  wb_area: {smr: SMR, ita: ITA, lso: LSO}
+  ratios:
+    - {key: ita_vs_smr, num: ita_km2, den: smr_km2, decimals: 0}
+    - {key: ita_vs_smr_k, num: ita_km2, den: smr_km2, decimals: 1, scale: 1000}
+description: >
+  {enc2_name} and {enc3_name} City are completely surrounded by {enc2_host}; {enc1_name} is surrounded by {enc1_host}.
+  These are the only {n_enclaved} countries entirely enclosed by a single other country in Natural Earth data.
+  {enc2_name} covers about {smr_km2} km² (World Bank).
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:10m and 1:50m - naturalearthdata.com"
+  - "The World Bank: World Development Indicators: Surface area (sq. km), indicator AG.SRF.TOTL.K2. License: CC BY 4.0."
+hashtags: ["#Shorts", "#maps", "#italy", "#geography"]
+scenes:
+  - narration: "Why is there a whole country inside Italy?"
+    visual:
+      type: map
+      proj: mercator
+      view: italy
+      headline: "A country inside Italy?"
+      highlight:
+        - {select: {name: Italy}, color: accent2}
+      marks:
+        - {iso3: SMR, text: "{enc2_name}", color: accent, dy: -80}
+  - narration: "Actually, {enc2_host} completely surrounds both {enc2_name} and {enc3_name} City."
+    visual:
+      type: map
+      proj: mercator
+      view: italy
+      headline: "Not just one"
+      subhead: "Both fully surrounded by Italy"
+      highlight:
+        - {select: {name: Italy}, color: accent2}
+      marks:
+        - {iso3: SMR, text: "{enc2_name}", color: accent, dy: -80}
+        - {iso3: VAT, text: "{enc3_name} City", color: accent, dy: 80}
+  - narration: "{enc2_name} covers about {smr_km2} square kilometers. Italy is about {ita_vs_smr_k} thousand times bigger."
+    visual:
+      type: map
+      proj: mercator
+      view: italy
+      headline: "{enc2_name}"
+      subhead: "about {smr_km2} km²"
+      highlight:
+        - {select: {name: Italy}, color: accent2}
+      marks:
+        - {iso3: SMR, text: "{enc2_name}", color: accent, dy: -80}
+      big_text: "{ita_vs_smr}×"
+      big_sub: "Italy vs {enc2_name}"
+      big_text_at: 2.2
+  - narration: "And {enc3_name} City, inside Rome, is the smallest country in the world."
+    visual:
+      type: map
+      proj: mercator
+      view: italy
+      headline: "World's smallest country"
+      highlight:
+        - {select: {name: Italy}, color: accent2}
+      marks:
+        - {iso3: VAT, text: "{smallest_name} City", color: accent, dy: 80}
+  - narration: "Only {n_enclaved} countries are fully enclosed by one other country. The third is {enc1_name}, inside {enc1_host}."
+    visual:
+      type: map
+      proj: mercator
+      view: southern_africa
+      headline: "The third one"
+      subhead: "{enc1_name}, inside {enc1_host}"
+      highlight:
+        - {select: {name: South Africa}, color: accent2}
+        - {select: {name: Lesotho}, color: accent, label: "{enc1_name}", label_color: accent, label_dy: -90}
+  - narration: "Which one did you already know? Tell me in the comments."
+    visual:
+      type: map
+      proj: mercator
+      view: italy
+      headline: "Your turn"
+      subhead: "Which one did you know?"
+      highlight:
+        - {select: {name: Italy}, color: accent2}
+      marks:
+        - {iso3: SMR, text: "{enc2_name}", color: accent, dy: -80}
+        - {iso3: VAT, text: "{enc3_name} City", color: accent, dy: 80}

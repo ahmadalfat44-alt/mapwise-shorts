@@ -1,0 +1,94 @@
+# Mapwise Short 0013 (population, ide #12). World Bank WDI SP.POP.TOTL (CC BY 4.0), estimasi World Bank; tahun
+# dipilih otomatis. n_to_share = jumlah ekonomi terpadat (urut turun) yang totalnya >= 50% agregat dunia (WLD).
+id: 0013_half_humanity
+title: "Where do half of all humans live?"
+youtube_title: "Just {n_to_share} countries hold {n_to_share_pct}% of all people #population #maps"
+pillar: people_data
+voice: af_heart
+speed: 1.0
+sources_used: [world_bank_wdi, natural_earth, inter_font, kokoro_tts]
+facts:
+  type: worldbank_rank
+  indicator: SP.POP.TOTL
+  scale: 1000000000
+  decimals: 2
+  unit: "miliar"
+  top: 7
+  count_to_share: 50
+  alt_units:
+    - {suffix: _k, scale: 1000, decimals: 1, unit: "ribu"}
+description: >
+  Population in {year} (World Bank estimates): the {n_to_share} most populous countries together hold about
+  {n_to_share_pct}% of the world's {world_bn} billion people. {top1_name} ({top1_value} billion) and {top2_name}
+  ({top2_value} billion) lead; {low1_name} is the smallest in the data at about {low1_value_k} thousand.
+sources:
+  - "The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for {year}. License: CC BY 4.0."
+  - "Map data: Natural Earth (public domain)."
+hashtags: ["#Shorts", "#population", "#maps", "#data"]
+scenes:
+  - narration: "Just {n_to_share} countries are home to about {n_to_share_pct} percent of all people on Earth."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "{n_to_share} countries"
+      subhead: "Most populous countries, {year}"
+      highlight_extra:
+        - {extra: share_iso3, color: accent}
+  - narration: "{top1_name} has about {top1_value} billion people, and {top2_name} about {top2_value} billion."
+    visual:
+      type: ranking
+      headline: "Most people, {year}"
+      subhead: "Population, billions"
+      reveal: 3.0
+      axis_min: 0
+      items:
+        - {label: "{top1_name}", value: "{top1_value}", highlight: true}
+        - {label: "{top2_name}", value: "{top2_value}", highlight: true}
+        - {label: "{top3_name}", value: "{top3_value}"}
+        - {label: "{top4_name}", value: "{top4_value}"}
+        - {label: "{top5_name}", value: "{top5_value}"}
+        - {label: "{top6_name}", value: "{top6_value}"}
+        - {label: "{top7_name}", value: "{top7_value}"}
+  - narration: "Then come the {top3_name}, {top4_name}, {top5_name}, {top6_name} and {top7_name}."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Next in line"
+      subhead: "Population, {year}"
+      highlight_extra:
+        - {extra: share_iso3, color: accent2}
+      marks:
+        - {iso3: "{top3_iso3}", text: "{top3_name}", color: text, dy: -70}
+        - {iso3: "{top4_iso3}", text: "{top4_name}", color: text, dy: 70}
+        - {iso3: "{top5_iso3}", text: "{top5_name}", color: text, dy: -70}
+        - {iso3: "{top6_iso3}", text: "{top6_name}", color: text, dy: 60}
+        - {iso3: "{top7_iso3}", text: "{top7_name}", color: text, dy: 60}
+  - narration: "Together, they hold about {n_to_share_pct} percent of the world's {world_bn} billion people."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Together"
+      highlight_extra:
+        - {extra: share_iso3, color: accent}
+      big_text: "{n_to_share_pct}%"
+      big_sub: "of {world_bn} billion people"
+  - narration: "At the other end, {low1_name} has only about {low1_value_k} thousand people."
+    visual:
+      type: map
+      proj: oceania_laea
+      view: oceania
+      headline: "Smallest"
+      subhead: "{low1_name}: about {low1_value_k} thousand people"
+      marks:
+        - {iso3: "{low1_iso3}", text: "{low1_name}", color: accent, dy: -80}
+  - narration: "Is your country in the top {n_to_share}? Tell me in the comments."
+    visual:
+      type: map
+      proj: equal_earth
+      view: atlantic_wide
+      headline: "Your turn"
+      highlight_extra:
+        - {extra: share_iso3, color: accent}

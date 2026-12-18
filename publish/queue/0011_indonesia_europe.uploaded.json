@@ -1,0 +1,18 @@
+{
+  "id": "0011_indonesia_europe",
+  "youtube_video_id": "yOWS3EwPUts",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/yOWS3EwPUts/edit",
+  "uploaded_at": "2026-12-15T14:44:52+00:00",
+  "sha256": "25901afc723df32448229d800e9ad7aaf704bda5cd73b27e1713b5f975c62b71"
+}

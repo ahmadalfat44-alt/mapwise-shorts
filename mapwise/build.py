@@ -1,0 +1,254 @@
+"""Build satu Short dari spec YAML, lalu jalankan QC lanjutan.
+
+    python -m mapwise.build D:\\ShortsFactory\\scripts\\approved\\0001_greenland.yaml [--voice af_heart] [--encoder qsv|x264]
+"""
+import argparse
+import json
+import os
+import logging
+import shutil
+import sys
+import time
+
+import numpy as np
+import soundfile as sf
+
+from . import align, captions, facts as facts_mod, maps, metadata, monitor, qc, render, tts
+from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT
+from .spec import fill, load_spec
+
+FPS = maps.FPS
+SCENE_PAD, END_PAD = 0.30, 0.70
+SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target", "values", "iso3", "move",
+             "label_dy", "dy", "start", "duration", "reveal", "animate", "callouts_at", "big_text_at", "axis_min",
+             "highlight_flag", "tissot", "graticule", "states", "extra", "lines", "highlight_extra", "dot", "width",
+             "log", "_chapter"}
+log = logging.getLogger("mapwise")
+
+
+def _fill_deep(obj, facts):
+    if isinstance(obj, str):
+        return fill(obj, facts)
+    if isinstance(obj, list):
+        return [_fill_deep(x, facts) for x in obj]
+    if isinstance(obj, dict):
+        return {k: (_fill_deep(v, facts) if k not in ("select", "move", "target") else v) for k, v in obj.items()}
+    return obj
+
+
+def _screen_texts(obj, out):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k not in SKIP_KEYS:
+                _screen_texts(v, out)
+    elif isinstance(obj, list):
+        for x in obj:
+            _screen_texts(x, out)
+    elif isinstance(obj, str):
+        out.append(obj)
+    return out
+
+
+def _setup_logging(vid):
+    LOGS.mkdir(parents=True, exist_ok=True)
+    log.setLevel(logging.DEBUG)
+    log.handlers.clear()
+    fh = logging.FileHandler(LOGS / f"build_{vid}.log", mode="w", encoding="utf-8")
+    fh.setLevel(logging.DEBUG)
+    if hasattr(sys.stdout, "reconfigure"):   # konsol Windows cp1252: jangan crash pada karakter seperti '∅'
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sh = logging.StreamHandler(sys.stdout)
+    sh.setLevel(logging.INFO)
+    for h in (fh, sh):
+        h.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(message)s", "%H:%M:%S"))
+        log.addHandler(h)
+
+
+def fmt_ts(sec: float) -> str:
+    sec = int(sec)
+    return f"{sec // 3600}:{sec % 3600 // 60:02d}:{sec % 60:02d}" if sec >= 3600 else f"{sec // 60:02d}:{sec % 60:02d}"
+
+
+def thumbnail(spec, fs, fx, out_path):
+    """Thumbnail 1280x720: frame peta dari spec['thumbnail']['visual'] + teks besar (judul pendek)."""
+    from PIL import Image, ImageDraw
+    th = spec["thumbnail"]
+    v = _fill_deep(th["visual"], fx)
+    img = maps.scene_segments(v, 1.0, fs)[-1][2].convert("RGBA")
+    d = ImageDraw.Draw(img)
+    big = maps.font("Black", th.get("size", 150))
+    for i, (line, col) in enumerate(th["lines"]):
+        txt = fill(line, fx)
+        w = d.textlength(txt, font=big)
+        y = th.get("y", 40) + i * int(big.size * 1.08)
+        d.text(((maps.W - w) / 2, y), txt, font=big, fill=maps.color(col), stroke_width=12, stroke_fill="#0b1220")
+    img = img.convert("RGB").resize((1280, 720), Image.LANCZOS)
+    img.save(out_path, quality=90)
+    return {"path": str(out_path), "size": img.size, "bytes": out_path.stat().st_size}
+
+
+def build(spec_path, voice=None, encoder="qsv") -> dict:
+    t_all = time.perf_counter()
+    spec = load_spec(spec_path)
+    vid = spec["id"]
+    _setup_logging(vid)
+    long_form = spec.get("format") == "long"
+    mon = monitor.Monitor().start()
+    if long_form:   # video panjang 16:9: tata letak landscape, frasa subtitle lebih panjang
+        maps.set_layout("landscape")
+        captions.configure(max_words=7, max_chars=44, max_hold=3.2)
+    mon.mark("facts")
+    voice = voice or spec["voice"]
+    timings = {}
+    work = BUILD_CACHE / vid
+    if work.exists():
+        shutil.rmtree(work)
+    (work / "frames").mkdir(parents=True)
+
+    # 1. fakta dari data -> research/facts/<id>.json
+    t = time.perf_counter()
+    fs = facts_mod.compute(vid, spec.get("facts"))
+    fs.save()
+    fx = fs.template()
+    log.info("fakta: %s", fx)
+    scenes = [_fill_deep(sc, fx) for sc in spec["scenes"]]
+    timings["facts"] = time.perf_counter() - t
+    chapter_names, cur = [], None   # bab: scene dengan field 'chapter' memulai bab baru
+    for sc in scenes:
+        if sc.get("chapter"):
+            chapter_names.append(sc["chapter"])
+            cur = sc["chapter"]
+        if cur and long_form:
+            sc["visual"]["_chapter"] = cur
+
+    # 2. narasi per scene (Kokoro) + timestamp kata (Whisper)
+    mon.mark("tts")
+    t = time.perf_counter()
+    parts, speech, sr = [], [], None
+    for i, sc in enumerate(scenes, 1):
+        x, sr = tts.synth(sc["narration"], work / f"scene_{i:02d}.wav", voice=voice, speed=float(spec["speed"]))
+        pad = END_PAD if i == len(scenes) else SCENE_PAD
+        speech.append(len(x) / sr)
+        parts.append(np.concatenate([x, np.zeros(int(pad * sr), dtype=np.float32)]))
+        log.info("scene %d: %.2f dtk narasi | %s", i, len(x) / sr, sc["narration"])
+    timings["tts"] = time.perf_counter() - t
+    mon.mark("whisper")
+    t = time.perf_counter()
+    whisper = [align.transcribe(work / f"scene_{i:02d}.wav", align.proper_nouns(sc["narration"]))
+               for i, sc in enumerate(scenes, 1)]
+    timings["whisper"] = time.perf_counter() - t
+    audio, starts, durs, total_frames = [], [], [], 0
+    for p in parts:
+        f = int(round(len(p) / sr * FPS))
+        n = int(round(f / FPS * sr))
+        audio.append(np.pad(p, (0, max(0, n - len(p))))[:n])
+        starts.append(total_frames)
+        total_frames += f
+        durs.append(f / FPS)
+    narration_wav = work / "narration.wav"
+    sf.write(str(narration_wav), np.concatenate(audio), sr, subtype="PCM_16")
+    AUDIO_VOICE.mkdir(parents=True, exist_ok=True)
+    shutil.copy(narration_wav, AUDIO_VOICE / f"{vid}_{voice}.wav")
+    log.info("total durasi: %.2f dtk (%d frame)", total_frames / FPS, total_frames)
+
+    chapters = [{"start_sec": round(f0 / FPS, 2), "start": fmt_ts(f0 / FPS), "title": sc["chapter"]}
+                for sc, f0 in zip(scenes, starts) if sc.get("chapter")]
+    for k, c in enumerate(chapters):
+        nxt = chapters[k + 1]["start_sec"] if k + 1 < len(chapters) else total_frames / FPS
+        c["duration_sec"] = round(nxt - c["start_sec"], 2)
+    spec["_chapters"] = chapters
+
+    # 3. visual + subtitle (sinkron kata) -> frame unik + daftar concat
+    mon.mark("visuals")
+    t = time.perf_counter()
+    entries, cache, cap_bottom_max, cap_log, disp_log, holds = [], {}, 0, [], [], []
+    for i, (sc, dur, f0) in enumerate(zip(scenes, durs, starts), 1):
+        segs = maps.scene_segments(sc["visual"], dur, fs)
+        # durasi terlama visual tanpa perubahan (subtitle tidak dihitung); segmen berurutan = gambar berbeda
+        holds.append({"scene": i, "max_hold_sec": round(max(min(b, dur) - a for a, b, _ in segs), 2)})
+        disp_log.append({"visible": list(maps.LAST_DISPUTED), "styled": bool(maps.LAST_DISPUTED)})
+        wt = align.align(sc["narration"], whisper[i - 1], speech[i - 1])
+        caps = captions.timed_aligned(sc["narration"], wt, dur)
+        cap_log.append([(round(a, 2), round(b, 2), c) for a, b, c in caps])
+        cuts = sorted({0.0, dur, *[s[0] for s in segs], *[s[1] for s in segs],
+                       *[c[0] for c in caps], *[c[1] for c in caps]})
+        cuts = [c for c in cuts if 0 <= c <= dur]
+        for a, b in zip(cuts, cuts[1:]):
+            fa, fb = f0 + int(round(a * FPS)), f0 + int(round(b * FPS))
+            if fb <= fa:
+                continue
+            seg = next((s for s in segs if s[0] <= a + 1e-6 < s[1]), segs[-1])
+            cap = next((c[2] for c in caps if c[0] <= a + 1e-6 < c[1]), caps[-1][2])
+            key = (id(seg[2]), cap)
+            if key not in cache:
+                img, bottom = maps.caption_layer(seg[2], cap)
+                cap_bottom_max = max(cap_bottom_max, bottom)
+                path = work / "frames" / f"f{len(cache):05d}.png"
+                img.convert("RGB").save(path, compress_level=1)
+                cache[key] = path
+            entries.append((cache[key], (fb - fa) / FPS))
+    lst = work / "frames.ffconcat"
+    with open(lst, "w", encoding="utf-8") as fh:
+        fh.write("ffconcat version 1.0\n")
+        for p, d in entries:
+            fh.write(f"file '{p.as_posix()}'\nduration {d:.6f}\n")
+        fh.write(f"file '{entries[-1][0].as_posix()}'\n")
+    timings["visuals"] = time.perf_counter() - t
+    log.info("frame unik: %d, segmen: %d", len(cache), len(entries))
+
+    # 4. encode
+    mon.mark("encode")
+    t = time.perf_counter()
+    RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
+    out = RENDERS_DRAFT / f"{vid}.mp4"
+    enc = render.encode(str(lst), str(narration_wav), str(out), encoder=encoder)
+    timings["encode"] = time.perf_counter() - t
+    log.info("encode: %s -> %s", enc["encoder"], out)
+
+    thumb = None
+    if spec.get("thumbnail"):
+        thumb = thumbnail(spec, fs, fx, RENDERS_DRAFT / f"{vid}_thumb.jpg")
+        log.info("thumbnail: %s", thumb)
+
+    # 5. metadata + artefak build + QC lanjutan
+    mon.mark("qc")
+    t = time.perf_counter()
+    screen = _screen_texts([sc["visual"] for sc in scenes], [])
+    meta = metadata.build(spec, fx, voice, enc, [sc["narration"] for sc in scenes], screen)
+    summary = {"id": vid, "spec": spec["_path"], "output": str(out), "voice": voice, "encode": enc,
+               "facts": fx, "scene_durations": [round(d, 3) for d in durs], "unique_frames": len(cache),
+               "caption_bottom_max": cap_bottom_max, "disputed_style_version": 1, "disputed": disp_log,
+               "pillar": spec.get("pillar"), "data_justification": spec.get("data_justification"),
+               "format": "long" if long_form else "short", "chapters": chapters, "visual_holds": holds,
+               "thumbnail": thumb, "derived_from": spec.get("derived_from"),
+               "scenes": [{"narration": sc["narration"], "speech_sec": round(s, 3), "whisper_words": w,
+                           "captions": c} for sc, s, w, c in zip(scenes, speech, whisper, cap_log)]}
+    (LOGS / f"build_{vid}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    report = qc.run_all(vid)
+    timings["qc"] = time.perf_counter() - t
+    timings["total"] = time.perf_counter() - t_all
+    summary["timings_sec"] = {k: round(v, 2) for k, v in timings.items()}
+    summary["resources"] = mon.stop()
+    log.info("beban: %s", summary["resources"])
+    summary["qc_passed_automatic"] = report["passed_automatic"]
+    (LOGS / f"build_{vid}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    for c in report["checks"]:
+        tag = "OK" if c["ok"] else ("WARN" if c.get("severity") == "warn" else "GAGAL")
+        log.info("QC %-9s %-5s %s: %s", c["group"], tag, c["check"], c["value"])
+    log.info("selesai dalam %.1f dtk; QC otomatis: %s", timings["total"],
+             "LOLOS" if report["passed_automatic"] else f"GAGAL ({report['n_failed']})")
+    return summary
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Build satu Mapwise Short dari spec YAML")
+    ap.add_argument("spec")
+    ap.add_argument("--voice")
+    ap.add_argument("--encoder", choices=["qsv", "x264"], default=os.environ.get("MAPWISE_ENCODER", "qsv"))
+    a = ap.parse_args(argv)
+    s = build(a.spec, a.voice, a.encoder)
+    return 0 if s["qc_passed_automatic"] else 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

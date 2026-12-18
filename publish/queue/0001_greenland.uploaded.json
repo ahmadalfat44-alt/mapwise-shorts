@@ -1,0 +1,16 @@
+{
+  "id": "0001_greenland",
+  "youtube_video_id": "hQwGLLqubZg",
+  "privacy": "public",
+  "uploaded_at": "2026-12-12T13:41:36+00:00",
+  "sha256": "f9367d3c812a44ed26e2db986d52bfdd0a0bc182ddef2543ad4b6a6cbeecf963",
+  "status_history": [
+    {
+      "checked_at": "2026-12-12T13:48:20+00:00",
+      "privacyStatus": "public",
+      "publishedAt": "2026-12-12T13:47:23Z",
+      "changed_by": "pemilik (manual di YouTube Studio)"
+    }
+  ],
+  "public_url": "https://youtube.com/shorts/hQwGLLqubZg"
+}

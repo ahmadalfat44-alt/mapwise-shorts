@@ -1,0 +1,58 @@
+{
+  "id": "0002_borders",
+  "title": "Which country has the most neighbors? #geography #maps",
+  "description": "China and Russia share first place: each borders 14 countries by land. Brazil follows with 10. Counts computed from Natural Earth border geometry (disputed areas excluded) and cross-checked with the CIA World Factbook.\n\nSources:\n- Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com\n- Cross-check: CIA World Factbook, final edition (public domain), via the factbook.json archive.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #geography #maps #borders",
+  "hashtags": [
+    "#Shorts",
+    "#geography",
+    "#maps",
+    "#borders"
+  ],
+  "pillar": "borders_records",
+  "sources_used": [
+    "natural_earth",
+    "cia_factbook",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Which country has the most neighbors? The answer is a tie.",
+    "China touches 14 countries by land, from North Korea all the way to Afghanistan.",
+    "Russia also borders 14, stretching from Norway to North Korea.",
+    "Brazil comes next with 10, almost every country in South America.",
+    "And China's land border alone runs about 22 thousand kilometers.",
+    "How many neighbors does your country have? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Most neighbors?",
+    "Counting land borders only",
+    "China",
+    "{n} neighbors",
+    "Russia",
+    "{n} neighbors",
+    "Land neighbors",
+    "Natural Earth, checked against the CIA Factbook",
+    "China",
+    "14",
+    "Russia",
+    "14",
+    "Brazil",
+    "10",
+    "China's land border",
+    "22k",
+    "kilometers of land border",
+    "Your turn",
+    "How many neighbors does yours have?",
+    "China",
+    "Russia",
+    "Brazil"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

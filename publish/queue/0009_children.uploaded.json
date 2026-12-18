@@ -1,0 +1,18 @@
+{
+  "id": "0009_children",
+  "youtube_video_id": "J0ANfw_BaGw",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/J0ANfw_BaGw/edit",
+  "uploaded_at": "2026-12-13T10:56:46+00:00",
+  "sha256": "6953a496e2d74c44799f14f473529561838e809093f64d2b115d144b4e3e99a8"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0004_alaska",
+  "youtube_video_id": "ny8zbUhOVec",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/ny8zbUhOVec/edit",
+  "uploaded_at": "2026-12-13T10:56:11+00:00",
+  "sha256": "85424be29bfc2cac8e1203ae9a61310106f286fcd8dc89e6a943812045d8a06a"
+}

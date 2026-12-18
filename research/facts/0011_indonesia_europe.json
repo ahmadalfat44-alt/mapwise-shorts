@@ -1,0 +1,118 @@
+{
+  "id": "0011_indonesia_europe",
+  "generated_at": "2026-12-15T14:24:30+00:00",
+  "facts": {
+    "idn_km2": {
+      "kind": "number",
+      "raw": 1863909.1577187874,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1863909",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_km2_check": {
+      "kind": "number",
+      "raw": 1863912.0118223692,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1863912",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "deu_km2": {
+      "kind": "number",
+      "raw": 357457.49110005697,
+      "scale": 1,
+      "decimals": 0,
+      "display": "357457",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "deu_km2_check": {
+      "kind": "number",
+      "raw": 357458.2547655299,
+      "scale": 1,
+      "decimals": 0,
+      "display": "357458",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_mkm2": {
+      "kind": "number",
+      "raw": 1863909.1577187874,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "1.86",
+      "unit": "juta km²",
+      "method": "luas idn di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "deu_mkm2": {
+      "kind": "number",
+      "raw": 357457.49110005697,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "0.36",
+      "unit": "juta km²",
+      "method": "luas deu di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_span": {
+      "kind": "number",
+      "raw": 5322.388202513571,
+      "scale": 1000.0,
+      "decimals": 1,
+      "display": "5.3",
+      "unit": "km",
+      "method": "jarak geodesik WGS84 antara titik verteks paling barat-timur poligon NE 1:50m (95.21,5.28) -> (140.98,-9.12)",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_on_deu_w_sea": {
+      "kind": "text",
+      "raw": "sea",
+      "display": "sea",
+      "method": "titik ujung di laut; negara terdekat (1171 km)",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_on_deu_w": {
+      "kind": "text",
+      "raw": "Ireland",
+      "display": "Ireland",
+      "method": "{'name': 'Indonesia'} dipindah (ukuran sebenarnya, AEQD lokal) ke pusat {'name': 'Germany'}; ujung w di (-27.9,53.1); titik ujung di laut; negara terdekat (1171 km)",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_on_deu_e": {
+      "kind": "text",
+      "raw": "Russia",
+      "display": "Russia",
+      "method": "{'name': 'Indonesia'} dipindah (ukuran sebenarnya, AEQD lokal) ke pusat {'name': 'Germany'}; ujung e di (44.9,44.8); negara NE 1:50m yang memuat titik ujung",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "idn_vs_deu": {
+      "kind": "number",
+      "raw": 5.214351927505291,
+      "scale": 1,
+      "decimals": 1,
+      "display": "5.2",
+      "unit": "x",
+      "method": "idn / deu (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    }
+  }
+}

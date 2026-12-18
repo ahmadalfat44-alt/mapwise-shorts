@@ -1,0 +1,18 @@
+{
+  "id": "0007_italy_enclaves",
+  "youtube_video_id": "-Tn6chUkwes",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/-Tn6chUkwes/edit",
+  "uploaded_at": "2026-12-13T10:56:33+00:00",
+  "sha256": "e1fb687a7e1610895b952c084ec99baeacaa88d7cc2945c22cc1a01d669511fc"
+}

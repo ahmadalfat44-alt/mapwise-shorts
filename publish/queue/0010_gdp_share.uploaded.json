@@ -1,0 +1,18 @@
+{
+  "id": "0010_gdp_share",
+  "youtube_video_id": "g_8HWFaQEa4",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/g_8HWFaQEa4/edit",
+  "uploaded_at": "2026-12-15T14:44:45+00:00",
+  "sha256": "6e52482883ca4ac84021bd097e1b720f5eb0765714552fb43bb6d5eb27e72156"
+}

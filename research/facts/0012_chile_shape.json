@@ -1,0 +1,77 @@
+{
+  "id": "0012_chile_shape",
+  "generated_at": "2026-12-15T14:26:15+00:00",
+  "facts": {
+    "chl_km2": {
+      "kind": "number",
+      "raw": 737678.0223870471,
+      "scale": 1,
+      "decimals": 0,
+      "display": "737678",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "chl_km2_check": {
+      "kind": "number",
+      "raw": 737668.587232651,
+      "scale": 1,
+      "decimals": 0,
+      "display": "737669",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "chl_len": {
+      "kind": "number",
+      "raw": 4263.225043237802,
+      "scale": 1000.0,
+      "decimals": 1,
+      "display": "4.3",
+      "unit": "km",
+      "method": "jarak geodesik WGS84 antara titik verteks paling utara-selatan poligon NE 1:50m (-67.61,-55.89) -> (-69.51,-17.51)",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "chl_w": {
+      "kind": "number",
+      "raw": 173.03286007787213,
+      "scale": 1,
+      "decimals": 0,
+      "display": "173",
+      "unit": "km",
+      "method": "lebar rata-rata = luas EPSG:6933 (737678 km²) / rentang utara-selatan (4263 km)",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "chl_r": {
+      "kind": "number",
+      "raw": 24.638239472659528,
+      "scale": 1,
+      "decimals": 0,
+      "display": "25",
+      "unit": "x",
+      "method": "rentang utara-selatan / lebar rata-rata",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "chl_on_deu_s": {
+      "kind": "text",
+      "raw": "Libya",
+      "display": "Libya",
+      "method": "{'name': 'Chile', 'clip': [-77, -57, -65, -17]} dipindah (ukuran sebenarnya, AEQD lokal) ke pusat {'name': 'Germany'}; ujung s di (12.7,30.4); negara NE 1:50m yang memuat titik ujung",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    },
+    "chl_on_deu_n": {
+      "kind": "text",
+      "raw": "Norway",
+      "display": "Norway",
+      "method": "{'name': 'Chile', 'clip': [-77, -57, -65, -17]} dipindah (ukuran sebenarnya, AEQD lokal) ke pusat {'name': 'Germany'}; ujung n di (14.8,68.7); negara NE 1:50m yang memuat titik ujung",
+      "source": "natural_earth",
+      "accessed": "2026-12-15"
+    }
+  }
+}

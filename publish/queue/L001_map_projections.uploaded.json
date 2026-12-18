@@ -1,0 +1,20 @@
+{
+  "id": "L001_map_projections",
+  "youtube_video_id": "ucOvM4MScjk",
+  "privacy": "public",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/ucOvM4MScjk/edit",
+  "requested_privacy": "public",
+  "thumbnail": "gagal: HTTP 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+  "uploaded_at": "2026-12-15T15:44:13+00:00",
+  "sha256": "7acd234d68a9247270e0d794534c8096b9c426502b2433e34fd4ea1342a4d2e7"
+}

@@ -1,0 +1,432 @@
+{
+  "id": "0014_forest_cover",
+  "generated_at": "2026-12-15T14:29:44+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2024,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2024",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 95% ekonomi (209 dari 214 yang punya data 10 tahun terakhir)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 209,
+      "scale": 1,
+      "decimals": 0,
+      "display": "209",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "Micronesia",
+      "display": "Micronesia",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 92.0684736091298,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "92.1",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top1_iso3": {
+      "kind": "text",
+      "raw": "FSM",
+      "display": "FSM",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "Suriname",
+      "display": "Suriname",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 91.5374043635688,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "91.5",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top2_iso3": {
+      "kind": "text",
+      "raw": "SUR",
+      "display": "SUR",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "Gabon",
+      "display": "Gabon",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 91.4426980246051,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "91.4",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top3_iso3": {
+      "kind": "text",
+      "raw": "GAB",
+      "display": "GAB",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top4_name": {
+      "kind": "text",
+      "raw": "Palau",
+      "display": "Palau",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top4_value": {
+      "kind": "number",
+      "raw": 90.8260869565217,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "90.8",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top4_iso3": {
+      "kind": "text",
+      "raw": "PLW",
+      "display": "PLW",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top5_name": {
+      "kind": "text",
+      "raw": "Solomon Islands",
+      "display": "Solomon Islands",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top5_value": {
+      "kind": "number",
+      "raw": 89.8413719185423,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "89.8",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "top5_iso3": {
+      "kind": "text",
+      "raw": "SLB",
+      "display": "SLB",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Greenland",
+      "display": "Greenland",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 0.000535998382259428,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low1_iso3": {
+      "kind": "text",
+      "raw": "GRL",
+      "display": "GRL",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "Egypt",
+      "display": "Egypt",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 0.0041187402682204,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low2_iso3": {
+      "kind": "text",
+      "raw": "EGY",
+      "display": "EGY",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Oman",
+      "display": "Oman",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 0.00516962843295638,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low3_iso3": {
+      "kind": "text",
+      "raw": "OMN",
+      "display": "OMN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low4_name": {
+      "kind": "text",
+      "raw": "Faroe Islands",
+      "display": "Faroe Islands",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low4_value": {
+      "kind": "number",
+      "raw": 0.0583941605839416,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "0.1",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low4_iso3": {
+      "kind": "text",
+      "raw": "FRO",
+      "display": "FRO",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low5_name": {
+      "kind": "text",
+      "raw": "Libya",
+      "display": "Libya",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low5_value": {
+      "kind": "number",
+      "raw": 0.116882821646567,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "0.1",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "low5_iso3": {
+      "kind": "text",
+      "raw": "LBY",
+      "display": "LBY",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "bra_name": {
+      "kind": "text",
+      "raw": "Brazil",
+      "display": "Brazil",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "bra_value": {
+      "kind": "number",
+      "raw": 58.5468405650061,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "58.5",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "bra_iso3": {
+      "kind": "text",
+      "raw": "BRA",
+      "display": "BRA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "rus_name": {
+      "kind": "text",
+      "raw": "Russia",
+      "display": "Russia",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "rus_value": {
+      "kind": "number",
+      "raw": 50.7905588796882,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "50.8",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "rus_iso3": {
+      "kind": "text",
+      "raw": "RUS",
+      "display": "RUS",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "guy_name": {
+      "kind": "text",
+      "raw": "Guyana",
+      "display": "Guyana",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "guy_value": {
+      "kind": "number",
+      "raw": 87.0740740740741,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "87.1",
+      "unit": "%",
+      "method": "WDI AG.LND.FRST.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "guy_iso3": {
+      "kind": "text",
+      "raw": "GUY",
+      "display": "GUY",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 92.06793761074753,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "92",
+      "unit": "%",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2024
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0012_chile_shape",
+  "youtube_video_id": "SAGb_pppFfo",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/SAGb_pppFfo/edit",
+  "uploaded_at": "2026-12-15T14:44:59+00:00",
+  "sha256": "cb938d70acc54ed7ea06f1193f1c8180b495ca01189085f370e9790adaeae187"
+}

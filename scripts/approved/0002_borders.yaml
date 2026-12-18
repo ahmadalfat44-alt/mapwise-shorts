@@ -1,0 +1,81 @@
+# Mapwise Short 0002. Tetangga darat dihitung dari geometri Natural Earth, dicek silang dengan CIA World Factbook.
+id: 0002_borders
+title: "Which country borders the most countries?"
+youtube_title: "Which country has the most neighbors? #geography #maps"
+pillar: borders_records
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, cia_factbook, inter_font, kokoro_tts]
+facts:
+  type: borders
+  top: 5
+  targets:
+    china: [China, China]
+    russia: [Russia, Russia]
+    brazil: [Brazil, Brazil]
+description: >
+  China and Russia share first place: each borders {china_ne} countries by land.
+  Brazil follows with {brazil_ne}. Counts computed from Natural Earth border geometry (disputed areas excluded)
+  and cross-checked with the CIA World Factbook.
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com"
+  - "Cross-check: CIA World Factbook, final edition (public domain), via the factbook.json archive."
+hashtags: ["#Shorts", "#geography", "#maps", "#borders"]
+scenes:
+  - narration: "Which country has the most neighbors? The answer is a tie."
+    visual:
+      type: map
+      proj: eurasia_laea
+      view: eurasia
+      headline: "Most neighbors?"
+      subhead: "Counting land borders only"
+  - narration: "China touches {china_ne} countries by land, from North Korea all the way to Afghanistan."
+    visual:
+      type: neighbors
+      proj: asia_laea
+      view: asia
+      target: China
+      headline: "China"
+      counter: "{{n}} neighbors"
+      start: 0.3
+  - narration: "Russia also borders {russia_ne}, stretching from Norway to North Korea."
+    visual:
+      type: neighbors
+      proj: eurasia_laea
+      view: eurasia
+      target: Russia
+      headline: "Russia"
+      counter: "{{n}} neighbors"
+      start: 0.3
+  - narration: "Brazil comes next with {brazil_ne}, almost every country in South America."
+    visual:
+      type: ranking
+      headline: "Land neighbors"
+      subhead: "Natural Earth, checked against the CIA Factbook"
+      reveal: 1.2
+      items:
+        - {label: China, value: "{china_ne}", highlight: true}
+        - {label: Russia, value: "{russia_ne}", highlight: true}
+        - {label: Brazil, value: "{brazil_ne}"}
+  - narration: "And China's land border alone runs about {china_border_km} thousand kilometers."
+    visual:
+      type: map
+      proj: asia_laea
+      view: asia
+      headline: "China's land border"
+      highlight:
+        - {select: {sovereign: China}, color: accent}
+      big_text: "{china_border_km}k"
+      big_sub: "kilometers of land border"
+      big_text_at: 1.0
+  - narration: "How many neighbors does your country have? Tell me in the comments."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Your turn"
+      subhead: "How many neighbors does yours have?"
+      highlight:
+        - {select: {sovereign: China}, color: accent, label: China, label_color: accent, label_dy: 70}
+        - {select: {sovereign: Russia}, color: accent2, label: Russia, label_dy: -60}
+        - {select: {sovereign: Brazil}, color: accent2, label: Brazil}

@@ -1,0 +1,222 @@
+{
+  "id": "0002_borders",
+  "generated_at": "2026-12-12T13:12:50+00:00",
+  "facts": {
+    "rank1_name": {
+      "kind": "text",
+      "raw": "China",
+      "display": "China",
+      "method": "peringkat jumlah tetangga darat (NE)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank1_count": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank2_name": {
+      "kind": "text",
+      "raw": "Russia",
+      "display": "Russia",
+      "method": "peringkat jumlah tetangga darat (NE)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank2_count": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank3_name": {
+      "kind": "text",
+      "raw": "France",
+      "display": "France",
+      "method": "peringkat jumlah tetangga darat (NE)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank3_count": {
+      "kind": "number",
+      "raw": 11,
+      "scale": 1,
+      "decimals": 0,
+      "display": "11",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank4_name": {
+      "kind": "text",
+      "raw": "Brazil",
+      "display": "Brazil",
+      "method": "peringkat jumlah tetangga darat (NE)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank4_count": {
+      "kind": "number",
+      "raw": 10,
+      "scale": 1,
+      "decimals": 0,
+      "display": "10",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank5_name": {
+      "kind": "text",
+      "raw": "Democratic Republic of the Congo",
+      "display": "Democratic Republic of the Congo",
+      "method": "peringkat jumlah tetangga darat (NE)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "rank5_count": {
+      "kind": "number",
+      "raw": 9,
+      "scale": 1,
+      "decimals": 0,
+      "display": "9",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "fb_top_count": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "maks. jumlah 'border countries' di semua entri Factbook",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "china_ne": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "china_fb": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "jumlah entri 'Land boundaries > border countries' untuk China",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "china_border_km": {
+      "kind": "number",
+      "raw": 22457.0,
+      "scale": 1000,
+      "decimals": 0,
+      "display": "22",
+      "unit": "ribu km",
+      "method": "'Land boundaries > total' untuk China, dibulatkan ke ribuan km",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "russia_ne": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "russia_fb": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "",
+      "method": "jumlah entri 'Land boundaries > border countries' untuk Russia",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "russia_border_km": {
+      "kind": "number",
+      "raw": 22407.0,
+      "scale": 1000,
+      "decimals": 0,
+      "display": "22",
+      "unit": "ribu km",
+      "method": "'Land boundaries > total' untuk Russia, dibulatkan ke ribuan km",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "brazil_ne": {
+      "kind": "number",
+      "raw": 10,
+      "scale": 1,
+      "decimals": 0,
+      "display": "10",
+      "unit": "",
+      "method": "jumlah negara berdaulat lain yang poligon NE 1:50m-nya bersinggungan (dikelompokkan per SOVEREIGNT)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "brazil_fb": {
+      "kind": "number",
+      "raw": 10,
+      "scale": 1,
+      "decimals": 0,
+      "display": "10",
+      "unit": "",
+      "method": "jumlah entri 'Land boundaries > border countries' untuk Brazil",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "brazil_border_km": {
+      "kind": "number",
+      "raw": 16145.0,
+      "scale": 1000,
+      "decimals": 0,
+      "display": "16",
+      "unit": "ribu km",
+      "method": "'Land boundaries > total' untuk Brazil, dibulatkan ke ribuan km",
+      "source": "cia_factbook",
+      "accessed": "2026-12-12"
+    },
+    "tie_count": {
+      "kind": "number",
+      "raw": 2,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2",
+      "unit": "",
+      "method": "jumlah negara dengan jumlah tetangga terbanyak",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    }
+  }
+}

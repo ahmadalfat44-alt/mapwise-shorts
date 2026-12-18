@@ -1,0 +1,320 @@
+{
+  "id": "0006_internet",
+  "generated_at": "2026-12-13T10:38:42+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2024,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2024",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 84% ekonomi (182 dari 209 yang punya data 10 tahun terakhir)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 182,
+      "scale": 1,
+      "decimals": 0,
+      "display": "182",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "Bahrain",
+      "display": "Bahrain",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 100.0,
+      "scale": 1,
+      "decimals": 1,
+      "display": "100.0",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top1_iso3": {
+      "kind": "text",
+      "raw": "BHR",
+      "display": "BHR",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "Saudi Arabia",
+      "display": "Saudi Arabia",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 100.0,
+      "scale": 1,
+      "decimals": 1,
+      "display": "100.0",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top2_iso3": {
+      "kind": "text",
+      "raw": "SAU",
+      "display": "SAU",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "United Arab Emirates",
+      "display": "United Arab Emirates",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 100.0,
+      "scale": 1,
+      "decimals": 1,
+      "display": "100.0",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top3_iso3": {
+      "kind": "text",
+      "raw": "ARE",
+      "display": "ARE",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top4_name": {
+      "kind": "text",
+      "raw": "Denmark",
+      "display": "Denmark",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top4_value": {
+      "kind": "number",
+      "raw": 99.76915157,
+      "scale": 1,
+      "decimals": 1,
+      "display": "99.8",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top4_iso3": {
+      "kind": "text",
+      "raw": "DNK",
+      "display": "DNK",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top5_name": {
+      "kind": "text",
+      "raw": "Kuwait",
+      "display": "Kuwait",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top5_value": {
+      "kind": "number",
+      "raw": 99.74729919,
+      "scale": 1,
+      "decimals": 1,
+      "display": "99.7",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "top5_iso3": {
+      "kind": "text",
+      "raw": "KWT",
+      "display": "KWT",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Burundi",
+      "display": "Burundi",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 8.595999718,
+      "scale": 1,
+      "decimals": 1,
+      "display": "8.6",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low1_iso3": {
+      "kind": "text",
+      "raw": "BDI",
+      "display": "BDI",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "Uganda",
+      "display": "Uganda",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 8.949831061,
+      "scale": 1,
+      "decimals": 1,
+      "display": "8.9",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low2_iso3": {
+      "kind": "text",
+      "raw": "UGA",
+      "display": "UGA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Chad",
+      "display": "Chad",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 12.62689972,
+      "scale": 1,
+      "decimals": 1,
+      "display": "12.6",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low3_iso3": {
+      "kind": "text",
+      "raw": "TCD",
+      "display": "TCD",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low4_name": {
+      "kind": "text",
+      "raw": "Central African Republic",
+      "display": "Central African Republic",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low4_value": {
+      "kind": "number",
+      "raw": 13.78250027,
+      "scale": 1,
+      "decimals": 1,
+      "display": "13.8",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low4_iso3": {
+      "kind": "text",
+      "raw": "CAF",
+      "display": "CAF",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low5_name": {
+      "kind": "text",
+      "raw": "Niger",
+      "display": "Niger",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low5_value": {
+      "kind": "number",
+      "raw": 15.55760002,
+      "scale": 1,
+      "decimals": 1,
+      "display": "15.6",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "low5_iso3": {
+      "kind": "text",
+      "raw": "NER",
+      "display": "NER",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "world_value": {
+      "kind": "number",
+      "raw": 71.2,
+      "scale": 1,
+      "decimals": 1,
+      "display": "71.2",
+      "unit": "%",
+      "method": "WDI IT.NET.USER.ZS, tahun 2024, agregat WLD",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 91.404000282,
+      "scale": 1,
+      "decimals": 0,
+      "display": "91",
+      "unit": "%",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    }
+  }
+}

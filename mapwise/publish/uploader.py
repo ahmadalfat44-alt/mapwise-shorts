@@ -1,0 +1,186 @@
+"""Upload SATU video Mapwise ke YouTube (default PRIVAT).
+
+    python -m mapwise.publish.uploader <id> --dry-run     # cetak payload + status gerbang, tanpa API
+    python -m mapwise.publish.uploader <id>               # upload privat (butuh client_secret.json & persetujuan)
+
+Pengaman (tidak bisa dimatikan lewat argumen):
+- privacyStatus SELALU "private" (default API bila kosong adalah public, maka selalu diisi eksplisit);
+  satu-satunya pengecualian: "public" bila pemilik membuat qc/approvals/<id>.public_ok SELAIN <id>.approved
+  (persetujuan publik per video, tidak berlaku untuk video lain);
+- tidak ada publishAt / penjadwalan;
+- satu video per perintah;
+- menolak jalan bila QC belum lolos penuh (n_failed == 0 dan >= 28 cek) atau belum ada
+  qc/approvals/<id>.approved yang dibuat pemilik;
+- client secret & token hanya dibaca/ditulis di D:\\ShortsFactory\\config, tidak pernah dicetak ke log.
+"""
+import argparse
+import hashlib
+import json
+import logging
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+from ..paths import LOGS, PUBLISH_META, QC_REPORTS, RENDERS_DRAFT, ROOT
+
+from ..google_auth import CLIENT_SECRET, SCOPES, TOKEN  # noqa: F401
+APPROVALS = ROOT / "qc" / "approvals"
+QUEUE = ROOT / "publish" / "queue"
+MIN_CHECKS = 28
+CATEGORY_EDUCATION = "27"
+FORCED_PRIVACY = "private"
+PUBLIC = "public"
+
+
+def allowed_privacy(vid: str) -> str:
+    """'public' hanya bila ada <id>.approved DAN <id>.public_ok dari pemilik; selain itu 'private'."""
+    ok = (APPROVALS / f"{vid}.approved").exists() and (APPROVALS / f"{vid}.public_ok").exists()
+    return PUBLIC if ok else FORCED_PRIVACY
+
+log = logging.getLogger("mapwise.publish")
+
+
+def gates(vid: str) -> list[dict]:
+    """Semua syarat sebelum upload. Upload hanya jalan bila semua ok."""
+    out = []
+
+    def g(name, ok, detail):
+        out.append({"gate": name, "ok": bool(ok), "detail": detail})
+
+    mp4 = RENDERS_DRAFT / f"{vid}.mp4"
+    g("file video ada", mp4.exists(), str(mp4))
+    meta_p = PUBLISH_META / f"{vid}.json"
+    g("metadata ada", meta_p.exists(), str(meta_p))
+    qc_p = QC_REPORTS / f"{vid}.json"
+    if qc_p.exists():
+        qc = json.loads(qc_p.read_text(encoding="utf-8"))
+        ok = qc.get("passed_automatic") and qc.get("n_failed") == 0 and qc.get("n_checks", 0) >= MIN_CHECKS
+        g(f"QC lolos penuh (>= {MIN_CHECKS} cek)", ok, f"{qc.get('n_checks', 0) - qc.get('n_failed', 0)}/"
+          f"{qc.get('n_checks', 0)} lolos, diperiksa {qc.get('checked_at')}")
+        if mp4.exists() and qc.get("file"):
+            g("QC untuk file yang sama", Path(qc["file"]).resolve() == mp4.resolve(), qc["file"])
+    else:
+        g(f"QC lolos penuh (>= {MIN_CHECKS} cek)", False, "laporan QC tidak ada")
+    done = QUEUE / f"{vid}.uploaded.json"
+    g("belum pernah diupload", not done.exists(),
+      "belum" if not done.exists() else f"sudah: {json.loads(done.read_text(encoding='utf-8')).get('youtube_video_id')}")
+    appr = APPROVALS / f"{vid}.approved"
+    g("persetujuan pemilik", appr.exists(), str(appr) if appr.exists() else f"belum ada: {appr}")
+    g("client_secret.json tersedia", CLIENT_SECRET.exists(), "ada" if CLIENT_SECRET.exists() else "belum ada")
+    g("status privasi yang akan dipakai", True, allowed_privacy(vid) + (" (ada .public_ok dari pemilik)"
+      if allowed_privacy(vid) == PUBLIC else ""))
+    return out
+
+
+def build_body(vid: str) -> dict:
+    meta = json.loads((PUBLISH_META / f"{vid}.json").read_text(encoding="utf-8"))
+    tags = [t.lstrip("#") for t in meta.get("hashtags", []) if t.lstrip("#").lower() != "shorts"]
+    tags += ["maps", "geography", "data"]
+    tags = list(dict.fromkeys(tags))  # unik, urutan tetap
+    synthetic = bool(meta.get("ai_disclosure", {}).get("altered_or_synthetic_realistic", False))
+    return {
+        "snippet": {
+            "title": meta["title"][:100],
+            "description": meta["description"][:5000],
+            "tags": tags,
+            "categoryId": CATEGORY_EDUCATION,
+            "defaultLanguage": "en",
+            "defaultAudioLanguage": "en",
+        },
+        "status": {
+            "privacyStatus": allowed_privacy(vid),   # private kecuali .public_ok; tidak ada publishAt
+            "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": synthetic,  # status.containsSyntheticMedia (videos.insert)
+            "embeddable": True,
+            "license": "youtube",
+        },
+    }
+
+
+def _assert_safe(body: dict, vid: str):
+    st = body["status"]
+    if st.get("privacyStatus") != allowed_privacy(vid) or "publishAt" in st:
+        raise RuntimeError("Pengaman: status privasi tidak sesuai persetujuan, atau ada jadwal")
+
+
+def _credentials():
+    from ..google_auth import credentials
+    return credentials()
+
+
+def upload(vid: str, body: dict) -> dict:
+    from googleapiclient.discovery import build
+    from googleapiclient.http import MediaFileUpload
+
+    _assert_safe(body, vid)
+    want = body["status"]["privacyStatus"]
+    yt = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
+    mp4 = RENDERS_DRAFT / f"{vid}.mp4"
+    media = MediaFileUpload(str(mp4), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media, notifySubscribers=False)
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status:
+            log.info("upload %d%%", int(status.progress() * 100))
+    if resp.get("status", {}).get("privacyStatus") != want:
+        log.error("PERINGATAN: status privasi dari API bukan %s: %s", want, resp.get("status"))
+    thumb = RENDERS_DRAFT / f"{vid}_thumb.jpg"
+    thumb_res = None
+    if thumb.exists():   # thumbnail kustom (video panjang); scope youtube.upload cukup untuk thumbnails.set
+        from googleapiclient.errors import HttpError
+        try:
+            yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
+            thumb_res = "set"
+        except HttpError as e:
+            thumb_res = f"gagal: HTTP {e.resp.status} {e.reason}"
+            log.error("thumbnail %s: %s", vid, thumb_res)
+    st, sn = resp.get("status", {}), resp.get("snippet", {})
+    record = {"id": vid, "youtube_video_id": resp.get("id"), "privacy": st.get("privacyStatus"),
+              "response_status": {k: st.get(k) for k in ("uploadStatus", "privacyStatus", "selfDeclaredMadeForKids",
+                                                         "containsSyntheticMedia", "license", "embeddable")},
+              "title_ok": sn.get("title") == body["snippet"]["title"],
+              "description_ok": sn.get("description") == body["snippet"]["description"],
+              "studio": f"https://studio.youtube.com/video/{resp.get('id')}/edit",
+              "requested_privacy": want, "thumbnail": thumb_res,
+              "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+              "sha256": hashlib.sha256(mp4.read_bytes()).hexdigest()}
+    QUEUE.mkdir(parents=True, exist_ok=True)
+    (QUEUE / f"{vid}.uploaded.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
+    return record
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="Upload SATU video Mapwise ke YouTube sebagai PRIVAT")
+    ap.add_argument("id", help="id video, mis. 0001_greenland (tepat satu)")
+    ap.add_argument("--dry-run", action="store_true", help="cetak payload & gerbang, tanpa memanggil API")
+    a = ap.parse_args(argv)
+    LOGS.mkdir(parents=True, exist_ok=True)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s",
+                        handlers=[logging.FileHandler(LOGS / "publish.log", encoding="utf-8"),
+                                  logging.StreamHandler(sys.stdout)])
+    gs = gates(a.id)
+    body = build_body(a.id) if (PUBLISH_META / f"{a.id}.json").exists() else None
+    if body:
+        _assert_safe(body, a.id)
+    upload_gates = [x for x in gs if not (a.dry_run and x["gate"] == "client_secret.json tersedia")]
+    blocked = [x for x in upload_gates if not x["ok"]]
+    if a.dry_run:
+        print(json.dumps({"mode": "DRY-RUN (tidak ada panggilan API)", "video": str(RENDERS_DRAFT / f"{a.id}.mp4"),
+                          "request": {"method": "youtube.videos.insert", "part": "snippet,status",
+                                      "notifySubscribers": False, "body": body},
+                          "gates": gs,
+                          "would_upload": not [x for x in gs if not x["ok"]]}, indent=2, ensure_ascii=False))
+        log.info("dry-run %s: %d gerbang belum terpenuhi", a.id, len([x for x in gs if not x["ok"]]))
+        return 0
+    if blocked:
+        for x in blocked:
+            log.error("DITOLAK: %s (%s)", x["gate"], x["detail"])
+        return 3
+    rec = upload(a.id, body)
+    log.info("selesai: video %s diupload %s, youtube id %s", a.id, rec["privacy"].upper(), rec["youtube_video_id"])
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,161 @@
+{
+  "id": "0007_italy_enclaves",
+  "generated_at": "2026-12-13T10:39:29+00:00",
+  "facts": {
+    "n_enclaved": {
+      "kind": "number",
+      "raw": 3,
+      "scale": 1,
+      "decimals": 0,
+      "display": "3",
+      "unit": "",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc1_name": {
+      "kind": "text",
+      "raw": "Lesotho",
+      "display": "Lesotho",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc1_host": {
+      "kind": "text",
+      "raw": "South Africa",
+      "display": "South Africa",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc1_km2_ne10": {
+      "kind": "number",
+      "raw": 30106.435505444624,
+      "scale": 1,
+      "decimals": 1,
+      "display": "30106.4",
+      "unit": "km²",
+      "method": "luas poligon NE 1:10m di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc2_name": {
+      "kind": "text",
+      "raw": "San Marino",
+      "display": "San Marino",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc2_host": {
+      "kind": "text",
+      "raw": "Italy",
+      "display": "Italy",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc2_km2_ne10": {
+      "kind": "number",
+      "raw": 60.317356336889524,
+      "scale": 1,
+      "decimals": 1,
+      "display": "60.3",
+      "unit": "km²",
+      "method": "luas poligon NE 1:10m di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc3_name": {
+      "kind": "text",
+      "raw": "Vatican",
+      "display": "Vatican",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc3_host": {
+      "kind": "text",
+      "raw": "Italy",
+      "display": "Italy",
+      "method": "negara berdaulat NE 1:10m (tanpa wilayah sengketa) yang punya tepat 1 tetangga darat dan >99% kelilingnya berbatasan dengan tetangga itu (tanpa garis pantai)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "enc3_km2_ne10": {
+      "kind": "number",
+      "raw": 0.01220382694441071,
+      "scale": 1,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "km²",
+      "method": "luas poligon NE 1:10m di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "smallest_name": {
+      "kind": "text",
+      "raw": "Vatican",
+      "display": "Vatican",
+      "method": "negara berdaulat dengan poligon terkecil di NE 1:10m (EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "smr_km2": {
+      "kind": "number",
+      "raw": 61.2,
+      "scale": 1,
+      "decimals": 0,
+      "display": "61",
+      "unit": "km²",
+      "method": "WDI AG.SRF.TOTL.K2 (luas permukaan), tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "ita_km2": {
+      "kind": "number",
+      "raw": 302070.0,
+      "scale": 1,
+      "decimals": 0,
+      "display": "302070",
+      "unit": "km²",
+      "method": "WDI AG.SRF.TOTL.K2 (luas permukaan), tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "lso_km2": {
+      "kind": "number",
+      "raw": 30360.0,
+      "scale": 1,
+      "decimals": 0,
+      "display": "30360",
+      "unit": "km²",
+      "method": "WDI AG.SRF.TOTL.K2 (luas permukaan), tahun 2024",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "ita_vs_smr": {
+      "kind": "number",
+      "raw": 4935.78431372549,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "4936",
+      "unit": "x",
+      "method": "ita_km2 / smr_km2",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    },
+    "ita_vs_smr_k": {
+      "kind": "number",
+      "raw": 4935.78431372549,
+      "scale": 1000.0,
+      "decimals": 1,
+      "display": "4.9",
+      "unit": "x",
+      "method": "ita_km2 / smr_km2",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-13"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Ejaan alternatif Whisper untuk nama yang diucapkan benar oleh TTS (homofon). Dipakai QC ucapan (align.wer):
+# token transkrip yang ada di daftar diganti ke ejaan naskah sebelum dibandingkan. Tambah hanya setelah didengar.
+winkel: [winkle, winkels]

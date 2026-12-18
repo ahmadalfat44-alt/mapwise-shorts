@@ -1,0 +1,52 @@
+{
+  "id": "0012_chile_shape",
+  "title": "Why is Chile so long and thin? #chile #maps",
+  "description": "Chile runs about 4.3 thousand km from north to south but is on average only about 173 km wide, roughly 25 times longer than wide. Centered on Germany at true scale, it would reach from Norway to Libya.\n\nSources:\n- Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com\n- Length measured by Mapwise as a geodesic distance (WGS84); average width = area (equal-area EPSG:6933) / length.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #chile #maps #geography",
+  "hashtags": [
+    "#Shorts",
+    "#chile",
+    "#maps",
+    "#geography"
+  ],
+  "pillar": "borders_records",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Why is Chile so long and so thin?",
+    "From north to south, it runs about 4.3 thousand kilometers.",
+    "But on average, it is only about 173 kilometers wide. That makes it about 25 times longer than it is wide.",
+    "Its long eastern border runs along the Andes mountains, with the Pacific Ocean to the west.",
+    "Center it on Germany at true scale, and it would reach from Norway all the way down to Libya.",
+    "Which country has the strangest shape? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "A noodle country?",
+    "Chile",
+    "North to south",
+    "4.3",
+    "thousand km long",
+    "Average width",
+    "Area divided by length",
+    "173 km",
+    "about 25x longer than wide",
+    "Squeezed in",
+    "Andes to the east, Pacific to the west",
+    "Chile",
+    "Argentina",
+    "True size",
+    "Chile moved, real scale",
+    "Your turn",
+    "Norway to Libya"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

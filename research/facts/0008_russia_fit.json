@@ -1,0 +1,80 @@
+{
+  "id": "0008_russia_fit",
+  "generated_at": "2026-12-13T10:40:17+00:00",
+  "facts": {
+    "big_mkm2": {
+      "kind": "number",
+      "raw": 16973513.36065012,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "17.0",
+      "unit": "juta km²",
+      "method": "luas Russia; negara berdaulat NE 1:50m tanpa Antartika & wilayah sengketa, luas di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "n_sovereign": {
+      "kind": "number",
+      "raw": 196,
+      "scale": 1,
+      "decimals": 0,
+      "display": "196",
+      "unit": "",
+      "method": "jumlah negara berdaulat; negara berdaulat NE 1:50m tanpa Antartika & wilayah sengketa, luas di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "n_fit": {
+      "kind": "number",
+      "raw": 145,
+      "scale": 1,
+      "decimals": 0,
+      "display": "145",
+      "unit": "",
+      "method": "jumlah negara terkecil (urut naik) yang luas gabungannya < Russia; negara berdaulat NE 1:50m tanpa Antartika & wilayah sengketa, luas di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "land_share_pct": {
+      "kind": "number",
+      "raw": 12.644386375458055,
+      "scale": 1,
+      "decimals": 0,
+      "display": "13",
+      "unit": "%",
+      "method": "luas Russia / total luas semua negara berdaulat (tanpa Antartika)",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "largest_in_fit": {
+      "kind": "text",
+      "raw": "Somalia",
+      "display": "Somalia",
+      "method": "negara terbesar di dalam kelompok tersebut",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "germany_times": {
+      "kind": "number",
+      "raw": 47.48400518454663,
+      "scale": 1,
+      "decimals": 0,
+      "display": "47",
+      "unit": "x",
+      "method": "luas Russia / luas Germany",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "uk_times": {
+      "kind": "number",
+      "raw": 68.92019294576735,
+      "scale": 1,
+      "decimals": 0,
+      "display": "69",
+      "unit": "x",
+      "method": "luas Russia / luas United Kingdom",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "0005_african_borders",
+  "title": "Why are so many African borders straight lines? #maps #africa",
+  "description": "About 30% of the land borders between African countries run in long straight lines, compared with about 1% in Europe. Straight = a stretch of at least 50 km that deviates less than 1 km from a straight line (Natural Earth border data, simplified with Douglas-Peucker).\n\nSources:\n- Map data: Natural Earth (public domain), Admin 0 Countries 1:10m and 1:50m - naturalearthdata.com\n- Straight-border share calculated by Mapwise from Natural Earth border geometry.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #africa #borders",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#africa",
+    "#borders"
+  ],
+  "pillar": "borders_records",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Why are so many African borders perfectly straight?",
+    "Measure them, and about 30 percent of Africa's land borders run in long, straight lines.",
+    "In Europe, it's only about 1 percent. Most borders there twist and curve.",
+    "Many of Africa's borders were drawn by European colonial powers, often as straight lines on a map.",
+    "So when you see a ruler-straight border, it usually tells you how it was drawn.",
+    "Which border do you think is the strangest? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Why so straight?",
+    "Straight border stretches in orange",
+    "Africa",
+    "30%",
+    "of land borders are straight",
+    "Europe",
+    "Almost no long straight stretches",
+    "Drawn on a map",
+    "Lines first, landscape second",
+    "Straight borders",
+    "Share of land border length",
+    "Africa",
+    "30",
+    "%",
+    "Europe",
+    "1",
+    "%",
+    "Your turn",
+    "Which border looks strangest to you?"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "0011_indonesia_europe",
+  "title": "How big is Indonesia compared to Europe? #indonesia #maps",
+  "description": "Indonesia stretches about 5.3 thousand km from west to east. Moved onto Germany at true scale, it would reach from the Atlantic west of Ireland to Russia. Its area is about 5.2 times Germany's.\n\nSources:\n- Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com\n- Areas calculated by Mapwise in an equal-area projection (EPSG:6933); west-east span measured as a geodesic distance (WGS84).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #indonesia #maps #geography",
+  "hashtags": [
+    "#Shorts",
+    "#indonesia",
+    "#maps",
+    "#geography"
+  ],
+  "pillar": "size_comparison",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "On many world maps, Indonesia looks small next to Europe.",
+    "But from west to east, it stretches about 5.3 thousand kilometers.",
+    "Now slide it over Germany at true scale.",
+    "It would reach from the Atlantic, west of Ireland, all the way to Russia.",
+    "Its area is about 1.86 million square kilometers, roughly 5.2 times the size of Germany.",
+    "Which country would you compare it with? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Is Indonesia small?",
+    "Web Mercator map",
+    "Indonesia",
+    "West to east",
+    "Geodesic distance, end to end",
+    "5.3",
+    "thousand km",
+    "True size",
+    "Indonesia moved, real scale",
+    "Across Europe",
+    "From the Atlantic to Russia",
+    "Land area",
+    "Million km² (equal-area)",
+    "Indonesia",
+    "1.86",
+    "Germany",
+    "0.36",
+    "Your turn",
+    "Indonesia"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

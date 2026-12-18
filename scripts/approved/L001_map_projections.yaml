@@ -1,0 +1,548 @@
+# Mapwise video panjang L001 (16:9). Pengembangan Short 0001_greenland. Semua angka dihitung dari Natural Earth 1:50m
+# (luas sebenarnya EPSG:6933, luas tampak Web Mercator EPSG:3857, proyeksi lain via PROJ) atau dikutip (tahun sejarah,
+# Wikipedia, URL + frasa pendukung disimpan di facts.json).
+id: L001_map_projections
+format: long
+derived_from: 0001_greenland
+title: "Every map you've seen is lying to you: map projections explained with real data"
+youtube_title: "Every map you've seen is lying to you: map projections explained with real data"
+pillar: map_distortion
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, proj_lib, wikipedia, inter_font, kokoro_tts]
+facts:
+  type: multi
+  parts:
+    - type: projection_distortion
+      decimals: 1
+      decimals_by: {gl: 2, cd: 2, id: 2, mx: 2}
+      items:
+        gl: {name: Greenland}
+        af: {continent: Africa}
+        ru: {name: Russia}
+        ca: {name: Canada}
+        nw: {name: Norway}
+        uk: {name: United Kingdom}
+        us: {name: United States of America}
+        br: {name: Brazil}
+        id: {name: Indonesia}
+        cd: {name: Dem. Rep. Congo}
+        au: {name: Australia}
+        in: {name: India}
+        mx: {name: Mexico}
+      polar_items:
+        an: {name: Antarctica}
+      pairs:
+        - [af, gl, 0]
+        - [ru, af, 1]
+        - [af, ru, 1]
+        - [ca, af, 1]
+        - [af, ca, 0]
+        - [gl, cd, 0]
+        - [cd, gl, 2]
+        - [gl, id, 0]
+        - [gl, au, 1]
+        - [au, gl, 1]
+        - [gl, mx, 0]
+        - [gl, br, 1]
+        - [br, gl, 1]
+        - [ca, us, 1]
+      lats: [30, 45, 60, 70, 80]
+      share_pair: [gl, af]
+      projections: [mercator, robinson, winkel_tripel, equal_earth, mollweide]
+  cited:
+    - {key: mercator_year, value: 1569, source: wikipedia, url: "https://en.wikipedia.org/wiki/Mercator_projection",
+       phrase: "first presented by Flemish geographer and mapmaker Gerardus Mercator in 1569"}
+    - {key: mollweide_year, value: 1805, source: wikipedia, url: "https://en.wikipedia.org/wiki/Mollweide_projection",
+       phrase: "first published by mathematician and astronomer Karl (or Carl) Brandan Mollweide ... of Leipzig in 1805"}
+    - {key: winkel_year, value: 1921, source: wikipedia, url: "https://en.wikipedia.org/wiki/Winkel_tripel_projection",
+       phrase: "proposed by German cartographer Oswald Winkel ... in 1921"}
+    - {key: robinson_year, value: 1963, source: wikipedia, url: "https://en.wikipedia.org/wiki/Robinson_projection",
+       phrase: "The Robinson projection was devised by Arthur H. Robinson in 1963"}
+    - {key: ngs_robinson_year, value: 1988, source: wikipedia, url: "https://en.wikipedia.org/wiki/Robinson_projection",
+       phrase: "began using the Robinson projection for general-purpose, full world maps in 1988"}
+    - {key: ngs_winkel_year, value: 1998, source: wikipedia, url: "https://en.wikipedia.org/wiki/Winkel_tripel_projection",
+       phrase: "In 1998, the Winkel tripel projection replaced the Robinson projection as the standard projection for world maps made by the National Geographic Society"}
+    - {key: equal_earth_year, value: 2018, source: wikipedia, url: "https://en.wikipedia.org/wiki/Equal_Earth_projection",
+       phrase: "invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018"}
+description: >
+  Why does Greenland look as big as Africa? I measured every country on a Mercator map and again on an equal-area map,
+  using Natural Earth data. On Mercator, Greenland is inflated about {gl_infl} times and covers about {gl_af_pct_mercator}%
+  of Africa's area; in reality it is about {gl_af_pct_true}%. We compare Mercator ({mercator_year}), Mollweide
+  ({mollweide_year}), Robinson ({robinson_year}), Winkel Tripel ({winkel_year}) and Equal Earth ({equal_earth_year}),
+  and find out why the DR Congo is actually about {cd_gl_more_pct}% bigger than Greenland.
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com"
+  - "Areas calculated by Mapwise: true area in an equal-area projection (EPSG:6933; Antarctica in Equal Earth EPSG:8857), Mercator area in Web Mercator (EPSG:3857). Projection math: PROJ (via pyproj)."
+  - "Historical dates: Wikipedia (CC BY-SA 4.0) articles on the Mercator, Mollweide, Winkel tripel, Robinson and Equal Earth projections."
+hashtags: ["#maps", "#geography", "#mercator", "#dataviz"]
+thumbnail:
+  visual: {type: map, proj: mercator, view: atlantic,
+           highlight: [{select: {name: Greenland}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  size: 170
+  y: 250
+  lines: [["MAPS LIE", "text"], ["{gl_infl}x TOO BIG", "accent"]]
+
+x-card: &card {type: card, proj: equal_earth, view: world}
+x-merc: &merc {type: map, proj: mercator, view: world}
+x-ee: &ee {type: map, proj: equal_earth, view: world}
+
+scenes:
+  # ---------------- Intro (hook) ----------------
+  - chapter: "Intro"
+    narration: "Pull up almost any web map, and Greenland looks about as big as Africa."
+    visual:
+      <<: *merc
+      view: atlantic
+      headline: "Greenland = Africa?"
+      highlight:
+        - {select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}
+        - {select: {continent: Africa}, color: accent2, label: Africa}
+  - narration: "On a Mercator map, Greenland covers about {gl_af_pct_mercator} percent of Africa's area."
+    visual:
+      <<: *merc
+      view: atlantic
+      headline: "On a Mercator map"
+      big_text_at: 1.5
+      big_text: "{gl_af_pct_mercator}%"
+      big_sub: "of Africa's area"
+      highlight:
+        - {select: {name: Greenland}, color: accent}
+        - {select: {continent: Africa}, color: accent2}
+  - narration: "In reality, it's about {gl_af_pct_true} percent. Every flat map gets something wrong."
+    visual:
+      <<: *ee
+      headline: "In reality"
+      big_text_at: 0.2
+      big_text: "{gl_af_pct_true}%"
+      big_sub: "of Africa's area"
+      highlight:
+        - {select: {name: Greenland}, color: accent}
+        - {select: {continent: Africa}, color: accent2}
+  - narration: "Today we'll measure exactly how wrong, with real map data, and find a comparison that surprises almost everyone."
+    visual:
+      <<: *ee
+      proj: mollweide
+      graticule: full
+      headline: "Measured, not guessed"
+      subhead: "Natural Earth data, every country measured"
+
+  # ---------------- What is a projection? ----------------
+  - chapter: "What is a map projection?"
+    narration: "First, what is a map projection?"
+    visual: {<<: *card, kicker: "The basics", title: "What is a map projection?"}
+  - narration: "The Earth is round, but screens and paper are flat. A projection is the math that flattens the globe."
+    visual:
+      <<: *ee
+      graticule: full
+      headline: "Round to flat"
+  - narration: "You can't flatten a sphere without stretching or tearing it. Try it with an orange peel."
+    visual:
+      <<: *ee
+      proj: mollweide
+      graticule: full
+      headline: "Something has to give"
+  - narration: "Here is the same world on Mercator,"
+    visual: {<<: *merc, graticule: full, headline: "Mercator"}
+  - narration: "on Robinson,"
+    visual: {<<: *ee, proj: robinson, graticule: full, headline: "Robinson"}
+  - narration: "on Winkel Tripel,"
+    visual: {<<: *ee, proj: winkel_tripel, graticule: full, headline: "Winkel Tripel"}
+  - narration: "and on Equal Earth. Same data, very different pictures."
+    visual: {<<: *ee, graticule: full, headline: "Equal Earth"}
+  - narration: "Mapmakers have designed many projections, each for a different purpose."
+    visual: {<<: *ee, proj: winkel_tripel, graticule: full, tissot: world, headline: "Many projections"}
+  - narration: "Every projection makes a trade-off. It can keep areas true, or keep local shapes and angles true."
+    visual:
+      <<: *merc
+      graticule: full
+      tissot: world
+      headline: "Areas or shapes?"
+      subhead: "Mercator keeps shapes"
+  - narration: "But not both at once. Which one a map keeps decides what it gets wrong."
+    visual:
+      <<: *ee
+      graticule: full
+      tissot: world
+      headline: "Pick one"
+      subhead: "Equal Earth keeps areas"
+
+  # ---------------- Mercator ----------------
+  - narration: "Maps that keep local shapes and angles are called conformal. Maps that keep areas are called equal-area."
+    visual: {<<: *ee, proj: mollweide, graticule: full, tissot: world, headline: "Conformal vs equal-area"}
+  - chapter: "Mercator: built for sailors"
+    narration: "Let's start with the most famous one."
+    visual: {<<: *card, kicker: "The classic", title: "Mercator: built for sailors"}
+  - narration: "Gerardus Mercator presented his projection in {mercator_year}."
+    visual: {<<: *merc, graticule: full, headline: "Mercator, {mercator_year}"}
+  - narration: "He made it for navigation at sea, centuries before anyone imagined a web map."
+    visual: {<<: *merc, view: atlantic, headline: "A map for the sea", subhead: "Mercator, {mercator_year}"}
+  - narration: "Its big advantage: a straight line on the map is a line of constant compass direction."
+    visual: {<<: *merc, view: atlantic, graticule: true, headline: "Straight line, steady bearing"}
+  - narration: "For sailors, that was perfect. Set a bearing, and follow the line."
+    visual: {<<: *merc, view: europe, graticule: true, headline: "Made for navigation"}
+  - narration: "It also keeps local shapes looking right."
+    visual: {<<: *merc, view: italy, headline: "Local shapes stay right"}
+  - narration: "That's one reason many web maps use a version of it, called Web Mercator."
+    visual: {<<: *merc, view: europe_wide, headline: "Web Mercator"}
+  - narration: "When you zoom into a city, streets meet at the right angles, and north stays up everywhere on the map."
+    visual: {<<: *merc, view: italy, graticule: true, headline: "Zoomed in, it works"}
+  - narration: "But there's a catch. On a globe, the lines of longitude meet at the poles."
+    visual: {<<: *ee, proj: mollweide, graticule: full, headline: "Lines meet at the poles"}
+  - narration: "Mercator draws them as straight, parallel lines instead."
+    visual: {<<: *merc, graticule: full, headline: "Mercator keeps them parallel"}
+  - narration: "So near the poles, the map has to stretch everything from east to west."
+    visual: {<<: *merc, view: atlantic, graticule: true, headline: "Stretched east to west"}
+  - narration: "To keep shapes right, it stretches north to south by the same amount."
+    visual: {<<: *merc, view: atlantic, graticule: true, tissot: faded, headline: "And north to south"}
+  - narration: "Look at these circles. On the globe, every one of them is the same size."
+    visual: {<<: *merc, graticule: full, tissot: world, headline: "Same size on the globe"}
+  - narration: "Near the equator they stay small. Toward the poles, they balloon."
+    visual: {<<: *merc, view: atlantic, tissot: true, headline: "Ballooning"}
+
+  # ---------------- How big is the distortion? ----------------
+  - chapter: "How big is the distortion?"
+    narration: "So how big is the distortion? Let's measure it."
+    visual: {<<: *card, kicker: "The numbers", title: "How big is the distortion?"}
+  - narration: "Take a small patch of land at the equator, and the same patch further north."
+    visual: {<<: *merc, graticule: full, headline: "Same patch, different latitude"}
+  - narration: "At {lat30} degrees, Mercator shows it about {lat30_x} times bigger than it really is."
+    visual:
+      type: ranking
+      headline: "Mercator area inflation by latitude"
+      subhead: "Times bigger than reality"
+      unit: "x"
+      items:
+        - {label: "{lat30}°", value: "{lat30_x}", highlight: true}
+  - narration: "At {lat45} degrees, about {lat45_x} times. At {lat60} degrees, about {lat60_x} times."
+    visual:
+      type: ranking
+      headline: "Mercator area inflation by latitude"
+      subhead: "Times bigger than reality"
+      unit: "x"
+      reveal: 2.5
+      reveal_from: 1
+      items:
+        - {label: "{lat30}°", value: "{lat30_x}"}
+        - {label: "{lat45}°", value: "{lat45_x}"}
+        - {label: "{lat60}°", value: "{lat60_x}", highlight: true}
+  - narration: "At {lat70} degrees, roughly {lat70_x} times. And at {lat80} degrees, about {lat80_x} times."
+    visual:
+      type: ranking
+      headline: "Mercator area inflation by latitude"
+      subhead: "Times bigger than reality"
+      unit: "x"
+      reveal: 3.0
+      reveal_from: 3
+      items:
+        - {label: "{lat30}°", value: "{lat30_x}"}
+        - {label: "{lat45}°", value: "{lat45_x}"}
+        - {label: "{lat60}°", value: "{lat60_x}"}
+        - {label: "{lat70}°", value: "{lat70_x}"}
+        - {label: "{lat80}°", value: "{lat80_x}", highlight: true}
+  - narration: "Notice that it doesn't grow evenly. It explodes as you get close to the poles."
+    visual: {<<: *merc, graticule: full, tissot: world, headline: "It explodes near the poles"}
+  - narration: "At {lat60} degrees, every distance is stretched both east to west and north to south, so the area grows about {lat60_x} times."
+    visual:
+      <<: *merc
+      view: atlantic
+      graticule: true
+      tissot: true
+      headline: "Stretched both ways"
+      big_text_at: 4.0
+      big_text: "{lat60_x}×"
+      big_sub: "area at {lat60}°"
+  - narration: "The poles can't be shown at all. They would sit infinitely far away, so Mercator maps are cut off."
+    visual: {<<: *merc, graticule: full, headline: "No room for the poles"}
+  - narration: "It's also why the scale bar on a web map changes as you scroll north."
+    visual: {<<: *merc, view: europe, graticule: true, headline: "The scale bar changes"}
+  - narration: "Now let's do this for real countries, using Natural Earth map data."
+    visual: {<<: *ee, headline: "Real countries", subhead: "Natural Earth data"}
+  - narration: "I measured each country's area on a Mercator map, and again on an equal-area map."
+    visual: {<<: *merc, headline: "Measured on both maps", subhead: "Mercator area vs true area"}
+  - narration: "Divide one by the other, and you get how much Mercator inflates it."
+    visual: {<<: *ee, headline: "Inflation factor", subhead: "Mercator area ÷ true area"}
+  - narration: "Near the equator, almost nothing changes. Brazil, Indonesia, India and the DR Congo stay close to their real size."
+    visual:
+      type: ranking
+      headline: "Mercator inflation"
+      subhead: "Near the equator"
+      unit: "x"
+      axis_min: 0
+      reveal: 3.0
+      items:
+        - {label: "India", value: "{in_infl}"}
+        - {label: "Brazil", value: "{br_infl}"}
+        - {label: "Indonesia", value: "{id_infl}"}
+        - {label: "DR Congo", value: "{cd_infl}"}
+  - narration: "Move north and it grows. The United States is inflated about {us_infl} times, the United Kingdom about {uk_infl} times."
+    visual:
+      type: ranking
+      headline: "Mercator inflation"
+      subhead: "Further north"
+      unit: "x"
+      axis_min: 0
+      reveal: 3.0
+      items:
+        - {label: "Brazil", value: "{br_infl}"}
+        - {label: "United States", value: "{us_infl}", highlight: true}
+        - {label: "United Kingdom", value: "{uk_infl}", highlight: true}
+  - narration: "Russia comes out about {ru_infl} times too big, Canada about {ca_infl}, and Norway about {nw_infl}."
+    visual:
+      type: ranking
+      headline: "Mercator inflation"
+      subhead: "The far north"
+      unit: "x"
+      axis_min: 0
+      reveal: 3.5
+      items:
+        - {label: "United Kingdom", value: "{uk_infl}"}
+        - {label: "Russia", value: "{ru_infl}", highlight: true}
+        - {label: "Canada", value: "{ca_infl}", highlight: true}
+        - {label: "Norway", value: "{nw_infl}", highlight: true}
+  - narration: "And Greenland? About {gl_infl} times bigger than reality, the most of any country on this list."
+    visual:
+      type: ranking
+      headline: "Mercator inflation"
+      subhead: "Times bigger than reality"
+      unit: "x"
+      axis_min: 0
+      reveal: 3.0
+      items:
+        - {label: "Greenland", value: "{gl_infl}", highlight: true}
+        - {label: "Norway", value: "{nw_infl}"}
+        - {label: "Canada", value: "{ca_infl}"}
+        - {label: "Russia", value: "{ru_infl}"}
+        - {label: "United States", value: "{us_infl}"}
+        - {label: "Africa", value: "{af_infl}"}
+  - narration: "That's why Greenland rivals Africa on a Mercator map."
+    visual:
+      <<: *merc
+      view: atlantic
+      headline: "Greenland vs Africa"
+      highlight:
+        - {select: {name: Greenland}, color: accent, label: "Greenland {gl_infl}x", label_color: accent}
+        - {select: {continent: Africa}, color: accent2, label: "Africa {af_infl}x"}
+  - narration: "Africa sits across the equator, so it's inflated only about {af_infl} times."
+    visual:
+      <<: *merc
+      view: atlantic
+      graticule: true
+      headline: "Africa barely changes"
+      highlight:
+        - {select: {continent: Africa}, color: accent2, label: "Africa {af_infl}x"}
+
+  # ---------------- Better projections ----------------
+  - chapter: "Better ways to flatten the world"
+    narration: "So if Mercator distorts size this much, what are the alternatives?"
+    visual: {<<: *card, kicker: "The alternatives", title: "Better ways to flatten the world"}
+  - narration: "Equal-area projections keep every region's size in the right proportion."
+    visual: {<<: *ee, graticule: full, tissot: world, headline: "Equal-area"}
+  - narration: "Karl Mollweide published one in {mollweide_year}. Its oval keeps areas true, but squeezes shapes near the edges."
+    visual: {<<: *ee, proj: mollweide, graticule: full, headline: "Mollweide, {mollweide_year}", big_text_at: 4.0, big_text: "=", big_sub: "areas kept true"}
+  - narration: "A newer one, called Equal Earth, was invented in {equal_earth_year} by a team of cartographers."
+    visual: {<<: *ee, graticule: full, headline: "Equal Earth, {equal_earth_year}"}
+  - narration: "On both, Greenland covers about {gl_af_pct_equal_earth} percent of Africa's area, matching reality."
+    visual:
+      <<: *ee
+      headline: "Sizes kept honest"
+      big_text_at: 2.0
+      big_text: "{gl_af_pct_equal_earth}%"
+      big_sub: "Greenland vs Africa, on Equal Earth"
+      highlight:
+        - {select: {name: Greenland}, color: accent}
+        - {select: {continent: Africa}, color: accent2}
+  - narration: "Look at the circles again. On Equal Earth they all cover the same area, even though they get squashed near the poles."
+    visual:
+      <<: *ee
+      graticule: full
+      tissot: world
+      headline: "Same area, new shapes"
+      big_text_at: 4.5
+      big_text: "="
+      big_sub: "every circle, same area"
+  - narration: "Then there are compromise projections."
+    visual: {<<: *ee, proj: robinson, headline: "Compromise projections"}
+  - narration: "They don't keep areas or shapes exactly true. Instead, they try to keep every kind of error small."
+    visual: {<<: *ee, proj: robinson, graticule: full, tissot: world, headline: "A bit of everything"}
+  - narration: "Arthur Robinson devised his projection in {robinson_year}. National Geographic began using it for world maps in {ngs_robinson_year}."
+    visual:
+      <<: *ee
+      proj: robinson
+      graticule: full
+      headline: "Robinson, {robinson_year}"
+      big_text_at: 3.5
+      big_text: "{ngs_robinson_year}"
+      big_sub: "adopted for National Geographic world maps"
+  - narration: "In {ngs_winkel_year}, National Geographic replaced it with the Winkel Tripel, proposed by Oswald Winkel in {winkel_year}."
+    visual:
+      <<: *ee
+      proj: winkel_tripel
+      graticule: full
+      headline: "Winkel Tripel, {winkel_year}"
+      big_text_at: 3.5
+      big_text: "{ngs_winkel_year}"
+      big_sub: "National Geographic's new standard"
+  - narration: "Both draw the poles as lines, not points, which is why Antarctica looks stretched along the bottom."
+    visual: {<<: *ee, proj: robinson, view: world_full, graticule: full, headline: "Poles drawn as lines"}
+  - narration: "So how big does Greenland look on each of them, compared with Africa?"
+    visual: {<<: *ee, proj: winkel_tripel, headline: "Greenland vs Africa", highlight: [{select: {name: Greenland}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "On Mercator, about {gl_af_pct_mercator} percent. On Winkel Tripel, about {gl_af_pct_winkel_tripel}. On Robinson, about {gl_af_pct_robinson}."
+    visual:
+      type: ranking
+      headline: "Greenland as % of Africa"
+      subhead: "Area as drawn on each map"
+      unit: "%"
+      axis_min: 0
+      reveal: 4.5
+      items:
+        - {label: "Mercator", value: "{gl_af_pct_mercator}", highlight: true}
+        - {label: "Winkel Tripel", value: "{gl_af_pct_winkel_tripel}"}
+        - {label: "Robinson", value: "{gl_af_pct_robinson}"}
+  - narration: "And on both equal-area maps, about {gl_af_pct_mollweide} percent, matching the true value."
+    visual:
+      type: ranking
+      headline: "Greenland as % of Africa"
+      subhead: "Area as drawn on each map"
+      unit: "%"
+      axis_min: 0
+      reveal: 3.0
+      reveal_from: 3
+      items:
+        - {label: "Mercator", value: "{gl_af_pct_mercator}"}
+        - {label: "Winkel Tripel", value: "{gl_af_pct_winkel_tripel}"}
+        - {label: "Robinson", value: "{gl_af_pct_robinson}"}
+        - {label: "Mollweide", value: "{gl_af_pct_mollweide}", highlight: true}
+        - {label: "Equal Earth", value: "{gl_af_pct_equal_earth}", highlight: true}
+        - {label: "Reality", value: "{gl_af_pct_true}", highlight: true}
+  - narration: "Compromise maps still inflate Greenland, but far less than Mercator."
+    visual: {<<: *ee, proj: robinson, headline: "Better, not perfect", highlight: [{select: {name: Greenland}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "And no projection is wrong for every job. Mercator still works well for navigation and zoomed-in street maps."
+    visual: {<<: *merc, view: italy, headline: "Right tool, right job"}
+
+  # ---------------- True sizes ----------------
+  - chapter: "The real sizes"
+    narration: "Now let's put the real sizes side by side."
+    visual: {<<: *card, kicker: "Side by side", title: "The real sizes"}
+  - narration: "Greenland is about {gl_mkm2} million square kilometers. Africa is about {af_mkm2} million."
+    visual:
+      type: true_size
+      proj: mercator
+      view: atlantic
+      headline: "Greenland, moved onto Africa"
+      subhead: "Real scale"
+      highlight:
+        - {select: {continent: Africa}, color: accent2}
+      move: {select: {name: Greenland}, to: {continent: Africa}, start: 0.3, duration: 2.8}
+  - narration: "Africa could hold Greenland about {af_gl_true} times over."
+    visual:
+      type: true_size
+      proj: mercator
+      view: atlantic
+      animate: false
+      headline: "Africa vs Greenland"
+      highlight:
+        - {select: {continent: Africa}, color: accent2}
+      move: {select: {name: Greenland}, to: {continent: Africa}}
+      big_text: "{af_gl_true}×"
+      big_sub: "Greenland fits into Africa"
+  - narration: "Russia is the largest country on Earth, at about {ru_mkm2} million square kilometers."
+    visual: {<<: *ee, headline: "Russia", subhead: "{ru_mkm2} million km²", highlight: [{select: {name: Russia}, color: accent, label: Russia, label_color: accent}]}
+  - narration: "On Mercator, Russia looks about {ru_af_merc} times the size of Africa."
+    visual: {<<: *merc, headline: "Russia vs Africa, on Mercator", highlight: [{select: {name: Russia}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "In reality, Africa is about {af_ru_true} times bigger than Russia."
+    visual: {<<: *ee, headline: "Russia vs Africa, in reality", big_text_at: 1.0, big_text: "{af_ru_true}×", big_sub: "Africa is bigger", highlight: [{select: {name: Russia}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "On Mercator, Canada looks about {ca_af_merc} times as big as Africa."
+    visual: {<<: *merc, headline: "Canada vs Africa, on Mercator", highlight: [{select: {name: Canada}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "In reality, Africa is about {af_ca_true} times bigger than Canada."
+    visual: {<<: *ee, headline: "Canada vs Africa, in reality", highlight: [{select: {name: Canada}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "On Mercator, Canada also looks about {ca_us_merc} times the size of the United States."
+    visual: {<<: *merc, view: usa, headline: "Canada vs United States", highlight: [{select: {name: Canada}, color: accent, label: Canada, label_color: accent}, {select: {name: United States of America}, color: accent2, label: United States}]}
+  - narration: "In reality, Canada is only about {ca_us_more_pct} percent bigger."
+    visual: {<<: *ee, view: atlantic_wide, headline: "Nearly the same", big_text_at: 0.8, big_text: "{ca_us_more_pct}%", big_sub: "Canada is bigger by", highlight: [{select: {name: Canada}, color: accent}, {select: {name: United States of America}, color: accent2}]}
+  - narration: "And Antarctica? On many world maps it's a thin strip along the bottom, or it's cut off completely."
+    visual: {<<: *merc, headline: "Where is Antarctica?", subhead: "Mercator cannot reach the poles"}
+  - narration: "In our map data, Antarctica covers about {an_mkm2} million square kilometers, more than Canada at {ca_mkm2} million."
+    visual: {<<: *ee, view: world_full, headline: "Antarctica", subhead: "{an_mkm2} million km², Equal Earth", big_text_at: 4.5, big_text: "{an_mkm2}M", big_sub: "km², Antarctica", highlight: [{select: {name: Antarctica}, color: accent, label: Antarctica, label_color: accent, label_dy: -60}, {select: {name: Canada}, color: accent2, label: Canada}]}
+
+  # ---------------- Twist ----------------
+  - chapter: "The comparison nobody expects"
+    narration: "Now here's the comparison that surprises almost everyone."
+    visual: {<<: *card, kicker: "The twist", title: "The comparison nobody expects"}
+  - narration: "Look at Greenland and the Democratic Republic of the Congo on a Mercator map."
+    visual: {<<: *merc, view: atlantic, headline: "Greenland vs DR Congo", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}, {select: {name: Dem. Rep. Congo}, color: accent2, label: DR Congo, label_dy: 70}]}
+  - narration: "Greenland looks about {gl_cd_merc} times bigger."
+    visual: {<<: *merc, view: atlantic, headline: "On Mercator", big_text: "{gl_cd_merc}×", big_sub: "Greenland looks bigger", highlight: [{select: {name: Greenland}, color: accent}, {select: {name: Dem. Rep. Congo}, color: accent2}]}
+  - narration: "But measure them properly, and the DR Congo is actually about {cd_gl_more_pct} percent bigger than Greenland."
+    visual:
+      type: true_size
+      proj: mercator
+      view: atlantic
+      headline: "Greenland, moved onto DR Congo"
+      subhead: "Real scale"
+      highlight:
+        - {select: {name: Dem. Rep. Congo}, color: accent2}
+      move: {select: {name: Greenland}, to: {name: Dem. Rep. Congo}, start: 0.3, duration: 3.0}
+  - narration: "DR Congo covers about {cd_mkm2} million square kilometers. Greenland, about {gl_mkm2} million."
+    visual:
+      type: ranking
+      headline: "True area"
+      subhead: "Million km², equal-area"
+      reveal: 2.0
+      items:
+        - {label: "DR Congo", value: "{cd_mkm2}", highlight: true}
+        - {label: "Greenland", value: "{gl_mkm2}"}
+  - narration: "Now try Brazil. On Mercator, Greenland looks about {gl_br_merc} times bigger than Brazil."
+    visual: {<<: *merc, view: atlantic, headline: "Greenland vs Brazil", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}, {select: {name: Brazil}, color: accent2, label: Brazil}]}
+  - narration: "In reality, Brazil is about {br_gl_true} times bigger than Greenland."
+    visual:
+      type: true_size
+      proj: mercator
+      view: atlantic
+      headline: "Greenland, moved onto Brazil"
+      subhead: "Real scale"
+      highlight:
+        - {select: {name: Brazil}, color: accent2}
+      move: {select: {name: Greenland}, to: {name: Brazil}, start: 0.2, duration: 2.4}
+  - narration: "Now try Mexico. On Mercator, Greenland looks about {gl_mx_merc} times bigger than Mexico."
+    visual: {<<: *merc, view: usa, headline: "Greenland vs Mexico", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}, {select: {name: Mexico}, color: accent2, label: Mexico, label_dy: 60}]}
+  - narration: "In reality, Greenland is only about {gl_mx_more_pct} percent bigger, at {gl_mkm2} million versus {mx_mkm2} million."
+    visual: {<<: *ee, view: atlantic_wide, headline: "Almost the same", subhead: "Greenland {gl_mkm2} · Mexico {mx_mkm2} million km²", big_text_at: 4.0, big_text: "{gl_mx_more_pct}%", big_sub: "Greenland is bigger by", highlight: [{select: {name: Greenland}, color: accent}, {select: {name: Mexico}, color: accent2}]}
+  - narration: "Same with Indonesia. On Mercator, Greenland looks about {gl_id_merc} times its size."
+    visual: {<<: *merc, headline: "Greenland vs Indonesia", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}, {select: {name: Indonesia}, color: accent2, label: Indonesia, label_dy: 70}]}
+  - narration: "In reality, Greenland is only about {gl_id_more_pct} percent bigger than Indonesia."
+    visual: {<<: *ee, headline: "Only {gl_id_more_pct}% bigger", highlight: [{select: {name: Greenland}, color: accent}, {select: {name: Indonesia}, color: accent2}]}
+  - narration: "And Australia? Greenland looks about {gl_au_merc} times bigger on Mercator."
+    visual: {<<: *merc, headline: "Greenland vs Australia", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}, {select: {name: Australia}, color: accent2, label: Australia}]}
+  - narration: "In reality, Australia is about {au_gl_true} times bigger than Greenland."
+    visual: {<<: *ee, headline: "Australia wins", big_text_at: 0.8, big_text: "{au_gl_true}×", big_sub: "Australia is bigger", highlight: [{select: {name: Greenland}, color: accent}, {select: {name: Australia}, color: accent2}]}
+
+  # ---------------- Wrap-up ----------------
+  - narration: "So on a Mercator map, size tells you more about latitude than about land."
+    visual: {<<: *merc, graticule: full, tissot: world, headline: "Latitude, not land"}
+  - chapter: "Which map to trust?"
+    narration: "So, which map can you trust?"
+    visual: {<<: *card, kicker: "Wrap-up", title: "Which map to trust?"}
+  - narration: "Every flat map is a trade-off. Mercator keeps directions and local shapes, but inflates size far from the equator."
+    visual: {<<: *merc, graticule: full, tissot: world, headline: "Mercator", subhead: "Directions and shapes"}
+  - narration: "Greenland, inflated about {gl_infl} times. Russia, about {ru_infl}. Countries near the equator, barely at all."
+    visual:
+      type: ranking
+      headline: "Recap: Mercator inflation"
+      unit: "x"
+      axis_min: 0
+      reveal: 3.0
+      items:
+        - {label: "Greenland", value: "{gl_infl}", highlight: true}
+        - {label: "Russia", value: "{ru_infl}"}
+        - {label: "Brazil", value: "{br_infl}"}
+  - narration: "Equal-area maps keep sizes honest but bend shapes. Compromise maps spread the errors around."
+    visual: {<<: *ee, graticule: full, tissot: world, headline: "Equal-area & compromise", subhead: "Sizes, or balance"}
+  - narration: "So when you compare countries by size, reach for an equal-area map."
+    visual: {<<: *ee, headline: "Comparing sizes?", subhead: "Use an equal-area map", highlight: [{select: {name: Greenland}, color: accent}, {select: {continent: Africa}, color: accent2}]}
+  - narration: "And next time you look at a world map, check Greenland first. Its size tells you a lot about the projection."
+    visual: {<<: *merc, view: atlantic, headline: "Check Greenland first", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}]}
+  - narration: "Which comparison surprised you the most? Tell me in the comments."
+    visual: {<<: *ee, view: atlantic_wide, headline: "Your turn", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent, label_dy: 90}, {select: {name: Dem. Rep. Congo}, color: accent2, label: DR Congo, label_dy: 70}]}
+  - narration: "And for the quick version of the Greenland story, watch my Short on it next."
+    visual: {<<: *merc, view: atlantic, headline: "Watch next: the Short", highlight: [{select: {name: Greenland}, color: accent, label: Greenland, label_color: accent}]}

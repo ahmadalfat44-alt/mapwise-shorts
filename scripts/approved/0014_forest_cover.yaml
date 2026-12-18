@@ -1,0 +1,86 @@
+# Mapwise Short 0014 (economy, ide #23). World Bank WDI AG.LND.FRST.ZS (% luas daratan; CC BY 4.0, data FAO);
+# tahun dipilih otomatis. Brazil/Rusia/Guyana sebagai pembanding (pick), bukan peringkat.
+id: 0014_forest_cover
+title: "Which countries are most covered by forest?"
+youtube_title: "Which countries are most covered by forest? #forest #maps"
+pillar: tech_economy
+voice: af_heart
+speed: 1.0
+sources_used: [world_bank_wdi, natural_earth, inter_font, kokoro_tts]
+facts:
+  type: worldbank_rank
+  indicator: AG.LND.FRST.ZS
+  unit: "%"
+  decimals: 1
+  top: 5
+  pick: {bra: BRA, rus: RUS, guy: GUY}
+description: >
+  Forest area as a share of land area, {year}: {top1_name} {top1_value}%, {top2_name} {top2_value}%, {top3_name} {top3_value}%.
+  {bra_name}: {bra_value}%, {rus_name}: {rus_value}%. {low2_name} ({low2_value}%) and {low3_name} ({low3_value}%) have almost none.
+sources:
+  - "The World Bank: World Development Indicators: Forest area (% of land area), indicator AG.LND.FRST.ZS (FAO data), data for {year}. License: CC BY 4.0."
+  - "Map data: Natural Earth (public domain)."
+hashtags: ["#Shorts", "#forest", "#maps", "#nature"]
+scenes:
+  - narration: "Which country is the most covered by forest? It isn't Brazil or Russia."
+    visual:
+      type: choropleth
+      proj: equal_earth
+      view: world
+      headline: "Forest cover"
+      subhead: "Share of land area, {year}"
+      legend: {min: "{low1_value}%", max: "{top1_value}%", title: "forest, % of land"}
+  - narration: "By share of land, {top1_name} leads at about {top1_value} percent, with {top2_name} and {top3_name} close behind."
+    visual:
+      type: ranking
+      headline: "Most forested, {year}"
+      subhead: "Forest, % of land area"
+      reveal: 2.5
+      axis_min: 0
+      unit: "%"
+      items:
+        - {label: "{top1_name}", value: "{top1_value}", highlight: true}
+        - {label: "{top2_name}", value: "{top2_value}"}
+        - {label: "{top3_name}", value: "{top3_value}"}
+        - {label: "{top4_name}", value: "{top4_value}"}
+        - {label: "{top5_name}", value: "{top5_value}"}
+  - narration: "{bra_name} and {rus_name} have huge forests, but they cover only about {bra_value} and {rus_value} percent of their land."
+    visual:
+      type: choropleth
+      proj: equal_earth
+      view: world
+      headline: "Big, not the densest"
+      subhead: "{bra_name} {bra_value}% · {rus_name} {rus_value}%"
+      legend: {min: "{low1_value}%", max: "{top1_value}%", title: "forest, % of land"}
+      marks:
+        - {iso3: "{bra_iso3}", text: "{bra_name}", color: accent, dy: 80}
+        - {iso3: "{rus_iso3}", text: "{rus_name}", color: accent, dy: -70}
+  - narration: "In South America, {top2_name} is about {top2_value} percent forest, and {guy_name} about {guy_value} percent."
+    visual:
+      type: choropleth
+      proj: sa_laea
+      view: south_america
+      headline: "Green corner"
+      subhead: "{top2_name} {top2_value}% · {guy_name} {guy_value}%"
+      legend: {min: "{low1_value}%", max: "{top1_value}%", title: "forest, % of land"}
+      marks:
+        - {iso3: "{top2_iso3}", text: "{top2_name}", color: accent, dy: 70}
+        - {iso3: "{guy_iso3}", text: "{guy_name}", color: accent, dy: -60}
+  - narration: "At the other end, {low2_name} and {low3_name} have almost no forest at all."
+    visual:
+      type: choropleth
+      proj: equal_earth
+      view: middle_east
+      headline: "Almost none"
+      subhead: "Forest, % of land area, {year}"
+      legend: {min: "{low1_value}%", max: "{top1_value}%", title: "forest, % of land"}
+      marks:
+        - {iso3: "{low2_iso3}", text: "{low2_name}", color: text, dy: -70}
+        - {iso3: "{low3_iso3}", text: "{low3_name}", color: text, dy: 70}
+  - narration: "How much of your country is forest? Tell me in the comments."
+    visual:
+      type: choropleth
+      proj: equal_earth
+      view: atlantic_wide
+      headline: "Your turn"
+      legend: {min: "{low1_value}%", max: "{top1_value}%", title: "forest, % of land"}

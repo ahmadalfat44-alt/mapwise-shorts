@@ -1,0 +1,171 @@
+{
+  "id": "0004_alaska",
+  "generated_at": "2026-12-12T13:15:05+00:00",
+  "facts": {
+    "alaska_km2": {
+      "kind": "number",
+      "raw": 1497229.3515929526,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1497229",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "alaska_km2_check": {
+      "kind": "number",
+      "raw": 1497230.867459269,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1497231",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "texas_km2": {
+      "kind": "number",
+      "raw": 685714.4814164005,
+      "scale": 1,
+      "decimals": 0,
+      "display": "685714",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "texas_km2_check": {
+      "kind": "number",
+      "raw": 685709.0541926507,
+      "scale": 1,
+      "decimals": 0,
+      "display": "685709",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "three_km2": {
+      "kind": "number",
+      "raw": 1475657.9961944178,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1475658",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (3 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "three_km2_check": {
+      "kind": "number",
+      "raw": 1475655.0350332987,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1475655",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "lower48_km2": {
+      "kind": "number",
+      "raw": 7940239.39684659,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7940239",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (49 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "lower48_km2_check": {
+      "kind": "number",
+      "raw": 7940243.527290326,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7940244",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "ak_mkm2": {
+      "kind": "number",
+      "raw": 1497229.3515929526,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "1.50",
+      "unit": "juta km²",
+      "method": "luas alaska di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "three_mkm2": {
+      "kind": "number",
+      "raw": 1475657.9961944178,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "1.48",
+      "unit": "juta km²",
+      "method": "luas three di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "tx_mkm2": {
+      "kind": "number",
+      "raw": 685714.4814164005,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "0.69",
+      "unit": "juta km²",
+      "method": "luas texas di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "n48": {
+      "kind": "number",
+      "raw": 48,
+      "scale": 1,
+      "decimals": 0,
+      "display": "48",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'lower48' tanpa ['District of Columbia']",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "share_merc": {
+      "kind": "number",
+      "raw": 59.82297954651947,
+      "scale": 1,
+      "decimals": 0,
+      "display": "60",
+      "unit": "%",
+      "method": "alaska / lower48 (luas tampak di Web Mercator EPSG:3857)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "share_true": {
+      "kind": "number",
+      "raw": 18.856224312173342,
+      "scale": 1,
+      "decimals": 0,
+      "display": "19",
+      "unit": "%",
+      "method": "alaska / lower48 (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    },
+    "ak_vs_three": {
+      "kind": "number",
+      "raw": 1.0146181265944856,
+      "scale": 1,
+      "decimals": 2,
+      "display": "1.01",
+      "unit": "x",
+      "method": "alaska / three (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-12"
+    }
+  }
+}

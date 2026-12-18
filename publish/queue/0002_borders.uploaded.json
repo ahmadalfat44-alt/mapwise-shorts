@@ -1,0 +1,18 @@
+{
+  "id": "0002_borders",
+  "youtube_video_id": "yNM39fvajyI",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/yNM39fvajyI/edit",
+  "uploaded_at": "2026-12-13T10:55:58+00:00",
+  "sha256": "7c7457f07b55c32068d81e5507337102383fe3ff4c7c47ed8ac9021d727b5bf4"
+}

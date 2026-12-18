@@ -1,0 +1,18 @@
+{
+  "id": "0013_half_humanity",
+  "youtube_video_id": "wpPsozqKi-k",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/wpPsozqKi-k/edit",
+  "uploaded_at": "2026-12-15T14:45:08+00:00",
+  "sha256": "4ae84e2449e4ce1117c0667ac348be8be5bd40082b88e7e8ddd7afa3b52ae378"
+}

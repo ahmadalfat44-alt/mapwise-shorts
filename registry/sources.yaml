@@ -1,0 +1,50 @@
+# Registri sumber data, aset, dan model. Setiap video wajib hanya memakai sumber yang terdaftar di sini.
+# attribution_required: true -> deskripsi video WAJIB memuat semua teks di must_contain.
+natural_earth:
+  name: Natural Earth (Admin 0 countries & Admin 1 states/provinces, 1:50m, v5.1.1)
+  url: https://www.naturalearthdata.com/
+  license: Public domain
+  attribution_required: false
+  credit: "Map data: Natural Earth (public domain)."
+world_bank_wdi:
+  name: World Bank - World Development Indicators (API v2)
+  url: https://data.worldbank.org/
+  license: CC BY 4.0
+  time_series: true          # data per tahun -> wajib data_year & cek kesegaran untuk pilar econ_geo
+  attribution_required: true
+  must_contain: ["The World Bank", "World Development Indicators", "CC BY 4.0"]
+cia_factbook:
+  name: CIA World Factbook, final edition (discontinued 2026-02-04), via factbook/factbook.json archive
+  url: https://github.com/factbook/factbook.json
+  license: Public domain (US government work)
+  time_series: true
+  attribution_required: false
+  credit: "Cross-check: CIA World Factbook, final edition (public domain)."
+inter_font:
+  name: Inter typeface 4.1 (rsms/inter)
+  url: https://github.com/rsms/inter
+  license: SIL Open Font License 1.1
+  attribution_required: false
+kokoro_tts:
+  name: Kokoro-82M (ONNX, via kokoro-onnx) - AI narration
+  url: https://huggingface.co/hexgrad/Kokoro-82M
+  license: Apache-2.0
+  attribution_required: false
+  credit: "Narration: AI-generated voice (Kokoro TTS)."
+whisper_base_en:
+  name: faster-whisper base.en (Systran) - QC/subtitle timing only, not in output
+  url: https://huggingface.co/Systran/faster-whisper-base.en
+  license: MIT
+  attribution_required: false
+proj_lib:
+  name: PROJ coordinate transformation library (via pyproj) - projection math for distortion factors
+  url: https://proj.org/
+  license: MIT
+  attribution_required: false
+  credit: "Projection math: PROJ (via pyproj)."
+wikipedia:
+  name: Wikipedia (English) - only for cited historical dates; each fact stores page URL + supporting phrase
+  url: https://en.wikipedia.org/
+  license: CC BY-SA 4.0 (facts cited with links; no text reused)
+  attribution_required: true
+  must_contain: ["Wikipedia"]

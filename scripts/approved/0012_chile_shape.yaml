@@ -1,0 +1,82 @@
+# Mapwise Short 0012 (borders, ide #13). Natural Earth 1:50m: panjang utara-selatan geodesik WGS84, lebar rata-rata
+# = luas EPSG:6933 / panjang, overlay ukuran sebenarnya ke pusat Jerman (daratan utama, tanpa pulau Pasifik jauh).
+id: 0012_chile_shape
+title: "Why is Chile so long and thin?"
+youtube_title: "Why is Chile so long and thin? #chile #maps"
+pillar: borders_records
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, inter_font, kokoro_tts]
+facts:
+  type: areas
+  items:
+    chl: {name: Chile}
+  spans:
+    - {key: chl_len, item: chl, axis: ns, scale: 1000, decimals: 1, width_key: chl_w, ratio_key: chl_r}
+  overlays:
+    - {key: chl_on_deu, select: {name: Chile, clip: [-77, -57, -65, -17]}, to: {name: Germany}, axis: ns}
+description: >
+  Chile runs about {chl_len} thousand km from north to south but is on average only about {chl_w} km wide,
+  roughly {chl_r} times longer than wide. Centered on Germany at true scale, it would reach from {chl_on_deu_n} to {chl_on_deu_s}.
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com"
+  - "Length measured by Mapwise as a geodesic distance (WGS84); average width = area (equal-area EPSG:6933) / length."
+hashtags: ["#Shorts", "#chile", "#maps", "#geography"]
+scenes:
+  - narration: "Why is Chile so long and so thin?"
+    visual:
+      type: map
+      proj: sa_laea
+      view: south_america
+      headline: "A noodle country?"
+      highlight:
+        - {select: {name: Chile}, color: accent, label: Chile, label_color: accent, label_dy: -40}
+  - narration: "From north to south, it runs about {chl_len} thousand kilometers."
+    visual:
+      type: map
+      proj: sa_laea
+      view: south_america
+      headline: "North to south"
+      big_text_at: 1.0
+      big_text: "{chl_len}"
+      big_sub: "thousand km long"
+      highlight:
+        - {select: {name: Chile}, color: accent}
+  - narration: "But on average, it is only about {chl_w} kilometers wide. That makes it about {chl_r} times longer than it is wide."
+    visual:
+      type: map
+      proj: sa_laea
+      view: south_america
+      headline: "Average width"
+      subhead: "Area divided by length"
+      big_text: "{chl_w} km"
+      big_sub: "about {chl_r}x longer than wide"
+      highlight:
+        - {select: {name: Chile}, color: accent}
+  - narration: "Its long eastern border runs along the Andes mountains, with the Pacific Ocean to the west."
+    visual:
+      type: map
+      proj: sa_laea
+      view: south_america
+      headline: "Squeezed in"
+      subhead: "Andes to the east, Pacific to the west"
+      highlight:
+        - {select: {name: Chile}, color: accent, label: Chile, label_color: accent, label_dy: -170}
+        - {select: {name: Argentina}, color: accent2, label: Argentina, label_dy: 40}
+  - narration: "Center it on Germany at true scale, and it would reach from {chl_on_deu_n} all the way down to {chl_on_deu_s}."
+    visual:
+      type: true_size
+      proj: europe_laea
+      view: europe_tall
+      headline: "True size"
+      subhead: "Chile moved, real scale"
+      move: {select: {name: Chile, clip: [-77, -57, -65, -17]}, to: {name: Germany}, start: 0.2, duration: 2.6}
+  - narration: "Which country has the strangest shape? Tell me in the comments."
+    visual:
+      type: true_size
+      proj: europe_laea
+      view: europe_tall
+      animate: false
+      headline: "Your turn"
+      subhead: "{chl_on_deu_n} to {chl_on_deu_s}"
+      move: {select: {name: Chile, clip: [-77, -57, -65, -17]}, to: {name: Germany}}

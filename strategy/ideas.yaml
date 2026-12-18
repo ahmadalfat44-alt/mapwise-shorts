@@ -1,0 +1,63 @@
+# Bank ide Mapwise. Field: id, pillar, question, sources, status (used/available/blocked), video (bila sudah dibuat), note.
+# #1-30 = daftar ide asli dari laporan riset niche (diterima 2026-12-13). #31-40 = pilar econ_geo (disetujui 2026-12-13).
+# #41 = ide tambahan yang sudah diproduksi. "(dicek)" pada sumber = lisensi/sumber resmi harus diverifikasi sebelum produksi.
+# Pilar: size (Ukuran), population (Populasi), borders (Perbatasan), economy (Ekonomi), quirks (Keanehan peta),
+#        econ_geo (Ekonomi & geopolitik lewat peta; maks 1 per 5 video berurutan, tidak berurutan).
+# Nama pilar di spec video lama: map_distortion & size_comparison = size, borders_records = borders,
+#   people_data = population, tech_economy = economy, map_quirks = quirks.
+pillar_aliases:
+  size: [map_distortion, size_comparison]
+  population: [people_data]
+  borders: [borders_records]
+  economy: [tech_economy]
+  quirks: [map_quirks]
+  econ_geo: [econ_geo]
+ideas:
+  # --- Ukuran ---
+  - {id: 1, pillar: size, question: "How big is Indonesia compared to Europe?", sources: [natural_earth], status: used, video: 0011_indonesia_europe}
+  - {id: 2, pillar: size, question: "Is Alaska really that big?", sources: [natural_earth], status: used, video: 0004_alaska}
+  - {id: 3, pillar: size, question: "Why does Greenland look huge on most maps?", sources: [natural_earth], status: used, video: 0001_greenland}
+  - {id: 4, pillar: size, question: "Which country has the longest coastline?", sources: [], status: available, note: "data garis pantai resmi (dicek); panjang garis pantai bergantung skala peta, jelaskan metodenya"}
+  - {id: 5, pillar: size, question: "How many countries fit inside Russia?", sources: [natural_earth], status: used, video: 0008_russia_fit}
+  - {id: 6, pillar: size, question: "Is Africa bigger than it looks?", sources: [natural_earth], status: available, note: "jaga keunikan vs 0001 (Greenland vs Afrika)"}
+  # --- Populasi ---
+  - {id: 7, pillar: population, question: "Why does almost nobody live in central Australia?", sources: [world_bank_wdi, natural_earth], status: available, note: "butuh data sebaran penduduk (grid/sensus) untuk klaim lokasi"}
+  - {id: 8, pillar: population, question: "Why do most Egyptians live on 5% of the land?", sources: [world_bank_wdi, natural_earth], status: blocked, note: "klaim 5% butuh data sebaran penduduk grid (mis. WorldPop CC BY 4.0) yang belum ada di registri"}
+  - {id: 9, pillar: population, question: "Which country has more people: Indonesia or the USA?", sources: [world_bank_wdi], status: available}
+  - {id: 10, pillar: population, question: "Why is Canada's population packed near the US border?", sources: [world_bank_wdi], status: available, note: "butuh sensus Kanada (dicek lisensinya) untuk sebaran"}
+  - {id: 11, pillar: population, question: "Which countries are shrinking the fastest?", sources: [world_bank_wdi], status: available}
+  - {id: 12, pillar: population, question: "Where do half of all humans live?", sources: [world_bank_wdi], status: used, video: 0013_half_humanity, note: "dihitung: n negara terpadat yang totalnya >= 50% populasi dunia"}
+  # --- Perbatasan ---
+  - {id: 13, pillar: borders, question: "Why does Chile look like a noodle?", sources: [natural_earth], status: used, video: 0012_chile_shape}
+  - {id: 14, pillar: borders, question: "Which country borders the most countries?", sources: [natural_earth, cia_factbook], status: used, video: 0002_borders}
+  - {id: 15, pillar: borders, question: "Why are African borders so straight?", sources: [natural_earth], status: used, video: 0005_african_borders}
+  - {id: 16, pillar: borders, question: "Which countries are completely surrounded by one other country?", sources: [natural_earth, world_bank_wdi], status: used, video: 0007_italy_enclaves, note: "tercakup di 0007 (Lesotho, San Marino, Vatikan)"}
+  - {id: 17, pillar: borders, question: "Why does the USA have a piece stuck in Canada?", sources: [natural_earth], status: available, note: "Northwest Angle/Point Roberts; cek detail di NE 1:10m"}
+  - {id: 18, pillar: borders, question: "Which countries have no rivers?", sources: [], status: available, note: "data sungai resmi (dicek); definisi 'sungai' perlu jelas"}
+  # --- Ekonomi ---
+  - {id: 19, pillar: economy, question: "Which countries produce the most rice?", sources: [], status: available, note: "World Bank / FAO (lisensi dicek)"}
+  - {id: 20, pillar: economy, question: "Where does the world's coffee come from?", sources: [], status: available, note: "FAO (lisensi dicek)"}
+  - {id: 21, pillar: economy, question: "Which countries have the most people with internet?", sources: [world_bank_wdi], status: used, video: 0006_internet}
+  - {id: 22, pillar: economy, question: "Where do people live the longest?", sources: [world_bank_wdi], status: used, video: 0003_life_expectancy, note: "spec 0003 memakai pilar people_data (population)"}
+  - {id: 23, pillar: economy, question: "Which countries have the most forest left?", sources: [world_bank_wdi], status: used, video: 0014_forest_cover, note: "dibuat sebagai porsi hutan (% daratan), AG.LND.FRST.ZS"}
+  - {id: 24, pillar: economy, question: "Which countries use the most electricity per person?", sources: [world_bank_wdi], status: available, note: "cek kesegaran seri listrik WDI"}
+  # --- Keanehan peta ---
+  - {id: 25, pillar: quirks, question: "Why is there a country inside Italy?", sources: [natural_earth, world_bank_wdi], status: used, video: 0007_italy_enclaves}
+  - {id: 26, pillar: quirks, question: "Why does Indonesia have more than 17,000 islands?", sources: [], status: available, note: "sumber resmi Indonesia (dicek); angka pulau berbeda antar sumber"}
+  - {id: 27, pillar: quirks, question: "Which capital city is the highest above sea level?", sources: [], status: available, note: "data elevasi resmi (dicek)"}
+  - {id: 28, pillar: quirks, question: "Why is the equator not where you think on maps?", sources: [natural_earth], status: available}
+  - {id: 29, pillar: quirks, question: "Which country spans the most time zones?", sources: [], status: available, note: "data zona waktu resmi (dicek)"}
+  - {id: 30, pillar: quirks, question: "Why do some countries have two capitals?", sources: [], status: available, note: "sumber resmi tiap negara (dicek)"}
+  # --- econ_geo ---
+  - {id: 31, pillar: econ_geo, question: "Why is the Strait of Malacca one of the most important waterways?", sources: [natural_earth], status: available, note: "butuh data lalu lintas kapal berlisensi jelas; jangan tampilkan angka tanpa sumber"}
+  - {id: 32, pillar: econ_geo, question: "Which countries produce the most of the world's GDP?", sources: [world_bank_wdi], indicator: NY.GDP.MKTP.CD, status: used, video: 0010_gdp_share, note: "skala warna log"}
+  - {id: 33, pillar: econ_geo, question: "Where is GDP per person highest?", sources: [world_bank_wdi], indicator: NY.GDP.PCAP.CD, status: available}
+  - {id: 34, pillar: econ_geo, question: "Which countries export the most?", sources: [world_bank_wdi], indicator: NE.EXP.GNFS.CD, status: available}
+  - {id: 35, pillar: econ_geo, question: "Which countries depend most on tourism?", sources: [world_bank_wdi], indicator: ST.INT.RCPT.XP.ZS, status: available}
+  - {id: 36, pillar: econ_geo, question: "Which countries are members of both the EU and NATO?", sources: [], status: available, note: "butuh daftar keanggotaan resmi berlisensi jelas; cek kebijakan reuse situs EU/NATO"}
+  - {id: 37, pillar: econ_geo, question: "How much of the world's population lives in G20 countries?", sources: [world_bank_wdi], indicator: SP.POP.TOTL, status: available}
+  - {id: 38, pillar: econ_geo, question: "Which countries have no access to the sea, and does it matter?", sources: [natural_earth, world_bank_wdi], status: available}
+  - {id: 39, pillar: econ_geo, question: "Where does the world's electricity come from?", sources: [], status: available, note: "seri sumber listrik WDI banyak yang berhenti; cari sumber terbaru berlisensi jelas"}
+  - {id: 40, pillar: econ_geo, question: "Which countries owe the most compared to their economy?", sources: [world_bank_wdi], indicator: GC.DOD.TOTL.GD.ZS, status: available, note: "cakupan data utang pemerintah terbatas; cek kesegaran data"}
+  # --- tambahan ---
+  - {id: 41, pillar: population, question: "Where are children the biggest share of the population?", sources: [world_bank_wdi], status: used, video: 0009_children, note: "pengganti #8 (blocked), dibuat 2026-12-13"}

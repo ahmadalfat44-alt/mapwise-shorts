@@ -1,0 +1,18 @@
+{
+  "id": "0014_forest_cover",
+  "youtube_video_id": "TT4wBQWLoYo",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/TT4wBQWLoYo/edit",
+  "uploaded_at": "2026-12-15T14:45:15+00:00",
+  "sha256": "3cfaff2f86b3a97e9af51cae50e9f7c803d7b71ab89665c557368c0307f7f91c"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "0005_african_borders",
+  "generated_at": "2026-12-13T10:37:52+00:00",
+  "facts": {
+    "tol_km": {
+      "kind": "number",
+      "raw": 1.0,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1",
+      "unit": "",
+      "method": "parameter metode: toleransi penyederhanaan Douglas-Peucker",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "min_seg_km": {
+      "kind": "number",
+      "raw": 50.0,
+      "scale": 1,
+      "decimals": 0,
+      "display": "50",
+      "unit": "",
+      "method": "parameter metode: panjang minimum ruas lurus",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "africa_border_km": {
+      "kind": "number",
+      "raw": 80350063.4446166,
+      "scale": 1000,
+      "decimals": 0,
+      "display": "80350",
+      "unit": "ribu km",
+      "method": "total panjang perbatasan darat (Africa); perbatasan darat bersama antar fitur NE 1:10m dalam benua; garis disederhanakan Douglas-Peucker toleransi 1 km; 'lurus' = ruas hasil penyederhanaan >= 50 km (menyimpang < 1 km dari garis lurus), proyeksi LAEA per benua",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "africa_straight_pct": {
+      "kind": "number",
+      "raw": 29.634600104788895,
+      "scale": 1,
+      "decimals": 0,
+      "display": "30",
+      "unit": "%",
+      "method": "perbatasan darat bersama antar fitur NE 1:10m dalam benua; garis disederhanakan Douglas-Peucker toleransi 1 km; 'lurus' = ruas hasil penyederhanaan >= 50 km (menyimpang < 1 km dari garis lurus), proyeksi LAEA per benua",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "europe_border_km": {
+      "kind": "number",
+      "raw": 29791244.397117052,
+      "scale": 1000,
+      "decimals": 0,
+      "display": "29791",
+      "unit": "ribu km",
+      "method": "total panjang perbatasan darat (Europe); perbatasan darat bersama antar fitur NE 1:10m dalam benua; garis disederhanakan Douglas-Peucker toleransi 1 km; 'lurus' = ruas hasil penyederhanaan >= 50 km (menyimpang < 1 km dari garis lurus), proyeksi LAEA per benua",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    },
+    "europe_straight_pct": {
+      "kind": "number",
+      "raw": 1.4806232400166663,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1",
+      "unit": "%",
+      "method": "perbatasan darat bersama antar fitur NE 1:10m dalam benua; garis disederhanakan Douglas-Peucker toleransi 1 km; 'lurus' = ruas hasil penyederhanaan >= 50 km (menyimpang < 1 km dari garis lurus), proyeksi LAEA per benua",
+      "source": "natural_earth",
+      "accessed": "2026-12-13"
+    }
+  }
+}

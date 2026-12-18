@@ -1,0 +1,53 @@
+{
+  "id": "0001_greenland",
+  "title": "Why does Greenland look huge on most maps? #maps #geography",
+  "description": "On a Mercator map Greenland looks about as big as Africa. On an equal-area map, Africa is roughly 14 times larger: Greenland is about 2.2 million km², Africa about 30 million km².\n\nSources:\n- Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com\n- Areas calculated by Mapwise using an equal-area projection (EPSG:6933).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #mercator",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#mercator"
+  ],
+  "pillar": "map_distortion",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "On most maps, Greenland looks as big as Africa. It's not even close.",
+    "Most web maps use the Mercator projection. It keeps local shapes accurate, but stretches everything near the poles.",
+    "Greenland sits far to the north, so it gets inflated enormously.",
+    "Measured on an equal-area map, Greenland is about 2.2 million square kilometers. Africa is about 30 million.",
+    "By area, Africa is roughly 14 times bigger.",
+    "Which country do you think is the most distorted? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Greenland = Africa?",
+    "Greenland",
+    "Africa",
+    "The Mercator projection",
+    "Every circle is the same real size",
+    "Stretched near the pole",
+    "Every circle is the same real size",
+    "Its true size",
+    "Greenland moved onto Africa, real scale",
+    "Greenland  2.2M km²",
+    "Africa  30M km²",
+    "Africa vs Greenland",
+    "14×",
+    "bigger by area",
+    "Your turn",
+    "Equal-area map: true proportions",
+    "Greenland",
+    "Africa"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

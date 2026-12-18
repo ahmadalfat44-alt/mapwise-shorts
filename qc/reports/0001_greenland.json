@@ -1,11 +1,11 @@
 {
   "id": "0001_greenland",
-  "file": "D:\\ShortsFactory\\renders\\draft\\0001_greenland.mp4",
-  "checked_at": "2026-12-13T11:16:18+00:00",
-  "passed_automatic": true,
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0001_greenland.mp4",
+  "checked_at": "2026-12-18T16:31:26+00:00",
+  "passed_automatic": false,
   "n_checks": 33,
-  "n_failed": 0,
-  "n_warnings": 1,
+  "n_failed": 1,
+  "n_warnings": 0,
   "checks": [
     {
       "group": "teknis",
@@ -43,7 +43,7 @@
       "group": "teknis",
       "check": "durasi 15-60 dtk",
       "ok": true,
-      "value": 31.33,
+      "value": 31.3,
       "expected": "15-60",
       "severity": "error"
     },
@@ -75,7 +75,7 @@
       "group": "teknis",
       "check": "tanpa clipping",
       "ok": true,
-      "value": -2.2,
+      "value": -2.5,
       "expected": "< -0.1 dBFS",
       "severity": "error"
     },
@@ -91,7 +91,7 @@
       "group": "teknis",
       "check": "true peak <= -1,5 dBTP",
       "ok": true,
-      "value": -2.2,
+      "value": -2.4,
       "expected": "<= -1.5",
       "severity": "error"
     },
@@ -146,8 +146,8 @@
     {
       "group": "keunikan",
       "check": "kemiripan teks (TF-IDF cosine) < 0.5",
-      "ok": true,
-      "value": "0.242 (vs 0004_alaska)",
+      "ok": false,
+      "value": "0.573 (vs L001_map_projections)",
       "expected": "< 0.5",
       "severity": "error"
     },
@@ -155,7 +155,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 16 bit (vs 0004_alaska)",
+      "value": "jarak min 16 bit (vs 0002_borders)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -262,7 +262,7 @@
     {
       "group": "kebijakan",
       "check": "area sengketa di peta diberi arsiran + label",
-      "ok": false,
+      "ok": true,
       "value": [
         "Abkhazia",
         "Abyei",
@@ -294,8 +294,8 @@
         "Transnistria",
         "W. Sahara"
       ],
-      "expected": "dirender sebelum aturan ini; perlu render ulang bila dipakai lagi",
-      "severity": "warn"
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
     },
     {
       "group": "kebijakan",
@@ -307,12 +307,12 @@
     }
   ],
   "technical": {
-    "duration": 31.333,
+    "duration": 31.3,
     "lufs": -14.2,
-    "true_peak": -2.2,
-    "max_volume": -2.2,
-    "size_bytes": 4289616,
-    "bit_rate": 1095221
+    "true_peak": -2.4,
+    "max_volume": -2.5,
+    "size_bytes": 4168218,
+    "bit_rate": 1065359
   },
   "speech": {
     "wer": 0.0,
@@ -323,14 +323,14 @@
     "unsourced": []
   },
   "uniqueness": {
-    "text_sim": 0.242,
-    "text_sim_vs": "0004_alaska",
+    "text_sim": 0.573,
+    "text_sim_vs": "L001_map_projections",
     "phash_min_dist": 16
   },
   "keyframe_phash": [
     "43c6445139bc6f4b",
     "47c6443939b86747",
-    "1bc4653198ce6579"
+    "5bc4653198ce6639"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",
@@ -343,5 +343,6 @@
     "Untuk econ_geo: cek tahun data, sumber, dan bahasa netral (tanpa opini politik)",
     "Putuskan label konten AI (umumnya tidak perlu untuk grafis peta; suara AI dicantumkan di deskripsi)",
     "Setujui atau tolak untuk upload (upload hanya setelah persetujuan pemilik)"
-  ]
+  ],
+  "format": "short"
 }

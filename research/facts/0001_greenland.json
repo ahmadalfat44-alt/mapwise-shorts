@@ -1,39 +1,39 @@
 {
   "id": "0001_greenland",
-  "generated_at": "2026-12-12T13:11:21+00:00",
+  "generated_at": "2026-12-18T16:30:37+00:00",
   "facts": {
     "greenland_km2": {
       "kind": "number",
-      "raw": 2171413.393858209,
+      "raw": 2171413.393858206,
       "scale": 1,
       "decimals": 0,
       "display": "2171413",
       "unit": "km²",
       "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "greenland_km2_check": {
       "kind": "number",
-      "raw": 2171411.324803965,
+      "raw": 2171411.3248039647,
       "scale": 1,
       "decimals": 0,
       "display": "2171411",
       "unit": "km²",
       "method": "cek silang di EPSG:8857",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "africa_km2": {
       "kind": "number",
-      "raw": 29890039.87535728,
+      "raw": 29890039.875357278,
       "scale": 1,
       "decimals": 0,
       "display": "29890040",
       "unit": "km²",
       "method": "jumlah luas poligon NE (54 fitur) di EPSG:6933",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "africa_km2_check": {
       "kind": "number",
@@ -44,51 +44,51 @@
       "unit": "km²",
       "method": "cek silang di EPSG:8857",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "gl_mkm2": {
       "kind": "number",
-      "raw": 2171413.393858209,
+      "raw": 2171413.393858206,
       "scale": 1000000.0,
       "decimals": 1,
       "display": "2.2",
       "unit": "juta km²",
       "method": "luas greenland di EPSG:6933, dibulatkan",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "af_mkm2": {
       "kind": "number",
-      "raw": 29890039.87535728,
+      "raw": 29890039.875357278,
       "scale": 1000000.0,
       "decimals": 0,
       "display": "30",
       "unit": "juta km²",
       "method": "luas africa di EPSG:6933, dibulatkan",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "ratio": {
       "kind": "number",
-      "raw": 13.765246157134587,
+      "raw": 13.765246157134603,
       "scale": 1,
       "decimals": 0,
       "display": "14",
       "unit": "x",
       "method": "africa / greenland (luas EPSG:6933)",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     },
     "ratio_exact": {
       "kind": "number",
-      "raw": 13.765246157134587,
+      "raw": 13.765246157134603,
       "scale": 1,
       "decimals": 2,
       "display": "13.77",
       "unit": "x",
       "method": "africa / greenland (luas EPSG:6933)",
       "source": "natural_earth",
-      "accessed": "2026-12-12"
+      "accessed": "2026-12-18"
     }
   }
 }

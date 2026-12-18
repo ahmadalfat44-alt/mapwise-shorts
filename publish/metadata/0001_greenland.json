@@ -9,6 +9,7 @@
     "#mercator"
   ],
   "pillar": "map_distortion",
+  "format": "short",
   "sources_used": [
     "natural_earth",
     "inter_font",
@@ -43,7 +44,7 @@
     "Africa"
   ],
   "voice": "af_heart",
-  "encoder": "qsv",
+  "encoder": "x264",
   "ai_disclosure": {
     "altered_or_synthetic_realistic": false,
     "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",

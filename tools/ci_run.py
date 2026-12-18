@@ -54,7 +54,7 @@ def run_one(vid: str, do_upload: bool, auto_ok: bool) -> dict:
     res = {"id": vid, "build": None, "qc": None, "upload": None}
     b = subprocess.run([PY, "-m", "mapwise.build", str(SPECS / f"{vid}.yaml"), "--encoder", "x264"], cwd=ROOT)
     qc_p = QC_REPORTS / f"{vid}.json"
-    if b.returncode != 0 or not qc_p.exists():
+    if not qc_p.exists() or b.returncode not in (0, 2):   # exit 2 = build selesai tapi QC gagal
         res["build"] = f"GAGAL (exit {b.returncode})"
         hold(vid, f"build gagal exit {b.returncode}; lihat log Actions")
         return res
@@ -99,6 +99,10 @@ def main():
     a = ap.parse_args()
     auto_ok = os.environ.get("AUTO_APPROVE_PRIVATE", "").lower() == "true"
     ids = [a.id] if a.id else pending()[: a.max]
+    if a.id and (QUEUE / f"{a.id}.uploaded.json").exists():
+        # uji render ulang video yang sudah diupload: jangan upload dan jangan menimpa catatan aslinya
+        (ROOT / ".no_commit").write_text("test render of an already-uploaded video\n", encoding="utf-8")
+        a.upload = False
     results = [run_one(v, a.upload, auto_ok) for v in ids]
     lines = ["| id | build | QC | upload |", "|---|---|---|---|"]
     lines += [f"| {r['id']} | {r['build']} | {r['qc']} | {r['upload']} |" for r in results]

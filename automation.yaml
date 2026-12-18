@@ -1,0 +1,5 @@
+# Saklar otomasi cloud. Ubah ke false untuk menghentikan upload tanpa menyentuh kode.
+# Keputusan pemilik (Alfath) lewat kartu di thread proyek, 2026-12-18T16:36:39Z:
+#   "Ya, otomatis kalau QC bersih" = upload PRIVAT otomatis bila QC 0 gagal dan 0 peringatan.
+upload_enabled: true
+auto_approve_private: true

@@ -6,9 +6,9 @@ Urutan antrean: spec di scripts/approved/ (urut nama) yang belum punya publish/q
 dan tidak ditahan (qc/hold/<id>.hold). Video panjang (L...) dilewati di jalur otomatis.
 
 Aturan upload (di atas semua gerbang uploader.py yang tetap berlaku):
-- --upload hanya dipakai workflow bila secret YOUTUBE_TOKEN_JSON ada DAN variabel repo UPLOAD_ENABLED=true;
-- persetujuan: qc/approvals/<id>.approved dari pemilik, ATAU persetujuan tetap pemilik lewat variabel repo
-  AUTO_APPROVE_PRIVATE=true, yang hanya berlaku bila QC 0 gagal DAN 0 peringatan;
+- --upload hanya dipakai workflow bila secret YOUTUBE_TOKEN_JSON ada DAN upload_enabled: true di automation.yaml;
+- persetujuan: qc/approvals/<id>.approved dari pemilik, ATAU persetujuan tetap pemilik lewat
+  auto_approve_private: true di automation.yaml, yang hanya berlaku bila QC 0 gagal DAN 0 peringatan;
 - video dengan peringatan QC tidak diupload: dibuatkan qc/hold/<id>.hold untuk dicek pemilik;
 - status selalu private (uploader menolak public tanpa .public_ok, dan jalur ini tidak pernah membuatnya).
 """
@@ -78,8 +78,8 @@ def run_one(vid: str, do_upload: bool, auto_ok: bool) -> dict:
             res["upload"] = "menunggu persetujuan pemilik (.approved)"
             return res
         APPROVALS.mkdir(parents=True, exist_ok=True)
-        appr.write_text(f"auto-approved {now()} under owner's standing approval (repo variable "
-                        f"AUTO_APPROVE_PRIVATE=true): private upload only, QC 0 failed / 0 warnings\n",
+        appr.write_text(f"auto-approved {now()} under owner's standing approval (automation.yaml "
+                        f"auto_approve_private, decision 2026-12-18T16:36:39Z): private upload only, QC 0 failed / 0 warnings\n",
                         encoding="utf-8")
     u = subprocess.run([PY, "-m", "mapwise.publish.uploader", vid], cwd=ROOT)
     rec_p = QUEUE / f"{vid}.uploaded.json"

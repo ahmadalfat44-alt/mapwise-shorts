@@ -2,7 +2,7 @@
 
 Judul: Where do people still live without electricity? #data #maps  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0026_electricity_access.mp4`  
-Durasi 29.8 dtk · -14.2 LUFS · true peak -2.5 dB · WER 1.2% · kemiripan teks 0.256 · jarak pHash min 6
+Durasi 29.8 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan teks 0.256 · jarak pHash min 6
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Durasi 29.8 dtk · -14.2 LUFS · true peak -2.5 dB · WER 1.2% · kemiripan teks
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
 | teknis | tanpa clipping | OK | -2.5 | < -0.1 dBFS |
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
-| teknis | true peak <= -1,5 dBTP | OK | -2.5 | <= -1.5 |
+| teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |
 | ucapan | WER transkrip vs naskah <= 10% | OK | 0.0116 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |

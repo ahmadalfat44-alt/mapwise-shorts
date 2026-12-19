@@ -1,0 +1,494 @@
+{
+  "id": "0019_indonesia_usa",
+  "generated_at": "2026-12-18T17:05:31+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2025,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2025",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 95% ekonomi (217 dari 217 yang punya data 10 tahun terakhir)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 217,
+      "scale": 1,
+      "decimals": 0,
+      "display": "217",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "India",
+      "display": "India",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 1463865525.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "1464",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_iso3": {
+      "kind": "text",
+      "raw": "IND",
+      "display": "IND",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "China",
+      "display": "China",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 1406585000.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "1407",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_iso3": {
+      "kind": "text",
+      "raw": "CHN",
+      "display": "CHN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "United States",
+      "display": "United States",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 341784857.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "342",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_iso3": {
+      "kind": "text",
+      "raw": "USA",
+      "display": "USA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top4_name": {
+      "kind": "text",
+      "raw": "Indonesia",
+      "display": "Indonesia",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top4_value": {
+      "kind": "number",
+      "raw": 285721236.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "286",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top4_iso3": {
+      "kind": "text",
+      "raw": "IDN",
+      "display": "IDN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top5_name": {
+      "kind": "text",
+      "raw": "Pakistan",
+      "display": "Pakistan",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top5_value": {
+      "kind": "number",
+      "raw": 255219554.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "255",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top5_iso3": {
+      "kind": "text",
+      "raw": "PAK",
+      "display": "PAK",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Tuvalu",
+      "display": "Tuvalu",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 9492.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_iso3": {
+      "kind": "text",
+      "raw": "TUV",
+      "display": "TUV",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "Nauru",
+      "display": "Nauru",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 12025.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_iso3": {
+      "kind": "text",
+      "raw": "NRU",
+      "display": "NRU",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Palau",
+      "display": "Palau",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 17663.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_iso3": {
+      "kind": "text",
+      "raw": "PLW",
+      "display": "PLW",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low4_name": {
+      "kind": "text",
+      "raw": "St. Martin (French part)",
+      "display": "St. Martin (French part)",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low4_value": {
+      "kind": "number",
+      "raw": 24941.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low4_iso3": {
+      "kind": "text",
+      "raw": "MAF",
+      "display": "MAF",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low5_name": {
+      "kind": "text",
+      "raw": "San Marino",
+      "display": "San Marino",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low5_value": {
+      "kind": "number",
+      "raw": 34109.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low5_iso3": {
+      "kind": "text",
+      "raw": "SMR",
+      "display": "SMR",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "idn_name": {
+      "kind": "text",
+      "raw": "Indonesia",
+      "display": "Indonesia",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "idn_value": {
+      "kind": "number",
+      "raw": 285721236.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "286",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "idn_iso3": {
+      "kind": "text",
+      "raw": "IDN",
+      "display": "IDN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "usa_name": {
+      "kind": "text",
+      "raw": "United States",
+      "display": "United States",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "usa_value": {
+      "kind": "number",
+      "raw": 341784857.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "342",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "usa_iso3": {
+      "kind": "text",
+      "raw": "USA",
+      "display": "USA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "world_value": {
+      "kind": "number",
+      "raw": 8215424893.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "8215",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025, agregat WLD",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 1463856033.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "1464",
+      "unit": "juta",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "a_idn_km2": {
+      "kind": "number",
+      "raw": 1863909.1577187874,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1863909",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "a_idn_km2_check": {
+      "kind": "number",
+      "raw": 1863912.0118223692,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1863912",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "a_usa_km2": {
+      "kind": "number",
+      "raw": 9455759.56894368,
+      "scale": 1,
+      "decimals": 0,
+      "display": "9455760",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "a_usa_km2_check": {
+      "kind": "number",
+      "raw": 9455765.495966023,
+      "scale": 1,
+      "decimals": 0,
+      "display": "9455765",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "diff_m": {
+      "kind": "number",
+      "raw": 56.063621,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "56",
+      "unit": "juta",
+      "method": "turunan: (usa_value - idn_value) / 1000000",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-19",
+      "data_year": 2025
+    },
+    "idn_density": {
+      "kind": "number",
+      "raw": 153.2913955687037,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "153",
+      "unit": "orang/km²",
+      "method": "turunan: idn_value / a_idn_km2 (penduduk WDI / luas NE EPSG:6933)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-19",
+      "data_year": 2025
+    },
+    "usa_density": {
+      "kind": "number",
+      "raw": 36.14567973180619,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "36",
+      "unit": "orang/km²",
+      "method": "turunan: usa_value / a_usa_km2 (penduduk WDI / luas NE EPSG:6933)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-19",
+      "data_year": 2025
+    }
+  }
+}

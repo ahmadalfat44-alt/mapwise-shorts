@@ -1,0 +1,59 @@
+{
+  "id": "0029_equator",
+  "title": "Which countries does the equator cross? #maps #geography",
+  "description": "On detailed Natural Earth country polygons, the equator crosses 10 countries: Ecuador, Colombia, Brazil, Gabon, Republic of the Congo, DR Congo, Uganda, Kenya, Somalia and Indonesia. Brazil has the longest stretch (about 2215 km). About 79% of the equator lies outside any country's polygon (open sea). Very small islands not in the data are not counted.\n\nSources:\n- Map data: Natural Earth 1:10m (public domain). Crossings and lengths calculated by Mapwise (geodesic, WGS84).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #equator",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#equator"
+  ],
+  "pillar": "quirks",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "The equator wraps around the whole Earth. Which countries does it actually cross?",
+    "On our map data, it passes through 10 countries.",
+    "In South America: Ecuador, Colombia and Brazil.",
+    "In Africa: Gabon, Republic of the Congo, DR Congo, Uganda, Kenya and Somalia.",
+    "And in Asia, only Indonesia.",
+    "Brazil has the longest stretch, about 2215 kilometers.",
+    "Still, about 79 percent of the equator runs over open sea.",
+    "Have you ever stood on the equator? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "The equator",
+    "10 countries",
+    "South America",
+    "Africa",
+    "Asia",
+    "Longest stretch",
+    "Km of equator inside each country",
+    "Brazil",
+    "2215",
+    "Indonesia",
+    "1465",
+    "DR Congo",
+    "1331",
+    "Kenya",
+    "785",
+    "Colombia",
+    "607",
+    "Mostly sea",
+    "79%",
+    "of the equator is open sea",
+    "Your turn"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

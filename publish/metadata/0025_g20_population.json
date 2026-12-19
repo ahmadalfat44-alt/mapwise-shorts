@@ -1,0 +1,54 @@
+{
+  "id": "0025_g20_population",
+  "title": "How many people live in G20 countries? #economy #maps",
+  "description": "The G20 comprises 19 countries plus the European Union and the African Union. In 2025, those 19 countries had about 4.74 billion people, about 58% of the world population (World Bank). Members of the EU and AU are counted only if they are among the 19.\n\nSources:\n- Membership: Wikipedia (CC BY-SA 4.0), G20 - en.wikipedia.org/wiki/G20\n- The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for 2025. License: CC BY 4.0.\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #economy #population #maps",
+  "hashtags": [
+    "#Shorts",
+    "#economy",
+    "#population",
+    "#maps"
+  ],
+  "pillar": "econ_geo",
+  "format": "short",
+  "sources_used": [
+    "world_bank_wdi",
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "The G20 brings together 19 countries, plus the European Union and the African Union.",
+    "How many people live in those 19 countries?",
+    "In 2025, about 4.74 billion, out of about 8.22 billion worldwide.",
+    "That's about 58 percent of everyone on Earth.",
+    "The biggest members by population are India and China. The other 42 percent live everywhere else.",
+    "Did you expect the share to be that high? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "The G20",
+    "19 member countries",
+    "How many people?",
+    "Population, 2025",
+    "Billion people",
+    "World",
+    "8.22",
+    "G20 countries",
+    "4.74",
+    "Share of humanity",
+    "58%",
+    "of world population, 2025",
+    "Everyone else: 42%",
+    "India",
+    "China",
+    "Your turn"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

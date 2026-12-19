@@ -1,0 +1,58 @@
+{
+  "id": "0024_singapore",
+  "title": "How did Singapore become its own country? #history #maps",
+  "description": "Singapore joined Malaya, Sabah and Sarawak to form Malaysia in 1963, and became independent from Malaysia in 1965. Population in 2025 (World Bank): Singapore about 6.1 million, Malaysia about 36.0 million.\n\nSources:\n- History: Wikipedia (CC BY-SA 4.0), State of Singapore (Malaysia) - en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)\n- The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for 2025. License: CC BY 4.0.\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #maps #singapore",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#maps",
+    "#singapore"
+  ],
+  "pillar": "history_maps",
+  "format": "short",
+  "sources_used": [
+    "world_bank_wdi",
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Singapore was once a part of Malaysia.",
+    "In 1963, it joined Malaya, Sabah and Sarawak to form Malaysia.",
+    "Just 2 years later, in 1965, Singapore separated and became an independent country.",
+    "Today, Singapore has about 6.1 million people, and Malaysia about 36.0 million.",
+    "That means Malaysia has about 5.9 times as many people.",
+    "Which other country began by splitting off? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Singapore and Malaysia",
+    "Malaysia",
+    "Singapore",
+    "Malaysia, 1963",
+    "Malaya + Singapore + Sabah + Sarawak",
+    "Independent, 1965",
+    "1965",
+    "independence",
+    "Singapore",
+    "Population, 2025",
+    "Million people",
+    "Malaysia",
+    "36.0",
+    "Singapore",
+    "6.1",
+    "People",
+    "5.9x",
+    "Malaysia vs Singapore, 2025",
+    "Your turn",
+    "Singapore"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

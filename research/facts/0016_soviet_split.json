@@ -1,0 +1,228 @@
+{
+  "id": "0016_soviet_split",
+  "generated_at": "2026-12-18T16:36:00+00:00",
+  "facts": {
+    "all_km2": {
+      "kind": "number",
+      "raw": 22050801.243782837,
+      "scale": 1,
+      "decimals": 0,
+      "display": "22050801",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (15 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "all_km2_check": {
+      "kind": "number",
+      "raw": 22049740.34409504,
+      "scale": 1,
+      "decimals": 0,
+      "display": "22049740",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "others_km2": {
+      "kind": "number",
+      "raw": 5109023.553077387,
+      "scale": 1,
+      "decimals": 0,
+      "display": "5109024",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (14 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "others_km2_check": {
+      "kind": "number",
+      "raw": 5109022.114026439,
+      "scale": 1,
+      "decimals": 0,
+      "display": "5109022",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "rus_km2": {
+      "kind": "number",
+      "raw": 16941777.69070545,
+      "scale": 1,
+      "decimals": 0,
+      "display": "16941778",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "rus_km2_check": {
+      "kind": "number",
+      "raw": 16940718.230068598,
+      "scale": 1,
+      "decimals": 0,
+      "display": "16940718",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "kaz_km2": {
+      "kind": "number",
+      "raw": 2720703.294134631,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2720703",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "kaz_km2_check": {
+      "kind": "number",
+      "raw": 2720700.8576110275,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2720701",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "ukr_km2": {
+      "kind": "number",
+      "raw": 554375.4561777877,
+      "scale": 1,
+      "decimals": 0,
+      "display": "554375",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "ukr_km2_check": {
+      "kind": "number",
+      "raw": 554374.6163509474,
+      "scale": 1,
+      "decimals": 0,
+      "display": "554375",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "all_mkm2": {
+      "kind": "number",
+      "raw": 22050801.243782837,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "22.1",
+      "unit": "km²",
+      "method": "luas all di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "rus_mkm2": {
+      "kind": "number",
+      "raw": 16941777.69070545,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "16.9",
+      "unit": "km²",
+      "method": "luas rus di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "kaz_mkm2": {
+      "kind": "number",
+      "raw": 2720703.294134631,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "2.7",
+      "unit": "km²",
+      "method": "luas kaz di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "ukr_mkm2": {
+      "kind": "number",
+      "raw": 554375.4561777877,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "0.55",
+      "unit": "km²",
+      "method": "luas ukr di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "n_states": {
+      "kind": "number",
+      "raw": 15,
+      "scale": 1,
+      "decimals": 0,
+      "display": "15",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'all' tanpa []",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "n_others": {
+      "kind": "number",
+      "raw": 14,
+      "scale": 1,
+      "decimals": 0,
+      "display": "14",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'others' tanpa []",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "rus_pct": {
+      "kind": "number",
+      "raw": 76.83066707375151,
+      "scale": 1,
+      "decimals": 0,
+      "display": "77",
+      "unit": "%",
+      "method": "rus / all (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "others_pct": {
+      "kind": "number",
+      "raw": 23.169332926248483,
+      "scale": 1,
+      "decimals": 0,
+      "display": "23",
+      "unit": "%",
+      "method": "others / all (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "end_year": {
+      "kind": "number",
+      "raw": 1991,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1991",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union (diverifikasi 2026-12-18): \"16 November 1988 – 26 December 1991\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+    },
+    "n_republics": {
+      "kind": "number",
+      "raw": 15,
+      "scale": 1,
+      "decimals": 0,
+      "display": "15",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union (diverifikasi 2026-12-18): \"all 15 union republics (including the Russian SFSR itself) broke away\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+    }
+  }
+}

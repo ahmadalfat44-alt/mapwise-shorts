@@ -1,0 +1,20 @@
+{
+  "id": "0025_g20_population",
+  "youtube_video_id": "Gii2Oeg7XoQ",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/Gii2Oeg7XoQ/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "uploaded_at": "2026-12-19T03:12:31+00:00",
+  "sha256": "91d6381a30eaed7354c182412390eae509d7a2ba32322bd7fdeabc0dd81ff20d"
+}

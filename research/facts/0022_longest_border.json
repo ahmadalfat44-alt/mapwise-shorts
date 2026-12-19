@@ -1,0 +1,252 @@
+{
+  "id": "0022_longest_border",
+  "generated_at": "2026-12-18T16:45:53+00:00",
+  "facts": {
+    "n_pairs": {
+      "kind": "number",
+      "raw": 309,
+      "scale": 1,
+      "decimals": 0,
+      "display": "309",
+      "unit": "",
+      "method": "jumlah pasangan negara bertetangga darat, panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p1_a": {
+      "kind": "text",
+      "raw": "Canada",
+      "display": "Canada",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p1_b": {
+      "kind": "text",
+      "raw": "United States",
+      "display": "United States",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p1_km": {
+      "kind": "number",
+      "raw": 7936.053045651371,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7936",
+      "unit": "km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p1_kkm": {
+      "kind": "number",
+      "raw": 7936.053045651371,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "7.9",
+      "unit": "ribu km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p2_a": {
+      "kind": "text",
+      "raw": "Kazakhstan",
+      "display": "Kazakhstan",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p2_b": {
+      "kind": "text",
+      "raw": "Russia",
+      "display": "Russia",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p2_km": {
+      "kind": "number",
+      "raw": 6657.591234876314,
+      "scale": 1,
+      "decimals": 0,
+      "display": "6658",
+      "unit": "km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p2_kkm": {
+      "kind": "number",
+      "raw": 6657.591234876314,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "6.7",
+      "unit": "ribu km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p3_a": {
+      "kind": "text",
+      "raw": "Argentina",
+      "display": "Argentina",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p3_b": {
+      "kind": "text",
+      "raw": "Chile",
+      "display": "Chile",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p3_km": {
+      "kind": "number",
+      "raw": 4945.737346975125,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4946",
+      "unit": "km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p3_kkm": {
+      "kind": "number",
+      "raw": 4945.737346975125,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "4.9",
+      "unit": "ribu km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p4_a": {
+      "kind": "text",
+      "raw": "China",
+      "display": "China",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p4_b": {
+      "kind": "text",
+      "raw": "Mongolia",
+      "display": "Mongolia",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p4_km": {
+      "kind": "number",
+      "raw": 4377.779716527545,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4378",
+      "unit": "km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p4_kkm": {
+      "kind": "number",
+      "raw": 4377.779716527545,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "4.4",
+      "unit": "ribu km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p5_a": {
+      "kind": "text",
+      "raw": "China",
+      "display": "China",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p5_b": {
+      "kind": "text",
+      "raw": "Russia",
+      "display": "Russia",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p5_km": {
+      "kind": "number",
+      "raw": 3544.469941896916,
+      "scale": 1,
+      "decimals": 0,
+      "display": "3544",
+      "unit": "km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p5_kkm": {
+      "kind": "number",
+      "raw": 3544.469941896916,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "3.5",
+      "unit": "ribu km",
+      "method": "panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "total_kkm": {
+      "kind": "number",
+      "raw": 226983.77562081796,
+      "scale": 1000,
+      "decimals": 0,
+      "display": "227",
+      "unit": "ribu km",
+      "method": "jumlah semua pasangan, panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "p1_share_pct": {
+      "kind": "number",
+      "raw": 3.496308502202706,
+      "scale": 1,
+      "decimals": 1,
+      "display": "3.5",
+      "unit": "%",
+      "method": "pasangan terpanjang / total panjang perbatasan darat dunia, panjang geodesik WGS84 garis batas bersama dua negara berdaulat (termasuk wilayah seberang lautnya) di Natural Earth 1:10m, tanpa wilayah berstatus sengketa; garis peta digeneralisasi sehingga lebih pendek dari angka survei resmi",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "official_km": {
+      "kind": "number",
+      "raw": 8891,
+      "scale": 1,
+      "decimals": 0,
+      "display": "8891",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border (diverifikasi 2026-12-18): \"Length 8,891 km (5,525 mi)\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border"
+    },
+    "official_kkm": {
+      "kind": "number",
+      "raw": 8.891,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "8.9",
+      "unit": "ribu km",
+      "method": "turunan: official_km / 1000",
+      "source": "wikipedia",
+      "accessed": "2026-12-18"
+    }
+  }
+}

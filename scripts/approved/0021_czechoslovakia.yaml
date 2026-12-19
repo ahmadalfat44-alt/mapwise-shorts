@@ -1,0 +1,95 @@
+# Mapwise Short 0021 (history_maps, ide #44). Tahun: Wikipedia (dicek 2026-12-18). Artikel berbeda soal tanggal (31 Des 1992 vs 1 Jan 1993):
+# hanya tahun pembubaran dari artikel Dissolution of Czechoslovakia yang dipakai. Luas: Natural Earth 1:50m.
+id: 0021_czechoslovakia
+title: "How did Czechoslovakia become two countries?"
+youtube_title: "How did Czechoslovakia split? #history #maps"
+pillar: history_maps
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, wikipedia, inter_font, kokoro_tts]
+facts:
+  type: areas
+  items:
+    cz: {name: Czechia}
+    sk: {name: Slovakia}
+    both: {name: [Czechia, Slovakia]}
+  counts:
+    - {key: n_new, item: both}
+  values:
+    - {key: cz_kkm2, item: cz, scale: 1000, decimals: 0}
+    - {key: sk_kkm2, item: sk, scale: 1000, decimals: 0}
+    - {key: both_kkm2, item: both, scale: 1000, decimals: 0}
+  ratios:
+    - {key: cz_pct, num: cz, den: both, percent: true}
+    - {key: sk_pct, num: sk, den: both, percent: true}
+  cited:
+    - {key: start_year, value: 1918, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/Czechoslovakia", phrase: "declared independence in 1918 amid the dissolution of Austria-Hungary"}
+    - {key: split_year, value: 1992, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia", phrase: "which took effect on 31 December 1992"}
+    - {key: peaceful, value: "without violence", source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia", phrase: "The partition occurred without violence"}
+  derive:
+    - {key: years_together, expr: "split_year - start_year", decimals: 0, unit: "tahun", source: wikipedia}
+description: >
+  Czechoslovakia declared independence in {start_year}; its dissolution took effect at the end of {split_year}, without violence, creating
+  the Czech Republic (Czechia) and Slovakia. On Natural Earth data, Czechia covers about {cz_kkm2} thousand km² ({cz_pct}%) and Slovakia about {sk_kkm2} thousand km².
+sources:
+  - "History: Wikipedia (CC BY-SA 4.0), Czechoslovakia and Dissolution of Czechoslovakia - en.wikipedia.org"
+  - "Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933)."
+hashtags: ["#Shorts", "#history", "#maps", "#europe"]
+scenes:
+  - narration: "For about {years_together} years, the Czech Republic and Slovakia were one country: Czechoslovakia."
+    visual:
+      type: map
+      proj: europe_laea
+      view: central_europe
+      headline: "Czechoslovakia"
+      subhead: "{start_year} to {split_year}"
+      highlight:
+        - {select: {name: [Czechia, Slovakia]}, color: accent, label: Czechoslovakia, label_color: accent}
+  - narration: "It declared independence in {start_year}, as Austria-Hungary broke apart."
+    visual:
+      type: map
+      proj: europe_laea
+      view: central_europe
+      headline: "Born in {start_year}"
+      big_text: "{start_year}"
+      big_sub: "independence declared"
+      highlight:
+        - {select: {name: [Czechia, Slovakia]}, color: accent}
+  - narration: "At the end of {split_year}, it split into {n_new} countries, without violence."
+    visual:
+      type: map
+      proj: europe_laea
+      view: central_europe
+      headline: "{n_new} countries"
+      subhead: "Split took effect end of {split_year}"
+      highlight:
+        - {select: {name: Czechia}, color: accent, label: Czechia, label_color: accent}
+        - {select: {name: Slovakia}, color: accent2, label: Slovakia}
+  - narration: "Czechia got about {cz_pct} percent of the land, about {cz_kkm2} thousand square kilometers."
+    visual:
+      type: map
+      proj: europe_laea
+      view: central_europe
+      headline: "Czechia: {cz_pct}%"
+      subhead: "{cz_kkm2} thousand km²"
+      highlight:
+        - {select: {name: Czechia}, color: accent, label: Czechia, label_color: accent}
+  - narration: "Slovakia got the rest, about {sk_kkm2} thousand square kilometers."
+    visual:
+      type: ranking
+      headline: "Land area"
+      subhead: "Thousand km², equal-area"
+      reveal: 1.5
+      axis_min: 0
+      items:
+        - {label: Czechia, value: "{cz_kkm2}"}
+        - {label: Slovakia, value: "{sk_kkm2}", highlight: true}
+  - narration: "Do you know another country that split this peacefully? Tell me in the comments."
+    visual:
+      type: map
+      proj: europe_laea
+      view: central_europe
+      headline: "Your turn"
+      highlight:
+        - {select: {name: Czechia}, color: accent, label: Czechia, label_color: accent}
+        - {select: {name: Slovakia}, color: accent2, label: Slovakia}

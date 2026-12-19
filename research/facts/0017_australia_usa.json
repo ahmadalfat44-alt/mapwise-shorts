@@ -1,0 +1,105 @@
+{
+  "id": "0017_australia_usa",
+  "generated_at": "2026-12-18T16:37:14+00:00",
+  "facts": {
+    "aus_km2": {
+      "kind": "number",
+      "raw": 7691236.6102142595,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7691237",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "aus_km2_check": {
+      "kind": "number",
+      "raw": 7691243.149353042,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7691243",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "us48_km2": {
+      "kind": "number",
+      "raw": 7940239.39684659,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7940239",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (49 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "us48_km2_check": {
+      "kind": "number",
+      "raw": 7940243.527290326,
+      "scale": 1,
+      "decimals": 0,
+      "display": "7940244",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "aus_mkm2": {
+      "kind": "number",
+      "raw": 7691236.6102142595,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "7.69",
+      "unit": "km²",
+      "method": "luas aus di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "us48_mkm2": {
+      "kind": "number",
+      "raw": 7940239.39684659,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "7.94",
+      "unit": "km²",
+      "method": "luas us48 di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "n48": {
+      "kind": "number",
+      "raw": 48,
+      "scale": 1,
+      "decimals": 0,
+      "display": "48",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'us48' tanpa ['District of Columbia']",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "aus_merc_pct": {
+      "kind": "number",
+      "raw": 71.21904235534015,
+      "scale": 1,
+      "decimals": 0,
+      "display": "71",
+      "unit": "%",
+      "method": "aus / us48 (luas tampak di Web Mercator EPSG:3857)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "aus_true_pct": {
+      "kind": "number",
+      "raw": 96.86403930426556,
+      "scale": 1,
+      "decimals": 0,
+      "display": "97",
+      "unit": "%",
+      "method": "aus / us48 (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    }
+  }
+}

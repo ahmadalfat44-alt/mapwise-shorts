@@ -1,0 +1,341 @@
+{
+  "id": "0024_singapore",
+  "generated_at": "2026-12-18T16:48:49+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2025,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2025",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 95% ekonomi (217 dari 217 yang punya data 10 tahun terakhir)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 217,
+      "scale": 1,
+      "decimals": 0,
+      "display": "217",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "India",
+      "display": "India",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 1463865525.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "1463.9",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_iso3": {
+      "kind": "text",
+      "raw": "IND",
+      "display": "IND",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "China",
+      "display": "China",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 1406585000.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "1406.6",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_iso3": {
+      "kind": "text",
+      "raw": "CHN",
+      "display": "CHN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "United States",
+      "display": "United States",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 341784857.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "341.8",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_iso3": {
+      "kind": "text",
+      "raw": "USA",
+      "display": "USA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Tuvalu",
+      "display": "Tuvalu",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 9492.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_iso3": {
+      "kind": "text",
+      "raw": "TUV",
+      "display": "TUV",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "Nauru",
+      "display": "Nauru",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 12025.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_iso3": {
+      "kind": "text",
+      "raw": "NRU",
+      "display": "NRU",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Palau",
+      "display": "Palau",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 17663.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "0.0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_iso3": {
+      "kind": "text",
+      "raw": "PLW",
+      "display": "PLW",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "sgp_name": {
+      "kind": "text",
+      "raw": "Singapore",
+      "display": "Singapore",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "sgp_value": {
+      "kind": "number",
+      "raw": 6111175.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "6.1",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "sgp_iso3": {
+      "kind": "text",
+      "raw": "SGP",
+      "display": "SGP",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "mys_name": {
+      "kind": "text",
+      "raw": "Malaysia",
+      "display": "Malaysia",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "mys_value": {
+      "kind": "number",
+      "raw": 35977838.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "36.0",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "mys_iso3": {
+      "kind": "text",
+      "raw": "MYS",
+      "display": "MYS",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "world_value": {
+      "kind": "number",
+      "raw": 8215424893.0,
+      "scale": 1000000.0,
+      "decimals": 1,
+      "display": "8215.4",
+      "unit": "juta",
+      "method": "WDI SP.POP.TOTL, tahun 2025, agregat WLD",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 1463856033.0,
+      "scale": 1000000.0,
+      "decimals": 0,
+      "display": "1464",
+      "unit": "juta",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "join_year": {
+      "kind": "number",
+      "raw": 1963,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1963",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia) (diverifikasi 2026-12-18): \"On 16 September 1963, Singapore joined Malaya, along with Sabah and Sarawak, to form Malaysia.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)"
+    },
+    "indep_year": {
+      "kind": "number",
+      "raw": 1965,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1965",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia) (diverifikasi 2026-12-18): \"Separation and Independence from Malaysia declared 9 August 1965\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)"
+    },
+    "years_in": {
+      "kind": "number",
+      "raw": 2,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "2",
+      "unit": "tahun",
+      "method": "turunan: indep_year - join_year",
+      "source": "wikipedia",
+      "accessed": "2026-12-18"
+    },
+    "mys_sgp_ratio": {
+      "kind": "number",
+      "raw": 5.887221033598285,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "5.9",
+      "unit": "x",
+      "method": "turunan: mys_value / sgp_value",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    }
+  }
+}

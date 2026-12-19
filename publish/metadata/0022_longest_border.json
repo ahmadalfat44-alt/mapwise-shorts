@@ -1,0 +1,59 @@
+{
+  "id": "0022_longest_border",
+  "title": "Which countries share the longest land border? #maps #geography",
+  "description": "Measured on detailed Natural Earth data (geodesic length of shared land borders): Canada-United States about 7.9 thousand km, then Kazakhstan-Russia (6.7), Argentina-Chile (4.9). The officially listed length of the Canada-US border is about 8.9 thousand km; generalized world maps show fewer bends, so they measure less.\n\nSources:\n- Map data: Natural Earth 1:10m (public domain). Border lengths calculated by Mapwise (geodesic, WGS84).\n- Official length: Wikipedia (CC BY-SA 4.0), Canada-United States border - en.wikipedia.org/wiki/Canada%E2%80%93United_States_border\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #borders",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#borders"
+  ],
+  "pillar": "borders",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "wikipedia",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Which countries share the longest land border in the world?",
+    "It's Canada and the United States.",
+    "On our map data, their border runs about 7.9 thousand kilometers.",
+    "The official figure is about 8.9 thousand. Detailed surveys catch every bend that a world map smooths out.",
+    "Next come Kazakhstan and Russia, then Argentina and Chile.",
+    "Which border would you like to see measured next? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Longest border?",
+    "Canada and the United States",
+    "Measured on the map",
+    "Detailed Natural Earth data",
+    "7.9k km",
+    "shared border",
+    "Official length",
+    "8.9k km",
+    "official figure",
+    "Longest shared borders",
+    "Thousand km, Natural Earth data",
+    "Canada – United States",
+    "7.9",
+    "Kazakhstan – Russia",
+    "6.7",
+    "Argentina – Chile",
+    "4.9",
+    "China – Mongolia",
+    "4.4",
+    "China – Russia",
+    "3.5",
+    "Your turn"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

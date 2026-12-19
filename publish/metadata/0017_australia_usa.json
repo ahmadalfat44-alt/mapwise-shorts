@@ -1,0 +1,57 @@
+{
+  "id": "0017_australia_usa",
+  "title": "Is Australia as big as the United States? #maps #geography",
+  "description": "On a Web Mercator map, Australia looks about 71% the size of the lower 48 US states. Measured in an equal-area projection (Natural Earth data): Australia about 7.69 million km², the lower 48 about 7.94 million km², or 97%.\n\nSources:\n- Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933); apparent size in Web Mercator (EPSG:3857).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #australia",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#australia"
+  ],
+  "pillar": "size",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "On most web maps, Australia looks a lot smaller than the United States.",
+    "There, it looks about 71 percent the size of the lower 48 states.",
+    "Now slide Australia onto the United States, at true scale.",
+    "Australia covers about 7.69 million square kilometers. The lower 48, about 7.94 million.",
+    "So Australia is about 97 percent of their size, almost a match.",
+    "Did you expect them to be this close? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Australia vs the US",
+    "Web Mercator map",
+    "Australia",
+    "Looks like 71%",
+    "of the lower 48 states, on Mercator",
+    "71%",
+    "on a Mercator map",
+    "True size",
+    "Australia moved, real scale",
+    "Land area",
+    "Million km², equal-area",
+    "Lower 48 US states",
+    "7.94",
+    "Australia",
+    "7.69",
+    "Almost a match",
+    "97%",
+    "of the lower 48",
+    "Your turn",
+    "Equal-area map",
+    "Australia"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

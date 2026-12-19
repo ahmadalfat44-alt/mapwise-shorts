@@ -4,6 +4,7 @@ Setiap fakta disimpan dengan nilai mentah, aturan pembulatan, cara hitung, sumbe
 ke research/facts/<id>.json. Naskah YAML hanya merujuk lewat placeholder {kunci}.
 """
 import json
+import re
 from datetime import date, datetime, timezone
 from functools import lru_cache
 
@@ -52,8 +53,13 @@ def _as_list(x):
 
 
 def select(sel: dict) -> gpd.GeoDataFrame:
-    """Selector: name | sovereign | continent | iso3 | admin1 (+country) | admin1_country; opsional exclude."""
-    w = world()
+    """Selector: name | sovereign | continent | iso3 | admin1 (+country) | admin1_country; opsional exclude, clip,
+    res (10 = Natural Earth 1:10m, untuk wilayah kecil seperti Point Roberts)."""
+    if sel.get("res") == 10:
+        from .geo_extra import world10
+        w = world10()
+    else:
+        w = world()
     if "admin1" in sel:
         a = admin1()
         out = a[a["name"].isin(_as_list(sel["admin1"]))]
@@ -76,6 +82,9 @@ def select(sel: dict) -> gpd.GeoDataFrame:
     if "clip" in sel:   # [lon0, lat0, lon1, lat1]: hanya bagian di kotak ini (mis. daratan utama tanpa pulau jauh)
         from shapely.geometry import box
         out = out.clip(box(*sel["clip"]))
+    if sel.get("minus_disputed"):   # luas tanpa area sengketa/breakaway NE (mis. agar tidak memihak klaim wilayah)
+        d = disputed_areas()
+        out = gpd.overlay(out, d[["geometry"]], how="difference", keep_geom_type=True)
     if "exclude" in sel:
         col = "name" if ("admin1" in sel or "admin1_country" in sel) else "NAME"
         out = out[~out[col].isin(_as_list(sel["exclude"]))]
@@ -146,7 +155,30 @@ def compute(vid: str, cfg: dict | None) -> FactSet:
             fs.entries.update(sub.entries)
             fs.extra.update(sub.extra)
         cited(fs, cfg.get("cited", []))
+        derive(fs, cfg.get("derive", []))
         return fs
+    _dispatch(fs, cfg)
+    cited(fs, cfg.get("cited", []))
+    derive(fs, cfg.get("derive", []))
+    return fs
+
+
+def derive(fs: FactSet, items: list[dict]):
+    """Fakta turunan dari fakta lain (nilai mentah), mis. harga per km² = harga / luas. Rumus dicatat di method."""
+    import math
+    for d in items:
+        env = {k: e["raw"] for k, e in fs.entries.items() if e["kind"] == "number"}
+        raw = eval(d["expr"], {"__builtins__": {}, "math": math, "abs": abs, "min": min, "max": max}, env)
+        used = [k for k in env if re.search(rf"\b{re.escape(k)}\b", d["expr"])]
+        srcs = sorted({fs.entries[k]["source"] for k in used})
+        years = [fs.entries[k]["data_year"] for k in used if fs.entries[k].get("data_year")]
+        fs.num(d["key"], raw, decimals=int(d.get("decimals", 0)), scale=float(d.get("scale", 1)),
+               unit=d.get("unit", ""), source=d.get("source", srcs[0] if srcs else "natural_earth"),
+               method=f"turunan: {d['expr']}" + (f" ({d['note']})" if d.get("note") else ""),
+               data_year=max(years) if years else None)
+
+
+def _dispatch(fs: FactSet, cfg: dict):
     t = cfg.get("type")
     if t == "areas":
         from .area import compute as f
@@ -159,7 +191,11 @@ def compute(vid: str, cfg: dict | None) -> FactSet:
     elif t in ("straight_borders", "enclaves", "fit_count"):
         from . import geo_extra
         f = getattr(geo_extra, t)
+    elif t in ("shared_borders", "one_neighbor", "line_crossing"):
+        from . import lines
+        f = getattr(lines, t)
+    elif t == "cited_only":
+        f = lambda fs, cfg: None   # noqa: E731 - hanya fakta kutipan + turunan
     else:
         raise ValueError(f"tipe fakta tidak dikenal: {t}")
     f(fs, cfg)
-    return fs

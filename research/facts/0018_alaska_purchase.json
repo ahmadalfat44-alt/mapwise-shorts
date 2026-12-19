@@ -1,0 +1,107 @@
+{
+  "id": "0018_alaska_purchase",
+  "generated_at": "2026-12-18T17:08:06+00:00",
+  "facts": {
+    "ak_km2": {
+      "kind": "number",
+      "raw": 1497229.3515929526,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1497229",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "ak_km2_check": {
+      "kind": "number",
+      "raw": 1497230.867459269,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1497231",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "us_km2": {
+      "kind": "number",
+      "raw": 9455759.56894368,
+      "scale": 1,
+      "decimals": 0,
+      "display": "9455760",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "us_km2_check": {
+      "kind": "number",
+      "raw": 9455765.495966023,
+      "scale": 1,
+      "decimals": 0,
+      "display": "9455765",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "ak_mkm2": {
+      "kind": "number",
+      "raw": 1497229.3515929526,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "1.50",
+      "unit": "km²",
+      "method": "luas ak di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "ak_share_pct": {
+      "kind": "number",
+      "raw": 15.834046336271332,
+      "scale": 1,
+      "decimals": 0,
+      "display": "16",
+      "unit": "%",
+      "method": "ak / us (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "buy_year": {
+      "kind": "number",
+      "raw": 1867,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1867",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Alaska_Purchase (diverifikasi 2026-12-18): \"The Alaska Purchase in 1867 resulted in the transfer of Russian America\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-19",
+      "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+    },
+    "price_m": {
+      "kind": "number",
+      "raw": 7.2,
+      "scale": 1,
+      "decimals": 1,
+      "display": "7.2",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Alaska_Purchase (diverifikasi 2026-12-18): \"The purchase price was set at $7.2 million\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-19",
+      "url": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+    },
+    "usd_per_km2": {
+      "kind": "number",
+      "raw": 4.808882481725113,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "4.8",
+      "unit": "USD/km²",
+      "method": "turunan: price_m * 1000000 / ak_km2 (harga 1867 (nominal) / luas Alaska NE di EPSG:6933)",
+      "source": "wikipedia",
+      "accessed": "2026-12-19"
+    }
+  }
+}

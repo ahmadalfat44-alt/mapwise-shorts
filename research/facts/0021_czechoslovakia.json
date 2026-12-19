@@ -1,0 +1,182 @@
+{
+  "id": "0021_czechoslovakia",
+  "generated_at": "2026-12-18T16:44:15+00:00",
+  "facts": {
+    "cz_km2": {
+      "kind": "number",
+      "raw": 78743.85434191988,
+      "scale": 1,
+      "decimals": 0,
+      "display": "78744",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "cz_km2_check": {
+      "kind": "number",
+      "raw": 78743.83562760774,
+      "scale": 1,
+      "decimals": 0,
+      "display": "78744",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "sk_km2": {
+      "kind": "number",
+      "raw": 48489.27902257542,
+      "scale": 1,
+      "decimals": 0,
+      "display": "48489",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "sk_km2_check": {
+      "kind": "number",
+      "raw": 48489.05198095434,
+      "scale": 1,
+      "decimals": 0,
+      "display": "48489",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "both_km2": {
+      "kind": "number",
+      "raw": 127233.1333644953,
+      "scale": 1,
+      "decimals": 0,
+      "display": "127233",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (2 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "both_km2_check": {
+      "kind": "number",
+      "raw": 127232.88760856207,
+      "scale": 1,
+      "decimals": 0,
+      "display": "127233",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "cz_kkm2": {
+      "kind": "number",
+      "raw": 78743.85434191988,
+      "scale": 1000.0,
+      "decimals": 0,
+      "display": "79",
+      "unit": "km²",
+      "method": "luas cz di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "sk_kkm2": {
+      "kind": "number",
+      "raw": 48489.27902257542,
+      "scale": 1000.0,
+      "decimals": 0,
+      "display": "48",
+      "unit": "km²",
+      "method": "luas sk di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "both_kkm2": {
+      "kind": "number",
+      "raw": 127233.1333644953,
+      "scale": 1000.0,
+      "decimals": 0,
+      "display": "127",
+      "unit": "km²",
+      "method": "luas both di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "n_new": {
+      "kind": "number",
+      "raw": 2,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'both' tanpa []",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "cz_pct": {
+      "kind": "number",
+      "raw": 61.889424758829,
+      "scale": 1,
+      "decimals": 0,
+      "display": "62",
+      "unit": "%",
+      "method": "cz / both (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "sk_pct": {
+      "kind": "number",
+      "raw": 38.110575241171,
+      "scale": 1,
+      "decimals": 0,
+      "display": "38",
+      "unit": "%",
+      "method": "sk / both (luas EPSG:6933)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "start_year": {
+      "kind": "number",
+      "raw": 1918,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1918",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Czechoslovakia (diverifikasi 2026-12-18): \"declared independence in 1918 amid the dissolution of Austria-Hungary\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+    },
+    "split_year": {
+      "kind": "number",
+      "raw": 1992,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1992",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia (diverifikasi 2026-12-18): \"which took effect on 31 December 1992\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+    },
+    "peaceful": {
+      "kind": "text",
+      "raw": "without violence",
+      "display": "without violence",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia (diverifikasi 2026-12-18): \"The partition occurred without violence\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+    },
+    "years_together": {
+      "kind": "number",
+      "raw": 74,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "74",
+      "unit": "tahun",
+      "method": "turunan: split_year - start_year",
+      "source": "wikipedia",
+      "accessed": "2026-12-18"
+    }
+  }
+}

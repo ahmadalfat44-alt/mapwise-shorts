@@ -1,0 +1,47 @@
+{
+  "id": "0027_point_roberts",
+  "title": "Why is Point Roberts cut off from the US? #history #maps",
+  "description": "Point Roberts, Washington, is a US exclave: the Oregon Treaty extended the border along the 49th parallel, and in 1846 the tip of the peninsula south of that line stayed with the United States. By road it is reached through Canada (about 40 km); boats and small planes are other options.\n\nSources:\n- History: Wikipedia (CC BY-SA 4.0), Point Roberts, Washington - en.wikipedia.org/wiki/Point_Roberts,_Washington\n- Map data: Natural Earth 1:10m (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #maps #borders",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#maps",
+    "#borders"
+  ],
+  "pillar": "history_maps",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "wikipedia",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "There's a small piece of the United States you can only drive to through Canada.",
+    "It's called Point Roberts, at the tip of a small peninsula.",
+    "The Oregon Treaty set this stretch of the border along the 49th parallel.",
+    "In 1846, the tip of the peninsula fell just south of that line, so it stayed with the United States.",
+    "To drive there from the rest of the US, you go about 40 kilometers through Canada.",
+    "Would you live in a place like this? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "A piece of the US",
+    "Reached by road through Canada",
+    "Point Roberts",
+    "Point Roberts",
+    "The 49th parallel",
+    "South of the line, 1846",
+    "United States",
+    "40 km through Canada",
+    "Your turn",
+    "Point Roberts"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

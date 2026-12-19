@@ -1,0 +1,59 @@
+{
+  "id": "0021_czechoslovakia",
+  "title": "How did Czechoslovakia split? #history #maps",
+  "description": "Czechoslovakia declared independence in 1918; its dissolution took effect at the end of 1992, without violence, creating the Czech Republic (Czechia) and Slovakia. On Natural Earth data, Czechia covers about 79 thousand km² (62%) and Slovakia about 48 thousand km².\n\nSources:\n- History: Wikipedia (CC BY-SA 4.0), Czechoslovakia and Dissolution of Czechoslovakia - en.wikipedia.org\n- Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #maps #europe",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#maps",
+    "#europe"
+  ],
+  "pillar": "history_maps",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "wikipedia",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "For about 74 years, the Czech Republic and Slovakia were one country: Czechoslovakia.",
+    "It declared independence in 1918, as Austria-Hungary broke apart.",
+    "At the end of 1992, it split into 2 countries, without violence.",
+    "Czechia got about 62 percent of the land, about 79 thousand square kilometers.",
+    "Slovakia got the rest, about 48 thousand square kilometers.",
+    "Do you know another country that split this peacefully? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Czechoslovakia",
+    "1918 to 1992",
+    "Czechoslovakia",
+    "Born in 1918",
+    "1918",
+    "independence declared",
+    "2 countries",
+    "Split took effect end of 1992",
+    "Czechia",
+    "Slovakia",
+    "Czechia: 62%",
+    "79 thousand km²",
+    "Czechia",
+    "Land area",
+    "Thousand km², equal-area",
+    "Czechia",
+    "79",
+    "Slovakia",
+    "48",
+    "Your turn",
+    "Czechia",
+    "Slovakia"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

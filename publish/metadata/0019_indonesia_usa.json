@@ -1,0 +1,69 @@
+{
+  "id": "0019_indonesia_usa",
+  "title": "Indonesia or the USA: who has more people? #population #maps",
+  "description": "Population in 2025 (World Bank): United States about 342 million, Indonesia about 286 million, a difference of about 56 million. People per km² (WDI population / Natural Earth area): Indonesia about 153, United States about 36.\n\nSources:\n- The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for 2025. License: CC BY 4.0.\n- Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #population #maps #indonesia",
+  "hashtags": [
+    "#Shorts",
+    "#population",
+    "#maps",
+    "#indonesia"
+  ],
+  "pillar": "population",
+  "format": "short",
+  "sources_used": [
+    "world_bank_wdi",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Which country has more people: Indonesia, or the United States?",
+    "In 2025, the United States had about 342 million people. Indonesia had about 286 million.",
+    "So the US is ahead, by about 56 million people.",
+    "In the world ranking, both sit right behind India and China.",
+    "But Indonesia has much less land. It has about 153 people per square kilometer, the US about 36.",
+    "Did you guess right? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Indonesia or the US?",
+    "Indonesia",
+    "United States",
+    "Population, 2025",
+    "Million people",
+    "United States",
+    "342",
+    "Indonesia",
+    "286",
+    "The US is ahead",
+    "+56M",
+    "people, 2025",
+    "Most people, 2025",
+    "Million people",
+    "India",
+    "1464",
+    "China",
+    "1407",
+    "United States",
+    "342",
+    "Indonesia",
+    "286",
+    "Pakistan",
+    "255",
+    "People per km²",
+    "Indonesia 153 · United States 36",
+    "153",
+    "people per km² in Indonesia",
+    "Your guess?",
+    "Population, 2025",
+    "342M",
+    "286M"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

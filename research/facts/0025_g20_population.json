@@ -1,0 +1,294 @@
+{
+  "id": "0025_g20_population",
+  "generated_at": "2026-12-18T16:50:13+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2025,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2025",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 95% ekonomi (217 dari 217 yang punya data 10 tahun terakhir)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 217,
+      "scale": 1,
+      "decimals": 0,
+      "display": "217",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "India",
+      "display": "India",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 1463865525.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "1.46",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top1_iso3": {
+      "kind": "text",
+      "raw": "IND",
+      "display": "IND",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "China",
+      "display": "China",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 1406585000.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "1.41",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top2_iso3": {
+      "kind": "text",
+      "raw": "CHN",
+      "display": "CHN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "United States",
+      "display": "United States",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 341784857.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "0.34",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "top3_iso3": {
+      "kind": "text",
+      "raw": "USA",
+      "display": "USA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Tuvalu",
+      "display": "Tuvalu",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 9492.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "0.00",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low1_iso3": {
+      "kind": "text",
+      "raw": "TUV",
+      "display": "TUV",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "Nauru",
+      "display": "Nauru",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 12025.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "0.00",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low2_iso3": {
+      "kind": "text",
+      "raw": "NRU",
+      "display": "NRU",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Palau",
+      "display": "Palau",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 17663.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "0.00",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "low3_iso3": {
+      "kind": "text",
+      "raw": "PLW",
+      "display": "PLW",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "world_value": {
+      "kind": "number",
+      "raw": 8215424893.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "8.22",
+      "unit": "miliar",
+      "method": "WDI SP.POP.TOTL, tahun 2025, agregat WLD",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 1463856033.0,
+      "scale": 1000000000.0,
+      "decimals": 0,
+      "display": "1",
+      "unit": "miliar",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "g20_n": {
+      "kind": "number",
+      "raw": 19,
+      "scale": 1,
+      "decimals": 0,
+      "display": "19",
+      "unit": "",
+      "method": "jumlah negara dalam kelompok g20: ARG, AUS, BRA, CAN, CHN, FRA, DEU, IND, IDN, ITA, JPN, MEX, RUS, SAU, ZAF, KOR, TUR, GBR, USA",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "g20_total": {
+      "kind": "number",
+      "raw": 4744611663.0,
+      "scale": 1000000000.0,
+      "decimals": 2,
+      "display": "4.74",
+      "unit": "miliar",
+      "method": "jumlah WDI SP.POP.TOTL, tahun 2025 untuk 19 negara kelompok g20",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "g20_share_pct": {
+      "kind": "number",
+      "raw": 57.7524805447698,
+      "scale": 1,
+      "decimals": 0,
+      "display": "58",
+      "unit": "%",
+      "method": "jumlah kelompok g20 / agregat WLD, WDI SP.POP.TOTL, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "g20_rest_pct": {
+      "kind": "number",
+      "raw": 42.2475194552302,
+      "scale": 1,
+      "decimals": 0,
+      "display": "42",
+      "unit": "%",
+      "method": "100 - porsi kelompok g20",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-15",
+      "data_year": 2025
+    },
+    "g20_members": {
+      "kind": "number",
+      "raw": 19,
+      "scale": 1,
+      "decimals": 0,
+      "display": "19",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/G20 (diverifikasi 2026-12-18): \"comprising 19 sovereign countries, the European Union (EU), and the African Union (AU)\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-18",
+      "url": "https://en.wikipedia.org/wiki/G20"
+    }
+  }
+}

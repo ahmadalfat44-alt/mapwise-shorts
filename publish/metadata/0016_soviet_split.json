@@ -1,0 +1,59 @@
+{
+  "id": "0016_soviet_split",
+  "title": "How did the Soviet Union become 15 countries? #history #maps",
+  "description": "In 1991 the Soviet Union ended and its 15 union republics became separate countries. Measured on Natural Earth data (equal-area, excluding disputed areas): together about 22.1 million km²; Russia about 77%, the other 14 about 23%.\n\nSources:\n- Map data and areas: Natural Earth (public domain), calculated by Mapwise in an equal-area projection; disputed areas are excluded and hatched.\n- History: Wikipedia (CC BY-SA 4.0), Dissolution of the Soviet Union - en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #maps #geography",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#maps",
+    "#geography"
+  ],
+  "pillar": "history_maps",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "wikipedia",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "In 1991, the Soviet Union came to an end, and 15 countries appeared in its place.",
+    "Each of its 15 union republics became its own state.",
+    "Together, they cover about 22.1 million square kilometers.",
+    "Russia has by far the biggest share, about 77 percent of that land.",
+    "The other 14 share the rest, about 23 percent, from the Baltic coast to Central Asia.",
+    "After Russia, the largest is Kazakhstan, at about 2.7 million square kilometers, then Ukraine.",
+    "Which of these countries would you like a Short about? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "15 countries from one",
+    "Soviet Union, ended 1991",
+    "Union republics",
+    "Each became a country",
+    "Combined area",
+    "Equal-area, disputed areas excluded",
+    "22.1M",
+    "km² in total",
+    "Russia: 77%",
+    "of the combined area",
+    "Russia",
+    "The other 14: 23%",
+    "Largest successor states",
+    "Million km², equal-area",
+    "Russia",
+    "16.9",
+    "Kazakhstan",
+    "2.7",
+    "Ukraine",
+    "0.55",
+    "Your pick"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

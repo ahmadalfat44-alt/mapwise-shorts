@@ -1,0 +1,83 @@
+# Mapwise Short 0022 (borders, ide #54). Panjang dari Natural Earth 1:10m (geodesik) + panjang resmi dari Wikipedia (infobox, dicek 2026-12-18).
+id: 0022_longest_border
+title: "Which countries share the longest border?"
+youtube_title: "Which countries share the longest land border? #maps #geography"
+pillar: borders
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, wikipedia, inter_font, kokoro_tts]
+facts:
+  type: shared_borders
+  top: 5
+  cited:
+    - {key: official_km, value: 8891, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border", phrase: "Length 8,891 km (5,525 mi)"}
+  derive:
+    - {key: official_kkm, expr: "official_km / 1000", decimals: 1, unit: "ribu km", source: wikipedia}
+description: >
+  Measured on detailed Natural Earth data (geodesic length of shared land borders): {p1_a}-{p1_b} about {p1_kkm} thousand km, then
+  {p2_a}-{p2_b} ({p2_kkm}), {p3_a}-{p3_b} ({p3_kkm}). The officially listed length of the Canada-US border is about {official_kkm} thousand km;
+  generalized world maps show fewer bends, so they measure less.
+sources:
+  - "Map data: Natural Earth 1:10m (public domain). Border lengths calculated by Mapwise (geodesic, WGS84)."
+  - "Official length: Wikipedia (CC BY-SA 4.0), Canada-United States border - en.wikipedia.org/wiki/Canada%E2%80%93United_States_border"
+hashtags: ["#Shorts", "#maps", "#geography", "#borders"]
+scenes:
+  - narration: "Which countries share the longest land border in the world?"
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Longest border?"
+      lines:
+        - {extra: p1_line, color: accent, width: 3}
+        - {extra: p2_line, color: accent2, width: 3}
+  - narration: "It's {p1_a} and the {p1_b}."
+    visual:
+      type: map
+      proj: na_laea
+      view: usa
+      headline: "{p1_a} and the {p1_b}"
+      lines:
+        - {extra: p1_line, color: accent, width: 5}
+  - narration: "On our map data, their border runs about {p1_kkm} thousand kilometers."
+    visual:
+      type: map
+      proj: na_laea
+      view: usa
+      headline: "Measured on the map"
+      subhead: "Detailed Natural Earth data"
+      big_text: "{p1_kkm}k km"
+      big_sub: "shared border"
+      lines:
+        - {extra: p1_line, color: accent, width: 5}
+  - narration: "The official figure is about {official_kkm} thousand. Detailed surveys catch every bend that a world map smooths out."
+    visual:
+      type: map
+      proj: na_laea
+      view: usa
+      headline: "Official length"
+      big_text: "{official_kkm}k km"
+      big_sub: "official figure"
+      lines:
+        - {extra: p1_line, color: accent, width: 5}
+  - narration: "Next come {p2_a} and {p2_b}, then {p3_a} and {p3_b}."
+    visual:
+      type: ranking
+      headline: "Longest shared borders"
+      subhead: "Thousand km, Natural Earth data"
+      reveal: 2.0
+      axis_min: 0
+      items:
+        - {label: "{p1_a} – {p1_b}", value: "{p1_kkm}", highlight: true}
+        - {label: "{p2_a} – {p2_b}", value: "{p2_kkm}"}
+        - {label: "{p3_a} – {p3_b}", value: "{p3_kkm}"}
+        - {label: "{p4_a} – {p4_b}", value: "{p4_kkm}"}
+        - {label: "{p5_a} – {p5_b}", value: "{p5_kkm}"}
+  - narration: "Which border would you like to see measured next? Tell me in the comments."
+    visual:
+      type: map
+      proj: eurasia_laea
+      view: eurasia
+      headline: "Your turn"
+      lines:
+        - {extra: p2_line, color: accent2, width: 4}

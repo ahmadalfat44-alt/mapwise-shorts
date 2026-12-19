@@ -1,0 +1,64 @@
+{
+  "id": "0027_point_roberts",
+  "generated_at": "2026-12-18T17:11:01+00:00",
+  "facts": {
+    "pr_km2": {
+      "kind": "number",
+      "raw": 5.43626613034315,
+      "scale": 1,
+      "decimals": 0,
+      "display": "5",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "pr_km2_check": {
+      "kind": "number",
+      "raw": 5.436117809427628,
+      "scale": 1,
+      "decimals": 0,
+      "display": "5",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-19"
+    },
+    "treaty_year": {
+      "kind": "number",
+      "raw": 1846,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1846",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Point_Roberts,_Washington (diverifikasi 2026-12-18): \"Point Roberts assumed its present political status in 1846\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-19",
+      "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
+    },
+    "parallel": {
+      "kind": "number",
+      "raw": 49,
+      "scale": 1,
+      "decimals": 0,
+      "display": "49",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Point_Roberts,_Washington (diverifikasi 2026-12-18): \"when the Oregon Treaty extended the 49th parallel\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-19",
+      "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
+    },
+    "drive_km": {
+      "kind": "number",
+      "raw": 40,
+      "scale": 1,
+      "decimals": 0,
+      "display": "40",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Point_Roberts,_Washington (diverifikasi 2026-12-18): \"by traveling 25 mi (40 km) through Canada\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-19",
+      "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
+    }
+  }
+}

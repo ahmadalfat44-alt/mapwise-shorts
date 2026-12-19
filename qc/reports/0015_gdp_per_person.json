@@ -1,0 +1,409 @@
+{
+  "id": "0015_gdp_per_person",
+  "file": "D:\\ShortsFactory\\renders\\draft\\0015_gdp_per_person.mp4",
+  "checked_at": "2026-12-18T16:35:56+00:00",
+  "passed_automatic": true,
+  "n_checks": 35,
+  "n_failed": 0,
+  "n_warnings": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1080x1920",
+      "ok": true,
+      "value": "1080x1920",
+      "expected": "1080x1920",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 15-60 dtk",
+      "ok": true,
+      "value": 32.5,
+      "expected": "15-60",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 3 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 3 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -2.5,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.1,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -2.4,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "teks di area aman (di atas 15% bawah)",
+      "ok": true,
+      "value": 1536,
+      "expected": "< 1632px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.0645,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": true,
+      "value": [],
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 45,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tidak ada angka dalam bentuk kata (tak terlacak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5",
+      "ok": true,
+      "value": "0.28 (vs 0010_gdp_share)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 10 bit (vs 0010_gdp_share)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "pilar berbeda dari video sebelumnya",
+      "ok": true,
+      "value": "econ_geo (sebelumnya 0014_forest_cover: tech_economy)",
+      "expected": "berbeda",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "world_bank_wdi",
+        "natural_earth",
+        "inter_font",
+        "kokoro_tts"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 47,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 4,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": false,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "rotasi econ_geo (maks 1 per 5 video)",
+      "ok": true,
+      "value": "4 video sebelumnya tanpa econ_geo",
+      "expected": "0 econ_geo di 4 video sebelumnya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "fakta deret waktu punya data_year",
+      "ok": true,
+      "value": "45 fakta",
+      "expected": "semua",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "data tidak lebih tua dari 3 tahun (atau ada justifikasi)",
+      "ok": true,
+      "value": "tahun data [2025]",
+      "expected": ">= 2023",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "tahun data tampil di layar atau deskripsi",
+      "ok": true,
+      "value": [
+        2025
+      ],
+      "expected": "semua tahun data tampil",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": [
+        "Abkhazia",
+        "Abyei",
+        "Aksai Chin",
+        "Artsakh",
+        "Arunachal Pradesh",
+        "Bara Hotii Valleys",
+        "Br. Indian Ocean Ter.",
+        "Courantyne Headwaters",
+        "Crimea",
+        "Demchok",
+        "Donetsk People's Republic",
+        "Falkland Is.",
+        "Gilgit-Baltistan",
+        "Golan Heights",
+        "Ilemi Triangle",
+        "Jammu and Kashmir",
+        "Junagadh and Manavadar",
+        "Kosovo",
+        "Kuril Is.",
+        "Lawa Headwaters",
+        "Luhansk People's Republic",
+        "N. Cyprus",
+        "North Borneo",
+        "Palestine",
+        "Samdu Valleys",
+        "Shaksam Valley",
+        "Siachen Glacier",
+        "Somaliland",
+        "South Ossetia",
+        "Tirpani Valleys",
+        "Transnistria",
+        "W. Sahara"
+      ],
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    }
+  ],
+  "technical": {
+    "duration": 32.5,
+    "lufs": -14.1,
+    "true_peak": -2.4,
+    "max_volume": -2.5,
+    "size_bytes": 3903726,
+    "bit_rate": 960917
+  },
+  "speech": {
+    "wer": 0.0645,
+    "errors": [
+      {
+        "type": "replace",
+        "script": "thousand dollars",
+        "heard": "zero",
+        "script_words": [
+          "dollars",
+          "thousand"
+        ],
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "thousand dollars",
+        "heard": "zero",
+        "script_words": [
+          "dollars",
+          "thousand"
+        ],
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "dollars",
+        "heard": "",
+        "script_words": [
+          "dollars"
+        ],
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1231"
+        ],
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 45,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.28,
+    "text_sim_vs": "0010_gdp_share",
+    "phash_min_dist": 10
+  },
+  "keyframe_phash": [
+    "40e09d1f3eca6237",
+    "13936e6c8fd1306c",
+    "11d97a2e8d81727a"
+  ],
+  "manual_review": [
+    "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",
+    "Dengarkan pelafalan semua nama tempat",
+    "Cocokkan angka di layar dengan facts.json dan sumbernya",
+    "Pastikan peta/visual tidak menyesatkan (proyeksi, warna, skala)",
+    "Judul jujur dan sesuai isi (bukan clickbait)",
+    "Deskripsi: sumber + atribusi benar, hashtag relevan",
+    "Bila ada area sengketa di peta: pastikan arsiran + label netral, tanpa klaim kepemilikan",
+    "Untuk econ_geo: cek tahun data, sumber, dan bahasa netral (tanpa opini politik)",
+    "Putuskan label konten AI (umumnya tidak perlu untuk grafis peta; suara AI dicantumkan di deskripsi)",
+    "Setujui atau tolak untuk upload (upload hanya setelah persetujuan pemilik)"
+  ],
+  "format": "short"
+}

@@ -123,6 +123,18 @@ def keyframe_hashes(mp4: str, duration: float) -> list[str]:
     return out
 
 
+def canonical_pillar(p):
+    """Pilar kanonik dari alias di strategy/ideas.yaml; nama tak dikenal dikembalikan apa adanya."""
+    import yaml
+    from ..paths import ROOT
+    f = ROOT / "strategy" / "ideas.yaml"
+    al = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("pillar_aliases", {}) if f.exists() else {}
+    for k, names in al.items():
+        if p == k or p in names:
+            return k
+    return p
+
+
 def uniqueness(vid: str, meta: dict, mp4: str, duration: float, add):
     others_meta = {}
     for p in sorted(PUBLISH_META.glob("*.json")):
@@ -154,7 +166,9 @@ def uniqueness(vid: str, meta: dict, mp4: str, duration: float, add):
     prev = [k for k, m in others_meta.items() if k < vid and (m.get("format") == "long") == long_form]
     prev_id = prev[-1] if prev else None
     prev_pillar = others_meta[prev_id].get("pillar") if prev_id else None
-    add("keunikan", "pilar berbeda dari video sebelumnya", prev_id is None or prev_pillar != meta.get("pillar"),
+    # nama lama (mis. map_distortion) dipetakan ke pilar kanonik di strategy/ideas.yaml (pillar_aliases)
+    same = prev_id is not None and canonical_pillar(prev_pillar) == canonical_pillar(meta.get("pillar"))
+    add("keunikan", "pilar berbeda dari video sebelumnya", not same,
         f"{meta.get('pillar')} (sebelumnya {prev_id}: {prev_pillar})", "berbeda")
     return hashes, {"text_sim": sim, "text_sim_vs": who, "phash_min_dist": closest[0]}
 

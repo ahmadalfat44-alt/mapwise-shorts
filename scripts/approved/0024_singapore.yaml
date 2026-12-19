@@ -1,0 +1,93 @@
+# Mapwise Short 0024 (history_maps, ide #45). Tahun: Wikipedia State of Singapore (Malaysia) (dicek 2026-12-18). Penduduk: WDI.
+# Luas Singapura TIDAK ditampilkan: poligon Natural Earth jauh di bawah luas resmi (reklamasi).
+id: 0024_singapore
+title: "How did Singapore become its own country?"
+youtube_title: "How did Singapore become its own country? #history #maps"
+pillar: history_maps
+voice: af_heart
+speed: 1.0
+sources_used: [world_bank_wdi, wikipedia, natural_earth, inter_font, kokoro_tts]
+facts:
+  type: multi
+  parts:
+    - type: worldbank_rank
+      indicator: SP.POP.TOTL
+      scale: 1000000
+      decimals: 1
+      unit: "juta"
+      top: 3
+      pick: {sgp: SGP, mys: MYS}
+  cited:
+    - {key: join_year, value: 1963, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)", phrase: "On 16 September 1963, Singapore joined Malaya, along with Sabah and Sarawak, to form Malaysia."}
+    - {key: indep_year, value: 1965, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)", phrase: "Separation and Independence from Malaysia declared 9 August 1965"}
+  derive:
+    - {key: years_in, expr: "indep_year - join_year", decimals: 0, unit: "tahun", source: wikipedia}
+    - {key: mys_sgp_ratio, expr: "mys_value / sgp_value", decimals: 1, unit: "x", source: world_bank_wdi}
+description: >
+  Singapore joined Malaya, Sabah and Sarawak to form Malaysia in {join_year}, and became independent from Malaysia in {indep_year}.
+  Population in {year} (World Bank): Singapore about {sgp_value} million, Malaysia about {mys_value} million.
+sources:
+  - "History: Wikipedia (CC BY-SA 4.0), State of Singapore (Malaysia) - en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)"
+  - "The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for {year}. License: CC BY 4.0."
+  - "Map data: Natural Earth (public domain)."
+hashtags: ["#Shorts", "#history", "#maps", "#singapore"]
+scenes:
+  - narration: "Singapore was once a part of Malaysia."
+    visual:
+      type: map
+      proj: sea_laea
+      view: malaysia
+      headline: "Singapore and Malaysia"
+      highlight:
+        - {select: {name: Malaysia}, color: accent2, label: Malaysia, label_dy: -60}
+        - {select: {name: Singapore}, color: accent, label: Singapore, label_color: accent, label_dy: 60}
+  - narration: "In {join_year}, it joined Malaya, Sabah and Sarawak to form Malaysia."
+    visual:
+      type: map
+      proj: sea_laea
+      view: malaysia
+      headline: "Malaysia, {join_year}"
+      subhead: "Malaya + Singapore + Sabah + Sarawak"
+      highlight:
+        - {select: {name: [Malaysia, Singapore]}, color: accent}
+  - narration: "Just {years_in} years later, in {indep_year}, Singapore separated and became an independent country."
+    visual:
+      type: map
+      proj: mercator
+      view: singapore
+      headline: "Independent, {indep_year}"
+      big_text_at: 2.5
+      big_text: "{indep_year}"
+      big_sub: "independence"
+      highlight:
+        - {select: {name: Singapore}, color: accent, label: Singapore, label_color: accent, label_dy: 80}
+        - {select: {name: Malaysia}, color: accent2}
+  - narration: "Today, Singapore has about {sgp_value} million people, and Malaysia about {mys_value} million."
+    visual:
+      type: ranking
+      headline: "Population, {year}"
+      subhead: "Million people"
+      reveal: 1.5
+      axis_min: 0
+      items:
+        - {label: Malaysia, value: "{mys_value}"}
+        - {label: Singapore, value: "{sgp_value}", highlight: true}
+  - narration: "That means Malaysia has about {mys_sgp_ratio} times as many people."
+    visual:
+      type: map
+      proj: sea_laea
+      view: malaysia
+      headline: "People"
+      big_text: "{mys_sgp_ratio}x"
+      big_sub: "Malaysia vs Singapore, {year}"
+      highlight:
+        - {select: {name: Malaysia}, color: accent2}
+        - {select: {name: Singapore}, color: accent}
+  - narration: "Which other country began by splitting off? Tell me in the comments."
+    visual:
+      type: map
+      proj: mercator
+      view: singapore
+      headline: "Your turn"
+      highlight:
+        - {select: {name: Singapore}, color: accent, label: Singapore, label_color: accent, label_dy: 80}

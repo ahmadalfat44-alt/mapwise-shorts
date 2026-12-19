@@ -1,0 +1,87 @@
+# Mapwise Short 0025 (econ_geo, ide #37). Anggota G20: Wikipedia (19 negara + EU + AU, dicek 2026-12-18); EU & AU tidak dihitung.
+# Penduduk: World Bank WDI SP.POP.TOTL (CC BY 4.0).
+id: 0025_g20_population
+title: "How many people live in G20 countries?"
+youtube_title: "How many people live in G20 countries? #economy #maps"
+pillar: econ_geo
+voice: af_heart
+speed: 1.0
+sources_used: [world_bank_wdi, wikipedia, natural_earth, inter_font, kokoro_tts]
+facts:
+  type: multi
+  parts:
+    - type: worldbank_rank
+      indicator: SP.POP.TOTL
+      scale: 1000000000
+      decimals: 2
+      unit: "miliar"
+      top: 3
+      groups:
+        - {key: g20, iso3: [ARG, AUS, BRA, CAN, CHN, FRA, DEU, IND, IDN, ITA, JPN, MEX, RUS, SAU, ZAF, KOR, TUR, GBR, USA]}
+  cited:
+    - {key: g20_members, value: 19, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/G20", phrase: "comprising 19 sovereign countries, the European Union (EU), and the African Union (AU)"}
+description: >
+  The G20 comprises {g20_members} countries plus the European Union and the African Union. In {year}, those {g20_members} countries had about
+  {g20_total} billion people, about {g20_share_pct}% of the world population (World Bank). Members of the EU and AU are counted only if they are among the {g20_members}.
+sources:
+  - "Membership: Wikipedia (CC BY-SA 4.0), G20 - en.wikipedia.org/wiki/G20"
+  - "The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for {year}. License: CC BY 4.0."
+  - "Map data: Natural Earth (public domain)."
+hashtags: ["#Shorts", "#economy", "#population", "#maps"]
+scenes:
+  - narration: "The G20 brings together {g20_members} countries, plus the European Union and the African Union."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "The G20"
+      subhead: "{g20_members} member countries"
+      highlight_extra:
+        - {extra: g20_iso3, color: accent}
+  - narration: "How many people live in those {g20_members} countries?"
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "How many people?"
+      highlight_extra:
+        - {extra: g20_iso3, color: accent}
+  - narration: "In {year}, about {g20_total} billion, out of about {world_value} billion worldwide."
+    visual:
+      type: ranking
+      headline: "Population, {year}"
+      subhead: "Billion people"
+      reveal: 1.5
+      axis_min: 0
+      items:
+        - {label: "World", value: "{world_value}"}
+        - {label: "G20 countries", value: "{g20_total}", highlight: true}
+  - narration: "That's about {g20_share_pct} percent of everyone on Earth."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Share of humanity"
+      big_text: "{g20_share_pct}%"
+      big_sub: "of world population, {year}"
+      highlight_extra:
+        - {extra: g20_iso3, color: accent}
+  - narration: "The biggest members by population are {top1_name} and {top2_name}. The other {g20_rest_pct} percent live everywhere else."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Everyone else: {g20_rest_pct}%"
+      highlight_extra:
+        - {extra: g20_iso3, color: accent2}
+      marks:
+        - {iso3: "{top1_iso3}", text: "{top1_name}", color: accent, dy: 60}
+        - {iso3: "{top2_iso3}", text: "{top2_name}", color: accent, dy: -60}
+  - narration: "Did you expect the share to be that high? Tell me in the comments."
+    visual:
+      type: map
+      proj: equal_earth
+      view: atlantic_wide
+      headline: "Your turn"
+      highlight_extra:
+        - {extra: g20_iso3, color: accent}

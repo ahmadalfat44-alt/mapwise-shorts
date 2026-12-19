@@ -1,0 +1,342 @@
+{
+  "id": "0029_equator",
+  "generated_at": "2026-12-18T16:56:17+00:00",
+  "facts": {
+    "lat": {
+      "kind": "number",
+      "raw": 0.0,
+      "scale": 1,
+      "decimals": 0,
+      "display": "0",
+      "unit": "",
+      "method": "garis lintang yang diperiksa (parameter)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "n_countries": {
+      "kind": "number",
+      "raw": 10,
+      "scale": 1,
+      "decimals": 0,
+      "display": "10",
+      "unit": "",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "line_kkm": {
+      "kind": "number",
+      "raw": 40075.016685578514,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "40.1",
+      "unit": "ribu km",
+      "method": "panjang geodesik garis lintang penuh (WGS84)",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "land_kkm": {
+      "kind": "number",
+      "raw": 8571.359887240053,
+      "scale": 1000,
+      "decimals": 1,
+      "display": "8.6",
+      "unit": "ribu km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "land_pct": {
+      "kind": "number",
+      "raw": 21.388287756657533,
+      "scale": 1,
+      "decimals": 0,
+      "display": "21",
+      "unit": "%",
+      "method": "porsi daratan = perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "sea_pct": {
+      "kind": "number",
+      "raw": 78.61171224334247,
+      "scale": 1,
+      "decimals": 0,
+      "display": "79",
+      "unit": "%",
+      "method": "100 - porsi daratan",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c1_name": {
+      "kind": "text",
+      "raw": "Brazil",
+      "display": "Brazil",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c1_km": {
+      "kind": "number",
+      "raw": 2215.1905822019894,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2215",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c1_iso3": {
+      "kind": "text",
+      "raw": "BRA",
+      "display": "BRA",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c2_name": {
+      "kind": "text",
+      "raw": "Indonesia",
+      "display": "Indonesia",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c2_km": {
+      "kind": "number",
+      "raw": 1465.0554172693394,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1465",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c2_iso3": {
+      "kind": "text",
+      "raw": "IDN",
+      "display": "IDN",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c3_name": {
+      "kind": "text",
+      "raw": "DR Congo",
+      "display": "DR Congo",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c3_km": {
+      "kind": "number",
+      "raw": 1330.500261647151,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1331",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c3_iso3": {
+      "kind": "text",
+      "raw": "COD",
+      "display": "COD",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c4_name": {
+      "kind": "text",
+      "raw": "Kenya",
+      "display": "Kenya",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c4_km": {
+      "kind": "number",
+      "raw": 784.8941353515222,
+      "scale": 1,
+      "decimals": 0,
+      "display": "785",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c4_iso3": {
+      "kind": "text",
+      "raw": "KEN",
+      "display": "KEN",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c5_name": {
+      "kind": "text",
+      "raw": "Colombia",
+      "display": "Colombia",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c5_km": {
+      "kind": "number",
+      "raw": 607.483164886421,
+      "scale": 1,
+      "decimals": 0,
+      "display": "607",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c5_iso3": {
+      "kind": "text",
+      "raw": "COL",
+      "display": "COL",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c6_name": {
+      "kind": "text",
+      "raw": "Ecuador",
+      "display": "Ecuador",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c6_km": {
+      "kind": "number",
+      "raw": 549.6018666792615,
+      "scale": 1,
+      "decimals": 0,
+      "display": "550",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c6_iso3": {
+      "kind": "text",
+      "raw": "ECU",
+      "display": "ECU",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c7_name": {
+      "kind": "text",
+      "raw": "Gabon",
+      "display": "Gabon",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c7_km": {
+      "kind": "number",
+      "raw": 509.55539643154634,
+      "scale": 1,
+      "decimals": 0,
+      "display": "510",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c7_iso3": {
+      "kind": "text",
+      "raw": "GAB",
+      "display": "GAB",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c8_name": {
+      "kind": "text",
+      "raw": "Uganda",
+      "display": "Uganda",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c8_km": {
+      "kind": "number",
+      "raw": 467.9498855802181,
+      "scale": 1,
+      "decimals": 0,
+      "display": "468",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c8_iso3": {
+      "kind": "text",
+      "raw": "UGA",
+      "display": "UGA",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c9_name": {
+      "kind": "text",
+      "raw": "Republic of the Congo",
+      "display": "Republic of the Congo",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c9_km": {
+      "kind": "number",
+      "raw": 427.41489086448945,
+      "scale": 1,
+      "decimals": 0,
+      "display": "427",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c9_iso3": {
+      "kind": "text",
+      "raw": "COG",
+      "display": "COG",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c10_name": {
+      "kind": "text",
+      "raw": "Somalia",
+      "display": "Somalia",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung; diurutkan menurut panjang",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c10_km": {
+      "kind": "number",
+      "raw": 213.71428632811399,
+      "scale": 1,
+      "decimals": 0,
+      "display": "214",
+      "unit": "km",
+      "method": "perpotongan garis lintang 0° dengan poligon daratan negara Natural Earth 1:10m (tanpa wilayah sengketa); panjang geodesik WGS84; pulau sangat kecil yang tidak ada di 1:10m tidak terhitung",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    },
+    "c10_iso3": {
+      "kind": "text",
+      "raw": "SOM",
+      "display": "SOM",
+      "method": "kode negara NE",
+      "source": "natural_earth",
+      "accessed": "2026-12-18"
+    }
+  }
+}

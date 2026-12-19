@@ -1,0 +1,20 @@
+{
+  "id": "0015_gdp_per_person",
+  "youtube_video_id": "PR9mr0Rl9mc",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/PR9mr0Rl9mc/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "uploaded_at": "2026-12-19T03:11:36+00:00",
+  "sha256": "a0a516596b119c283d125b335c8a911961c3ec962a6596ba5bca5bac71f9d07a"
+}

@@ -1,0 +1,98 @@
+# Mapwise Short 0019 (population, ide #9). World Bank WDI SP.POP.TOTL (CC BY 4.0) + luas Natural Earth untuk kepadatan.
+id: 0019_indonesia_usa
+title: "Who has more people: Indonesia or the United States?"
+youtube_title: "Indonesia or the USA: who has more people? #population #maps"
+pillar: population
+voice: af_heart
+speed: 1.0
+sources_used: [world_bank_wdi, natural_earth, inter_font, kokoro_tts]
+facts:
+  type: multi
+  parts:
+    - type: worldbank_rank
+      indicator: SP.POP.TOTL
+      scale: 1000000
+      decimals: 0
+      unit: "juta"
+      top: 5
+      pick: {idn: IDN, usa: USA}
+    - type: areas
+      items:
+        a_idn: {name: Indonesia}
+        a_usa: {name: United States of America}
+  derive:
+    - {key: diff_m, expr: "(usa_value - idn_value) / 1000000", decimals: 0, unit: "juta", source: world_bank_wdi}
+    - {key: idn_density, expr: "idn_value / a_idn_km2", decimals: 0, unit: "orang/km²", source: world_bank_wdi, note: "penduduk WDI / luas NE EPSG:6933"}
+    - {key: usa_density, expr: "usa_value / a_usa_km2", decimals: 0, unit: "orang/km²", source: world_bank_wdi, note: "penduduk WDI / luas NE EPSG:6933"}
+description: >
+  Population in {year} (World Bank): United States about {usa_value} million, Indonesia about {idn_value} million, a difference of about
+  {diff_m} million. People per km² (WDI population / Natural Earth area): Indonesia about {idn_density}, United States about {usa_density}.
+sources:
+  - "The World Bank: World Development Indicators: Population, total, indicator SP.POP.TOTL, data for {year}. License: CC BY 4.0."
+  - "Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933)."
+hashtags: ["#Shorts", "#population", "#maps", "#indonesia"]
+scenes:
+  - narration: "Which country has more people: Indonesia, or the United States?"
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "Indonesia or the US?"
+      highlight:
+        - {select: {name: Indonesia}, color: accent, label: Indonesia, label_color: accent, label_dy: 70}
+        - {select: {name: United States of America}, color: accent2, label: "United States", label_dy: 70}
+  - narration: "In {year}, the United States had about {usa_value} million people. Indonesia had about {idn_value} million."
+    visual:
+      type: ranking
+      headline: "Population, {year}"
+      subhead: "Million people"
+      reveal: 1.5
+      axis_min: 0
+      items:
+        - {label: "United States", value: "{usa_value}"}
+        - {label: Indonesia, value: "{idn_value}", highlight: true}
+  - narration: "So the US is ahead, by about {diff_m} million people."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world
+      headline: "The US is ahead"
+      big_text: "+{diff_m}M"
+      big_sub: "people, {year}"
+      highlight:
+        - {select: {name: United States of America}, color: accent2}
+  - narration: "In the world ranking, both sit right behind {top1_name} and {top2_name}."
+    visual:
+      type: ranking
+      headline: "Most people, {year}"
+      subhead: "Million people"
+      reveal: 2.0
+      axis_min: 0
+      items:
+        - {label: "{top1_name}", value: "{top1_value}"}
+        - {label: "{top2_name}", value: "{top2_value}"}
+        - {label: "{top3_name}", value: "{top3_value}"}
+        - {label: "{top4_name}", value: "{top4_value}", highlight: true}
+        - {label: "{top5_name}", value: "{top5_value}"}
+  - narration: "But Indonesia has much less land. It has about {idn_density} people per square kilometer, the US about {usa_density}."
+    visual:
+      type: map
+      proj: sea_laea
+      view: indonesia
+      headline: "People per km²"
+      subhead: "Indonesia {idn_density} · United States {usa_density}"
+      big_text_at: 2.0
+      big_text: "{idn_density}"
+      big_sub: "people per km² in Indonesia"
+      highlight:
+        - {select: {name: Indonesia}, color: accent}
+  - narration: "Did you guess right? Tell me in the comments."
+    visual:
+      type: map
+      proj: equal_earth
+      view: world_wide
+      headline: "Your guess?"
+      subhead: "Population, {year}"
+      highlight:
+        - {select: {name: United States of America}, color: accent2, label: "{usa_value}M", label_dy: 70}
+        - {select: {name: Indonesia}, color: accent, label: "{idn_value}M", label_color: accent, label_dy: 70}

@@ -1,0 +1,87 @@
+# Mapwise Short 0018 (history_maps, ide #43). Tahun & harga: Wikipedia Alaska Purchase (dicek 2026-12-18). Luas: Natural Earth admin-1.
+id: 0018_alaska_purchase
+title: "How much did the US pay for Alaska?"
+youtube_title: "How much did the US pay for Alaska? #history #maps"
+pillar: history_maps
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, wikipedia, inter_font, kokoro_tts]
+facts:
+  type: areas
+  items:
+    ak: {admin1: Alaska, country: United States of America}
+    us: {name: United States of America}
+  values:
+    - {key: ak_mkm2, item: ak, scale: 1000000, decimals: 2}
+  ratios:
+    - {key: ak_share_pct, num: ak, den: us, percent: true}
+  cited:
+    - {key: buy_year, value: 1867, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/Alaska_Purchase", phrase: "The Alaska Purchase in 1867 resulted in the transfer of Russian America"}
+    - {key: price_m, value: 7.2, decimals: 1, source: wikipedia, verified: "2026-12-18", url: "https://en.wikipedia.org/wiki/Alaska_Purchase", phrase: "The purchase price was set at $7.2 million"}
+  derive:
+    - {key: usd_per_km2, expr: "price_m * 1000000 / ak_km2", decimals: 1, unit: "USD/km²", source: wikipedia, note: "harga 1867 (nominal) / luas Alaska NE di EPSG:6933"}
+description: >
+  In {buy_year} the United States bought Alaska from the Russian Empire for ${price_m} million. Alaska covers about {ak_mkm2} million km²
+  on Natural Earth data, so the price was about ${usd_per_km2} per km² in {buy_year} dollars. Today Alaska is about {ak_share_pct}% of the country's area.
+sources:
+  - "History: Wikipedia (CC BY-SA 4.0), Alaska Purchase - en.wikipedia.org/wiki/Alaska_Purchase"
+  - "Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933)."
+hashtags: ["#Shorts", "#history", "#maps", "#alaska"]
+scenes:
+  - narration: "In {buy_year}, the United States bought a huge piece of land from the Russian Empire."
+    visual:
+      type: map
+      proj: na_laea
+      view: alaska
+      headline: "A deal from {buy_year}"
+      subhead: "Russian Empire to the United States"
+      highlight:
+        - {select: {admin1: Alaska, country: United States of America}, color: accent}
+  - narration: "That land is Alaska. The price was {price_m} million dollars."
+    visual:
+      type: map
+      proj: na_laea
+      view: alaska
+      headline: "Alaska"
+      big_text: "${price_m}M"
+      big_sub: "price in {buy_year}"
+      highlight:
+        - {select: {admin1: Alaska, country: United States of America}, color: accent}
+  - narration: "On our map data, Alaska covers about {ak_mkm2} million square kilometers."
+    visual:
+      type: map
+      proj: na_laea
+      view: alaska
+      headline: "{ak_mkm2} million km²"
+      subhead: "Natural Earth, equal-area"
+      highlight:
+        - {select: {admin1: Alaska, country: United States of America}, color: accent, label: Alaska, label_color: accent}
+  - narration: "So the United States paid about {usd_per_km2} dollars per square kilometer, in {buy_year} money."
+    visual:
+      type: map
+      proj: na_laea
+      view: alaska
+      headline: "Price per km²"
+      big_text: "${usd_per_km2}"
+      big_sub: "per km², {buy_year} dollars"
+      highlight:
+        - {select: {admin1: Alaska, country: United States of America}, color: accent}
+  - narration: "Today, Alaska makes up about {ak_share_pct} percent of the whole country's area."
+    visual:
+      type: map
+      proj: na_laea
+      view: usa
+      states: true
+      headline: "{ak_share_pct}% of the US"
+      subhead: "Share of total area, equal-area"
+      highlight:
+        - {select: {name: United States of America}, color: accent2}
+        - {select: {admin1: Alaska, country: United States of America}, color: accent}
+  - narration: "Was it a good deal, in your view? Tell me in the comments."
+    visual:
+      type: map
+      proj: na_laea
+      view: alaska
+      headline: "Your verdict"
+      highlight:
+        - {select: {admin1: Alaska, country: United States of America}, color: accent, label: Alaska, label_color: accent}

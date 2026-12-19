@@ -1,0 +1,363 @@
+{
+  "id": "0023_oldest_population",
+  "generated_at": "2026-12-18T17:00:27+00:00",
+  "facts": {
+    "year": {
+      "kind": "number",
+      "raw": 2025,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2025",
+      "unit": "",
+      "method": "tahun terbaru dengan cakupan >= 95% ekonomi (217 dari 217 yang punya data 10 tahun terakhir)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "n_economies": {
+      "kind": "number",
+      "raw": 217,
+      "scale": 1,
+      "decimals": 0,
+      "display": "217",
+      "unit": "",
+      "method": "jumlah ekonomi ber-data tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top1_name": {
+      "kind": "text",
+      "raw": "Monaco",
+      "display": "Monaco",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top1_value": {
+      "kind": "number",
+      "raw": 36.0110586578337,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "36.0",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top1_iso3": {
+      "kind": "text",
+      "raw": "MCO",
+      "display": "MCO",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top2_name": {
+      "kind": "text",
+      "raw": "Japan",
+      "display": "Japan",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top2_value": {
+      "kind": "number",
+      "raw": 29.9940966737423,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "30.0",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top2_iso3": {
+      "kind": "text",
+      "raw": "JPN",
+      "display": "JPN",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top3_name": {
+      "kind": "text",
+      "raw": "Puerto Rico",
+      "display": "Puerto Rico",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top3_value": {
+      "kind": "number",
+      "raw": 25.2728697076413,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "25.3",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top3_iso3": {
+      "kind": "text",
+      "raw": "PRI",
+      "display": "PRI",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top4_name": {
+      "kind": "text",
+      "raw": "Italy",
+      "display": "Italy",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top4_value": {
+      "kind": "number",
+      "raw": 25.0981380733118,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "25.1",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top4_iso3": {
+      "kind": "text",
+      "raw": "ITA",
+      "display": "ITA",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top5_name": {
+      "kind": "text",
+      "raw": "Portugal",
+      "display": "Portugal",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top5_value": {
+      "kind": "number",
+      "raw": 24.9426193763087,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "24.9",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "top5_iso3": {
+      "kind": "text",
+      "raw": "PRT",
+      "display": "PRT",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low1_name": {
+      "kind": "text",
+      "raw": "Qatar",
+      "display": "Qatar",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low1_value": {
+      "kind": "number",
+      "raw": 1.70081503237359,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "1.7",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low1_iso3": {
+      "kind": "text",
+      "raw": "QAT",
+      "display": "QAT",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low2_name": {
+      "kind": "text",
+      "raw": "United Arab Emirates",
+      "display": "United Arab Emirates",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low2_value": {
+      "kind": "number",
+      "raw": 1.79231447206064,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "1.8",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low2_iso3": {
+      "kind": "text",
+      "raw": "ARE",
+      "display": "ARE",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low3_name": {
+      "kind": "text",
+      "raw": "Zambia",
+      "display": "Zambia",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low3_value": {
+      "kind": "number",
+      "raw": 2.00005028777659,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "2.0",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low3_iso3": {
+      "kind": "text",
+      "raw": "ZMB",
+      "display": "ZMB",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low4_name": {
+      "kind": "text",
+      "raw": "Chad",
+      "display": "Chad",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low4_value": {
+      "kind": "number",
+      "raw": 2.11894758567596,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "2.1",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low4_iso3": {
+      "kind": "text",
+      "raw": "TCD",
+      "display": "TCD",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low5_name": {
+      "kind": "text",
+      "raw": "Central African Republic",
+      "display": "Central African Republic",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low5_value": {
+      "kind": "number",
+      "raw": 2.19798298001082,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "2.2",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "low5_iso3": {
+      "kind": "text",
+      "raw": "CAF",
+      "display": "CAF",
+      "method": "kode negara (untuk penanda peta)",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "age_min": {
+      "kind": "text",
+      "raw": "65",
+      "display": "65",
+      "method": "definisi indikator SP.POP.65UP.TO.ZS",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "world_value": {
+      "kind": "number",
+      "raw": 10.4039758339515,
+      "scale": 1.0,
+      "decimals": 1,
+      "display": "10.4",
+      "unit": "%",
+      "method": "WDI SP.POP.65UP.TO.ZS, tahun 2025, agregat WLD",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    },
+    "gap": {
+      "kind": "number",
+      "raw": 34.31024362546011,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "34",
+      "unit": "%",
+      "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
+      "source": "world_bank_wdi",
+      "accessed": "2026-12-18",
+      "data_year": 2025
+    }
+  }
+}

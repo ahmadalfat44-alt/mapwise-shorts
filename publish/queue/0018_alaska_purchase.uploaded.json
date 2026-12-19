@@ -1,0 +1,20 @@
+{
+  "id": "0018_alaska_purchase",
+  "youtube_video_id": "CTy3V1NcfNc",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/CTy3V1NcfNc/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "uploaded_at": "2026-12-19T03:11:47+00:00",
+  "sha256": "7d001631e5ea13106669a28d34b7b66426328e7cecb84bdcd9ba85d5d8fc3364"
+}

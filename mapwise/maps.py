@@ -82,6 +82,10 @@ VIEWS = {
     "europe_wide": (-12, 32, 52, 68), "south_america": (-82, -56, -34, 13), "indonesia": (94, -12, 142, 7),
     "europe_asia": (-12, -15, 145, 68), "europe_atlantic": (-32, 30, 50, 68), "europe_tall": (-12, 26, 40, 72), "middle_east": (20, 10, 65, 42),
     "oceania": (120, -48, 220, 22), "world_full": (-180, -90, 180, 84),
+    # view lokal kecil: dasar peta memakai Natural Earth 1:10m (DETAIL_VIEWS), 1:50m terlalu kasar di skala ini
+    "salish": (-123.32, 48.86, -122.80, 49.13), "salish_wide": (-123.35, 48.70, -122.25, 49.25), "alaska": (-172, 51, -129, 72), "singapore": (102.9, 0.85, 104.65, 2.15),
+    "central_europe": (8, 45.3, 26, 52.8), "soviet": (18, 34, 100, 72), "equator_band": (-85, -22, 180, 22),
+    "point_roberts_area": (-126, 47.5, -120, 50.5), "malaysia": (98.5, -1.5, 120.5, 8.5),
 }
 TINY_KM2 = 5000   # di bawah ini wilayah diberi penanda titik (tak terlihat di peta dunia 1080 px)
 SEQ_CMAP = LinearSegmentedColormap.from_list("mapwise_seq", ["#1f2d44", "#5b7fa8", "#f5a524"])
@@ -120,9 +124,16 @@ def near_center(gdf: gpd.GeoDataFrame, proj: str) -> gpd.GeoDataFrame:
     return gdf[np.degrees(np.arccos(np.clip(c, -1, 1))) <= LAEA_MAX_DEG]
 
 
+DETAIL_VIEWS = {"salish", "salish_wide", "singapore"}
+
+
 @lru_cache(maxsize=8)
-def land(proj: str) -> gpd.GeoDataFrame:
-    w = facts.world()
+def land(proj: str, detail: bool = False) -> gpd.GeoDataFrame:
+    if detail:
+        from .facts.geo_extra import world10
+        w = world10()
+    else:
+        w = facts.world()
     return near_center(w[w["CONTINENT"] != "Antarctica"], proj).to_crs(PROJ[proj])
 
 
@@ -376,7 +387,9 @@ def _draw_dots(img, px, labels, dots, colorize=None):
 
 
 def _base_layers(canvas: MapCanvas, v: dict, ctx=None):
-    layers = [(land(canvas.proj), dict(facecolor=THEME["land"], edgecolor=THEME["edge"], linewidth=0.4))]
+    detail = canvas.view in DETAIL_VIEWS
+    layers = [(land(canvas.proj, detail), dict(facecolor=THEME["land"], edgecolor=THEME["edge"],
+                                                linewidth=1.2 if detail else 0.4))]
     if v.get("states"):
         layers.append((us_states(canvas.proj), dict(facecolor="none", edgecolor=THEME["edge"], linewidth=0.5)))
     if v.get("graticule"):
@@ -388,10 +401,13 @@ def _base_layers(canvas: MapCanvas, v: dict, ctx=None):
         layers.append((g, dict(facecolor=color(he.get("color", "accent2")), edgecolor=THEME["edge"], linewidth=0.3)))
     labels = []
     for hl in v.get("highlight", []):
-        g = facts.select(hl["select"]).to_crs(canvas.crs)
+        sel = hl["select"]
+        if canvas.view in DETAIL_VIEWS and "res" not in sel and "admin1" not in sel and "admin1_country" not in sel:
+            sel = {**sel, "res": 10}
+        g = facts.select(sel).to_crs(canvas.crs)
         layers.append((g, dict(facecolor=color(hl.get("color", "accent")), edgecolor=THEME["edge"], linewidth=0.4)))
         if hl.get("label"):
-            labels.append((canvas.to_xy(*centroid_lonlat(hl["select"])),
+            labels.append((canvas.to_xy(*centroid_lonlat(sel)),
                            (hl["label"], hl.get("label_color", "text"), hl.get("label_dy", 0))))
     if v.get("tissot"):
         alpha = 0.25 if v.get("tissot") == "faded" else 0.55
@@ -400,6 +416,10 @@ def _base_layers(canvas: MapCanvas, v: dict, ctx=None):
         else:
             t = tissot(canvas.proj)
         layers.append((t, dict(facecolor=THEME["text"], alpha=alpha, edgecolor="none")))
+    for lat in v.get("parallels", []):       # garis lintang tertentu, mis. paralel 49
+        from shapely.geometry import LineString
+        g = gpd.GeoSeries([LineString([(x / 10, float(lat)) for x in range(-1800, 1801)])], crs="EPSG:4326")
+        layers.append((g.to_crs(canvas.crs), dict(color=THEME["accent2"], linewidth=3, linestyle="--")))
     for ln in v.get("lines", []):             # garis hasil hitung fakta, mis. ruas perbatasan lurus
         layers.append((ctx.extra[ln["extra"]].to_crs(canvas.crs),
                        dict(color=color(ln.get("color", "accent")), linewidth=float(ln.get("width", 3)))))

@@ -1,0 +1,51 @@
+{
+  "id": "0028_kazakhstan_europe",
+  "title": "Is Kazakhstan bigger than Western Europe? #maps #geography",
+  "description": "Measured in an equal-area projection (Natural Earth data, European mainland and nearby islands only): Kazakhstan about 2.72 million km²; France, Spain, Germany, Italy, the United Kingdom and Poland together about 2.26 million km², so Kazakhstan is about 1.2 times their combined size.\n\nSources:\n- Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933); apparent size in Web Mercator (EPSG:3857).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #kazakhstan",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#kazakhstan"
+  ],
+  "pillar": "size",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "How big is Kazakhstan, really?",
+    "Let's slide it over Western Europe, at true scale.",
+    "It's bigger than France, Spain, Germany, Italy, the United Kingdom and Poland combined.",
+    "Kazakhstan covers about 2.72 million square kilometers. Those 6 together, about 2.26 million.",
+    "So Kazakhstan is about 1.2 times their combined size.",
+    "Which country would you compare it with next? Tell me in the comments."
+  ],
+  "screen_texts": [
+    "Kazakhstan",
+    "Web Mercator map",
+    "Kazakhstan",
+    "True size",
+    "Kazakhstan moved, real scale",
+    "Those 6, combined",
+    "Land area, equal-area",
+    "Kazakhstan 2.72M km² · those 6 2.26M km²",
+    "2.72M",
+    "km², Kazakhstan",
+    "Still bigger",
+    "1.2x",
+    "their combined area",
+    "Your turn",
+    "Kazakhstan"
+  ],
+  "voice": "af_heart",
+  "encoder": "qsv",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

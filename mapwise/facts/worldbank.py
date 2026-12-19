@@ -64,7 +64,7 @@ def _rows(indicator: str) -> list:
     out, page = [], 1
     while True:
         meta, rows = _get_json(f"{API}/country/all/indicator/{indicator}?format=json&per_page=1000"
-                               f"&date=2014:2025&page={page}")
+                               f"&date=2014:2025&page={page}", tries=2)   # gagal -> cadangan CSV
         out += rows or []
         if page >= int(meta["pages"]):
             return out
@@ -172,6 +172,26 @@ def compute(fs, cfg):
         fs.num("world_bn", world, scale=1e9, decimals=1, unit="miliar", source=src, accessed=acc, data_year=year,
                method=f"{m}, agregat WLD, dalam miliar")
         fs.extra["share_iso3"] = [WB_TO_NE.get(k, k) for k, _ in ranked[:n_reach]]
+    if "count_ge" in cfg:   # jumlah ekonomi dengan nilai >= ambang (mis. akses listrik 100%)
+        thr = float(cfg["count_ge"])
+        fs.num("ge_threshold", thr, source=src, accessed=acc, data_year=year, method="ambang (parameter)")
+        fs.num("n_ge", sum(1 for v in yv.values() if v >= thr), source=src, accessed=acc, data_year=year,
+               method=f"jumlah ekonomi dengan nilai >= {thr:g}, {m}")
+    for g in cfg.get("groups", []):   # jumlah nilai sekelompok negara (mis. anggota G20) dan porsinya dari WLD
+        miss = [i for i in g["iso3"] if i not in yv]
+        if miss:
+            raise ValueError(f"{ind}: tidak ada data {miss} tahun {year}")
+        tot = sum(yv[i] for i in g["iso3"])
+        fs.num(f"{g['key']}_n", len(g["iso3"]), source=src, accessed=acc, data_year=year,
+               method=f"jumlah negara dalam kelompok {g['key']}: {', '.join(g['iso3'])}")
+        fs.num(f"{g['key']}_total", tot, decimals=vdec, scale=vscale, unit=unit, source=src, accessed=acc,
+               data_year=year, method=f"jumlah {m} untuk {len(g['iso3'])} negara kelompok {g['key']}")
+        if world:
+            fs.num(f"{g['key']}_share_pct", tot / world * 100, decimals=int(g.get("decimals", 0)), unit="%",
+                   source=src, accessed=acc, data_year=year, method=f"jumlah kelompok {g['key']} / agregat WLD, {m}")
+            fs.num(f"{g['key']}_rest_pct", 100 - tot / world * 100, decimals=int(g.get("decimals", 0)), unit="%",
+                   source=src, accessed=acc, data_year=year, method=f"100 - porsi kelompok {g['key']}")
+        fs.extra[f"{g['key']}_iso3"] = [WB_TO_NE.get(i, i) for i in g["iso3"]]
     fs.extra["values_by_iso3"] = {WB_TO_NE.get(k, k): v for k, v in yv.items()}
     fs.extra["top_iso3"] = [WB_TO_NE.get(k, k) for k, _ in ranked[:top_n]]
     fs.extra["low_iso3"] = [WB_TO_NE.get(k, k) for k, _ in ranked[-top_n:]]

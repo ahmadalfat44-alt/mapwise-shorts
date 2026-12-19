@@ -2,7 +2,10 @@
 # #1-30 = daftar ide asli dari laporan riset niche (diterima 2026-12-13). #31-40 = pilar econ_geo (disetujui 2026-12-13).
 # #41 = ide tambahan yang sudah diproduksi. "(dicek)" pada sumber = lisensi/sumber resmi harus diverifikasi sebelum produksi.
 # Pilar: size (Ukuran), population (Populasi), borders (Perbatasan), economy (Ekonomi), quirks (Keanehan peta),
-#        econ_geo (Ekonomi & geopolitik lewat peta; maks 1 per 5 video berurutan, tidak berurutan).
+#        econ_geo (Ekonomi & geopolitik lewat peta; maks 1 per 5 video berurutan, tidak berurutan),
+#        history_maps (Sejarah lewat peta, mulai 2026-12-18; tidak berurutan, tanpa batas per 5): perubahan batas/negara,
+#          asal nama tempat, peristiwa yang membentuk peta. Netral; tiap klaim sejarah = fakta kutipan (URL + frasa +
+#          tanggal cek) di facts.json; hindari konflik aktif, pemilu berjalan, dan klaim wilayah sengketa sebagai fakta.
 # Nama pilar di spec video lama: map_distortion & size_comparison = size, borders_records = borders,
 #   people_data = population, tech_economy = economy, map_quirks = quirks.
 pillar_aliases:
@@ -12,6 +15,7 @@ pillar_aliases:
   economy: [tech_economy]
   quirks: [map_quirks]
   econ_geo: [econ_geo]
+  history_maps: [history_maps]
 ideas:
   # --- Ukuran ---
   - {id: 1, pillar: size, question: "How big is Indonesia compared to Europe?", sources: [natural_earth], status: used, video: 0011_indonesia_europe}
@@ -23,7 +27,7 @@ ideas:
   # --- Populasi ---
   - {id: 7, pillar: population, question: "Why does almost nobody live in central Australia?", sources: [world_bank_wdi, natural_earth], status: available, note: "butuh data sebaran penduduk (grid/sensus) untuk klaim lokasi"}
   - {id: 8, pillar: population, question: "Why do most Egyptians live on 5% of the land?", sources: [world_bank_wdi, natural_earth], status: blocked, note: "klaim 5% butuh data sebaran penduduk grid (mis. WorldPop CC BY 4.0) yang belum ada di registri"}
-  - {id: 9, pillar: population, question: "Which country has more people: Indonesia or the USA?", sources: [world_bank_wdi], status: available}
+  - {id: 9, pillar: population, question: "Which country has more people: Indonesia or the USA?", sources: [world_bank_wdi, natural_earth], status: used, video: 0019_indonesia_usa}
   - {id: 10, pillar: population, question: "Why is Canada's population packed near the US border?", sources: [world_bank_wdi], status: available, note: "butuh sensus Kanada (dicek lisensinya) untuk sebaran"}
   - {id: 11, pillar: population, question: "Which countries are shrinking the fastest?", sources: [world_bank_wdi], status: available}
   - {id: 12, pillar: population, question: "Where do half of all humans live?", sources: [world_bank_wdi], status: used, video: 0013_half_humanity, note: "dihitung: n negara terpadat yang totalnya >= 50% populasi dunia"}
@@ -45,19 +49,36 @@ ideas:
   - {id: 25, pillar: quirks, question: "Why is there a country inside Italy?", sources: [natural_earth, world_bank_wdi], status: used, video: 0007_italy_enclaves}
   - {id: 26, pillar: quirks, question: "Why does Indonesia have more than 17,000 islands?", sources: [], status: available, note: "sumber resmi Indonesia (dicek); angka pulau berbeda antar sumber"}
   - {id: 27, pillar: quirks, question: "Which capital city is the highest above sea level?", sources: [], status: available, note: "data elevasi resmi (dicek)"}
-  - {id: 28, pillar: quirks, question: "Why is the equator not where you think on maps?", sources: [natural_earth], status: available}
+  - {id: 28, pillar: quirks, question: "Why is the equator not where you think on maps?", sources: [natural_earth], status: used, video: 0029_equator, note: "dibuat sebagai: negara mana saja yang dilintasi ekuator (NE 1:10m)"}
   - {id: 29, pillar: quirks, question: "Which country spans the most time zones?", sources: [], status: available, note: "data zona waktu resmi (dicek)"}
   - {id: 30, pillar: quirks, question: "Why do some countries have two capitals?", sources: [], status: available, note: "sumber resmi tiap negara (dicek)"}
   # --- econ_geo ---
   - {id: 31, pillar: econ_geo, question: "Why is the Strait of Malacca one of the most important waterways?", sources: [natural_earth], status: available, note: "butuh data lalu lintas kapal berlisensi jelas; jangan tampilkan angka tanpa sumber"}
   - {id: 32, pillar: econ_geo, question: "Which countries produce the most of the world's GDP?", sources: [world_bank_wdi], indicator: NY.GDP.MKTP.CD, status: used, video: 0010_gdp_share, note: "skala warna log"}
-  - {id: 33, pillar: econ_geo, question: "Where is GDP per person highest?", sources: [world_bank_wdi], indicator: NY.GDP.PCAP.CD, status: available}
-  - {id: 34, pillar: econ_geo, question: "Which countries export the most?", sources: [world_bank_wdi], indicator: NE.EXP.GNFS.CD, status: available}
+  - {id: 33, pillar: econ_geo, question: "Where is GDP per person highest?", sources: [world_bank_wdi], indicator: NY.GDP.PCAP.CD, status: used, video: 0015_gdp_per_person}
+  - {id: 34, pillar: econ_geo, question: "Which countries export the most?", sources: [world_bank_wdi], indicator: NE.EXP.GNFS.CD, status: used, video: 0020_exports}
   - {id: 35, pillar: econ_geo, question: "Which countries depend most on tourism?", sources: [world_bank_wdi], indicator: ST.INT.RCPT.XP.ZS, status: available}
   - {id: 36, pillar: econ_geo, question: "Which countries are members of both the EU and NATO?", sources: [], status: available, note: "butuh daftar keanggotaan resmi berlisensi jelas; cek kebijakan reuse situs EU/NATO"}
-  - {id: 37, pillar: econ_geo, question: "How much of the world's population lives in G20 countries?", sources: [world_bank_wdi], indicator: SP.POP.TOTL, status: available}
+  - {id: 37, pillar: econ_geo, question: "How much of the world's population lives in G20 countries?", sources: [world_bank_wdi, wikipedia], indicator: SP.POP.TOTL, status: used, video: 0025_g20_population, note: "daftar 19 negara anggota dari Wikipedia G20 (EU & AU tidak dihitung)"}
   - {id: 38, pillar: econ_geo, question: "Which countries have no access to the sea, and does it matter?", sources: [natural_earth, world_bank_wdi], status: available}
   - {id: 39, pillar: econ_geo, question: "Where does the world's electricity come from?", sources: [], status: available, note: "seri sumber listrik WDI banyak yang berhenti; cari sumber terbaru berlisensi jelas"}
   - {id: 40, pillar: econ_geo, question: "Which countries owe the most compared to their economy?", sources: [world_bank_wdi], indicator: GC.DOD.TOTL.GD.ZS, status: available, note: "cakupan data utang pemerintah terbatas; cek kesegaran data"}
   # --- tambahan ---
   - {id: 41, pillar: population, question: "Where are children the biggest share of the population?", sources: [world_bank_wdi], status: used, video: 0009_children, note: "pengganti #8 (blocked), dibuat 2026-12-13"}
+  # --- history_maps (pilar baru 2026-12-18) ---
+  - {id: 42, pillar: history_maps, question: "How did the Soviet Union become 15 countries?", sources: [natural_earth, wikipedia], status: used, video: 0016_soviet_split}
+  - {id: 43, pillar: history_maps, question: "Why did the US buy Alaska from Russia, and for how much?", sources: [natural_earth, wikipedia], status: used, video: 0018_alaska_purchase, note: "jaga keunikan vs 0004_alaska (ukuran)"}
+  - {id: 44, pillar: history_maps, question: "How did Czechoslovakia become two countries?", sources: [natural_earth, wikipedia], status: used, video: 0021_czechoslovakia, note: "tanggal pisah beda antar artikel (31 Des 1992 vs 1 Jan 1993): pakai tahun 1992 dari artikel pembubaran"}
+  - {id: 45, pillar: history_maps, question: "How did Singapore become its own country?", sources: [world_bank_wdi, wikipedia], status: used, video: 0024_singapore, note: "luas NE 1:50m/1:10m Singapura jauh di bawah luas resmi (reklamasi): jangan tampilkan luas"}
+  - {id: 46, pillar: history_maps, question: "Why is Point Roberts cut off from the rest of the US?", sources: [natural_earth, wikipedia], status: used, video: 0027_point_roberts, note: "Oregon Treaty 1846, paralel 49; peta NE 1:10m"}
+  - {id: 47, pillar: history_maps, question: "Why were Africa's borders drawn in Berlin in 1884-85?", sources: [wikipedia, natural_earth], status: available, note: "jaga keunikan vs 0005_african_borders; bahas konferensi, bukan konflik"}
+  - {id: 48, pillar: history_maps, question: "How did the Panama Canal change shipping routes?", sources: [wikipedia, natural_earth], status: available, note: "jarak rute laut butuh sumber berlisensi jelas; jangan pakai jarak garis lurus sebagai jarak kapal"}
+  - {id: 49, pillar: history_maps, question: "How many countries were in the UN in 1945 vs today?", sources: [wikipedia], status: blocked, note: "angka 51 anggota pendiri belum terverifikasi di teks halaman (2026-12-18); 193 terverifikasi"}
+  - {id: 50, pillar: history_maps, question: "Why was Germany divided and reunited?", sources: [wikipedia], status: available, note: "tanggal 1949/1961/1989/1990 terverifikasi; butuh data batas Jerman Timur-Barat (admin1 Jerman tidak ada di NE 1:50m)"}
+  - {id: 51, pillar: history_maps, question: "How did Batavia become Jakarta?", sources: [wikipedia], status: available, note: "hindari status ibu kota baru (berubah-ubah); hanya sejarah nama"}
+  # --- tambahan 2026-12-18 ---
+  - {id: 52, pillar: size, question: "Is Australia bigger than the contiguous United States?", sources: [natural_earth], status: used, video: 0017_australia_usa}
+  - {id: 53, pillar: size, question: "Is Kazakhstan bigger than Western Europe?", sources: [natural_earth], status: used, video: 0028_kazakhstan_europe, note: "klaim 'negara terkurung daratan terbesar' tidak dipakai (belum terverifikasi)"}
+  - {id: 54, pillar: borders, question: "Which two countries share the longest border?", sources: [natural_earth, wikipedia], status: used, video: 0022_longest_border, note: "panjang NE 1:10m lebih pendek dari survei resmi; tampilkan keduanya"}
+  - {id: 55, pillar: population, question: "Where is the population oldest?", sources: [world_bank_wdi], status: used, video: 0023_oldest_population, note: "pengganti #11 (data 'menyusut' didominasi efek migrasi/konflik)"}
+  - {id: 56, pillar: economy, question: "Where do people still live without electricity?", sources: [world_bank_wdi], status: used, video: 0026_electricity_access}

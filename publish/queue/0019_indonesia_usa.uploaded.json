@@ -1,0 +1,20 @@
+{
+  "id": "0019_indonesia_usa",
+  "youtube_video_id": "XjbF36BZt9g",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/XjbF36BZt9g/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "uploaded_at": "2026-12-19T03:11:53+00:00",
+  "sha256": "cf704d5579ac414b4379a1e627e44b67fb3fb808a1be46cebb34092de44e48cc"
+}

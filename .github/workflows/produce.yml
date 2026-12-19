@@ -16,6 +16,10 @@ on:
         description: "id video tertentu (kosong = berikutnya di antrean)"
         required: false
         default: ""
+      check_auth:
+        description: "hanya cek token YouTube (tanpa build/upload)"
+        type: boolean
+        default: false
       max:
         description: "jumlah video putaran ini"
         required: false
@@ -94,7 +98,12 @@ jobs:
             echo "Upload nonaktif (secret belum ada atau UPLOAD_ENABLED bukan true): hanya build + QC."
           fi
 
+      - name: Cek token YouTube
+        if: ${{ inputs.check_auth }}
+        run: python tools/ci_run.py --check-auth
+
       - name: Produksi
+        if: ${{ !inputs.check_auth }}
         run: python tools/ci_run.py --max "${{ inputs.max || '1' }}" ${{ inputs.id && format('--id {0}', inputs.id) || '' }} ${{ steps.auth.outputs.upload }}
 
       - name: Hapus kredensial dari runner

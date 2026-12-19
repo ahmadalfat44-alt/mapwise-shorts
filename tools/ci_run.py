@@ -96,7 +96,20 @@ def main():
     ap.add_argument("--max", type=int, default=1)
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--id", default="")
+    ap.add_argument("--check-auth", action="store_true", help="hanya cek token YouTube (baca channel), tanpa build/upload")
     a = ap.parse_args()
+    if a.check_auth:
+        sys.path.insert(0, str(ROOT))
+        from googleapiclient.discovery import build
+        from mapwise.google_auth import credentials
+        ch = build("youtube", "v3", credentials=credentials(interactive=False), cache_discovery=False)
+        items = ch.channels().list(part="snippet", mine=True).execute().get("items", [])
+        msg = f"AUTH OK: channel {items[0]['snippet']['title']}" if items else "AUTH OK tapi channel tidak ditemukan"
+        print(msg)
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(msg + "\n")
+        (ROOT / ".no_commit").write_text("auth check\n", encoding="utf-8")
+        return 0
     auto_ok = os.environ.get("AUTO_APPROVE_PRIVATE", "").lower() == "true"
     ids = [a.id] if a.id else pending()[: a.max]
     if a.id and (QUEUE / f"{a.id}.uploaded.json").exists():

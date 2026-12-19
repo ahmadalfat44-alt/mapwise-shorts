@@ -96,6 +96,7 @@ jobs:
             printf '%s' "$TOKEN_JSON" > config/token.json
             printf '%s' "$CLIENT_JSON" > config/client_secret.json
             echo "upload=--upload" >> "$GITHUB_OUTPUT"
+            python -c "import json;[print(f, '-> kunci:', sorted(json.load(open(f)).keys()) if f.endswith('token.json') else sorted(json.load(open(f)).keys())) for f in ('config/token.json','config/client_secret.json')]" || echo "Salah satu secret bukan JSON valid"
           else
             echo "upload=" >> "$GITHUB_OUTPUT"
             echo "Upload nonaktif (secret belum ada atau UPLOAD_ENABLED bukan true): hanya build + QC."

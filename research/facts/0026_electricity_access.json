@@ -1,6 +1,6 @@
 {
   "id": "0026_electricity_access",
-  "generated_at": "2026-12-19T19:32:22+00:00",
+  "generated_at": "2026-12-19T21:54:11+00:00",
   "facts": {
     "year": {
       "kind": "number",
@@ -28,8 +28,8 @@
     },
     "top1_name": {
       "kind": "text",
-      "raw": "Aruba",
-      "display": "Aruba",
+      "raw": "Albania",
+      "display": "Albania",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
       "accessed": "2026-12-19",
@@ -49,8 +49,8 @@
     },
     "top1_iso3": {
       "kind": "text",
-      "raw": "ABW",
-      "display": "ABW",
+      "raw": "ALB",
+      "display": "ALB",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
       "accessed": "2026-12-19",
@@ -58,8 +58,8 @@
     },
     "top2_name": {
       "kind": "text",
-      "raw": "Albania",
-      "display": "Albania",
+      "raw": "Algeria",
+      "display": "Algeria",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
       "accessed": "2026-12-19",
@@ -79,8 +79,8 @@
     },
     "top2_iso3": {
       "kind": "text",
-      "raw": "ALB",
-      "display": "ALB",
+      "raw": "DZA",
+      "display": "DZA",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
       "accessed": "2026-12-19",
@@ -118,8 +118,8 @@
     },
     "top4_name": {
       "kind": "text",
-      "raw": "United Arab Emirates",
-      "display": "United Arab Emirates",
+      "raw": "Antigua and Barbuda",
+      "display": "Antigua and Barbuda",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
       "accessed": "2026-12-19",
@@ -139,8 +139,8 @@
     },
     "top4_iso3": {
       "kind": "text",
-      "raw": "ARE",
-      "display": "ARE",
+      "raw": "ATG",
+      "display": "ATG",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
       "accessed": "2026-12-19",

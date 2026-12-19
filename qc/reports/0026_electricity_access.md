@@ -14,7 +14,7 @@ Durasi 29.8 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan teks
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
-| teknis | tanpa clipping | OK | -2.5 | < -0.1 dBFS |
+| teknis | tanpa clipping | OK | -2.4 | < -0.1 dBFS |
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |

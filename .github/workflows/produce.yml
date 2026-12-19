@@ -88,6 +88,9 @@ jobs:
           TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
         run: |
+          echo "Secret YOUTUBE_TOKEN_JSON: $([ -n "$TOKEN_JSON" ] && echo ada || echo KOSONG/TIDAK ADA)"
+          echo "Secret YOUTUBE_CLIENT_SECRET_JSON: $([ -n "$CLIENT_JSON" ] && echo ada || echo KOSONG/TIDAK ADA)"
+          echo "UPLOAD_ENABLED=$UPLOAD_ENABLED"
           if [ -n "$TOKEN_JSON" ] && [ -n "$CLIENT_JSON" ] && [ "$UPLOAD_ENABLED" = "true" ]; then
             mkdir -p config && umask 077
             printf '%s' "$TOKEN_JSON" > config/token.json

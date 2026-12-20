@@ -97,7 +97,9 @@ jobs:
           args=()
           [ "$MODE" = "check" ] && args+=(--check)
           [ "$MODE" = "dry-run" ] && args+=(--dry-run)
+          # uji manual satu video (Run workflow, mode post, id diisi) boleh jalan walau crosspost.enabled masih false
           [ -n "$VID" ] && args+=(--id "$VID")
+          [ "$MODE" = "post" ] && [ -n "$VID" ] && args+=(--force)
           [ -n "$ONLY" ] && args+=(--only "$ONLY")
           python tools/crosspost.py "${args[@]}"
 

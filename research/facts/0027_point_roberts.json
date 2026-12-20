@@ -1,17 +1,17 @@
 {
   "id": "0027_point_roberts",
-  "generated_at": "2026-12-18T17:11:01+00:00",
+  "generated_at": "2026-12-20T17:35:45+00:00",
   "facts": {
     "pr_km2": {
       "kind": "number",
-      "raw": 5.43626613034315,
+      "raw": 5.43626613034513,
       "scale": 1,
       "decimals": 0,
       "display": "5",
       "unit": "km²",
       "method": "jumlah luas poligon NE (1 fitur) di EPSG:6933",
       "source": "natural_earth",
-      "accessed": "2026-12-19"
+      "accessed": "2026-12-20"
     },
     "pr_km2_check": {
       "kind": "number",
@@ -22,7 +22,7 @@
       "unit": "km²",
       "method": "cek silang di EPSG:8857",
       "source": "natural_earth",
-      "accessed": "2026-12-19"
+      "accessed": "2026-12-20"
     },
     "treaty_year": {
       "kind": "number",
@@ -33,7 +33,7 @@
       "unit": "",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Point_Roberts,_Washington (diverifikasi 2026-12-18): \"Point Roberts assumed its present political status in 1846\"",
       "source": "wikipedia",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
     },
     "parallel": {
@@ -45,7 +45,7 @@
       "unit": "",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Point_Roberts,_Washington (diverifikasi 2026-12-18): \"when the Oregon Treaty extended the 49th parallel\"",
       "source": "wikipedia",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
     },
     "drive_km": {
@@ -57,7 +57,7 @@
       "unit": "",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Point_Roberts,_Washington (diverifikasi 2026-12-18): \"by traveling 25 mi (40 km) through Canada\"",
       "source": "wikipedia",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "url": "https://en.wikipedia.org/wiki/Point_Roberts,_Washington"
     }
   }

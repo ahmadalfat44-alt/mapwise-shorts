@@ -1,7 +1,7 @@
 {
   "id": "0027_point_roberts",
-  "file": "D:\\ShortsFactory\\renders\\draft\\0027_point_roberts.mp4",
-  "checked_at": "2026-12-18T17:12:00+00:00",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0027_point_roberts.mp4",
+  "checked_at": "2026-12-20T17:36:19+00:00",
   "passed_automatic": true,
   "n_checks": 33,
   "n_failed": 0,
@@ -43,7 +43,7 @@
       "group": "teknis",
       "check": "durasi 15-60 dtk",
       "ok": true,
-      "value": 29.3,
+      "value": 29.33,
       "expected": "15-60",
       "severity": "error"
     },
@@ -75,7 +75,7 @@
       "group": "teknis",
       "check": "tanpa clipping",
       "ok": true,
-      "value": -2.5,
+      "value": -2.4,
       "expected": "< -0.1 dBFS",
       "severity": "error"
     },
@@ -83,7 +83,7 @@
       "group": "teknis",
       "check": "loudness -14 ±0,5 LUFS",
       "ok": true,
-      "value": -14.2,
+      "value": -14.1,
       "expected": "-14.5..-13.5",
       "severity": "error"
     },
@@ -107,7 +107,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0108,
+      "value": 0.0215,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -155,7 +155,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 12 bit (vs 0017_australia_usa)",
+      "value": "jarak min 14 bit (vs 0017_australia_usa)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -278,21 +278,22 @@
     }
   ],
   "technical": {
-    "duration": 29.3,
-    "lufs": -14.2,
+    "duration": 29.333,
+    "lufs": -14.1,
     "true_peak": -2.4,
-    "max_volume": -2.5,
-    "size_bytes": 2153276,
-    "bit_rate": 587925
+    "max_volume": -2.4,
+    "size_bytes": 11686158,
+    "bit_rate": 3187134
   },
   "speech": {
-    "wer": 0.0108,
+    "wer": 0.0215,
     "errors": [
       {
         "type": "replace",
-        "script": "kilometers",
-        "heard": "kilometres",
+        "script": "forty kilometers",
+        "heard": "40km",
         "script_words": [
+          "40",
           "kilometers"
         ],
         "proper_noun": false
@@ -306,12 +307,12 @@
   "uniqueness": {
     "text_sim": 0.141,
     "text_sim_vs": "0022_longest_border",
-    "phash_min_dist": 12
+    "phash_min_dist": 14
   },
   "keyframe_phash": [
-    "07db5886a3716c8e",
-    "0884d75574cc6e3b",
-    "11914c6cb35b6d2e"
+    "069b5d84b27a4dac",
+    "0c81d75774cc6a3a",
+    "33914c2cb25b4dae"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

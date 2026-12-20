@@ -8,6 +8,12 @@
     "#maps",
     "#borders"
   ],
+  "localizations": {
+    "id": {
+      "title": "Kenapa Point Roberts terpisah dari Amerika? #sejarah #peta",
+      "description": "Point Roberts, Washington, adalah eksklave AS: Perjanjian Oregon menarik perbatasan di sepanjang garis lintang 49, dan pada 1846 ujung semenanjung di selatan garis itu tetap milik Amerika Serikat. Lewat jalan darat, tempat ini dicapai melalui Kanada (sekitar 40 km); kapal dan pesawat kecil jadi pilihan lain.\n\nSumber:\n- History: Wikipedia (CC BY-SA 4.0), Point Roberts, Washington - en.wikipedia.org/wiki/Point_Roberts,_Washington\n- Map data: Natural Earth 1:10m (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #maps #borders"
+    }
+  },
   "pillar": "history_maps",
   "format": "short",
   "sources_used": [
@@ -37,7 +43,7 @@
     "Point Roberts"
   ],
   "voice": "af_heart",
-  "encoder": "qsv",
+  "encoder": "x264",
   "ai_disclosure": {
     "altered_or_synthetic_realistic": false,
     "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",

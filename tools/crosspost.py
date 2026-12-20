@@ -64,14 +64,23 @@ def say(msg: str):
     summary.append(msg)
 
 
+def _mode(v, default: str) -> str:
+    # YAML 1.1 membaca off/no/false sebagai False dan on/yes/true sebagai True.
+    if v is None:
+        return default
+    if v is False or str(v).lower() in ("off", "false", "no"):
+        return "off"
+    return "on" if v is True else str(v).lower()
+
+
 def load_cfg() -> dict:
     c = (yaml.safe_load((ROOT / "automation.yaml").read_text(encoding="utf-8")) or {}).get("crosspost") or {}
     return {
         "enabled": bool(c.get("enabled")),
-        "tiktok": str(c.get("tiktok", "inbox")).lower(),
+        "tiktok": _mode(c.get("tiktok"), "inbox"),
         "tiktok_privacy": c.get("tiktok_privacy", "PUBLIC_TO_EVERYONE"),
         "tiktok_ai_label": bool(c.get("tiktok_ai_label", True)),
-        "instagram": "on" if c.get("instagram", True) is True else str(c.get("instagram")).lower(),
+        "instagram": _mode(c.get("instagram"), "on"),
         "max_per_run": int(c.get("max_per_run", 2)),
         "since": str(c.get("since") or ""),
     }

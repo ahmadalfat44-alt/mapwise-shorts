@@ -14,10 +14,10 @@ public_slots_utc: ["00:00", "13:00"]   # 07:00 & 20:00 WIB (malam AS & sore Erop
 # Repost ke TikTok & Instagram Reels (persetujuan pemilik 2026-12-20, poin 5 "Repost ke TikTok dan Reels").
 # Hanya video yang SUDAH PUBLIK di YouTube. Workflow .github/workflows/crosspost.yml, skrip tools/crosspost.py.
 crosspost:
-  enabled: false              # nyalakan (true) setelah secret TikTok/Instagram diisi dan cek token lolos
+  enabled: true               # nyala sejak 2026-12-20 (TikTok lolos uji draf)
   tiktok: inbox               # inbox = draf ke inbox app TikTok, pemilik tekan Post | direct = langsung (butuh audit TikTok) | off
   tiktok_privacy: PUBLIC_TO_EVERYONE   # hanya untuk mode direct
   tiktok_ai_label: true       # label konten AI di TikTok (suara narasi AI), hanya mode direct
-  instagram: true             # true | off
+  instagram: off              # true | off  (nyalakan setelah secret INSTAGRAM_ACCESS_TOKEN diisi)
   max_per_run: 2              # 2 putaran/hari -> maks 4 draf TikTok/hari (batas TikTok: 5 draf tertunda per 24 jam)
   since: ""                   # kosong = termasuk video lama yang sudah publik; isi "2026-12-20" untuk mulai dari video baru saja

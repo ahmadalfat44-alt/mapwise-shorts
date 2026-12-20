@@ -23,6 +23,11 @@ jobs:
           python-version: "3.13"
       - name: Pasang paket Google API
         run: pip install -q google-api-python-client google-auth google-auth-oauthlib pyyaml
+      - name: Stub ffmpeg (paths.py mencarinya saat import; analytics tidak memakainya)
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          for n in ffmpeg ffprobe; do printf '#!/bin/sh\nexit 1\n' > "$RUNNER_TEMP/bin/$n"; chmod +x "$RUNNER_TEMP/bin/$n"; done
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
       - name: Siapkan token
         env:
           TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}

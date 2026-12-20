@@ -70,4 +70,5 @@ if __name__ == "__main__":
     for v in s["videos"]:
         t = v.get("totals", {})
         print(v["id"], t.get("views"), t.get("engagedViews"), t.get("averageViewDuration"), t.get("averageViewPercentage"),
-              len(v.get("curve", [])), {k: v[k] for k in v if k.endswith("_error")})
+              len(v.get("curve", [])), {k: v[k][:80] for k in v if k.endswith("_error")})
+    print("RETENTION_JSON " + json.dumps(s, separators=(",", ":"), ensure_ascii=False))

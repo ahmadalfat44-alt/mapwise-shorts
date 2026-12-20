@@ -34,7 +34,7 @@ def one(ya, vid: str, start: str, end: str) -> dict:
     ):
         try:
             rows = _rows(ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, filters=f, **kw).execute())
-            out[key] = rows[0] if key == "totals" and rows else rows
+            out[key] = (rows[0] if rows else {}) if key == "totals" else rows
         except HttpError as e:
             out[key + "_error"] = _err(e)
     return out

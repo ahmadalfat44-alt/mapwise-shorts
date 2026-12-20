@@ -6,6 +6,10 @@
 #        history_maps (Sejarah lewat peta, mulai 2026-12-18; tidak berurutan, tanpa batas per 5): perubahan batas/negara,
 #          asal nama tempat, peristiwa yang membentuk peta. Netral; tiap klaim sejarah = fakta kutipan (URL + frasa +
 #          tanggal cek) di facts.json; hindari konflik aktif, pemilu berjalan, dan klaim wilayah sengketa sebagai fakta.
+#        geopolitics (Geopolitik lewat peta, diminta pemilik 2026-12-20): format "tempat terkenal + kejutan", hook
+#          dijawab dalam 2 detik pertama. Tidak berurutan; maks 1 per 3 video berurutan. Netral, tanpa opini; hanya
+#          fakta perjanjian/kontrol/status resmi dengan kutipan di facts.json. Hindari konflik aktif, pemilu, dan semua
+#          istilah di registry/sensitive_terms.yaml (QC akan gagal).
 # Nama pilar di spec video lama: map_distortion & size_comparison = size, borders_records = borders,
 #   people_data = population, tech_economy = economy, map_quirks = quirks.
 pillar_aliases:
@@ -16,6 +20,7 @@ pillar_aliases:
   quirks: [map_quirks]
   econ_geo: [econ_geo]
   history_maps: [history_maps]
+  geopolitics: [geopolitics]
 ideas:
   # --- Ukuran ---
   - {id: 1, pillar: size, question: "How big is Indonesia compared to Europe?", sources: [natural_earth], status: used, video: 0011_indonesia_europe}
@@ -82,3 +87,12 @@ ideas:
   - {id: 54, pillar: borders, question: "Which two countries share the longest border?", sources: [natural_earth, wikipedia], status: used, video: 0022_longest_border, note: "panjang NE 1:10m lebih pendek dari survei resmi; tampilkan keduanya"}
   - {id: 55, pillar: population, question: "Where is the population oldest?", sources: [world_bank_wdi], status: used, video: 0023_oldest_population, note: "pengganti #11 (data 'menyusut' didominasi efek migrasi/konflik)"}
   - {id: 56, pillar: economy, question: "Where do people still live without electricity?", sources: [world_bank_wdi], status: used, video: 0026_electricity_access}
+  # --- geopolitics (pilar baru 2026-12-20): tempat terkenal + kejutan, hook terjawab <= 2 detik ---
+  - {id: 57, pillar: geopolitics, question: "Why does Russia own a piece of land inside the EU?", sources: [natural_earth, wikipedia], status: available, note: "Kaliningrad; hook: 'Russia has land between Poland and Lithuania.' Potsdam 1945; tanpa bahas konflik/militer"}
+  - {id: 58, pillar: geopolitics, question: "Why does France share a border with Brazil?", sources: [natural_earth, wikipedia], status: available, note: "Guyana Prancis = wilayah UE; kejutan: perbatasan darat terpanjang Prancis"}
+  - {id: 59, pillar: geopolitics, question: "Who owns Antarctica?", sources: [natural_earth, wikipedia], status: available, note: "7 negara klaim, Traktat Antarktika 1959 membekukan klaim; tampilkan klaim sebagai klaim, bukan fakta kepemilikan"}
+  - {id: 60, pillar: geopolitics, question: "Why does Denmark own Greenland?", sources: [natural_earth, wikipedia], status: available, note: "jaga keunikan vs 0001 (ukuran); status otonomi resmi; hindari berita politik terkini"}
+  - {id: 61, pillar: geopolitics, question: "Why is Istanbul in two continents, and who controls the Bosphorus?", sources: [natural_earth, wikipedia], status: available, note: "Konvensi Montreux 1936; netral"}
+  - {id: 62, pillar: geopolitics, question: "Why is Switzerland surrounded by the EU but not in it?", sources: [natural_earth, wikipedia], status: available, note: "referendum EEA 1992; jangan pakai kata election"}
+  - {id: 63, pillar: geopolitics, question: "Why are the US and Russia only 4 km apart?", sources: [natural_earth, wikipedia], status: available, note: "Pulau Diomede, Selat Bering; jarak dari sumber, bukan ukur sendiri"}
+  - {id: 64, pillar: geopolitics, question: "Who controls the Suez Canal, and why does the world care?", sources: [natural_earth, wikipedia], status: available, note: "Mesir; angka lalu lintas kapal butuh sumber berlisensi jelas"}

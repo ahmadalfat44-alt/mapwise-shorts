@@ -220,9 +220,10 @@ def store_secret(name: str, value: str):
 # ---------------------------------------------------------------- TikTok
 class TikTok:
     def __init__(self):
-        self.key = os.environ.get("TIKTOK_CLIENT_KEY", "")
-        self.secret = os.environ.get("TIKTOK_CLIENT_SECRET", "")
-        self.refresh = os.environ.get("TIKTOK_REFRESH_TOKEN", "")
+        # .strip(): nilai yang ditempel dari clipboard sering membawa spasi/baris baru di akhir
+        self.key = os.environ.get("TIKTOK_CLIENT_KEY", "").strip()
+        self.secret = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
+        self.refresh = os.environ.get("TIKTOK_REFRESH_TOKEN", "").strip()
         self.token = None
 
     def ready(self) -> bool:
@@ -306,7 +307,7 @@ class TikTok:
 # ---------------------------------------------------------------- Instagram
 class Instagram:
     def __init__(self):
-        self.token = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "")
+        self.token = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "").strip()
         self.user_id = None
 
     def ready(self) -> bool:

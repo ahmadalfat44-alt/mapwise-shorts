@@ -20,6 +20,10 @@ on:
         description: "hanya cek token YouTube (tanpa build/upload)"
         type: boolean
         default: false
+      schedule_existing:
+        description: "jadwalkan tayang publik video lama yang masih privat (tanpa build/upload)"
+        type: boolean
+        default: false
       max:
         description: "jumlah video putaran ini"
         required: false
@@ -106,8 +110,12 @@ jobs:
         if: ${{ inputs.check_auth }}
         run: python tools/ci_run.py --check-auth
 
+      - name: Jadwalkan video lama
+        if: ${{ inputs.schedule_existing }}
+        run: python tools/ci_run.py --schedule-existing
+
       - name: Produksi
-        if: ${{ !inputs.check_auth }}
+        if: ${{ !inputs.check_auth && !inputs.schedule_existing }}
         run: python tools/ci_run.py --max "${{ inputs.max || '1' }}" ${{ inputs.id && format('--id {0}', inputs.id) || '' }} ${{ steps.auth.outputs.upload }}
 
       - name: Hapus kredensial dari runner

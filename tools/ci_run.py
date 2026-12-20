@@ -137,20 +137,88 @@ def maybe_schedule(vid: str, qc: dict) -> str | None:
     return iso
 
 
+def schedule_existing() -> int:
+    """Video lama (sudah diupload, masih privat, tanpa jadwal) dijadwalkan tayang publik di slot kosong berikutnya.
+    Keputusan pemilik 2026-12-20 (posting terjadwal tanpa izin per video). Dilewati: video L*, .sensitive_ok, ditahan."""
+    sys.path.insert(0, str(ROOT))
+    from datetime import timedelta
+    from googleapiclient.discovery import build
+    from mapwise.google_auth import credentials
+    cfg = load_cfg()
+    if not cfg.get("auto_public_schedule"):
+        print("auto_public_schedule mati: tidak ada yang dijadwalkan")
+        (ROOT / ".no_commit").write_text("schedule off\n", encoding="utf-8")
+        return 0
+    yt = build("youtube", "v3", credentials=credentials(interactive=False), cache_discovery=False)
+    recs = {}
+    for p in sorted(QUEUE.glob("*.uploaded.json")):
+        r = json.loads(p.read_text(encoding="utf-8"))
+        vid = r["id"]
+        if vid.startswith("L") or not r.get("youtube_video_id") or r.get("publish_at"):
+            continue
+        if (APPROVALS / f"{vid}.sensitive_ok").exists() or (HOLD / f"{vid}.hold").exists():
+            continue
+        recs[r["youtube_video_id"]] = (p, r)
+    live = {}
+    ids = list(recs)
+    for i in range(0, len(ids), 50):
+        for it in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            live[it["id"]] = it["status"]
+    taken = set()
+    for p in QUEUE.glob("*.uploaded.json"):
+        pa = json.loads(p.read_text(encoding="utf-8")).get("publish_at")
+        if pa:
+            taken.add(datetime.fromisoformat(pa.replace("Z", "+00:00")))
+    after = datetime.now(timezone.utc) + timedelta(hours=1)
+    lines = ["| id | status | jadwal tayang (UTC) |", "|---|---|---|"]
+    for yid, (p, r) in recs.items():
+        st = live.get(yid)
+        if not st:
+            lines.append(f"| {r['id']} | tidak ditemukan di YouTube | - |")
+            continue
+        if st.get("privacyStatus") != "private" or st.get("publishAt"):
+            lines.append(f"| {r['id']} | {st.get('privacyStatus')} (dibiarkan) | {st.get('publishAt') or '-'} |")
+            continue
+        t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
+        taken.add(t)
+        iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+        body = {"id": yid, "status": {k: v for k, v in st.items()
+                                      if k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                               "containsSyntheticMedia")}}
+        body["status"].update(privacyStatus="private", publishAt=iso)
+        resp = yt.videos().update(part="status", body=body).execute()
+        got = resp.get("status", {}).get("publishAt")
+        r["publish_at"] = got
+        r["scheduled_existing_at"] = now()
+        p.write_text(json.dumps(r, indent=2), encoding="utf-8")
+        lines.append(f"| {r['id']} | dijadwalkan | {got or 'GAGAL'} |")
+    out = "\n".join(lines)
+    print(out)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(out + "\n")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=1)
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--id", default="")
     ap.add_argument("--check-auth", action="store_true", help="hanya cek token YouTube (baca channel), tanpa build/upload")
+    ap.add_argument("--schedule-existing", action="store_true",
+                    help="jadwalkan tayang publik video yang sudah diupload dan masih privat (butuh scope youtube.force-ssl)")
     a = ap.parse_args()
+    if a.schedule_existing:
+        return schedule_existing()
     if a.check_auth:
         sys.path.insert(0, str(ROOT))
         from googleapiclient.discovery import build
         from mapwise.google_auth import credentials
         ch = build("youtube", "v3", credentials=credentials(interactive=False), cache_discovery=False)
         items = ch.channels().list(part="snippet", mine=True).execute().get("items", [])
-        msg = f"AUTH OK: channel {items[0]['snippet']['title']}" if items else "AUTH OK tapi channel tidak ditemukan"
+        creds = ch._http.credentials
+        msg = (f"AUTH OK: channel {items[0]['snippet']['title']}" if items else "AUTH OK tapi channel tidak ditemukan")
+        msg += " | izin subtitle/jadwal: " + ("ADA" if "https://www.googleapis.com/auth/youtube.force-ssl" in (creds.scopes or []) else "belum")
         print(msg)
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(msg + "\n")

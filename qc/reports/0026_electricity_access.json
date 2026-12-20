@@ -1,7 +1,7 @@
 {
   "id": "0026_electricity_access",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0026_electricity_access.mp4",
-  "checked_at": "2026-12-20T03:09:02+00:00",
+  "checked_at": "2026-12-20T05:48:51+00:00",
   "passed_automatic": true,
   "n_checks": 33,
   "n_failed": 0,
@@ -43,7 +43,7 @@
       "group": "teknis",
       "check": "durasi 15-60 dtk",
       "ok": true,
-      "value": 34.83,
+      "value": 34.87,
       "expected": "15-60",
       "severity": "error"
     },
@@ -107,7 +107,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0204,
+      "value": 0.0102,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -311,21 +311,23 @@
     }
   ],
   "technical": {
-    "duration": 34.833,
+    "duration": 34.867,
     "lufs": -14.2,
     "true_peak": -2.1,
     "max_volume": -2.1,
-    "size_bytes": 30483500,
-    "bit_rate": 7000995
+    "size_bytes": 30552352,
+    "bit_rate": 7010099
   },
   "speech": {
-    "wer": 0.0204,
+    "wer": 0.0102,
     "errors": [
       {
-        "type": "insert",
-        "script": "",
-        "heard": "weve got",
-        "script_words": [],
+        "type": "delete",
+        "script": "percent",
+        "heard": "",
+        "script_words": [
+          "percent,"
+        ],
         "proper_noun": false
       }
     ]

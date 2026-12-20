@@ -2,7 +2,7 @@
 
 Judul: Where do people still live without electricity? #data #maps  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0026_electricity_access.mp4`  
-Durasi 34.833 dtk · -14.2 LUFS · true peak -2.1 dB · WER 2.0% · kemiripan teks 0.22 · jarak pHash min 8
+Durasi 34.867 dtk · -14.2 LUFS · true peak -2.1 dB · WER 1.0% · kemiripan teks 0.22 · jarak pHash min 8
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Durasi 34.833 dtk · -14.2 LUFS · true peak -2.1 dB · WER 2.0% · kemiripan te
 | teknis | 30 fps | OK | 30/1 | 30/1 |
 | teknis | codec h264 | OK | h264 | h264 |
 | teknis | audio AAC 48 kHz | OK | aac 48000 | aac 48000 |
-| teknis | durasi 15-60 dtk | OK | 34.83 | 15-60 |
+| teknis | durasi 15-60 dtk | OK | 34.87 | 15-60 |
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
@@ -18,7 +18,7 @@ Durasi 34.833 dtk · -14.2 LUFS · true peak -2.1 dB · WER 2.0% · kemiripan te
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.1 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0204 | <= 0.1 |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0102 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 38 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
@@ -41,7 +41,7 @@ Durasi 34.833 dtk · -14.2 LUFS · true peak -2.1 dB · WER 2.0% · kemiripan te
 | kebijakan | bahasa netral (kata opini/berpihak) | OK | tidak ada | 0 (peringatan saja) |
 
 Selisih transkrip Whisper vs naskah:
-- insert: naskah '' / terdengar 'weve got'
+- delete: naskah 'percent' / terdengar ''
 
 ## Review manual pemilik
 

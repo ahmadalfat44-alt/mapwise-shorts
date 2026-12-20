@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Mapwise: login TikTok</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;line-height:1.5}
+pre{background:#111;color:#eee;padding:1rem;border-radius:8px;white-space:pre-wrap;word-break:break-all}
+button{font-size:1rem;padding:.5rem 1rem;cursor:pointer}</style></head>
+<body>
+<h1>Login TikTok selesai</h1>
+<p id="status">Membaca kode…</p>
+<div id="next" hidden>
+<p><b>Langkah terakhir:</b> buka <b>PowerShell</b> di laptop (tekan tombol Windows, ketik "PowerShell", Enter),
+tempel perintah di bawah, lalu Enter. PowerShell akan meminta <b>Client secret</b> (ketik/tempel dari halaman app TikTok,
+tidak akan terlihat di layar). Refresh token otomatis tersalin ke clipboard: tempel ke GitHub sebagai secret
+<code>TIKTOK_REFRESH_TOKEN</code>.</p>
+<p>Kode ini hanya berlaku beberapa menit dan sekali pakai. Kalau gagal, ulangi login dari awal.</p>
+<pre id="cmd"></pre>
+<button id="copy">Salin perintah</button>
+</div>
+<p style="color:#666;font-size:.9rem">Halaman ini tidak menyimpan atau mengirim apa pun; semuanya terjadi di laptopmu.</p>
+<script>
+const q = new URLSearchParams(location.search);
+const code = q.get("code"), state = q.get("state") || "";
+const st = document.getElementById("status");
+if (!code) {
+  st.textContent = "Tidak ada kode di alamat ini" + (q.get("error_description") ? ": " + q.get("error_description") : ".");
+} else {
+  const key = state.startsWith("ck_") ? state.slice(3).split(".")[0] : "ISI_CLIENT_KEY";
+  const redirect = location.origin + location.pathname;
+  const esc = s => s.replace(/'/g, "''");
+  const cmd = "$s = Read-Host 'Client secret' -AsSecureString; " +
+    "$p = [Runtime.InteropServices.Marshal]::PtrToStringBSTR([Runtime.InteropServices.Marshal]::SecureStringToBSTR($s)); " +
+    "$r = Invoke-RestMethod -Method Post -Uri 'https://open.tiktokapis.com/v2/oauth/token/' " +
+    "-ContentType 'application/x-www-form-urlencoded' -Body @{client_key='" + esc(key) + "'; client_secret=$p; " +
+    "code='" + esc(code) + "'; grant_type='authorization_code'; redirect_uri='" + esc(redirect) + "'}; " +
+    "if ($r.refresh_token) { $r.refresh_token | Set-Clipboard; " +
+    "Write-Host ('OK. Scope: ' + $r.scope + '. Berlaku ' + [int]($r.refresh_expires_in/86400) + ' hari. Refresh token sudah DISALIN ke clipboard.') } " +
+    "else { Write-Host ('GAGAL: ' + ($r | ConvertTo-Json -Compress)) }";
+  document.getElementById("cmd").textContent = cmd;
+  document.getElementById("next").hidden = false;
+  st.textContent = "Kode diterima" + (q.get("scopes") ? " (scope: " + q.get("scopes") + ")" : "") + ".";
+  document.getElementById("copy").onclick = () => navigator.clipboard.writeText(cmd).then(() => {
+    document.getElementById("copy").textContent = "Tersalin ✓"; });
+}
+</script>
+</body></html>

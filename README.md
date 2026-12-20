@@ -23,3 +23,23 @@ Tanpa secret itu, workflow hanya build + QC (aman untuk uji).
 
 ## Lokal
 `SHORTS_ROOT=$PWD python -m mapwise.build scripts/approved/<id>.yaml --encoder x264`
+
+## Repost ke TikTok & Instagram Reels
+Workflow `crosspost` (08:30 & 21:30 WIB) mengambil Short yang **sudah publik** di YouTube dan belum direpost,
+lalu mengirimnya dengan caption yang disesuaikan per platform (`mapwise/publish/social_captions.py`).
+Catatan per video ada di `publish/crosspost/<id>.json`. Saklar di `automation.yaml` bagian `crosspost`.
+
+- **TikTok (mode `inbox`)**: video masuk sebagai draf ke inbox app TikTok. Buka notifikasi, pilih sound bila mau,
+  tekan Post. Tidak perlu audit TikTok. Maks. 5 draf tertunda per 24 jam, jadi posting draf tiap hari.
+- **Instagram Reels**: langsung tayang. MP4 diunggah sementara ke release `crosspost-media` (Instagram API
+  butuh URL publik), lalu dihapus setelah Reel tayang.
+
+| Secret | Isi |
+|---|---|
+| `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` | dari app di developers.tiktok.com (Sandbox, produk Login Kit + Content Posting API, scope `video.upload`) |
+| `TIKTOK_REFRESH_TOKEN` | hasil `python tools/tiktok_login.py ...` (365 hari) |
+| `INSTAGRAM_ACCESS_TOKEN` | token panjang (60 hari) dari Meta app > Instagram > API setup with Instagram login > Generate token |
+| `SECRETS_PAT` (opsional) | fine-grained PAT repo ini, izin *Secrets: read and write*, agar token yang diperbarui tersimpan otomatis |
+
+Uji: Actions > crosspost > Run workflow, mode `check` (cek token), lalu `dry-run` (lihat caption), lalu `post`
+dengan satu `id`. Setelah lolos, ubah `crosspost.enabled: true`.

@@ -16,5 +16,7 @@
   "requested_privacy": "private",
   "thumbnail": null,
   "uploaded_at": "2026-12-19T03:11:41+00:00",
-  "sha256": "1eb7c75df00ba753cae8732ab2bc8828d16a9b0c875d8a058930de17484fa2b9"
+  "sha256": "1eb7c75df00ba753cae8732ab2bc8828d16a9b0c875d8a058930de17484fa2b9",
+  "publish_at": "2026-12-20T18:00:00Z",
+  "scheduled_existing_at": "2026-12-20T11:10:57+00:00"
 }

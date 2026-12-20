@@ -13,6 +13,10 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.readonly",
     "https://www.googleapis.com/auth/yt-analytics.readonly",
 ]
+# Opsional (2026-12-20, terjemahan Indonesia): youtube.force-ssl untuk mengunggah subtitle (captions.insert).
+# Tidak wajib: token tanpa scope ini tetap dipakai untuk upload; subtitle saja yang dilewati.
+OPTIONAL_SCOPES = ["https://www.googleapis.com/auth/youtube.force-ssl"]
+CAPTION_SCOPE = OPTIONAL_SCOPES[0]
 
 
 def credentials(interactive: bool | None = None):
@@ -25,7 +29,7 @@ def credentials(interactive: bool | None = None):
 
     creds = None
     if TOKEN.exists():
-        creds = Credentials.from_authorized_user_file(str(TOKEN), SCOPES)
+        creds = Credentials.from_authorized_user_file(str(TOKEN))   # pakai scope yang tersimpan di token
         if not set(SCOPES) <= set(creds.scopes or []):
             creds = None  # token lama tanpa scope lengkap -> login ulang
     if creds and creds.expired and creds.refresh_token:
@@ -34,7 +38,7 @@ def credentials(interactive: bool | None = None):
         if not interactive:
             raise RuntimeError("token tidak valid/kedaluwarsa; login ulang dengan tools/google_login.py "
                                "lalu perbarui secret YOUTUBE_TOKEN_JSON")
-        flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
+        flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES + OPTIONAL_SCOPES)
         creds = flow.run_local_server(
             port=0, open_browser=True,
             authorization_prompt_message="LOGIN URL: {url}",

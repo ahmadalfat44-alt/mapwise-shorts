@@ -79,3 +79,15 @@ scenes:
       parallels: [49]
       highlight:
         - {select: {name: United States of America, clip: [-123.15, 48.95, -122.98, 49.01]}, color: accent, label: "Point Roberts", label_color: accent, label_dy: 70}
+
+# Terjemahan Indonesia (judul/deskripsi YouTube + subtitle .srt terpisah); suara tetap bahasa Inggris.
+lang_id:
+  title: "Kenapa Point Roberts terpisah dari Amerika? #sejarah #peta"
+  description: "Point Roberts, Washington, adalah eksklave AS: Perjanjian Oregon menarik perbatasan di sepanjang garis lintang {parallel}, dan pada {treaty_year} ujung semenanjung di selatan garis itu tetap milik Amerika Serikat. Lewat jalan darat, tempat ini dicapai melalui Kanada (sekitar {drive_km} km); kapal dan pesawat kecil jadi pilihan lain."
+  narration:
+    - "Ada sepotong kecil wilayah Amerika yang cuma bisa dicapai lewat darat melalui Kanada."
+    - "Namanya Point Roberts, di ujung sebuah semenanjung kecil."
+    - "Perjanjian Oregon menetapkan perbatasan di bagian ini mengikuti garis lintang {parallel}."
+    - "Tahun {treaty_year}, ujung semenanjung itu jatuh sedikit di selatan garis, jadi tetap milik Amerika."
+    - "Untuk menyetir ke sana dari wilayah AS lainnya, kamu lewat sekitar {drive_km} kilometer di Kanada."
+    - "Kamu mau tinggal di tempat seperti ini? Tulis di komentar."

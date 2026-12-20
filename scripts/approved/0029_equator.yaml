@@ -98,3 +98,17 @@ scenes:
         - {extra: cross_iso3, color: accent}
       lines:
         - {extra: line, color: accent2, width: 2}
+
+# Terjemahan Indonesia (judul/deskripsi YouTube + subtitle .srt terpisah); suara tetap bahasa Inggris.
+lang_id:
+  title: "Negara mana saja yang dilewati garis khatulistiwa? #peta #geografi"
+  description: "Pada poligon negara Natural Earth yang detail, garis khatulistiwa melewati {n_countries} negara: {c6_name}, {c5_name}, {c1_name}, {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name}, {c10_name}, dan {c2_name}. {c1_name} punya bentangan terpanjang (sekitar {c1_km} km). Sekitar {sea_pct}% khatulistiwa berada di luar poligon negara mana pun (laut lepas). Pulau sangat kecil yang tidak ada di data tidak dihitung."
+  narration:
+    - "Garis khatulistiwa cuma melewati {n_countries} negara. Bisa sebutkan?"
+    - "Menurut data peta kami, garis ini melewati {n_countries} negara."
+    - "Di Amerika Selatan: {c6_name}, {c5_name}, dan {c1_name}."
+    - "Di Afrika: {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name}, dan {c10_name}."
+    - "Dan di Asia, cuma {c2_name}."
+    - "{c1_name} punya bentangan terpanjang, sekitar {c1_km} kilometer."
+    - "Tapi sekitar {sea_pct} persen khatulistiwa ada di atas laut lepas."
+    - "Kamu pernah berdiri di garis khatulistiwa? Tulis di komentar."

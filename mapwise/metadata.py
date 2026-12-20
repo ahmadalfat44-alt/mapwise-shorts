@@ -33,11 +33,20 @@ def compose(spec: dict, facts: dict, voice: str, encode_info: dict, narration_sc
         desc += "\n\nChapters:\n" + "\n".join(f"{c['start']} {c['title']}" for c in spec["_chapters"])
     if tags:
         desc += "\n\n" + " ".join(tags)
+    loc = {}
+    tr = spec.get("lang_id")   # terjemahan Indonesia (judul + deskripsi YouTube); suara tetap Inggris
+    if tr:
+        d_id = fill(tr.get("description", "").strip(), facts)
+        d_id += "\n\nSumber:\n" + "\n".join(f"- {s}" for s in lines)
+        if tags:
+            d_id += "\n\n" + " ".join(tags)
+        loc["id"] = {"title": fill(tr["title"], facts)[:100], "description": d_id[:5000]}
     meta = {
         "id": spec["id"],
         "title": fill(spec.get("youtube_title", spec["title"]), facts)[:100],
         "description": desc,
         "hashtags": tags,
+        **({"localizations": loc} if loc else {}),
         "pillar": spec.get("pillar"),
         "format": spec.get("format", "short"),
         **({"derived_from": spec["derived_from"]} if spec.get("derived_from") else {}),

@@ -95,6 +95,7 @@ def build_body(vid: str) -> dict:
     tags += ["maps", "geography", "data"]
     tags = list(dict.fromkeys(tags))  # unik, urutan tetap
     synthetic = bool(meta.get("ai_disclosure", {}).get("altered_or_synthetic_realistic", False))
+    loc = meta.get("localizations")
     body = {
         "snippet": {
             "title": meta["title"][:100],
@@ -112,6 +113,8 @@ def build_body(vid: str) -> dict:
             "license": "youtube",
         },
     }
+    if loc:
+        body["localizations"] = loc
     when = scheduled_at(vid)
     if when and body["status"]["privacyStatus"] == FORCED_PRIVACY:
         body["status"]["publishAt"] = when   # API: publishAt hanya berlaku untuk video private
@@ -122,6 +125,33 @@ def _assert_safe(body: dict, vid: str):
     st = body["status"]
     if st.get("privacyStatus") != allowed_privacy(vid) or ("publishAt" in st and st["publishAt"] != scheduled_at(vid)):
         raise RuntimeError("Pengaman: status privasi tidak sesuai persetujuan, atau ada jadwal")
+
+
+def upload_captions(yt, video_id: str, vid: str) -> dict:
+    """Unggah subtitle tambahan (mis. <id>.id.srt = Indonesia) bila token punya scope youtube.force-ssl."""
+    from googleapiclient.errors import HttpError
+    from googleapiclient.http import MediaFileUpload
+    from ..google_auth import CAPTION_SCOPE
+    out = {}
+    srts = sorted(RENDERS_DRAFT.glob(f"{vid}.*.srt"))
+    if not srts or not video_id:
+        return out
+    creds = getattr(yt._http, "credentials", None)
+    has = CAPTION_SCOPE in (getattr(creds, "scopes", None) or [])
+    for p in srts:
+        lang = p.suffixes[-2].lstrip(".")
+        if not has:
+            out[lang] = "dilewati: token belum punya izin subtitle (youtube.force-ssl)"
+            continue
+        try:
+            yt.captions().insert(part="snippet", body={"snippet": {"videoId": video_id, "language": lang,
+                                                                   "name": {"id": "Indonesia"}.get(lang, lang)}},
+                                 media_body=MediaFileUpload(str(p), mimetype="application/octet-stream")).execute()
+            out[lang] = "ok"
+        except HttpError as e:
+            out[lang] = f"gagal: HTTP {e.resp.status} {e.reason}"
+            log.error("subtitle %s %s: %s", vid, lang, out[lang])
+    return out
 
 
 def _credentials():
@@ -138,7 +168,8 @@ def upload(vid: str, body: dict) -> dict:
     yt = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
     mp4 = RENDERS_DRAFT / f"{vid}.mp4"
     media = MediaFileUpload(str(mp4), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
-    req = yt.videos().insert(part="snippet,status", body=body, media_body=media, notifySubscribers=False)
+    parts = "snippet,status" + (",localizations" if body.get("localizations") else "")
+    req = yt.videos().insert(part=parts, body=body, media_body=media, notifySubscribers=False)
     resp = None
     while resp is None:
         status, resp = req.next_chunk()
@@ -158,6 +189,7 @@ def upload(vid: str, body: dict) -> dict:
         except HttpError as e:
             thumb_res = f"gagal: HTTP {e.resp.status} {e.reason}"
             log.error("thumbnail %s: %s", vid, thumb_res)
+    caps = upload_captions(yt, resp.get("id"), vid)
     st, sn = resp.get("status", {}), resp.get("snippet", {})
     record = {"id": vid, "youtube_video_id": resp.get("id"), "privacy": st.get("privacyStatus"),
               "response_status": {k: st.get(k) for k in ("uploadStatus", "privacyStatus", "selfDeclaredMadeForKids",
@@ -166,7 +198,8 @@ def upload(vid: str, body: dict) -> dict:
               "title_ok": sn.get("title") == body["snippet"]["title"],
               "description_ok": sn.get("description") == body["snippet"]["description"],
               "studio": f"https://studio.youtube.com/video/{resp.get('id')}/edit",
-              "requested_privacy": want, "thumbnail": thumb_res,
+              "requested_privacy": want, "thumbnail": thumb_res, "captions": caps,
+              "localizations": sorted((resp.get("localizations") or body.get("localizations") or {}).keys()),
               "publish_at": st.get("publishAt"), "requested_publish_at": body["status"].get("publishAt"),
               "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
               "sha256": hashlib.sha256(mp4.read_bytes()).hexdigest()}

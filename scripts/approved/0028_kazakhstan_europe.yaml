@@ -81,3 +81,15 @@ scenes:
       headline: "Your turn"
       highlight:
         - {select: {name: Kazakhstan}, color: accent, label: Kazakhstan, label_color: accent}
+
+# Terjemahan Indonesia (judul/deskripsi YouTube + subtitle .srt terpisah); suara tetap bahasa Inggris.
+lang_id:
+  title: "Apakah Kazakhstan lebih besar dari Eropa Barat? #peta #geografi"
+  description: "Diukur dengan proyeksi luas-sama (data Natural Earth, hanya daratan Eropa dan pulau terdekat): Kazakhstan sekitar {kz_mkm2} juta km²; Prancis, Spanyol, Jerman, Italia, Inggris, dan Polandia bersama-sama sekitar {six_mkm2} juta km², jadi Kazakhstan sekitar {kz_six} kali luas gabungan mereka."
+  narration:
+    - "Kazakhstan lebih besar dari {n_six} negara besar Eropa digabung."
+    - "Lihat. Kita geser ke atas Eropa Barat, dengan skala asli."
+    - "Lebih besar dari Prancis, Spanyol, Jerman, Italia, Inggris, dan Polandia digabung."
+    - "Luas Kazakhstan sekitar {kz_mkm2} juta kilometer persegi. Keenam negara itu, sekitar {six_mkm2} juta."
+    - "Jadi Kazakhstan sekitar {kz_six} kali luas gabungan mereka."
+    - "Negara mana yang mau dibandingkan berikutnya? Tulis di komentar."

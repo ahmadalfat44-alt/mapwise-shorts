@@ -5,6 +5,7 @@
 import argparse
 import json
 import os
+import re
 import logging
 import shutil
 import sys
@@ -85,6 +86,43 @@ def thumbnail(spec, fs, fx, out_path):
     img = img.convert("RGB").resize((1280, 720), Image.LANCZOS)
     img.save(out_path, quality=90)
     return {"path": str(out_path), "size": img.size, "bytes": out_path.stat().st_size}
+
+
+def _srt_ts(t: float) -> str:
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def write_srt_id(spec, scenes, fx, starts, speech, out_path):
+    """Subtitle Indonesia (file .srt terpisah, tidak dibakar ke video) dari spec lang_id.narration per scene."""
+    tr = (spec.get("lang_id") or {}).get("narration")
+    if not tr:
+        if out_path.exists():
+            out_path.unlink()
+        return None
+    if len(tr) != len(scenes):
+        raise ValueError(f"lang_id.narration punya {len(tr)} baris, scene ada {len(scenes)}")
+    tr = [fill(x, fx) for x in tr]
+    if "subscribe" in scenes[-1]["narration"].lower() and "subscribe" not in tr[-1].lower():
+        tr[-1] = tr[-1].rstrip() + " Dan subscribe untuk kejutan peta lainnya."
+    cues = []
+    for text, f0, sp in zip(tr, starts, speech):
+        chunks = []
+        for sent in re.split(r"(?<=[.?!])\s+", text.strip()):   # per kalimat, lalu potongan <= 8 kata seimbang
+            w = sent.split()
+            k = max(1, -(-len(w) // 8))
+            size = -(-len(w) // k)
+            chunks += [" ".join(w[i:i + size]) for i in range(0, len(w), size)]
+        total = sum(len(c) for c in chunks) or 1
+        t = f0 / FPS
+        for c in chunks:   # waktu sebanding jumlah huruf
+            d = sp * len(c) / total
+            cues.append((t, t + d, c))
+            t += d
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text("\n".join(f"{k}\n{_srt_ts(a)} --> {_srt_ts(b)}\n{c}\n" for k, (a, b, c) in enumerate(cues, 1)),
+                        encoding="utf-8")
+    return {"path": str(out_path), "cues": len(cues)}
 
 
 def build(spec_path, voice=None, encoder="qsv") -> dict:
@@ -216,6 +254,10 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
                         motion_plan=(plan, sum(x[1] for x in plan)) if use_motion else None)
     timings["encode"] = time.perf_counter() - t
     log.info("encode: %s -> %s", enc["encoder"], out)
+
+    srt_id = write_srt_id(spec, scenes, fx, starts, speech, RENDERS_DRAFT / f"{vid}.id.srt")
+    if srt_id:
+        log.info("subtitle Indonesia: %s", srt_id)
 
     thumb = None
     if spec.get("thumbnail"):

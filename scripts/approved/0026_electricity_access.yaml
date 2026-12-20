@@ -90,3 +90,16 @@ scenes:
       view: africa
       headline: "Your turn"
       legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
+
+# Terjemahan Indonesia (judul/deskripsi YouTube + subtitle .srt terpisah); suara tetap bahasa Inggris.
+lang_id:
+  title: "Di mana orang masih hidup tanpa listrik? #data #peta"
+  description: "Akses listrik, % penduduk, {year} (Bank Dunia): dunia {world_value}%, jadi sekitar {no_access_pct}% belum punya akses. {n_ge} ekonomi mencatat {full_pct}%. Terendah: {low1_name} {low1_value}%, {low2_name} {low2_value}%, {low3_name} {low3_value}%."
+  narration:
+    - "Di {low1_name}, cuma sekitar {low1_value} persen penduduk yang punya listrik di rumah."
+    - "Tahun {year}, sekitar {world_value} persen penduduk dunia sudah punya akses listrik."
+    - "Artinya sekitar {no_access_pct} persen masih belum."
+    - "{n_ge} ekonomi mencatat akses {full_pct} persen."
+    - "Angka terendah ada di {low1_name}, sekitar {low1_value} persen, lalu {low2_name} dan {low3_name}."
+    - "Ini daftar paling bawah, berdampingan."
+    - "Listrik di tempatmu sering mati nggak? Tulis di komentar."

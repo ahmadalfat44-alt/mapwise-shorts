@@ -1,6 +1,6 @@
 {
   "id": "0026_electricity_access",
-  "generated_at": "2026-12-19T21:54:11+00:00",
+  "generated_at": "2026-12-20T00:34:20+00:00",
   "facts": {
     "year": {
       "kind": "number",
@@ -11,7 +11,7 @@
       "unit": "",
       "method": "tahun terbaru dengan cakupan >= 95% ekonomi (215 dari 215 yang punya data 10 tahun terakhir)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "n_economies": {
@@ -23,7 +23,7 @@
       "unit": "",
       "method": "jumlah ekonomi ber-data tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top1_name": {
@@ -32,7 +32,7 @@
       "display": "Albania",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top1_value": {
@@ -44,7 +44,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top1_iso3": {
@@ -53,7 +53,7 @@
       "display": "ALB",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top2_name": {
@@ -62,7 +62,7 @@
       "display": "Algeria",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top2_value": {
@@ -74,7 +74,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top2_iso3": {
@@ -83,7 +83,7 @@
       "display": "DZA",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top3_name": {
@@ -92,7 +92,7 @@
       "display": "Andorra",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top3_value": {
@@ -104,7 +104,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top3_iso3": {
@@ -113,7 +113,7 @@
       "display": "AND",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top4_name": {
@@ -122,7 +122,7 @@
       "display": "Antigua and Barbuda",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top4_value": {
@@ -134,7 +134,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top4_iso3": {
@@ -143,7 +143,7 @@
       "display": "ATG",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top5_name": {
@@ -152,7 +152,7 @@
       "display": "Armenia",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top5_value": {
@@ -164,7 +164,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "top5_iso3": {
@@ -173,7 +173,7 @@
       "display": "ARM",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low1_name": {
@@ -182,7 +182,7 @@
       "display": "South Sudan",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low1_value": {
@@ -194,7 +194,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low1_iso3": {
@@ -203,7 +203,7 @@
       "display": "SDS",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low2_name": {
@@ -212,7 +212,7 @@
       "display": "Chad",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low2_value": {
@@ -224,7 +224,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low2_iso3": {
@@ -233,7 +233,7 @@
       "display": "TCD",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low3_name": {
@@ -242,7 +242,7 @@
       "display": "Malawi",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low3_value": {
@@ -254,7 +254,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low3_iso3": {
@@ -263,7 +263,7 @@
       "display": "MWI",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low4_name": {
@@ -272,7 +272,7 @@
       "display": "Central African Republic",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low4_value": {
@@ -284,7 +284,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low4_iso3": {
@@ -293,7 +293,7 @@
       "display": "CAF",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low5_name": {
@@ -302,7 +302,7 @@
       "display": "Burundi",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low5_value": {
@@ -314,7 +314,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "low5_iso3": {
@@ -323,7 +323,7 @@
       "display": "BDI",
       "method": "kode negara (untuk penanda peta)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "world_value": {
@@ -335,7 +335,7 @@
       "unit": "%",
       "method": "WDI EG.ELC.ACCS.ZS, tahun 2024, agregat WLD",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "gap": {
@@ -347,7 +347,7 @@
       "unit": "%",
       "method": "selisih nilai tertinggi dan terendah (mentah), dibulatkan",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "ge_threshold": {
@@ -359,7 +359,7 @@
       "unit": "",
       "method": "ambang (parameter)",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "n_ge": {
@@ -371,7 +371,7 @@
       "unit": "",
       "method": "jumlah ekonomi dengan nilai >= 100, WDI EG.ELC.ACCS.ZS, tahun 2024",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "no_access_pct": {
@@ -383,7 +383,7 @@
       "unit": "%",
       "method": "turunan: 100 - world_value",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     },
     "full_pct": {
@@ -395,7 +395,7 @@
       "unit": "%",
       "method": "turunan: ge_threshold",
       "source": "world_bank_wdi",
-      "accessed": "2026-12-19",
+      "accessed": "2026-12-20",
       "data_year": 2024
     }
   }

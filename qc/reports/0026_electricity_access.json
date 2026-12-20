@@ -1,7 +1,7 @@
 {
   "id": "0026_electricity_access",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0026_electricity_access.mp4",
-  "checked_at": "2026-12-19T21:54:42+00:00",
+  "checked_at": "2026-12-20T00:34:55+00:00",
   "passed_automatic": true,
   "n_checks": 33,
   "n_failed": 0,
@@ -83,7 +83,7 @@
       "group": "teknis",
       "check": "loudness -14 ±0,5 LUFS",
       "ok": true,
-      "value": -14.0,
+      "value": -14.3,
       "expected": "-14.5..-13.5",
       "severity": "error"
     },
@@ -312,11 +312,11 @@
   ],
   "technical": {
     "duration": 29.767,
-    "lufs": -14.0,
+    "lufs": -14.3,
     "true_peak": -2.4,
     "max_volume": -2.4,
-    "size_bytes": 3031732,
-    "bit_rate": 814799
+    "size_bytes": 3027435,
+    "bit_rate": 813644
   },
   "speech": {
     "wer": 0.0116,

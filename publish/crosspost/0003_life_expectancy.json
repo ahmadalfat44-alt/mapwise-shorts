@@ -1,0 +1,9 @@
+{
+  "id": "0003_life_expectancy",
+  "tiktok": {
+    "status": "error",
+    "error": "refresh token TikTok ditolak: invalid_grant Refresh token is invalid or expired.",
+    "at": "2026-12-20T18:45:15+00:00",
+    "attempts": 1
+  }
+}

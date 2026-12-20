@@ -1,0 +1,45 @@
+# Baca retensi audiens dari YouTube Analytics (read-only). Hasil disimpan sebagai artifact, tidak di-commit.
+name: retention
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["mapwise/analytics/**", ".github/workflows/retention.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  retention:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Pasang paket Google API
+        run: pip install -q google-api-python-client google-auth google-auth-oauthlib pyyaml
+      - name: Siapkan token
+        env:
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+        run: |
+          mkdir -p config && umask 077
+          printf '%s' "$TOKEN_JSON" > config/token.json
+          printf '%s' "$CLIENT_JSON" > config/client_secret.json
+      - name: Ambil retensi
+        run: python -m mapwise.analytics.retention
+      - name: Hapus kredensial
+        if: always()
+        run: rm -rf config
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: retention-${{ github.run_id }}
+          path: analytics/retention/
+          retention-days: 30
+          if-no-files-found: warn

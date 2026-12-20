@@ -314,6 +314,9 @@ def text_layer(img: Image.Image, v: dict, t: float, labels_px=(), subhead=None) 
 def caption_layer(img: Image.Image, text: str) -> tuple[Image.Image, int]:
     """Bakar subtitle; kembalikan (gambar, y bawah subtitle) untuk QC area aman."""
     img = img.copy()
+    hi = None
+    if isinstance(text, tuple):   # (frasa, indeks kata aktif): subtitle karaoke
+        text, hi = text
     if not text:
         return img, 0
     d = ImageDraw.Draw(img)
@@ -333,9 +336,18 @@ def caption_layer(img: Image.Image, text: str) -> tuple[Image.Image, int]:
             break
         size -= 6
     y = CAPTION_TOP
+    k = 0
     for ln in lines:
         w = d.textlength(ln, font=f)
-        d.text(((W - w) / 2, y), ln, font=f, fill="#ffffff", stroke_width=8, stroke_fill="#000000")
+        if hi is None:
+            d.text(((W - w) / 2, y), ln, font=f, fill="#ffffff", stroke_width=8, stroke_fill="#000000")
+        else:
+            x, space = (W - w) / 2, d.textlength(" ", font=f)
+            for word in ln.split():
+                col = THEME["accent"] if k == hi else "#ffffff"
+                d.text((x, y), word, font=f, fill=col, stroke_width=8, stroke_fill="#000000")
+                x += d.textlength(word, font=f) + space
+                k += 1
         y += int(size * 1.2)
     return img, y
 

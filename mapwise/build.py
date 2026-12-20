@@ -151,7 +151,8 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     log.info("fakta: %s", fx)
     scenes = [_fill_deep(sc, fx) for sc in spec["scenes"]]
     # ajakan subscribe di akhir setiap Short (keputusan pemilik 2026-12-20); spec bisa mematikan dengan cta: false
-    if not long_form and spec.get("cta", True) and "subscribe" not in scenes[-1]["narration"].lower():
+    # suara CTA default mati (analisa retensi 2026-12-20: penutup harus loop); teks "SUBSCRIBE" tetap tampil
+    if not long_form and spec.get("cta_voice", False) and "subscribe" not in scenes[-1]["narration"].lower():
         scenes[-1]["narration"] = scenes[-1]["narration"].rstrip() + " And subscribe for more map surprises."
     timings["facts"] = time.perf_counter() - t
     chapter_names, cur = [], None   # bab: scene dengan field 'chapter' memulai bab baru
@@ -216,8 +217,9 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
         holds.append({"scene": i, "max_hold_sec": round(max(min(b, dur) - a for a, b, _ in segs), 2)})
         disp_log.append({"visible": list(maps.LAST_DISPUTED), "styled": bool(maps.LAST_DISPUTED)})
         wt = align.align(sc["narration"], whisper[i - 1], speech[i - 1])
-        caps = captions.timed_aligned(sc["narration"], wt, dur)
-        cap_log.append([(round(a, 2), round(b, 2), c) for a, b, c in caps])
+        caps = (captions.timed_aligned if long_form else captions.timed_words)(sc["narration"], wt, dur)
+        cap_log.append([(round(a, 2), round(b, 2), c if isinstance(c, str) else c[0]) for a, b, c in caps
+                        if isinstance(c, str) or c[1] == 0])
         cuts = sorted({0.0, dur, *[s[0] for s in segs], *[s[1] for s in segs],
                        *[c[0] for c in caps], *[c[1] for c in caps]})
         cuts = [c for c in cuts if 0 <= c <= dur]

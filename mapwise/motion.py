@@ -21,7 +21,8 @@ from .paths import FFMPEG
 
 log = logging.getLogger("mapwise")
 
-HOOK_ZOOM, SCENE_ZOOM = 0.10, 0.05      # tambahan zoom dari awal ke akhir scene
+HOOK_ZOOM, SCENE_ZOOM = 0.28, 0.07      # tambahan zoom dari awal ke akhir scene (hook: "masuk" ke tempatnya)
+HOOK_DIVE_SEC = 1.4                     # hook: sebagian besar zoom terjadi di 1,4 dtk pertama
 PUNCH, PUNCH_FRAMES = 0.06, 6           # zoom ekstra di frame pertama scene, hilang dalam ~0,2 dtk
 DRIFT_PX = 18                           # geser horizontal per scene (bergantian kiri/kanan)
 BAR_H = 8
@@ -31,17 +32,45 @@ def _ease(p: float) -> float:
     return p * p * (3 - 2 * p)
 
 
-def zoom_box(scene_i: int, k: int, n: int) -> tuple[float, float, float, float, float]:
-    """Kotak sumber (x0, y0, x1, y1) di dalam MAP_BOX untuk frame k dari n pada scene_i, plus zoom-nya."""
+_FOCUS = {}
+
+
+def focus(img: Image.Image, key) -> tuple[float, float] | None:
+    """Titik pusat area berwarna aksen (subjek yang disorot) di dalam peta; None bila tidak ada."""
+    if key not in _FOCUS:
+        x0, y0, x1, y1 = maps.MAP_BOX
+        a = np.asarray(img.crop((x0, y0, x1, y1)).resize(((x1 - x0) // 4, (y1 - y0) // 4)), dtype=np.int16)
+        acc = np.array([0xF5, 0xA5, 0x24])
+        m = np.abs(a - acc).sum(axis=2) < 60
+        if m.sum() < 12:
+            _FOCUS[key] = None
+        else:
+            ys, xs = np.nonzero(m)
+            _FOCUS[key] = (x0 + xs.mean() * 4, y0 + ys.mean() * 4)
+    return _FOCUS[key]
+
+
+def zoom_box(scene_i: int, k: int, n: int, fc=None) -> tuple[float, float, float, float, float]:
+    """Kotak sumber (x0, y0, x1, y1) di dalam MAP_BOX untuk frame k dari n pada scene_i, plus zoom-nya.
+    Kamera bergerak ke subjek berwarna aksen (fc) sambil zoom; tanpa subjek: geser pelan kiri/kanan."""
     x0, y0, x1, y1 = maps.MAP_BOX
     w, h = x1 - x0, y1 - y0
     p = k / max(1, n - 1)
-    z = 1.0 + (HOOK_ZOOM if scene_i == 0 else SCENE_ZOOM) * _ease(p)
-    if k < PUNCH_FRAMES:
+    if scene_i == 0:   # hook: dive cepat ke subjek, lalu terus pelan
+        q = min(1.0, k / (HOOK_DIVE_SEC * maps.FPS))
+        e = 0.8 * (1 - (1 - q) ** 3) + 0.2 * _ease(p)
+    else:
+        e = _ease(p)
+    z = 1.0 + (HOOK_ZOOM if scene_i == 0 else SCENE_ZOOM) * e
+    if k < PUNCH_FRAMES and scene_i > 0:
         z += PUNCH * (1 - k / PUNCH_FRAMES) ** 2
     bw, bh = w / z, h / z
-    cx = x0 + w / 2 + (1 if scene_i % 2 else -1) * DRIFT_PX * _ease(p)
-    cy = y0 + h / 2
+    if fc:
+        cx = x0 + w / 2 + (fc[0] - (x0 + w / 2)) * min(1.0, e * 1.2)
+        cy = y0 + h / 2 + (fc[1] - (y0 + h / 2)) * min(1.0, e * 1.2)
+    else:
+        cx = x0 + w / 2 + (1 if scene_i % 2 else -1) * DRIFT_PX * e
+        cy = y0 + h / 2
     bx0 = min(max(cx - bw / 2, x0), x1 - bw)
     by0 = min(max(cy - bh / 2, y0), y1 - bh)
     return bx0, by0, bx0 + bw, by0 + bh, z
@@ -81,9 +110,9 @@ def _cta(d: ImageDraw.ImageDraw, k: int):
 
 
 def frame(img: Image.Image, scene_i: int, k: int, n: int, progress: float, last: bool = False,
-          legend: bool = False) -> bytes:
+          legend: bool = False, fc=None) -> bytes:
     x0, y0, x1, y1 = maps.MAP_BOX
-    bx0, by0, bx1, by1, _ = zoom_box(scene_i, k, n)
+    bx0, by0, bx1, by1, _ = zoom_box(scene_i, k, n, fc)
     out = img.copy()
     region = img.resize((x1 - x0, y1 - y0), Image.BILINEAR, box=(bx0, by0, bx1, by1))
     out.paste(region, (x0, y0))
@@ -137,13 +166,17 @@ def encode(plan: list[tuple], total_frames: int, audio_wav: str, out_mp4: str, v
     log.debug("RUN %s", " ".join(cmd))
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     done, cur_path, cur_img = 0, None, None
+    scene_fc = {}   # satu titik fokus per scene (dari frame pertamanya) agar kamera tidak melompat
     last_scene = max(x[2] for x in plan)
     try:
         for path, nf, si, k0, sn, lg in plan:
             if path != cur_path:
                 cur_img, cur_path = Image.open(path).convert("RGB"), path
+            if si not in scene_fc:
+                scene_fc[si] = focus(cur_img, path)
             for j in range(nf):
-                p.stdin.write(frame(cur_img, si, k0 + j, sn, (done + 1) / total_frames, si == last_scene, lg))
+                p.stdin.write(frame(cur_img, si, k0 + j, sn, (done + 1) / total_frames, si == last_scene, lg,
+                                     scene_fc[si]))
                 done += 1
         p.stdin.close()
     except BrokenPipeError:

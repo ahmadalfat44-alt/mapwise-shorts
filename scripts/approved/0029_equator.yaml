@@ -1,114 +1,114 @@
 # Mapwise Short 0029 (quirks, ide #28). Natural Earth 1:10m: perpotongan garis lintang 0° dengan poligon negara (dihitung sendiri).
+# Disusun ulang 2026-12-20 sesuai analisa retensi: hook tanpa jawaban, reveal di detik 4-9, 20-25 dtk, penutup loop.
 id: 0029_equator
-title: "Which countries does the equator actually cross?"
-youtube_title: "Which countries does the equator cross? #maps #geography"
+title: Which countries does the equator actually cross?
+youtube_title: 'Which countries does the equator cross? #maps #geography'
 pillar: quirks
 voice: af_heart
 speed: 1.0
-sources_used: [natural_earth, inter_font, kokoro_tts]
+sources_used:
+- natural_earth
+- inter_font
+- kokoro_tts
 facts:
   type: line_crossing
   lat: 0
-description: >
-  On detailed Natural Earth country polygons, the equator crosses {n_countries} countries: {c6_name}, {c5_name}, {c1_name}, {c7_name}, {c9_name},
-  {c3_name}, {c8_name}, {c4_name}, {c10_name} and {c2_name}. {c1_name} has the longest stretch (about {c1_km} km). About {sea_pct}% of the
-  equator lies outside any country's polygon (open sea). Very small islands not in the data are not counted.
-sources:
-  - "Map data: Natural Earth 1:10m (public domain). Crossings and lengths calculated by Mapwise (geodesic, WGS84)."
-hashtags: ["#Shorts", "#maps", "#geography", "#equator"]
-scenes:
-  - narration: "The equator crosses just {n_countries} countries. Can you name them?"
-    visual:
-      type: map
-      proj: equal_earth
-      view: world
-      headline: "Just {n_countries} countries"
-      lines:
-        - {extra: line, color: accent2, width: 2}
-  - narration: "On our map data, it passes through {n_countries} countries."
-    visual:
-      type: map
-      proj: equal_earth
-      view: equator_band
-      headline: "{n_countries} countries"
-      highlight_extra:
-        - {extra: cross_iso3, color: accent}
-      lines:
-        - {extra: line, color: accent2, width: 2}
-  - narration: "In South America: {c6_name}, {c5_name} and {c1_name}."
-    visual:
-      type: map
-      proj: sa_laea
-      view: south_america
-      headline: "South America"
-      highlight_extra:
-        - {extra: cross_iso3, color: accent}
-      lines:
-        - {extra: line, color: accent2, width: 3}
-  - narration: "In Africa: {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name} and {c10_name}."
-    visual:
-      type: map
-      proj: africa_laea
-      view: africa
-      headline: "Africa"
-      highlight_extra:
-        - {extra: cross_iso3, color: accent}
-      lines:
-        - {extra: line, color: accent2, width: 3}
-  - narration: "And in Asia, only {c2_name}."
-    visual:
-      type: map
-      proj: sea_laea
-      view: indonesia
-      headline: "Asia"
-      highlight_extra:
-        - {extra: cross_iso3, color: accent}
-      lines:
-        - {extra: line, color: accent2, width: 3}
-  - narration: "{c1_name} has the longest stretch, about {c1_km} kilometers."
-    visual:
-      type: ranking
-      headline: "Longest stretch"
-      subhead: "Km of equator inside each country"
-      reveal: 2.0
-      axis_min: 0
-      items:
-        - {label: "{c1_name}", value: "{c1_km}", highlight: true}
-        - {label: "{c2_name}", value: "{c2_km}"}
-        - {label: "{c3_name}", value: "{c3_km}"}
-        - {label: "{c4_name}", value: "{c4_km}"}
-        - {label: "{c5_name}", value: "{c5_km}"}
-  - narration: "Still, about {sea_pct} percent of the equator runs over open sea."
-    visual:
-      type: map
-      proj: equal_earth
-      view: world
-      headline: "Mostly sea"
-      big_text: "{sea_pct}%"
-      big_sub: "of the equator is open sea"
-      lines:
-        - {extra: line, color: accent2, width: 2}
-  - narration: "Have you ever stood on the equator? Tell me in the comments."
-    visual:
-      type: map
-      proj: equal_earth
-      view: equator_band
-      headline: "Your turn"
-      highlight_extra:
-        - {extra: cross_iso3, color: accent}
-      lines:
-        - {extra: line, color: accent2, width: 2}
+description: 'On detailed Natural Earth country polygons, the equator crosses {n_countries} countries: {c6_name}, {c5_name}, {c1_name}, {c7_name},
+  {c9_name}, {c3_name}, {c8_name}, {c4_name}, {c10_name} and {c2_name}. {c1_name} has the longest stretch (about {c1_km} km). About {sea_pct}%
+  of the equator lies outside any country''s polygon (open sea). Very small islands not in the data are not counted.
 
-# Terjemahan Indonesia (judul/deskripsi YouTube + subtitle .srt terpisah); suara tetap bahasa Inggris.
+  '
+sources:
+- 'Map data: Natural Earth 1:10m (public domain). Crossings and lengths calculated by Mapwise (geodesic, WGS84).'
+hashtags:
+- '#Shorts'
+- '#maps'
+- '#geography'
+- '#equator'
+scenes:
+- narration: The equator crosses only {n_countries} countries. Can you name them all?
+  visual:
+    type: map
+    proj: equal_earth
+    view: world
+    headline: Only {n_countries} countries
+    lines:
+    - extra: line
+      color: accent2
+      width: 2
+- narration: 'In South America: {c6_name}, {c5_name} and {c1_name}.'
+  visual:
+    type: map
+    proj: sa_laea
+    view: south_america
+    headline: South America
+    highlight_extra:
+    - extra: cross_iso3
+      color: accent
+    lines:
+    - extra: line
+      color: accent2
+      width: 3
+- narration: 'In Africa: {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name} and {c10_name}.'
+  visual:
+    type: map
+    proj: africa_laea
+    view: africa
+    headline: Africa
+    highlight_extra:
+    - extra: cross_iso3
+      color: accent
+    lines:
+    - extra: line
+      color: accent2
+      width: 3
+- narration: 'And in Asia, only one country: {c2_name}.'
+  visual:
+    type: map
+    proj: sea_laea
+    view: indonesia
+    headline: Asia
+    highlight_extra:
+    - extra: cross_iso3
+      color: accent
+    lines:
+    - extra: line
+      color: accent2
+      width: 3
+- narration: The rest, about {sea_pct} percent of the line, is ocean.
+  visual:
+    type: map
+    proj: equal_earth
+    view: world
+    headline: Mostly sea
+    big_text: '{sea_pct}%'
+    big_sub: of the equator is open sea
+    lines:
+    - extra: line
+      color: accent2
+      width: 2
+- narration: How many of the {n_countries} did you get? Watch again.
+  visual:
+    type: map
+    proj: equal_earth
+    view: equator_band
+    headline: Your score?
+    highlight_extra:
+    - extra: cross_iso3
+      color: accent
+    lines:
+    - extra: line
+      color: accent2
+      width: 2
 lang_id:
-  title: "Negara mana saja yang dilewati garis khatulistiwa? #peta #geografi"
-  description: "Pada poligon negara Natural Earth yang detail, garis khatulistiwa melewati {n_countries} negara: {c6_name}, {c5_name}, {c1_name}, {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name}, {c10_name}, dan {c2_name}. {c1_name} punya bentangan terpanjang (sekitar {c1_km} km). Sekitar {sea_pct}% khatulistiwa berada di luar poligon negara mana pun (laut lepas). Pulau sangat kecil yang tidak ada di data tidak dihitung."
+  title: 'Negara mana saja yang dilewati garis khatulistiwa? #peta #geografi'
+  description: 'Pada poligon negara Natural Earth yang detail, garis khatulistiwa melewati {n_countries} negara: {c6_name}, {c5_name}, {c1_name},
+    {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name}, {c10_name}, dan {c2_name}. {c1_name} punya bentangan terpanjang (sekitar {c1_km} km).
+    Sekitar {sea_pct}% khatulistiwa berada di luar poligon negara mana pun (laut lepas). Pulau sangat kecil yang tidak ada di data tidak dihitung.'
   narration:
-    - "Garis khatulistiwa cuma melewati {n_countries} negara. Bisa sebutkan?"
-    - "Menurut data peta kami, garis ini melewati {n_countries} negara."
-    - "Di Amerika Selatan: {c6_name}, {c5_name}, dan {c1_name}."
-    - "Di Afrika: {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name}, dan {c10_name}."
-    - "Dan di Asia, cuma {c2_name}."
-    - "{c1_name} punya bentangan terpanjang, sekitar {c1_km} kilometer."
-    - "Tapi sekitar {sea_pct} persen khatulistiwa ada di atas laut lepas."
-    - "Kamu pernah berdiri di garis khatulistiwa? Tulis di komentar."
+  - Garis khatulistiwa cuma melewati {n_countries} negara. Bisa sebutkan semuanya?
+  - 'Amerika Selatan: {c6_name}, {c5_name}, dan {c1_name}.'
+  - 'Afrika: {c7_name}, {c9_name}, {c3_name}, {c8_name}, {c4_name}, dan {c10_name}.'
+  - 'Dan di Asia, cuma satu: {c2_name}.'
+  - Sisanya, sekitar {sea_pct} persen garis itu, adalah laut lepas.
+  - Berapa dari {n_countries} negara yang kamu tebak benar? Tonton lagi.

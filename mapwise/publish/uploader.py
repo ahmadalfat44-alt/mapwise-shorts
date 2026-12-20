@@ -7,7 +7,9 @@ Pengaman (tidak bisa dimatikan lewat argumen):
 - privacyStatus SELALU "private" (default API bila kosong adalah public, maka selalu diisi eksplisit);
   satu-satunya pengecualian: "public" bila pemilik membuat qc/approvals/<id>.public_ok SELAIN <id>.approved
   (persetujuan publik per video, tidak berlaku untuk video lain);
-- tidak ada publishAt / penjadwalan;
+- publishAt hanya bila automation.yaml auto_public_schedule: true (keputusan pemilik 2026-12-20) DAN ada
+  qc/approvals/<id>.schedule (ditulis tools/ci_run.py hanya untuk video QC 0 gagal/0 peringatan); status tetap
+  private sampai YouTube menayangkannya pada waktu itu;
 - satu video per perintah;
 - menolak jalan bila QC belum lolos penuh (n_failed == 0 dan >= 28 cek) atau belum ada
   qc/approvals/<id>.approved yang dibuat pemilik;
@@ -40,6 +42,20 @@ def allowed_privacy(vid: str) -> str:
 log = logging.getLogger("mapwise.publish")
 
 
+def scheduled_at(vid: str) -> str | None:
+    """Waktu tayang (ISO UTC) bila jadwal otomatis aktif dan ada <id>.schedule yang masih di masa depan."""
+    import yaml
+    cfg_p = ROOT / "automation.yaml"
+    cfg = (yaml.safe_load(cfg_p.read_text(encoding="utf-8")) or {}) if cfg_p.exists() else {}
+    f = APPROVALS / f"{vid}.schedule"
+    if not cfg.get("auto_public_schedule") or not f.exists() or not (APPROVALS / f"{vid}.approved").exists():
+        return None
+    when = datetime.fromisoformat(f.read_text(encoding="utf-8").strip().replace("Z", "+00:00"))
+    if (when - datetime.now(timezone.utc)).total_seconds() < 15 * 60:
+        return None
+    return when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def gates(vid: str) -> list[dict]:
     """Semua syarat sebelum upload. Upload hanya jalan bila semua ok."""
     out = []
@@ -68,7 +84,8 @@ def gates(vid: str) -> list[dict]:
     g("persetujuan pemilik", appr.exists(), str(appr) if appr.exists() else f"belum ada: {appr}")
     g("client_secret.json tersedia", CLIENT_SECRET.exists(), "ada" if CLIENT_SECRET.exists() else "belum ada")
     g("status privasi yang akan dipakai", True, allowed_privacy(vid) + (" (ada .public_ok dari pemilik)"
-      if allowed_privacy(vid) == PUBLIC else ""))
+      if allowed_privacy(vid) == PUBLIC else "") + (f", tayang publik terjadwal {scheduled_at(vid)}"
+      if allowed_privacy(vid) != PUBLIC and scheduled_at(vid) else ""))
     return out
 
 
@@ -78,7 +95,7 @@ def build_body(vid: str) -> dict:
     tags += ["maps", "geography", "data"]
     tags = list(dict.fromkeys(tags))  # unik, urutan tetap
     synthetic = bool(meta.get("ai_disclosure", {}).get("altered_or_synthetic_realistic", False))
-    return {
+    body = {
         "snippet": {
             "title": meta["title"][:100],
             "description": meta["description"][:5000],
@@ -95,11 +112,15 @@ def build_body(vid: str) -> dict:
             "license": "youtube",
         },
     }
+    when = scheduled_at(vid)
+    if when and body["status"]["privacyStatus"] == FORCED_PRIVACY:
+        body["status"]["publishAt"] = when   # API: publishAt hanya berlaku untuk video private
+    return body
 
 
 def _assert_safe(body: dict, vid: str):
     st = body["status"]
-    if st.get("privacyStatus") != allowed_privacy(vid) or "publishAt" in st:
+    if st.get("privacyStatus") != allowed_privacy(vid) or ("publishAt" in st and st["publishAt"] != scheduled_at(vid)):
         raise RuntimeError("Pengaman: status privasi tidak sesuai persetujuan, atau ada jadwal")
 
 
@@ -123,6 +144,8 @@ def upload(vid: str, body: dict) -> dict:
         status, resp = req.next_chunk()
         if status:
             log.info("upload %d%%", int(status.progress() * 100))
+    if body["status"].get("publishAt") and not resp.get("status", {}).get("publishAt"):
+        log.error("PERINGATAN: jadwal tayang tidak diterima API; video tetap private")
     if resp.get("status", {}).get("privacyStatus") != want:
         log.error("PERINGATAN: status privasi dari API bukan %s: %s", want, resp.get("status"))
     thumb = RENDERS_DRAFT / f"{vid}_thumb.jpg"
@@ -138,11 +161,13 @@ def upload(vid: str, body: dict) -> dict:
     st, sn = resp.get("status", {}), resp.get("snippet", {})
     record = {"id": vid, "youtube_video_id": resp.get("id"), "privacy": st.get("privacyStatus"),
               "response_status": {k: st.get(k) for k in ("uploadStatus", "privacyStatus", "selfDeclaredMadeForKids",
-                                                         "containsSyntheticMedia", "license", "embeddable")},
+                                                         "containsSyntheticMedia", "license", "embeddable",
+                                                         "publishAt")},
               "title_ok": sn.get("title") == body["snippet"]["title"],
               "description_ok": sn.get("description") == body["snippet"]["description"],
               "studio": f"https://studio.youtube.com/video/{resp.get('id')}/edit",
               "requested_privacy": want, "thumbnail": thumb_res,
+              "publish_at": st.get("publishAt"), "requested_publish_at": body["status"].get("publishAt"),
               "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
               "sha256": hashlib.sha256(mp4.read_bytes()).hexdigest()}
     QUEUE.mkdir(parents=True, exist_ok=True)

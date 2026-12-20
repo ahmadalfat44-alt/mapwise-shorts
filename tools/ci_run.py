@@ -10,7 +10,9 @@ Aturan upload (di atas semua gerbang uploader.py yang tetap berlaku):
 - persetujuan: qc/approvals/<id>.approved dari pemilik, ATAU persetujuan tetap pemilik lewat
   auto_approve_private: true di automation.yaml, yang hanya berlaku bila QC 0 gagal DAN 0 peringatan;
 - video dengan peringatan QC tidak diupload: dibuatkan qc/hold/<id>.hold untuk dicek pemilik;
-- status selalu private (uploader menolak public tanpa .public_ok, dan jalur ini tidak pernah membuatnya).
+- status private; bila auto_public_schedule: true (keputusan pemilik 2026-12-20) dan QC 0 gagal/0 peringatan tanpa
+  .sensitive_ok, ditulis qc/approvals/<id>.schedule = slot public_slots_utc berikutnya yang masih kosong, lalu
+  uploader mengirim publishAt sehingga YouTube menayangkannya publik pada slot itu. Jalur ini tidak membuat .public_ok.
 """
 import argparse
 import json
@@ -81,14 +83,58 @@ def run_one(vid: str, do_upload: bool, auto_ok: bool) -> dict:
         appr.write_text(f"auto-approved {now()} under owner's standing approval (automation.yaml "
                         f"auto_approve_private, decision 2026-12-18T16:36:39Z): private upload only, QC 0 failed / 0 warnings\n",
                         encoding="utf-8")
+    sched = maybe_schedule(vid, qc)
+    if sched:
+        res["jadwal"] = sched
     u = subprocess.run([PY, "-m", "mapwise.publish.uploader", vid], cwd=ROOT)
     rec_p = QUEUE / f"{vid}.uploaded.json"
     if u.returncode == 0 and rec_p.exists():
         rec = json.loads(rec_p.read_text(encoding="utf-8"))
-        res["upload"] = f"{rec['privacy']} {rec['studio']}"
+        res["upload"] = f"{rec['privacy']} {rec['studio']}" + (f" (tayang publik {rec['publish_at']})" if rec.get("publish_at") else "")
     else:
         res["upload"] = f"GAGAL (exit {u.returncode})"
     return res
+
+
+def load_cfg() -> dict:
+    import yaml
+    p = ROOT / "automation.yaml"
+    return (yaml.safe_load(p.read_text(encoding="utf-8")) or {}) if p.exists() else {}
+
+
+def next_slot(slots: list[str], taken: set[datetime], after: datetime) -> datetime:
+    from datetime import timedelta
+    day = after.replace(hour=0, minute=0, second=0, microsecond=0)
+    for d in range(60):
+        for hm in sorted(slots):
+            h, m = map(int, hm.split(":"))
+            t = day + timedelta(days=d, hours=h, minutes=m)
+            if t > after and t not in taken:
+                return t
+    raise RuntimeError("tidak ada slot kosong 60 hari ke depan")
+
+
+def maybe_schedule(vid: str, qc: dict) -> str | None:
+    """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC)."""
+    from datetime import timedelta
+    cfg = load_cfg()
+    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings"):
+        return None
+    if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
+        return None
+    taken, last = set(), datetime.now(timezone.utc)
+    for r in QUEUE.glob("*.uploaded.json"):
+        pa = json.loads(r.read_text(encoding="utf-8")).get("publish_at")
+        if pa:
+            t = datetime.fromisoformat(pa.replace("Z", "+00:00"))
+            taken.add(t)
+            last = max(last, t)
+    after = max(datetime.now(timezone.utc) + timedelta(hours=1), last)
+    t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
+    iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+    APPROVALS.mkdir(parents=True, exist_ok=True)
+    (APPROVALS / f"{vid}.schedule").write_text(iso + "\n", encoding="utf-8")
+    return iso
 
 
 def main():

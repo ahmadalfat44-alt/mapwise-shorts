@@ -469,6 +469,9 @@ def main() -> int:
                 rec[p] = out
                 res[p] = {"inbox": "draf di inbox TikTok", "published": "tayang"}[out["status"]] + \
                     (f" {out['permalink']}" if out.get("permalink") else "")
+                if p == "tiktok" and out["status"] == "inbox":
+                    # Mode draf tidak membawa caption: tampilkan supaya tinggal copy ke app TikTok.
+                    summary.append(f"\n### Caption TikTok untuk {v}\n\n```\n{caption(meta, 'tiktok')}\n```")
             except Exception as e:  # noqa: BLE001
                 prev = rec.get(p) or {}
                 rec[p] = {"status": "error", "error": str(e)[:300], "at": now(),
@@ -481,7 +484,7 @@ def main() -> int:
     print(text)
     summary.insert(0, text)
     if any(r.get("tiktok", {}).get("status") == "inbox" for r in map(record, vids)):
-        summary.append("\nDraf TikTok menunggu di inbox app TikTok: buka notifikasi, pilih sound bila mau, lalu Post.")
+        summary.append("\nDraf TikTok menunggu di inbox app TikTok: buka notifikasi, pilih sound bila mau, tempel caption di bawah, nyalakan label konten AI, lalu Post.")
     return 1 if bad else 0
 
 

@@ -26,16 +26,16 @@ sources:
   - "Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933); apparent size in Web Mercator (EPSG:3857)."
 hashtags: ["#Shorts", "#maps", "#geography", "#kazakhstan"]
 scenes:
-  - narration: "How big is Kazakhstan, really?"
+  - narration: "Kazakhstan is bigger than {n_six} big European countries combined."
     visual:
       type: map
       proj: mercator
       view: europe_asia
-      headline: "Kazakhstan"
+      headline: "Bigger than {n_six} countries"
       subhead: "Web Mercator map"
       highlight:
         - {select: {name: Kazakhstan}, color: accent, label: Kazakhstan, label_color: accent}
-  - narration: "Let's slide it over Western Europe, at true scale."
+  - narration: "Watch. Let's slide it over Western Europe, at true scale."
     visual:
       type: true_size
       proj: europe_laea

@@ -24,12 +24,12 @@ sources:
   - "Map data: Natural Earth (public domain)."
 hashtags: ["#Shorts", "#data", "#energy", "#maps"]
 scenes:
-  - narration: "Where do people still live without electricity at home?"
+  - narration: "In {low1_name}, only about {low1_value} percent of people have electricity at home."
     visual:
       type: choropleth
       proj: equal_earth
       view: world
-      headline: "Access to electricity"
+      headline: "Only {low1_value}% have power"
       subhead: "Share of people, {year}"
       legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
   - narration: "In {year}, about {world_value} percent of the world's people had access to electricity."

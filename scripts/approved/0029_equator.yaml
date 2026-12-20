@@ -17,12 +17,12 @@ sources:
   - "Map data: Natural Earth 1:10m (public domain). Crossings and lengths calculated by Mapwise (geodesic, WGS84)."
 hashtags: ["#Shorts", "#maps", "#geography", "#equator"]
 scenes:
-  - narration: "The equator wraps around the whole Earth. Which countries does it actually cross?"
+  - narration: "The equator crosses just {n_countries} countries. Can you name them?"
     visual:
       type: map
       proj: equal_earth
       view: world
-      headline: "The equator"
+      headline: "Just {n_countries} countries"
       lines:
         - {extra: line, color: accent2, width: 2}
   - narration: "On our map data, it passes through {n_countries} countries."

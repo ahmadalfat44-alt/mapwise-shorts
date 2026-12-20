@@ -25,6 +25,7 @@ from . import facts  # noqa: E402
 from .paths import FONTS  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
+DEFER_LEGEND = False
 SAFE_BOTTOM = int(H * 0.85)          # 1632: jangan ada teks di bawah ini
 MAP_BOX = (0, 330, 1080, 1270)       # l, t, r, b
 CAPTION_TOP = 1440
@@ -289,7 +290,7 @@ def text_layer(img: Image.Image, v: dict, t: float, labels_px=(), subhead=None) 
         _center_text(d, L["sub_y"], sh, font("Medium", L["sub_size"]), THEME["muted"])
     for (x, y), (text, c, dy) in labels_px:
         _pill(d, x, y + dy, text, font("Bold", L["label_size"]), color(c))
-    if v.get("_disputed"):
+    if v.get("_disputed") and not DEFER_LEGEND:   # mode motion: catatan digambar mapwise.motion (tidak ikut zoom)
         note = "Hatched: disputed areas"
         f = font("Medium", 28)
         w = d.textlength(note, font=f)

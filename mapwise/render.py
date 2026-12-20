@@ -63,7 +63,8 @@ def measure_loudness(wav: str, pre: str = "") -> dict:
     return json.loads(m[-1])
 
 
-def encode(concat_list: str, audio_wav: str, out_mp4: str, encoder: str = "qsv") -> dict:
+def encode(concat_list: str, audio_wav: str, out_mp4: str, encoder: str = "qsv", motion_plan=None) -> dict:
+    """motion_plan=(plan, total_frames): frame dialirkan lewat mapwise.motion (zoom, progress bar)."""
     m = fit_gain(audio_wav)
     gain = m["gain_db"]
     af = chain(gain)
@@ -74,6 +75,15 @@ def encode(concat_list: str, audio_wav: str, out_mp4: str, encoder: str = "qsv")
     }
     order = [encoder] + [e for e in ("qsv", "x264") if e != encoder]
     for enc in order:
+        if motion_plan:
+            from . import motion
+            vf = [x if x not in ("fps=30,format=nv12", "fps=30,format=yuv420p") else x.replace("fps=30,", "")
+                  for x in venc[enc]]
+            if motion.encode(motion_plan[0], motion_plan[1], audio_wav, out_mp4, vf, af) == 0:
+                return {"encoder": enc, "loudness_pre": m, "gain_db": round(gain, 2), "audio_chain": af,
+                        "fallback_used": enc != encoder, "motion": True}
+            log.warning("encoder %s (motion) gagal, coba berikutnya", enc)
+            continue
         cmd = [FFMPEG, "-y", "-hide_banner", "-f", "concat", "-safe", "0", "-i", concat_list, "-i", audio_wav,
                *venc[enc], "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                "-movflags", "+faststart", "-shortest", out_mp4]

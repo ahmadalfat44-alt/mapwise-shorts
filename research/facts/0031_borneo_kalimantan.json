@@ -1,0 +1,77 @@
+{
+  "id": "0031_borneo_kalimantan",
+  "generated_at": "2026-12-21T22:51:59+00:00",
+  "facts": {
+    "borneo_km2": {
+      "kind": "number",
+      "raw": 748168,
+      "scale": 1,
+      "decimals": 0,
+      "display": "748168",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Borneo (diverifikasi 2026-12-21): \"is the third-largest island in the world, with an area of 748,168 km2\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-21",
+      "url": "https://en.wikipedia.org/wiki/Borneo"
+    },
+    "n_states": {
+      "kind": "number",
+      "raw": 3,
+      "scale": 1,
+      "decimals": 0,
+      "display": "3",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Borneo (diverifikasi 2026-12-21): \"the island has been politically divided among three states\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-21",
+      "url": "https://en.wikipedia.org/wiki/Borneo"
+    },
+    "id_pct": {
+      "kind": "number",
+      "raw": 73,
+      "scale": 1,
+      "decimals": 0,
+      "display": "73",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Borneo (diverifikasi 2026-12-21): \"Approximately 73% of Borneo is Indonesian territory\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-21",
+      "url": "https://en.wikipedia.org/wiki/Borneo"
+    },
+    "my_pct": {
+      "kind": "number",
+      "raw": 26,
+      "scale": 1,
+      "decimals": 0,
+      "display": "26",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Borneo (diverifikasi 2026-12-21): \"about 26% of the island\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-21",
+      "url": "https://en.wikipedia.org/wiki/Borneo"
+    },
+    "bn_pct": {
+      "kind": "number",
+      "raw": 1,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Borneo (diverifikasi 2026-12-21): \"makes up 1% of the territory\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-21",
+      "url": "https://en.wikipedia.org/wiki/Borneo"
+    },
+    "borneo_kkm2": {
+      "kind": "number",
+      "raw": 748.168,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "748",
+      "unit": "ribu km²",
+      "method": "turunan: borneo_km2 / 1000",
+      "source": "wikipedia",
+      "accessed": "2026-12-21"
+    }
+  }
+}

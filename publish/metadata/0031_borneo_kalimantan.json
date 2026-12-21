@@ -1,0 +1,55 @@
+{
+  "id": "0031_borneo_kalimantan",
+  "title": "Borneo vs Kalimantan: same island? #maps #geography",
+  "description": "Borneo is the island, about 748168 km² (Wikipedia). It is politically divided among 3 countries: about 73% is Indonesian territory, about 26% is the Malaysian states of Sabah and Sarawak, and about 1% is Brunei. In Indonesian, the island is also called Kalimantan, which is also the name of the Indonesian region on the island.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), Borneo - en.wikipedia.org/wiki/Borneo, checked 2026-12-21.\n- Map data: Natural Earth (public domain).\n- Video by dianakuehn30010 on Pixabay\n- Video by Kililla on Pixabay\n- Video by JamesAbela on Pixabay\n- Video by Ronin_Studio_Munich on Pixabay\n- Video by tahagem_nin on Pixabay\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #borneo",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#borneo"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Borneo vs Kalimantan: pulau yang sama? #peta #geografi",
+      "description": "Borneo adalah nama pulaunya, sekitar 748168 km² (Wikipedia). Pulau ini terbagi di antara 3 negara: sekitar 73% wilayah Indonesia, sekitar 26% negara bagian Sabah dan Sarawak di Malaysia, dan sekitar 1% Brunei. Dalam bahasa Indonesia pulau ini juga disebut Kalimantan, yang juga nama wilayah Indonesia di pulau itu.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), Borneo - en.wikipedia.org/wiki/Borneo, checked 2026-12-21.\n- Map data: Natural Earth (public domain).\n- Video by dianakuehn30010 on Pixabay\n- Video by Kililla on Pixabay\n- Video by JamesAbela on Pixabay\n- Video by Ronin_Studio_Munich on Pixabay\n- Video by tahagem_nin on Pixabay\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #borneo"
+    }
+  },
+  "pillar": "geopolitics",
+  "format": "short",
+  "sources_used": [
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts",
+    "pixabay"
+  ],
+  "narration_scenes": [
+    "Borneo or Kalimantan? You're in this jungle. Which is it?",
+    "First, Borneo is the island, about 748 thousand square kilometers.",
+    "Second, 3 countries share it. Indonesia has 73 percent.",
+    "Malaysia about 26, Brunei about 1.",
+    "Third, Kalimantan is its Indonesian name, and Indonesia's region there.",
+    "Borneo, the island. Kalimantan, its Indonesian name. Which do you say?"
+  ],
+  "screen_texts": [
+    "Borneo or Kalimantan?",
+    "Borneo = the island",
+    "748k km²",
+    "3 countries, one island",
+    "Indonesia 73%",
+    "Malaysia 26%",
+    "Brunei 1%",
+    "Malaysia 26% · Brunei 1%",
+    "Kalimantan = both",
+    "KALIMANTAN",
+    "Which do you say?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

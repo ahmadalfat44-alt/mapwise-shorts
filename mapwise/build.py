@@ -23,7 +23,7 @@ SCENE_PAD, END_PAD = 0.30, 0.70
 SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target", "values", "iso3", "move",
              "label_dy", "dy", "start", "duration", "reveal", "animate", "callouts_at", "big_text_at", "axis_min",
              "highlight_flag", "tissot", "graticule", "states", "extra", "lines", "highlight_extra", "dot", "width",
-             "log", "_chapter", "media", "inset"}
+             "log", "_chapter", "media", "inset", "step", "glow_at", "y", "size"}
 log = logging.getLogger("mapwise")
 
 

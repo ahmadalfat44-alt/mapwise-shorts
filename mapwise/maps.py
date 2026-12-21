@@ -17,7 +17,7 @@ import geopandas as gpd  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap, LogNorm, Normalize  # noqa: E402
-from PIL import Image, ImageDraw, ImageFont  # noqa: E402
+from PIL import Image, ImageDraw, ImageFilter, ImageFont  # noqa: E402
 from pyproj import CRS, Transformer  # noqa: E402
 from shapely.geometry import LineString, Point  # noqa: E402
 
@@ -277,9 +277,42 @@ def _pill(d, cx, cy, text, f, fg, bg="#0b1220"):
     d.text((cx - w / 2, cy - f.size * 0.62), text, font=f, fill=fg)
 
 
+def _glow_text(img: Image.Image, cx: float, cy: float, text: str, size: int, col: str):
+    """Teks besar bercahaya neon (warna subjek), seperti label negara yang menyala."""
+    f = font("Black", size)
+    tmp = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(tmp)
+    while d.textlength(text, font=f) > W - 80 and f.size > 60:
+        f = font("Black", f.size - 8)
+    w = d.textlength(text, font=f)
+    x, y = cx - w / 2, cy - f.size * 0.6
+    d.text((x, y), text, font=f, fill=col)
+    glow = tmp.filter(ImageFilter.GaussianBlur(18))
+    img.alpha_composite(glow)
+    img.alpha_composite(glow)
+    d2 = ImageDraw.Draw(img)
+    d2.text((x, y), text, font=f, fill="#ffffff", stroke_width=3, stroke_fill=col)
+
+
+def _step_badge(d, n):
+    """Lencana nomor bagian (1, 2, 3) di kiri atas: penonton tahu ada berapa poin dan sudah sampai mana."""
+    r = 46
+    cx, cy = 40 + r, MAP_BOX[1] + 70 + r   # di bawah catatan arsiran
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=THEME["accent"], outline="#ffffff", width=5)
+    f = font("Black", 58)
+    w = d.textlength(str(n), font=f)
+    d.text((cx - w / 2, cy - 38), str(n), font=f, fill="#0b1220")
+
+
 def text_layer(img: Image.Image, v: dict, t: float, labels_px=(), subhead=None) -> Image.Image:
     img = img.copy()
+    if v.get("glow") and t >= v.get("glow_at", 0):   # glow: {text, color, y}
+        gl = v["glow"]
+        l, tp, r, b = MAP_BOX
+        _glow_text(img, W / 2, gl.get("y", (tp + b) / 2), gl["text"], gl.get("size", 150), color(gl.get("color", "accent")))
     d = ImageDraw.Draw(img)
+    if v.get("step"):
+        _step_badge(d, v["step"])
     _center_text(d, L["brand_y"], "M A P W I S E", font("Bold", L["brand_size"]), THEME["accent"])
     if L["chapter"] and v.get("_chapter"):   # judul bab tampil di layar (video panjang)
         d.text((40, L["brand_y"] - 2), v["_chapter"], font=font("Medium", 26), fill=THEME["muted"])

@@ -35,3 +35,13 @@ Permintaan pemilik: berhenti membuat video yang hanya ditonton; penonton harus m
 - Reveal di detik 4-9 lewat visual (peta/angka) yang menjawab taruhan; penutup loop ke kalimat pertama.
 - Fakta tetap dari sumber terdaftar dengan kutipan; adegan rekaan tidak boleh mengarang fakta (tanggal, angka, kutipan orang).
 - Adegan sejarah: foto/lukisan arsip asli (Wikimedia Commons, public domain) dengan media.style: archival. Keputusan pemilik 2026-12-21: TIDAK pakai klip AI berbayar. (Bila suatu saat dipakai: media.ai_generated: true wajib.)
+
+## Pelajaran dari video referensi pemilik (2026-12-21, "Scandinavia vs Nordic vs Viking", 86 dtk)
+Diambil gayanya, bukan isinya:
+- Hook "kebingungan umum": "Millions of people don't know the difference between X, Y and Z" + analogi yang mengena.
+- Struktur bernomor 1-2-3 (lencana `step: n` di layar) + "First/Second/Third"; penonton tahu progresnya.
+  Ditutup rekap satu kalimat per poin yang menyambung ke awal (loop).
+- Label negara besar menyala (`glow: {text, color}`) dalam warna wilayahnya; panah/diagram untuk hubungan.
+- Potongan gambar cepat di 12 detik pertama (tiap 1-3 dtk), setelah itu boleh lebih panjang.
+- Tokoh manusia muncul di momen "orang" (pakai footage Pixabay orang sungguhan, bukan figur AI).
+Pembeda Mapwise: sudut Indonesia/Asia Tenggara, narasi "kamu ada di sana", footage asli, subtitle karaoke oranye.

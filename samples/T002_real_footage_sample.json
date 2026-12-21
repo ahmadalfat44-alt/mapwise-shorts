@@ -1,7 +1,7 @@
 {
   "id": "T002_real_footage_sample",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/T002_real_footage_sample.mp4",
-  "checked_at": "2026-12-21T13:40:52+00:00",
+  "checked_at": "2026-12-21T13:48:33+00:00",
   "passed_automatic": false,
   "n_checks": 37,
   "n_failed": 5,
@@ -76,7 +76,7 @@
       "group": "teknis",
       "check": "tanpa clipping",
       "ok": true,
-      "value": -2.5,
+      "value": -2.4,
       "expected": "< -0.1 dBFS",
       "severity": "error"
     },
@@ -108,7 +108,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0106,
+      "value": 0.016,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -325,12 +325,12 @@
     "duration": 68.667,
     "lufs": -14.2,
     "true_peak": -2.4,
-    "max_volume": -2.5,
-    "size_bytes": 57465856,
-    "bit_rate": 6695051
+    "max_volume": -2.4,
+    "size_bytes": 57448425,
+    "bit_rate": 6693020
   },
   "speech": {
-    "wer": 0.0106,
+    "wer": 0.016,
     "errors": [
       {
         "type": "delete",
@@ -350,6 +350,16 @@
           "1570"
         ],
         "context": "no real rain from one thousand five hundred seventy all the",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1541."
+        ],
+        "context": "capital santiago founded in one thousand five hundred forty one it",
         "proper_noun": false
       }
     ]

@@ -56,8 +56,10 @@ def compose(spec: dict, facts: dict, voice: str, encode_info: dict, narration_sc
         "voice": voice,
         "encoder": encode_info.get("encoder"),
         "ai_disclosure": {
-            "altered_or_synthetic_realistic": False,
-            "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+            "altered_or_synthetic_realistic": bool(spec.get("_ai_generated")),
+            "reason": ("Ada adegan realistis buatan AI (diberi label 'AI recreation' di layar)."
+                       if spec.get("_ai_generated") else
+                       "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi)."),
             "flag_for_review": True,
         },
         "status": "draft - belum diupload",

@@ -215,6 +215,8 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
             media_info[i] = info
             if info["credit"] not in spec["sources"]:
                 spec["sources"].append(info["credit"])
+            if sc["visual"]["media"].get("ai_generated"):
+                spec["_ai_generated"] = True   # -> containsSyntheticMedia saat upload
             if info["source"] not in spec.setdefault("sources_used", []):
                 spec["sources_used"].append(info["source"])
     if media_info and long_form:

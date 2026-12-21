@@ -658,6 +658,9 @@ def _footage_overlay(v: dict, dur: float, ctx=None):
         ImageDraw.Draw(mask).rounded_rectangle((0, 0, cw - 1, ch - 1), 18, fill=255)
         frame.paste(inset.convert("RGBA"), (6, 6), mask)
         img.alpha_composite(frame, (cx - 6, cy - 6))
+    if (v.get("media") or {}).get("ai_generated"):   # wajib: adegan buatan AI diberi label di layar
+        d = ImageDraw.Draw(img)
+        _pill(d, 170, L["sub_y"] + 110, "AI recreation", font("Bold", 34), "#ffffff", bg="#b4232a")
     if v.get("callouts"):
         d = ImageDraw.Draw(img)
         for i, co in enumerate(v["callouts"]):

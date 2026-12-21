@@ -24,3 +24,14 @@ Dasar: analisa views 2026-12-19. Video "tempat terkenal + kejutan" rata-rata ~4x
 
 ## Batasan tetap
 - Netral, tanpa opini politik; patuhi registry/sensitive_terms.yaml dan pilar di strategy/ideas.yaml.
+
+## Format utama mulai 2026-12-21: "Kamu ada di sana" (POV sejarah/tempat)
+Permintaan pemilik: berhenti membuat video yang hanya ditonton; penonton harus merasa mengalami sendiri.
+- Narasi orang kedua, kala kini: "It's 1867. You're standing in a cold office in Washington..." bukan "In 1867, the US bought...".
+- Scene 1 (0-2 dtk): tempatkan penonton di lokasi + taruhan/pertanyaan ("You have one hour to decide..."). Jangan beri jawaban.
+- Visual utama = foto/video asli penuh layar (type: footage): lokasi, bangunan, orang, arsip/lukisan sejarah public domain.
+  Peta hanya sebagai kartu kecil (inset) atau satu scene reveal. Minimal 60% scene berupa footage.
+- Detail indera dan pilihan: suara, cuaca, apa yang kamu lihat, keputusan apa yang kamu ambil.
+- Reveal di detik 4-9 lewat visual (peta/angka) yang menjawab taruhan; penutup loop ke kalimat pertama.
+- Fakta tetap dari sumber terdaftar dengan kutipan; adegan rekaan tidak boleh mengarang fakta (tanggal, angka, kutipan orang).
+- Klip/gambar buatan AI hanya dengan media.ai_generated: true (label "AI recreation" + pengungkapan YouTube otomatis).

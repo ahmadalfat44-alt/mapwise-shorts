@@ -18,7 +18,7 @@ b = json.loads((LOGS / f"build_{vid}.json").read_text(encoding="utf-8"))
 _up = PUBLISH_META.parent / "queue" / f"{vid}.uploaded.json"
 up = json.loads(_up.read_text(encoding="utf-8")) if _up.exists() else None
 t = qc["technical"]
-fails = [c for c in qc["checks"] if not c["ok"] and c.get("severity") != "warn"]
+fails = [c for c in qc["checks"] if not c["ok"] and c.get("severity") not in ("warn", "info")]
 warns = [c for c in qc["checks"] if not c["ok"] and c.get("severity") == "warn"]
 n_ok = qc["n_checks"] - len(fails) - len(warns)
 L = [f"# Review video panjang {vid}", "",

@@ -6,7 +6,7 @@ import json
 from datetime import datetime, timezone
 
 from ..paths import FACTS_DIR, LOGS, PUBLISH_META, QC_REPORTS
-from . import checks, longform, policy, technical
+from . import checks, longform, policy, retention, technical
 
 MANUAL_REVIEW = [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",
@@ -14,6 +14,7 @@ MANUAL_REVIEW = [
     "Cocokkan angka di layar dengan facts.json dan sumbernya",
     "Pastikan peta/visual tidak menyesatkan (proyeksi, warna, skala)",
     "Judul jujur dan sesuai isi (bukan clickbait)",
+    "Retensi: hook tidak membocorkan jawaban di detik pertama; detik 4-9 berisi reveal visual, bukan penjelasan",
     "Deskripsi: sumber + atribusi benar, hashtag relevan",
     "Bila ada area sengketa di peta: pastikan arsiran + label netral, tanpa klaim kepemilikan",
     "Untuk econ_geo: cek tahun data, sumber, dan bahasa netral (tanpa opini politik)",
@@ -44,13 +45,15 @@ def run_all(vid: str) -> dict:
     policy.sensitive(vid, meta, add)
     policy.disputed(build, add)
     policy.neutrality(meta, add)
+    retention.run(build, tech["duration"], add)
     if build.get("format") == "long":
         longform.run(build, meta, add)
     report = {
         "id": vid, "file": mp4, "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "passed_automatic": all(r["ok"] or r["severity"] == "warn" for r in results),
-        "n_checks": len(results), "n_failed": sum(not r["ok"] and r["severity"] != "warn" for r in results),
+        "passed_automatic": all(r["ok"] or r["severity"] in ("warn", "info") for r in results),
+        "n_checks": len(results), "n_failed": sum(not r["ok"] and r["severity"] == "error" for r in results),
         "n_warnings": sum(not r["ok"] and r["severity"] == "warn" for r in results),
+        "n_info": sum(not r["ok"] and r["severity"] == "info" for r in results),
         "checks": results, "technical": tech, "speech": {"wer": sp["wer"], "errors": sp["errors"]},
         "facts": fc, "uniqueness": uq, "keyframe_phash": hashes, "manual_review": MANUAL_REVIEW,
         "format": build.get("format", "short"),
@@ -73,7 +76,7 @@ def to_markdown(r: dict, meta: dict) -> str:
              "| Grup | Cek | Hasil | Nilai | Syarat |", "|---|---|---|---|---|"]
     for c in r["checks"]:
         val = c["value"] if not isinstance(c["value"], list) else "; ".join(map(str, c["value"])) or "-"
-        res = "OK" if c["ok"] else ("**PERINGATAN**" if c.get("severity") == "warn" else "**GAGAL**")
+        res = "OK" if c["ok"] else {"warn": "**PERINGATAN**", "info": "CATATAN"}.get(c.get("severity"), "**GAGAL**")
         lines.append(f"| {c['group']} | {c['check']} | {res} | {val} | {c['expected']} |")
     if r["speech"]["errors"]:
         lines += ["", "Selisih transkrip Whisper vs naskah:"]

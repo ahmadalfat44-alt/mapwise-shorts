@@ -34,7 +34,7 @@ for vid in ids:
             d.append(f"  - `{k}` = **{e['display']}** ← {e['raw']} · {e['source']} · {e['method']}")
         elif not k.endswith("_iso3"):
             d.append(f"  - `{k}` = **{e['display']}** · {e['source']}")
-    failed = [c for c in qc["checks"] if not c["ok"] and c.get("severity") != "warn"]
+    failed = [c for c in qc["checks"] if not c["ok"] and c.get("severity") not in ("warn", "info")]
     warns = [c for c in qc["checks"] if not c["ok"] and c.get("severity") == "warn"]
     d += ["- QC gagal: " + ("; ".join(f"{c['check']} ({c['value']})" for c in failed) if failed else "tidak ada"),
           "- QC peringatan: " + ("; ".join(f"{c['check']} ({c['value']})" for c in warns) if warns else "tidak ada"),

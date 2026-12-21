@@ -307,7 +307,7 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     summary["qc_passed_automatic"] = report["passed_automatic"]
     (LOGS / f"build_{vid}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     for c in report["checks"]:
-        tag = "OK" if c["ok"] else ("WARN" if c.get("severity") == "warn" else "GAGAL")
+        tag = "OK" if c["ok"] else {"warn": "WARN", "info": "INFO"}.get(c.get("severity"), "GAGAL")
         log.info("QC %-9s %-5s %s: %s", c["group"], tag, c["check"], c["value"])
     log.info("selesai dalam %.1f dtk; QC otomatis: %s", timings["total"],
              "LOLOS" if report["passed_automatic"] else f"GAGAL ({report['n_failed']})")

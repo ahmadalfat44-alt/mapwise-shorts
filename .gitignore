@@ -19,3 +19,10 @@ audio/
 __pycache__/
 *.pyc
 .no_commit
+
+# artefak build spec uji (T*)
+publish/metadata/T*
+qc/reports/T*
+research/facts/T*
+qc/approvals/T*
+publish/queue/T*

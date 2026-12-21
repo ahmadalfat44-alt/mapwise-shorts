@@ -228,10 +228,16 @@ def store_secret(name: str, value: str):
         return
     r = subprocess.run(["gh", "secret", "set", name, "--repo", REPO, "--body", value],
                        env={**os.environ, "GH_TOKEN": pat}, capture_output=True, text=True)
-    print(f"secret {name} diperbarui" if r.returncode == 0 else f"gagal menyimpan {name}: {r.stderr.strip()[:200]}")
+    if r.returncode == 0:
+        print(f"secret {name} diperbarui")
+    else:
+        say(f"PERINGATAN: gagal menyimpan secret {name} (cek izin Secrets: Read and write di SECRETS_PAT): "
+            f"{r.stderr.strip()[:200]}")
 
 
 # ---------------------------------------------------------------- TikTok
+TT_REDIRECT = "https://ahmadalfat44-alt.github.io/mapwise-shorts/tiktok-callback.html"
+
 class TikTok:
     def __init__(self):
         # .strip(): nilai yang ditempel dari clipboard sering membawa spasi/baris baru di akhir
@@ -239,6 +245,27 @@ class TikTok:
         self.secret = os.environ.get("TIKTOK_CLIENT_SECRET", "").strip()
         self.refresh = os.environ.get("TIKTOK_REFRESH_TOKEN", "").strip()
         self.token = None
+        code = os.environ.get("TIKTOK_AUTH_CODE", "").strip()
+        if code:
+            self.exchange_code(code)
+
+    def exchange_code(self, code: str):
+        """Login ulang: tukar kode dari halaman callback (boleh URL lengkapnya) jadi refresh token baru."""
+        if "code=" in code:
+            from urllib.parse import parse_qs, urlparse
+            code = parse_qs(urlparse(code).query).get("code", [""])[0]
+        print(f"::add-mask::{code}")
+        r = requests.post(f"{TT_API}/v2/oauth/token/", timeout=30, data={
+            "client_key": self.key, "client_secret": self.secret, "code": code,
+            "grant_type": "authorization_code", "redirect_uri": TT_REDIRECT})
+        j = r.json()
+        if "refresh_token" not in j:
+            raise RuntimeError(f"kode login TikTok ditolak (kode hanya berlaku beberapa menit dan sekali pakai; "
+                               f"login ulang lalu jalankan lagi): {j.get('error')} {j.get('error_description')}")
+        self.refresh = j["refresh_token"]
+        print(f"::add-mask::{self.refresh}")
+        store_secret("TIKTOK_REFRESH_TOKEN", self.refresh)
+        say("TikTok: login ulang berhasil, refresh token baru dipakai.")
 
     def ready(self) -> bool:
         return bool(self.key and self.secret and self.refresh)
@@ -421,7 +448,11 @@ def main() -> int:
     a = ap.parse_args()
     cfg = load_cfg()
 
-    tt, ig = TikTok(), Instagram()
+    try:
+        tt, ig = TikTok(), Instagram()
+    except RuntimeError as e:
+        say(f"GAGAL: {e}")
+        return 1
     platforms = [p for p in PLATFORMS if (a.only in (None, p))]
     platforms = [p for p in platforms if (cfg["tiktok"] != "off" if p == "tiktok" else cfg["instagram"] != "off")]
     if a.check:

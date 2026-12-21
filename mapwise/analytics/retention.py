@@ -59,7 +59,15 @@ def run() -> dict:
              "statistics": m.get("statistics", {})}
         v.update(one(ya, r["youtube_video_id"], m["snippet"]["publishedAt"][:10], end))
         videos.append(v)
-    s = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "end": end, "videos": videos}
+    channel = {}
+    start = min((v["publishedAt"][:10] for v in videos), default=end)
+    for key, kw in (("days", dict(metrics="views,engagedViews,averageViewPercentage,subscribersGained", dimensions="day", sort="day")),
+                    ("days_by_type", dict(metrics="views,engagedViews", dimensions="day,insightTrafficSourceType", sort="day"))):
+        try:
+            channel[key] = _rows(ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, **kw).execute())
+        except Exception as e:  # noqa: BLE001
+            channel[key + "_error"] = _err(e)
+    s = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "end": end, "channel": channel, "videos": videos}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{end}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
     return s

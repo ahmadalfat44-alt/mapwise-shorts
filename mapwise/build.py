@@ -214,7 +214,12 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     media_info = {}
     for i, sc in enumerate(scenes):
         if sc["visual"].get("type") == "footage":
-            info = media.fetch(sc["visual"]["media"])
+            mspec = sc["visual"]["media"]
+            if long_form:   # 16:9: utamakan foto mendatar (juga untuk cadangan)
+                def _land(x):
+                    return {**x, "orient": "landscape", **({"fallback": _land(x["fallback"])} if x.get("fallback") else {})}
+                mspec = _land(mspec)
+            info = media.fetch(mspec)
             media_info[i] = info
             sc["visual"]["_media"] = info   # untuk mesin anim (video panjang)
             if info["credit"] not in spec["sources"]:

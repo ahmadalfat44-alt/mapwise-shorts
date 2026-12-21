@@ -178,6 +178,8 @@ def _commons(m: dict) -> dict:
         lic = _strip(md.get("LicenseShortName", {}).get("value"))
         if not COMMONS_OK.search(lic) or ii.get("width", 0) < 1000:
             continue
+        if m.get("orient") == "landscape" and ii.get("width", 0) < 1.2 * ii.get("height", 0):
+            continue   # video panjang 16:9: foto potret terpotong jadi aneh
         artist = _strip(md.get("Artist", {}).get("value")) or "unknown"
         ok.append({"url": ii.get("thumburl") or ii["url"], "ext": ".jpg", "kind": "image",
                    "page": ii.get("descriptionurl"), "source": "wikimedia_commons", "license": lic,

@@ -87,6 +87,7 @@ VIEWS = {
     "salish": (-123.32, 48.86, -122.80, 49.13), "salish_wide": (-123.35, 48.70, -122.25, 49.25), "alaska": (-172, 51, -129, 72), "singapore": (102.9, 0.85, 104.65, 2.15),
     "central_europe": (8, 45.3, 26, 52.8), "soviet": (18, 34, 100, 72), "equator_band": (-85, -22, 180, 22),
     "point_roberts_area": (-126, 47.5, -120, 50.5), "malaysia": (98.5, -1.5, 120.5, 8.5),
+    "borneo": (107.5, -4.8, 120, 8), "sea_wide": (90, -12, 142, 29),
 }
 TINY_KM2 = 5000   # di bawah ini wilayah diberi penanda titik (tak terlihat di peta dunia 1080 px)
 SEQ_CMAP = LinearSegmentedColormap.from_list("mapwise_seq", ["#1f2d44", "#5b7fa8", "#f5a524"])

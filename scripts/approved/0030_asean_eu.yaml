@@ -1,0 +1,109 @@
+# Mapwise Short 0030 (size, ide #65). Natural Earth 1:50m, luas equal-area dihitung sendiri. Format POV + footage (creative.md 2026-12-21).
+# Anggota ASEAN: 11 (Timor-Leste masuk 26 Okt 2025, Al Jazeera, dicek 2026-12-21). Anggota UE: 27. Wilayah UE dipotong ke kotak Eropa
+# (tanpa wilayah seberang laut seperti Guyana Prancis), dijelaskan di deskripsi.
+id: 0030_asean_eu
+title: Which has more land, ASEAN or the EU?
+youtube_title: 'ASEAN vs the EU: which has more land? #maps #geography'
+pillar: size
+voice: af_heart
+speed: 1.0
+sources_used:
+- natural_earth
+- inter_font
+- kokoro_tts
+- pixabay
+facts:
+  type: areas
+  items:
+    asean:
+      name: [Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam]
+    eu:
+      name: [Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary,
+        Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden]
+      clip: [-32, 27, 45, 72]
+  counts:
+  - {key: n_asean, item: asean}
+  - {key: n_eu, item: eu}
+  values:
+  - {key: asean_mkm2, item: asean, scale: 1000000, decimals: 2}
+  - {key: eu_mkm2, item: eu, scale: 1000000, decimals: 2}
+  derive:
+  - {key: asean_more_pct, expr: "(asean_km2 / eu_km2 - 1) * 100", decimals: 0, unit: "%", note: "berapa persen ASEAN lebih luas"}
+description: 'Measured in an equal-area projection (Natural Earth data): the {n_asean} ASEAN member countries cover about {asean_mkm2} million km²;
+  the {n_eu} EU member countries, counting only their territory in and around Europe (no overseas regions such as French Guiana), cover about
+  {eu_mkm2} million km². That makes ASEAN about {asean_more_pct}% larger by land area.
+
+  '
+sources:
+- 'Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933).'
+hashtags:
+- '#Shorts'
+- '#maps'
+- '#geography'
+- '#asean'
+scenes:
+- narration: You're in Jakarta. {n_asean} countries here, {n_eu} in Europe. Who has more land?
+  visual:
+    type: footage
+    media: {source: pixabay, query: Jakarta city, kind: video}
+    headline: ASEAN vs EU
+    glow: {text: '{n_asean} vs {n_eu}', color: accent, size: 170}
+- narration: Your gut says Europe. Now look closer.
+  visual:
+    type: footage
+    media: {source: pixabay, query: Paris street people, kind: video}
+    headline: Your gut says Europe?
+    inset:
+      proj: equal_earth
+      view: europe_asia
+      highlight:
+      - select: {name: [Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary,
+          Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden]}
+        color: accent2
+- narration: ASEAN wins. About {asean_mkm2} million square kilometers of land.
+  visual:
+    type: map
+    proj: sea_laea
+    view: sea_wide
+    headline: ASEAN wins
+    big_text_at: 1.0
+    big_text: '{asean_mkm2}M'
+    big_sub: km² of land
+    highlight:
+    - select: {name: [Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam]}
+      color: accent
+- narration: The EU, inside Europe, covers about {eu_mkm2} million.
+  visual:
+    type: footage
+    media: {source: pixabay, query: European old town aerial, kind: video}
+    headline: EU, {eu_mkm2}M km²
+    subhead: European territory only
+- narration: So these islands and rice fields beat all {n_eu} by about {asean_more_pct} percent.
+  visual:
+    type: footage
+    media: {source: pixabay, query: rice terraces, kind: video}
+    headline: +{asean_more_pct}% more land
+    glow: {text: 'ASEAN', color: accent, size: 160}
+- narration: '{n_asean} beats {n_eu}. Did you guess right?'
+  visual:
+    type: footage
+    media: {source: pixabay, query: Bangkok night, kind: video}
+    headline: Did you guess right?
+    inset:
+      proj: sea_laea
+      view: sea_wide
+      highlight:
+      - select: {name: [Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Timor-Leste, Vietnam]}
+        color: accent
+lang_id:
+  title: 'ASEAN vs Uni Eropa: siapa yang daratannya lebih luas? #peta #geografi'
+  description: 'Diukur dengan proyeksi luas-sama (data Natural Earth): {n_asean} negara anggota ASEAN mencakup sekitar {asean_mkm2} juta km²;
+    {n_eu} negara anggota Uni Eropa, hanya wilayahnya di Eropa dan sekitarnya (tanpa wilayah seberang laut seperti Guyana Prancis), sekitar
+    {eu_mkm2} juta km². Jadi daratan ASEAN sekitar {asean_more_pct}% lebih luas.'
+  narration:
+  - Kamu ada di Jakarta. {n_asean} negara di sini, {n_eu} di Eropa. Siapa yang daratannya lebih luas?
+  - Tebakan pertamamu mungkin Eropa. Sekarang lihat lebih dekat.
+  - ASEAN menang. Sekitar {asean_mkm2} juta kilometer persegi daratan.
+  - Uni Eropa, di dalam Eropa, sekitar {eu_mkm2} juta.
+  - Jadi pulau-pulau dan sawah ini mengalahkan {n_eu} negara itu, sekitar {asean_more_pct} persen.
+  - '{n_asean} mengalahkan {n_eu}. Tebakanmu benar?'

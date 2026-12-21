@@ -1,0 +1,98 @@
+# Mapwise Short 0032 (size, ide #66). Luas Rusia: Natural Earth 1:50m equal-area (dihitung sendiri, daratan poligon NE).
+# Luas permukaan Pluto: Wikipedia "Pluto" (dicek 2026-12-21). Foto Pluto: NASA/New Horizons via Wikimedia Commons (public domain).
+id: 0032_russia_pluto
+title: Is Russia bigger than Pluto?
+youtube_title: 'Is Russia bigger than Pluto? #space #maps'
+pillar: size
+voice: af_heart
+speed: 1.0
+sources_used:
+- natural_earth
+- wikipedia
+- inter_font
+- kokoro_tts
+- pixabay
+- wikimedia_commons
+facts:
+  type: multi
+  parts:
+  - type: areas
+    items:
+      ru: {name: Russia}
+    values:
+    - {key: ru_mkm2, item: ru, scale: 1000000, decimals: 1}
+  cited:
+  - {key: pluto_km2, value: 17744430, source: wikipedia, verified: '2026-12-21', url: 'https://en.wikipedia.org/wiki/Pluto',
+     phrase: 'Its surface area is 1.774443×107 km2, or slightly bigger than Russia'}
+  derive:
+  - {key: pluto_mkm2, expr: "pluto_km2 / 1000000", decimals: 1, unit: "juta km²", source: wikipedia}
+  - {key: pluto_more_pct, expr: "(pluto_km2 / ru_km2 - 1) * 100", decimals: 0, unit: "%", source: wikipedia,
+     note: "luas permukaan Pluto (Wikipedia) dibanding luas Rusia (Natural Earth)"}
+description: 'Russia covers about {ru_mkm2} million km² (Natural Earth country polygon, equal-area projection). The whole surface of Pluto is
+  about {pluto_mkm2} million km² (Wikipedia), so Pluto is only about {pluto_more_pct}% larger than Russia.
+
+  '
+sources:
+- 'Map data: Natural Earth (public domain). Area calculated by Mapwise in an equal-area projection (EPSG:6933).'
+- 'Pluto surface area: Wikipedia (CC BY-SA 4.0), Pluto - en.wikipedia.org/wiki/Pluto, checked 2026-12-21.'
+hashtags:
+- '#Shorts'
+- '#space'
+- '#maps'
+- '#pluto'
+scenes:
+- narration: You land on Pluto. Is this whole world bigger than Russia?
+  visual:
+    type: footage
+    media: {source: commons, query: Pluto New Horizons true color}
+    headline: Pluto vs Russia?
+- narration: Russia first. About {ru_mkm2} million square kilometers of land.
+  visual:
+    type: footage
+    media: {source: pixabay, query: Moscow, kind: video}
+    headline: Russia, {ru_mkm2}M km²
+    inset:
+      proj: eurasia_laea
+      view: eurasia
+      highlight:
+      - select: {name: Russia}
+        color: accent
+- narration: Now walk all of Pluto. Its entire surface, about {pluto_mkm2} million.
+  visual:
+    type: footage
+    media: {source: commons, query: Pluto surface Sputnik Planitia}
+    headline: Pluto, {pluto_mkm2}M km²
+- narration: Pluto wins, but only by about {pluto_more_pct} percent.
+  visual:
+    type: map
+    proj: eurasia_laea
+    view: eurasia
+    headline: Only +{pluto_more_pct}%
+    big_text_at: 0.8
+    big_text: '+{pluto_more_pct}%'
+    big_sub: Pluto's lead over Russia
+    highlight:
+    - select: {name: Russia}
+      color: accent
+- narration: A whole world, barely bigger than one country.
+  visual:
+    type: footage
+    media: {source: pixabay, query: Siberia snow forest, kind: video}
+    headline: Barely bigger
+    glow: {text: RUSSIA, color: accent, size: 160}
+- narration: So, is Russia bigger than Pluto? Almost. Did you guess right?
+  visual:
+    type: footage
+    media: {source: commons, query: Pluto New Horizons true color}
+    headline: Almost!
+lang_id:
+  title: 'Apakah Rusia lebih besar dari Pluto? #antariksa #peta'
+  description: 'Rusia sekitar {ru_mkm2} juta km² (poligon negara Natural Earth, proyeksi luas-sama). Seluruh permukaan Pluto sekitar {pluto_mkm2}
+    juta km² (Wikipedia), jadi Pluto cuma sekitar {pluto_more_pct}% lebih luas dari Rusia.'
+  narration:
+  - Kamu mendarat di Pluto. Apakah seluruh dunia ini lebih besar dari Rusia?
+  - Rusia dulu. Sekitar {ru_mkm2} juta kilometer persegi daratan.
+  - Sekarang jelajahi seluruh Pluto. Seluruh permukaannya, sekitar {pluto_mkm2} juta.
+  - Pluto menang, tapi cuma sekitar {pluto_more_pct} persen.
+  - Satu dunia utuh, nyaris sama dengan satu negara.
+  - Jadi, apakah Rusia lebih besar dari Pluto? Hampir. Tebakanmu benar?

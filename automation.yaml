@@ -9,7 +9,7 @@ auto_approve_private: true
 # jadwal tayang (publishAt): YouTube sendiri yang membuatnya PUBLIK pada slot berikutnya. Satu video per slot.
 # Matikan dengan false: upload kembali privat biasa. Jadwal yang sudah dibuat bisa dibatalkan di YouTube Studio.
 auto_public_schedule: true
-public_slots_utc: ["00:00", "13:00", "18:00"]   # 07:00, 20:00 & 01:00 WIB (malam AS, malam Indonesia/sore Eropa, siang AS)
+public_slots_utc: ["00:00", "13:00"]   # 07:00 & 20:00 WIB. Keputusan pemilik 2026-12-21: Shorts 2x sehari (sebelumnya 3 slot)
 
 # Video panjang animasi (workflow .github/workflows/long.yml, keputusan pemilik 2026-12-21: "video panjang 1 hari 1x",
 # "langsung tayang aja"). Slot sendiri, tidak memakan slot Shorts. Gerbang QC sama (0 gagal, 0 peringatan).

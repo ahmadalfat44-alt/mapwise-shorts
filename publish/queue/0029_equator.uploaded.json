@@ -22,8 +22,12 @@
   "localizations": [
     "id"
   ],
-  "publish_at": "2026-12-23T18:00:00Z",
+  "publish_at": "2026-12-25T00:00:00Z",
   "requested_publish_at": "2026-12-23T18:00:00Z",
   "uploaded_at": "2026-12-20T22:09:30+00:00",
-  "sha256": "8312b62d4ff025ece68f393f054d1e1b38938c21ace3c0b8dde702548375f184"
+  "sha256": "8312b62d4ff025ece68f393f054d1e1b38938c21ace3c0b8dde702548375f184",
+  "publish_at_history": [
+    "2026-12-23T18:00:00Z"
+  ],
+  "scheduled_existing_at": "2026-12-21T09:01:00+00:00"
 }

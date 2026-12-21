@@ -1,0 +1,26 @@
+# Hapus video atas permintaan pemilik: daftar & kode izin di ops/yt_delete.json. Token baru tidak disimpan.
+name: yt-delete
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["ops/yt_delete.json"]
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Siapkan client secret
+        env:
+          CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+        run: mkdir -p config && umask 077 && printf '%s' "$CLIENT_JSON" > config/client_secret.json
+      - name: Hapus video
+        run: python3 tools/yt_delete.py
+      - name: Hapus kredensial
+        if: always()
+        run: rm -rf config

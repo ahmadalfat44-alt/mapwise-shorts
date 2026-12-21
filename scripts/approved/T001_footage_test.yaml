@@ -69,8 +69,9 @@ scenes:
   visual:
     type: footage
     media:
-      source: commons
-      query: Almaty city panorama
+      source: pexels
+      query: Almaty city
+      kind: video
     headline: Bigger than all {n_six}?
     subhead: Can you guess which?
 - narration: It's Kazakhstan. Watch it slide over Western Europe, at true scale.
@@ -92,8 +93,9 @@ scenes:
   visual:
     type: footage
     media:
-      source: commons
-      query: Bayterek tower
+      source: pexels
+      query: people walking city street
+      kind: video
     headline: All {n_six} fit inside
     inset:
       proj: eurasia_laea

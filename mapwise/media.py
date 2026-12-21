@@ -3,6 +3,8 @@
 Sumber yang diizinkan (terdaftar di registry/sources.yaml):
 - pexels: video/foto stok, Lisensi Pexels (gratis, komersial, tanpa atribusi wajib; tetap dikreditkan).
   Butuh env PEXELS_API_KEY (secret GitHub).
+- pixabay: video/foto stok, Pixabay Content License (gratis, komersial, tanpa atribusi wajib; tetap dikreditkan).
+  Butuh env PIXABAY_API_KEY (secret GitHub). Sumber stok utama (Pexels menutup pendaftaran key baru, 2026-12-21).
 - wikimedia_commons: foto (landmark, kota) dengan lisensi Public domain / CC0 / CC BY / CC BY-SA saja;
   kredit penulis + lisensi wajib dan otomatis masuk deskripsi.
 
@@ -74,6 +76,36 @@ def _pexels(m: dict) -> dict:
             "credit": f"Photo by {p['photographer']} on Pexels", "license": "Pexels License", "source": "pexels"}
 
 
+def _pixabay(m: dict) -> dict:
+    """Pixabay (Content License: gratis, komersial, tanpa atribusi wajib; tetap dikreditkan). Env PIXABAY_API_KEY."""
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        raise RuntimeError("PIXABAY_API_KEY belum ada (secret GitHub)")
+    kind = m.get("kind", "video")
+    skip = int(m.get("pick", 0))
+    if kind == "video":
+        q = urllib.parse.urlencode({"key": key, "q": m["query"], "per_page": 20, "safesearch": "true"})
+        hits = [h for h in json.loads(_get(f"https://pixabay.com/api/videos/?{q}")).get("hits", [])
+                if 4 <= h.get("duration", 0) <= 60]
+        if len(hits) <= skip:
+            raise RuntimeError(f"Pixabay: tidak ada video untuk '{m['query']}'")
+        h = hits[skip]
+        vs = [v for v in h["videos"].values() if v.get("url") and v.get("height")]
+        v = sorted(vs, key=lambda v: (v["height"] < 1080, abs(v["height"] - 1080)))[0]
+        return {"url": v["url"], "ext": ".mp4", "kind": "video", "page": h.get("pageURL"),
+                "credit": f"Video by {h.get('user', 'unknown')} on Pixabay", "license": "Pixabay Content License",
+                "source": "pixabay"}
+    q = urllib.parse.urlencode({"key": key, "q": m["query"], "per_page": 20, "image_type": "photo",
+                                "safesearch": "true", "min_width": 1080})
+    hits = json.loads(_get(f"https://pixabay.com/api/?{q}")).get("hits", [])
+    if len(hits) <= skip:
+        raise RuntimeError(f"Pixabay: tidak ada foto untuk '{m['query']}'")
+    h = hits[skip]
+    return {"url": h["largeImageURL"], "ext": ".jpg", "kind": "image", "page": h.get("pageURL"),
+            "credit": f"Photo by {h.get('user', 'unknown')} on Pixabay", "license": "Pixabay Content License",
+            "source": "pixabay"}
+
+
 def _strip(s: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 
@@ -133,7 +165,7 @@ def fetch(m: dict) -> dict:
                 "credit": m.get("credit", "Own footage"), "license": m.get("license", "own"), "source": "own_media",
                 "page": None}
     else:
-        info = {"pexels": _pexels, "commons": _commons}[src](m)
+        info = {"pexels": _pexels, "pixabay": _pixabay, "commons": _commons}[src](m)
         p = CACHE / f"{k}{info['ext']}"
         p.write_bytes(_get(info.pop("url"), timeout=180))
         info["path"] = str(p)

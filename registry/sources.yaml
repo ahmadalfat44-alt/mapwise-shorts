@@ -64,3 +64,8 @@ own_media:
   url: ""
   license: Owned by channel
   attribution_required: false
+pixabay:
+  name: Pixabay (stock video/photo via Pixabay API)
+  url: https://pixabay.com/service/license-summary/
+  license: Pixabay Content License (free for commercial use, no attribution required; credited anyway)
+  attribution_required: false

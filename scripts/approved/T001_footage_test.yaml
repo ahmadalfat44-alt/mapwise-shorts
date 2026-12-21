@@ -69,7 +69,7 @@ scenes:
   visual:
     type: footage
     media:
-      source: pexels
+      source: pixabay
       query: Almaty city
       kind: video
     headline: Bigger than all {n_six}?
@@ -93,7 +93,7 @@ scenes:
   visual:
     type: footage
     media:
-      source: pexels
+      source: pixabay
       query: people walking city street
       kind: video
     headline: All {n_six} fit inside

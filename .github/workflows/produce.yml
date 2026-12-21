@@ -122,6 +122,7 @@ jobs:
         if: ${{ !inputs.check_auth && !inputs.schedule_existing }}
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           if [ "${{ inputs.test_only }}" = "true" ]; then
             echo "test only" > .no_commit

@@ -23,7 +23,10 @@ SCENE_PAD, END_PAD = 0.30, 0.70
 SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target", "values", "iso3", "move",
              "label_dy", "dy", "start", "duration", "reveal", "animate", "callouts_at", "big_text_at", "axis_min",
              "highlight_flag", "tissot", "graticule", "states", "extra", "lines", "highlight_extra", "dot", "width",
-             "log", "_chapter", "media", "inset", "step", "glow_at", "y", "size"}
+             "log", "_chapter", "media", "inset", "step", "glow_at", "y", "size",
+             # animasi video panjang (mapwise.anim): kunci teknis, bukan teks layar
+             "do", "camera", "pip", "to", "points", "lonlat", "focus", "pos", "from_prev", "pad", "zoom", "text_color",
+             "until", "at", "dur", "rotate", "items_color"}
 log = logging.getLogger("mapwise")
 
 
@@ -224,6 +227,10 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     if media_info and not use_motion:
         raise ValueError("scene footage butuh motion: true")
 
+    if long_form and spec.get("anim"):   # video panjang animasi (mapwise.anim): render frame-per-frame
+        return _build_anim(spec, vid, voice, scenes, fs, fx, whisper, speech, starts, durs, total_frames, sr,
+                           voice_track, narration_wav, work, encoder, chapters, timings, mon, t_all)
+
     # 3. visual + subtitle (sinkron kata) -> frame unik + daftar concat
     mon.mark("visuals")
     t = time.perf_counter()
@@ -304,6 +311,75 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     summary["timings_sec"] = {k: round(v, 2) for k, v in timings.items()}
     summary["resources"] = mon.stop()
     log.info("beban: %s", summary["resources"])
+    summary["qc_passed_automatic"] = report["passed_automatic"]
+    (LOGS / f"build_{vid}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    for c in report["checks"]:
+        tag = "OK" if c["ok"] else {"warn": "WARN", "info": "INFO"}.get(c.get("severity"), "GAGAL")
+        log.info("QC %-9s %-5s %s: %s", c["group"], tag, c["check"], c["value"])
+    log.info("selesai dalam %.1f dtk; QC otomatis: %s", timings["total"],
+             "LOLOS" if report["passed_automatic"] else f"GAGAL ({report['n_failed']})")
+    return summary
+
+
+def _build_anim(spec, vid, voice, scenes, fs, fx, whisper, speech, starts, durs, total_frames, sr, voice_track,
+                narration_wav, work, encoder, chapters, timings, mon, t_all):
+    """Video panjang animasi: kamera, bentuk ukuran asli, rute, angka, maskot Pip (lihat mapwise.anim)."""
+    from . import anim
+    mon.mark("visuals")
+    t = time.perf_counter()
+    maps.L.update(cap_w=1360)   # subtitle lebih sempit: ruang untuk maskot di kiri bawah
+    caps, cap_log, cap_bottom_max = [], [], 0
+    for i, sc in enumerate(scenes):
+        wt = align.align(sc["narration"], whisper[i], speech[i])
+        c = captions.timed_aligned(sc["narration"], wt, durs[i])
+        caps.append([(a, b, x) for a, b, x in c])
+        cap_log.append([(round(a, 2), round(b, 2), x) for a, b, x in c])
+        for _, _, x in c:
+            from PIL import Image
+            _, bottom = maps.caption_layer(Image.new("RGBA", (maps.W, maps.H)), x)
+            cap_bottom_max = max(cap_bottom_max, bottom)
+    a_scenes = [{"visual": sc["visual"], "dur": d, "chapter": sc.get("chapter")} for sc, d in zip(scenes, durs)]
+    holds = anim.scene_info(a_scenes)
+    video_only, info = anim.render(a_scenes, starts, total_frames, caps, voice_track, sr, work / "anim",
+                                   workers=int(os.environ.get("MAPWISE_WORKERS", "0")) or None)
+    timings["visuals"] = time.perf_counter() - t
+    # audio: whoosh di awal bab + 'pop' kecil saat angka/penanda muncul
+    cut_secs = [f0 / FPS for sc, f0 in zip(scenes, starts) if sc.get("chapter")][1:]
+    pops = [f0 / FPS + float(st.get("at", 0)) for sc, f0 in zip(scenes, starts)
+            for st in sc["visual"].get("steps", []) if st.get("do") in ("count", "pin", "year", "card")]
+    mix_wav = work / "mix.wav"
+    sf.write(str(mix_wav), anim.mix_events(voice_track, sr, cut_secs, pops), sr, subtype="PCM_16")
+    mon.mark("encode")
+    t = time.perf_counter()
+    RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
+    out = RENDERS_DRAFT / f"{vid}.mp4"
+    m = render.fit_gain(str(mix_wav))
+    af = render.chain(m["gain_db"])
+    anim.mux(video_only, mix_wav, out, af)
+    enc = {"encoder": "x264", "loudness_pre": m, "gain_db": m["gain_db"], "audio_chain": af, "fallback_used": False,
+           "anim": True}
+    timings["encode"] = time.perf_counter() - t
+    srt_id = write_srt_id(spec, scenes, fx, starts, speech, RENDERS_DRAFT / f"{vid}.id.srt")
+    thumb = thumbnail(spec, fs, fx, RENDERS_DRAFT / f"{vid}_thumb.jpg") if spec.get("thumbnail") else None
+    mon.mark("qc")
+    t = time.perf_counter()
+    screen = _screen_texts([sc["visual"] for sc in scenes], [])
+    meta = metadata.build(spec, fx, voice, enc, [sc["narration"] for sc in scenes], screen)
+    disp = [{"visible": v, "styled": True} for v in info["disputed_per_scene"]]
+    summary = {"id": vid, "spec": spec["_path"], "output": str(out), "voice": voice, "encode": enc,
+               "facts": fx, "scene_durations": [round(d, 3) for d in durs], "unique_frames": total_frames,
+               "caption_bottom_max": cap_bottom_max, "disputed_style_version": 1, "disputed": disp,
+               "pillar": spec.get("pillar"), "data_justification": spec.get("data_justification"),
+               "format": "long", "anim": True, "chapters": chapters, "visual_holds": holds,
+               "thumbnail": thumb, "derived_from": spec.get("derived_from"), "srt_id": srt_id,
+               "scenes": [{"narration": sc["narration"], "speech_sec": round(s_, 3), "whisper_words": w,
+                           "captions": c} for sc, s_, w, c in zip(scenes, speech, whisper, cap_log)]}
+    (LOGS / f"build_{vid}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    report = qc.run_all(vid)
+    timings["qc"] = time.perf_counter() - t
+    timings["total"] = time.perf_counter() - t_all
+    summary["timings_sec"] = {k: round(v, 2) for k, v in timings.items()}
+    summary["resources"] = mon.stop()
     summary["qc_passed_automatic"] = report["passed_automatic"]
     (LOGS / f"build_{vid}.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     for c in report["checks"]:

@@ -73,6 +73,7 @@ PROJ = {
     "mollweide": "+proj=moll +lon_0=0 +datum=WGS84 +units=m +no_defs",
     "robinson": "+proj=robin +lon_0=0 +datum=WGS84 +units=m +no_defs",
     "winkel_tripel": "+proj=wintri +lon_0=0 +datum=WGS84 +units=m +no_defs",
+    "antarctic_laea": "+proj=laea +lat_0=-90 +lon_0=-70 +datum=WGS84 +units=m +no_defs",   # equal-area, kutub selatan
 }
 LAEA_MAX_DEG = 100   # LAEA meledakkan wilayah dekat titik antipode -> buang fitur yang jauh dari pusat proyeksi
 VIEWS = {
@@ -88,6 +89,10 @@ VIEWS = {
     "central_europe": (8, 45.3, 26, 52.8), "soviet": (18, 34, 100, 72), "equator_band": (-85, -22, 180, 22),
     "point_roberts_area": (-126, 47.5, -120, 50.5), "malaysia": (98.5, -1.5, 120.5, 8.5),
     "borneo": (107.5, -4.8, 120, 8), "sea_wide": (90, -12, 142, 29),
+    # video panjang animasi (mapwise.anim)
+    "chile": (-80, -56.5, -60, -17), "chile_north": (-76, -27, -64, -16.5), "chile_central": (-77, -38, -66, -28),
+    "andes_mid": (-78, -42, -60, -24), "bolivia_region": (-80, -28, -56, -8), "usa_wide": (-130, 18, -62, 55),
+    "americas": (-130, -57, -30, 55), "pacific_chile": (-112, -42, -62, -14), "antarctic_chile": (-100, -90, -40, -52),
 }
 TINY_KM2 = 5000   # di bawah ini wilayah diberi penanda titik (tak terlihat di peta dunia 1080 px)
 SEQ_CMAP = LinearSegmentedColormap.from_list("mapwise_seq", ["#1f2d44", "#5b7fa8", "#f5a524"])

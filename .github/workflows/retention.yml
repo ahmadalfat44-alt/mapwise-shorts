@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/**"]
-    paths: ["mapwise/analytics/**", ".github/workflows/retention.yml"]
+    paths: ["mapwise/analytics/**", ".github/workflows/retention.yml", "tools/yt_status.py"]
 
 permissions:
   contents: read
@@ -36,6 +36,8 @@ jobs:
           mkdir -p config && umask 077
           printf '%s' "$TOKEN_JSON" > config/token.json
           printf '%s' "$CLIENT_JSON" > config/client_secret.json
+      - name: Cek status video daftar hapus
+        run: python tools/yt_status.py
       - name: Ambil retensi
         run: python -m mapwise.analytics.retention
       - name: Hapus kredensial

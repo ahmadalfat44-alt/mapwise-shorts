@@ -1,0 +1,130 @@
+"""Footage/foto asli berlisensi bebas untuk scene `type: footage`.
+
+Sumber yang diizinkan (terdaftar di registry/sources.yaml):
+- pexels: video/foto stok, Lisensi Pexels (gratis, komersial, tanpa atribusi wajib; tetap dikreditkan).
+  Butuh env PEXELS_API_KEY (secret GitHub).
+- wikimedia_commons: foto (landmark, kota) dengan lisensi Public domain / CC0 / CC BY / CC BY-SA saja;
+  kredit penulis + lisensi wajib dan otomatis masuk deskripsi.
+
+Spec:
+    visual:
+      type: footage
+      media: {source: pexels, query: "Almaty city aerial", kind: video}
+      media: {source: commons, file: "File:Bayterek tower.jpg"}      # atau
+      media: {source: commons, query: "Astana skyline"}
+      media: {source: local, path: assets/media/x.mp4, credit: "...", license: "..."}   # aset milik sendiri
+
+Hasil unduhan di-cache (cache/media/<hash>.*) beserta metadata lisensinya.
+"""
+import hashlib
+import html
+import json
+import logging
+import os
+import re
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from .paths import ROOT
+
+log = logging.getLogger("mapwise")
+CACHE = ROOT / "cache" / "media"
+UA = "MapwiseShortsBot/1.0 (educational map videos)"
+COMMONS_OK = re.compile(r"^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?\d(\.\d)?)", re.I)
+VIDEO_EXT = {".mp4", ".mov", ".webm"}
+
+
+def _get(url: str, headers=None, timeout=60) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def _key(m: dict) -> str:
+    return hashlib.sha1(json.dumps(m, sort_keys=True).encode()).hexdigest()[:16]
+
+
+def _pexels(m: dict) -> dict:
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        raise RuntimeError("PEXELS_API_KEY belum ada (secret GitHub)")
+    kind = m.get("kind", "video")
+    skip = int(m.get("pick", 0))
+    q = urllib.parse.urlencode({"query": m["query"], "orientation": "portrait", "per_page": 15,
+                                **({"size": "medium"} if kind == "video" else {})})
+    if kind == "video":
+        res = json.loads(_get(f"https://api.pexels.com/videos/search?{q}", {"Authorization": key}))
+        vids = [v for v in res.get("videos", []) if 4 <= v.get("duration", 0) <= 60]
+        if len(vids) <= skip:
+            raise RuntimeError(f"Pexels: tidak ada video untuk '{m['query']}'")
+        v = vids[skip]
+        files = sorted([f for f in v["video_files"] if f.get("file_type") == "video/mp4" and f.get("height")],
+                       key=lambda f: (f["height"] < 1280, abs(f["height"] - 1920)))
+        f = files[0]
+        return {"url": f["link"], "ext": ".mp4", "kind": "video", "page": v["url"],
+                "credit": f"Video by {v['user']['name']} on Pexels", "license": "Pexels License", "source": "pexels"}
+    res = json.loads(_get(f"https://api.pexels.com/v1/search?{q}", {"Authorization": key}))
+    ph = res.get("photos", [])
+    if len(ph) <= skip:
+        raise RuntimeError(f"Pexels: tidak ada foto untuk '{m['query']}'")
+    p = ph[skip]
+    return {"url": p["src"]["large2x"], "ext": ".jpg", "kind": "image", "page": p["url"],
+            "credit": f"Photo by {p['photographer']} on Pexels", "license": "Pexels License", "source": "pexels"}
+
+
+def _strip(s: str) -> str:
+    return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+
+
+def _commons(m: dict) -> dict:
+    api = "https://commons.wikimedia.org/w/api.php?"
+    base = {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600,
+            "format": "json"}
+    if m.get("file"):
+        q = {**base, "titles": m["file"]}
+    else:
+        q = {**base, "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
+             "gsrsearch": f"{m['query']} filetype:bitmap"}
+    pages = json.loads(_get(api + urllib.parse.urlencode(q))).get("query", {}).get("pages", {})
+    cands = sorted(pages.values(), key=lambda p: p.get("index", 0))
+    ok = []
+    for p in cands:
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata", {})
+        lic = _strip(md.get("LicenseShortName", {}).get("value"))
+        if not COMMONS_OK.search(lic) or ii.get("width", 0) < 1000:
+            continue
+        artist = _strip(md.get("Artist", {}).get("value")) or "unknown"
+        ok.append({"url": ii.get("thumburl") or ii["url"], "ext": ".jpg", "kind": "image",
+                   "page": ii.get("descriptionurl"), "source": "wikimedia_commons", "license": lic,
+                   "credit": f"Photo: {artist[:80]}, {lic}, via Wikimedia Commons ({p['title']})"})
+    skip = int(m.get("pick", 0))
+    if len(ok) <= skip:
+        raise RuntimeError(f"Commons: tidak ada gambar berlisensi bebas untuk {m.get('file') or m.get('query')}")
+    return ok[skip]
+
+
+def fetch(m: dict) -> dict:
+    """Unduh (atau ambil dari cache) media untuk satu scene. Kembalikan info + path lokal."""
+    CACHE.mkdir(parents=True, exist_ok=True)
+    k = _key(m)
+    meta_p = CACHE / f"{k}.json"
+    if meta_p.exists():
+        info = json.loads(meta_p.read_text(encoding="utf-8"))
+        if Path(info["path"]).exists():
+            return info
+    src = m.get("source")
+    if src == "local":
+        p = (ROOT / m["path"]).resolve()
+        info = {"path": str(p), "kind": "video" if p.suffix.lower() in VIDEO_EXT else "image",
+                "credit": m.get("credit", "Own footage"), "license": m.get("license", "own"), "source": "own_media",
+                "page": None}
+    else:
+        info = {"pexels": _pexels, "commons": _commons}[src](m)
+        p = CACHE / f"{k}{info['ext']}"
+        p.write_bytes(_get(info.pop("url"), timeout=180))
+        info["path"] = str(p)
+    meta_p.write_text(json.dumps(info, indent=2, ensure_ascii=False), encoding="utf-8")
+    log.info("media %s: %s (%s)", src, info["credit"], info["license"])
+    return info

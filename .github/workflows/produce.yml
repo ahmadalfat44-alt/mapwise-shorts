@@ -24,6 +24,10 @@ on:
         description: "jadwalkan tayang publik video lama yang masih privat (tanpa build/upload)"
         type: boolean
         default: false
+      test_only:
+        description: "uji build saja: tanpa upload dan tanpa commit"
+        type: boolean
+        default: false
       max:
         description: "jumlah video putaran ini"
         required: false
@@ -116,7 +120,15 @@ jobs:
 
       - name: Produksi
         if: ${{ !inputs.check_auth && !inputs.schedule_existing }}
-        run: python tools/ci_run.py --max "${{ inputs.max || '1' }}" ${{ inputs.id && format('--id {0}', inputs.id) || '' }} ${{ steps.auth.outputs.upload }}
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          if [ "${{ inputs.test_only }}" = "true" ]; then
+            echo "test only" > .no_commit
+            python tools/ci_run.py --max 1 ${{ inputs.id && format('--id {0}', inputs.id) || '' }}
+          else
+            python tools/ci_run.py --max "${{ inputs.max || '1' }}" ${{ inputs.id && format('--id {0}', inputs.id) || '' }} ${{ steps.auth.outputs.upload }}
+          fi
 
       - name: Hapus kredensial dari runner
         if: always()

@@ -283,11 +283,13 @@ def text_layer(img: Image.Image, v: dict, t: float, labels_px=(), subhead=None) 
     _center_text(d, L["brand_y"], "M A P W I S E", font("Bold", L["brand_size"]), THEME["accent"])
     if L["chapter"] and v.get("_chapter"):   # judul bab tampil di layar (video panjang)
         d.text((40, L["brand_y"] - 2), v["_chapter"], font=font("Medium", 26), fill=THEME["muted"])
+    stroke = 6 if v.get("_on_footage") else 0   # di atas video: teks bergaris tepi agar selalu terbaca
     if v.get("headline"):
-        _center_text(d, L["head_y"], v["headline"], font("ExtraBold", L["head_size"]), THEME["text"])
+        _center_text(d, L["head_y"], v["headline"], font("ExtraBold", L["head_size"]), THEME["text"], stroke=stroke)
     sh = subhead if subhead is not None else v.get("subhead")
     if sh:
-        _center_text(d, L["sub_y"], sh, font("Medium", L["sub_size"]), THEME["muted"])
+        _center_text(d, L["sub_y"], sh, font("SemiBold" if stroke else "Medium", L["sub_size"]),
+                     "#ffffff" if stroke else THEME["muted"], stroke=stroke // 2)
     for (x, y), (text, c, dy) in labels_px:
         _pill(d, x, y + dy, text, font("Bold", L["label_size"]), color(c))
     if v.get("_disputed") and not DEFER_LEGEND:   # mode motion: catatan digambar mapwise.motion (tidak ikut zoom)
@@ -620,6 +622,49 @@ def _disputed_in(proj: str, view: str):
     return d[d.intersects(box(x0, y0, x1, y1))]
 
 
+def _gradient(img, y0, y1, a0, a1):
+    """Bayangan gelap vertikal (alpha a0 -> a1) agar teks putih terbaca di atas video."""
+    h = y1 - y0
+    col = np.linspace(a0, a1, h).astype(np.uint8)
+    band = np.zeros((h, W, 4), dtype=np.uint8)
+    band[..., :3] = (6, 10, 18)
+    band[..., 3] = col[:, None]
+    img.alpha_composite(Image.fromarray(band, "RGBA"), (0, y0))
+
+
+def _footage_overlay(v: dict, dur: float, ctx=None):
+    """Lapisan transparan untuk scene video/foto asli: bayangan atas-bawah, judul, dan (opsional) kartu peta kecil.
+    Videonya sendiri dipasang di bawah lapisan ini oleh mapwise.motion."""
+    global LAST_DISPUTED
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    _gradient(img, 0, 440, 215, 0)
+    _gradient(img, CAPTION_TOP - 260, H, 0, 200)
+    inset = None
+    if v.get("inset"):
+        iv = {"type": "map", **v["inset"]}
+        iv.pop("headline", None); iv.pop("subhead", None)
+        segs = scene_segments(iv, dur, ctx)
+        LAST_DISPUTED = list(LAST_DISPUTED)
+        x0, y0, x1, y1 = MAP_BOX
+        card = segs[-1][2].crop((x0, y0, x1, y1)).resize((440, int(440 * (y1 - y0) / (x1 - x0))), Image.LANCZOS)
+        inset = card
+    img = text_layer(img, {**{k: x for k, x in v.items() if k not in ("callouts", "_disputed")}, "_on_footage": True}, dur)
+    if inset is not None:
+        cw, ch = inset.size
+        cx, cy = W - cw - 36, L["sub_y"] + 90
+        frame = Image.new("RGBA", (cw + 12, ch + 12), (0, 0, 0, 0))
+        ImageDraw.Draw(frame).rounded_rectangle((0, 0, cw + 11, ch + 11), 22, fill=THEME["accent"])
+        mask = Image.new("L", (cw, ch), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, cw - 1, ch - 1), 18, fill=255)
+        frame.paste(inset.convert("RGBA"), (6, 6), mask)
+        img.alpha_composite(frame, (cx - 6, cy - 6))
+    if v.get("callouts"):
+        d = ImageDraw.Draw(img)
+        for i, co in enumerate(v["callouts"]):
+            _pill(d, W / 2, CAPTION_TOP - 120 - i * 68, co["text"], font("Bold", L["callout_size"]), color(co.get("color", "text")))
+    return [(0.0, dur, img)]
+
+
 def scene_segments(v: dict, dur: float, ctx=None):
     """Kembalikan [(t0, t1, gambar RGBA tanpa subtitle)] untuk satu scene berdurasi dur.
 
@@ -628,6 +673,8 @@ def scene_segments(v: dict, dur: float, ctx=None):
     """
     global LAST_DISPUTED
     LAST_DISPUTED = []
+    if v["type"] == "footage":
+        return _footage_overlay(v, dur, ctx)
     if v["type"] == "ranking":
         return _ranking(v, dur)
     canvas = MapCanvas(v.get("proj", "mercator"), v.get("view", "atlantic"))

@@ -126,6 +126,69 @@ def frame(img: Image.Image, scene_i: int, k: int, n: int, progress: float, last:
     return out.tobytes()
 
 
+class Footage:
+    """Sumber frame untuk scene video/foto asli, 1080x1920 penuh, 30 fps.
+    Video: didekode FFmpeg (diulang bila lebih pendek dari scene), di-crop isi layar, zoom pelan.
+    Foto: Ken Burns (zoom 1,00 -> 1,12 ke tengah, bergantian sedikit ke kiri/kanan)."""
+
+    def __init__(self, info: dict, n: int, scene_i: int):
+        self.n, self.si, self.kind = n, scene_i, info["kind"]
+        W, H = maps.W, maps.H
+        if self.kind == "video":
+            vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={maps.FPS},"
+                  f"eq=saturation=1.08:contrast=1.04")
+            self.p = subprocess.Popen([FFMPEG, "-v", "error", "-stream_loop", "-1", "-i", info["path"],
+                                       "-frames:v", str(n), "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                      stdout=subprocess.PIPE)
+            self.last = None
+        else:
+            im = Image.open(info["path"]).convert("RGB")
+            s = max(W / im.width, H / im.height) * 1.15
+            self.img = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+
+    def frame(self, k: int) -> Image.Image:
+        W, H = maps.W, maps.H
+        p = k / max(1, self.n - 1)
+        if self.kind == "video":
+            buf = self.p.stdout.read(W * H * 3)
+            if len(buf) == W * H * 3:
+                self.last = Image.frombytes("RGB", (W, H), buf)
+            img = self.last if self.last is not None else Image.new("RGB", (W, H))
+            z = 1.0 + 0.06 * _ease(p)
+            if z > 1.001:
+                bw, bh = W / z, H / z
+                img = img.resize((W, H), Image.BILINEAR, box=((W - bw) / 2, (H - bh) / 2, (W + bw) / 2, (H + bh) / 2))
+            return img
+        iw, ih = self.img.size
+        z = 1.0 + 0.12 * _ease(p)
+        bw, bh = W * 1.12 / z, H * 1.12 / z   # gambar sudah diskalakan >= 1,15x layar
+        cx = iw / 2 + (1 if self.si % 2 else -1) * (iw - bw) / 2 * 0.6 * _ease(p)
+        cy = ih / 2
+        x0 = min(max(cx - bw / 2, 0), iw - bw)
+        y0 = min(max(cy - bh / 2, 0), ih - bh)
+        return self.img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh))
+
+    def close(self):
+        if self.kind == "video":
+            self.p.stdout.close()
+            self.p.wait()
+
+
+def frame_footage(base: Image.Image, overlay: Image.Image, progress: float, k: int, last: bool,
+                  legend: bool) -> bytes:
+    out = base.convert("RGBA")
+    out.alpha_composite(overlay)
+    out = out.convert("RGB")
+    d = ImageDraw.Draw(out)
+    if legend:
+        _legend(d)
+    if last:
+        _cta(d, k)
+    d.rectangle([0, 0, maps.W, BAR_H - 1], fill=maps.THEME["grid"])
+    d.rectangle([0, 0, int(round(maps.W * progress)), BAR_H - 1], fill=maps.THEME["accent"])
+    return out.tobytes()
+
+
 def whoosh(sr: int, dur: float = 0.38, seed: int = 7) -> np.ndarray:
     """Whoosh sintetis: noise dengan low-pass yang menyapu naik lalu turun, amplop halus."""
     rng = np.random.default_rng(seed)
@@ -158,7 +221,7 @@ def mix_sfx(voice: np.ndarray, sr: int, cut_secs: list[float], level_db: float =
 
 
 def encode(plan: list[tuple], total_frames: int, audio_wav: str, out_mp4: str, venc: list[str], af: str):
-    """plan: [(path_png, nframes, scene_i, k0_in_scene, scene_frames, legend)] berurutan."""
+    """plan: [(path_png, nframes, scene_i, k0_in_scene, scene_frames, legend, media_info|None)] berurutan."""
     cmd = [FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{maps.W}x{maps.H}", "-r", str(maps.FPS), "-i", "-", "-i", audio_wav,
            *venc, "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
@@ -169,15 +232,29 @@ def encode(plan: list[tuple], total_frames: int, audio_wav: str, out_mp4: str, v
     scene_fc = {}   # satu titik fokus per scene (dari frame pertamanya) agar kamera tidak melompat
     last_scene = max(x[2] for x in plan)
     try:
-        for path, nf, si, k0, sn, lg in plan:
+        readers = {}
+        for path, nf, si, k0, sn, lg, mi in plan:
             if path != cur_path:
-                cur_img, cur_path = Image.open(path).convert("RGB"), path
+                cur_img, cur_path = Image.open(path), path
+                cur_img = cur_img.convert("RGBA" if mi else "RGB")
+            if mi:
+                if si not in readers:
+                    for r in readers.values():
+                        r.close()
+                    readers = {si: Footage(mi, sn, si)}
+                for j in range(nf):
+                    p.stdin.write(frame_footage(readers[si].frame(k0 + j), cur_img, (done + 1) / total_frames,
+                                                k0 + j, si == last_scene, lg))
+                    done += 1
+                continue
             if si not in scene_fc:
                 scene_fc[si] = focus(cur_img, path)
             for j in range(nf):
                 p.stdin.write(frame(cur_img, si, k0 + j, sn, (done + 1) / total_frames, si == last_scene, lg,
                                      scene_fc[si]))
                 done += 1
+        for r in readers.values():
+            r.close()
         p.stdin.close()
     except BrokenPipeError:
         pass

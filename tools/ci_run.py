@@ -39,7 +39,7 @@ def pending() -> list[str]:
     out = []
     for p in sorted(SPECS.glob("*.yaml")):
         vid = p.stem
-        if vid.startswith("L"):
+        if vid.startswith(("L", "T")):   # L = video panjang, T = spec uji (tidak pernah diupload otomatis)
             continue
         if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
             continue

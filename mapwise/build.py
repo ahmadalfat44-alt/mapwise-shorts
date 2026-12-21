@@ -14,7 +14,7 @@ import time
 import numpy as np
 import soundfile as sf
 
-from . import align, captions, facts as facts_mod, maps, metadata, monitor, motion, qc, render, tts
+from . import align, captions, facts as facts_mod, maps, media, metadata, monitor, motion, qc, render, tts
 from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT
 from .spec import fill, load_spec
 
@@ -23,7 +23,7 @@ SCENE_PAD, END_PAD = 0.30, 0.70
 SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target", "values", "iso3", "move",
              "label_dy", "dy", "start", "duration", "reveal", "animate", "callouts_at", "big_text_at", "axis_min",
              "highlight_flag", "tissot", "graticule", "states", "extra", "lines", "highlight_extra", "dot", "width",
-             "log", "_chapter"}
+             "log", "_chapter", "media", "inset"}
 log = logging.getLogger("mapwise")
 
 
@@ -207,6 +207,21 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
         c["duration_sec"] = round(nxt - c["start_sec"], 2)
     spec["_chapters"] = chapters
 
+    # 2b. video/foto asli untuk scene footage (berlisensi bebas; kredit masuk deskripsi)
+    media_info = {}
+    for i, sc in enumerate(scenes):
+        if sc["visual"].get("type") == "footage":
+            info = media.fetch(sc["visual"]["media"])
+            media_info[i] = info
+            if info["credit"] not in spec["sources"]:
+                spec["sources"].append(info["credit"])
+            if info["source"] not in spec.setdefault("sources_used", []):
+                spec["sources_used"].append(info["source"])
+    if media_info and long_form:
+        raise ValueError("scene footage hanya untuk Shorts")
+    if media_info and not use_motion:
+        raise ValueError("scene footage butuh motion: true")
+
     # 3. visual + subtitle (sinkron kata) -> frame unik + daftar concat
     mon.mark("visuals")
     t = time.perf_counter()
@@ -234,10 +249,11 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
                 img, bottom = maps.caption_layer(seg[2], cap)
                 cap_bottom_max = max(cap_bottom_max, bottom)
                 path = work / "frames" / f"f{len(cache):05d}.png"
-                img.convert("RGB").save(path, compress_level=1)
+                (img if (i - 1) in media_info else img.convert("RGB")).save(path, compress_level=1)
                 cache[key] = path
             entries.append((cache[key], (fb - fa) / FPS))
-            plan.append((cache[key], fb - fa, i - 1, fa - f0, int(round(dur * FPS)), bool(disp_log[-1]["visible"])))
+            plan.append((cache[key], fb - fa, i - 1, fa - f0, int(round(dur * FPS)), bool(disp_log[-1]["visible"]),
+                         media_info.get(i - 1)))
     lst = work / "frames.ffconcat"
     with open(lst, "w", encoding="utf-8") as fh:
         fh.write("ffconcat version 1.0\n")

@@ -48,3 +48,19 @@ wikipedia:
   license: CC BY-SA 4.0 (facts cited with links; no text reused)
   attribution_required: true
   must_contain: ["Wikipedia"]
+pexels:
+  name: Pexels (stock video/photo via Pexels API)
+  url: https://www.pexels.com/license/
+  license: Pexels License (free for commercial use, no attribution required; credited anyway)
+  attribution_required: false
+wikimedia_commons:
+  name: Wikimedia Commons photos (Public domain / CC0 / CC BY / CC BY-SA only; author + license credited per file)
+  url: https://commons.wikimedia.org/
+  license: Per file (PD/CC0/CC BY/CC BY-SA), stored in cache/media/*.json and credited in the description
+  attribution_required: true
+  must_contain: ["Wikimedia Commons"]
+own_media:
+  name: Own footage / assets created by the channel
+  url: ""
+  license: Owned by channel
+  attribution_required: false

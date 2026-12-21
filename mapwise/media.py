@@ -86,7 +86,18 @@ def _commons(m: dict) -> dict:
     else:
         q = {**base, "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
              "gsrsearch": f"{m['query']} filetype:bitmap"}
-    pages = json.loads(_get(api + urllib.parse.urlencode(q))).get("query", {}).get("pages", {})
+    import time
+    pages = {}
+    for attempt in range(4):   # API Commons kadang membalas kosong/terbatas: coba lagi dengan jeda
+        try:
+            res = json.loads(_get(api + urllib.parse.urlencode(q)))
+        except Exception as e:  # noqa: BLE001
+            res = {"error": str(e)}
+        pages = res.get("query", {}).get("pages", {})
+        if pages:
+            break
+        log.warning("Commons: respons kosong (%s), coba lagi", str(res.get("error") or res.get("warnings") or "")[:200])
+        time.sleep(3 * (attempt + 1))
     cands = sorted(pages.values(), key=lambda p: p.get("index", 0))
     ok = []
     for p in cands:

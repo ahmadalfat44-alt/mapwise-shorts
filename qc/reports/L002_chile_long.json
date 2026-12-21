@@ -1,10 +1,10 @@
 {
   "id": "L002_chile_long",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L002_chile_long.mp4",
-  "checked_at": "2026-12-21T10:15:27+00:00",
-  "passed_automatic": false,
+  "checked_at": "2026-12-21T10:37:50+00:00",
+  "passed_automatic": true,
   "n_checks": 37,
-  "n_failed": 1,
+  "n_failed": 0,
   "n_warnings": 0,
   "n_info": 0,
   "checks": [
@@ -44,7 +44,7 @@
       "group": "teknis",
       "check": "durasi 480-720 dtk",
       "ok": true,
-      "value": 512.1,
+      "value": 512.83,
       "expected": "480-720",
       "severity": "error"
     },
@@ -108,17 +108,15 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0114,
+      "value": 0.012,
       "expected": "<= 0.1",
       "severity": "error"
     },
     {
       "group": "ucapan",
       "check": "nama tempat terucap benar",
-      "ok": false,
-      "value": [
-        "chile -> ∅ (… long but heres the twist chile has only about nine percent …)"
-      ],
+      "ok": true,
+      "value": [],
       "expected": "tidak ada",
       "severity": "error"
     },
@@ -342,7 +340,7 @@
       "group": "video panjang",
       "check": "visual tidak diam > 8 dtk (subtitle tidak dihitung)",
       "ok": true,
-      "value": "6.47 dtk (scene 75)",
+      "value": "6.5 dtk (scene 13)",
       "expected": "<= 8",
       "severity": "error"
     },
@@ -364,15 +362,15 @@
     }
   ],
   "technical": {
-    "duration": 512.1,
+    "duration": 512.833,
     "lufs": -14.2,
     "true_peak": -2.4,
     "max_volume": -2.4,
-    "size_bytes": 377159558,
-    "bit_rate": 5891967
+    "size_bytes": 377073630,
+    "bit_rate": 5882201
   },
   "speech": {
-    "wer": 0.0114,
+    "wer": 0.012,
     "errors": [
       {
         "type": "delete",
@@ -413,16 +411,6 @@
         ],
         "context": "united states is about four thousand three hundred thirty five kilometers",
         "proper_noun": false
-      },
-      {
-        "type": "delete",
-        "script": "chile",
-        "heard": "",
-        "script_words": [
-          "Chile"
-        ],
-        "context": "long but heres the twist chile has only about nine percent",
-        "proper_noun": true
       },
       {
         "type": "replace",
@@ -476,6 +464,16 @@
       },
       {
         "type": "replace",
+        "script": "belonged",
+        "heard": "belong",
+        "script_words": [
+          "belonged"
+        ],
+        "context": "north the land around tarapacá belonged to peru in this desert",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
         "script": "thousand",
         "heard": "zero",
         "script_words": [
@@ -515,6 +513,16 @@
         "proper_noun": false
       },
       {
+        "type": "replace",
+        "script": "signed",
+        "heard": "sign",
+        "script_words": [
+          "signed"
+        ],
+        "context": "nine hundred fifty nine countries signed the antarctic treaty it keeps",
+        "proper_noun": false
+      },
+      {
         "type": "delete",
         "script": "thousand",
         "heard": "",
@@ -547,8 +555,8 @@
   },
   "keyframe_phash": [
     "1e8476614bce3876",
-    "1996464d6e4263f5",
-    "0d2d73525cd88ca7"
+    "1996464d6e7221f5",
+    "1d2573525cd88ca7"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

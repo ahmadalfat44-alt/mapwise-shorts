@@ -1,7 +1,7 @@
 {
   "id": "T002_real_footage_sample",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/T002_real_footage_sample.mp4",
-  "checked_at": "2026-12-21T12:41:57+00:00",
+  "checked_at": "2026-12-21T12:53:16+00:00",
   "passed_automatic": false,
   "n_checks": 37,
   "n_failed": 5,
@@ -108,7 +108,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.016,
+      "value": 0.0106,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -156,7 +156,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 20 bit (vs 0011_indonesia_europe)",
+      "value": "jarak min 10 bit (vs 0026_electricity_access)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -325,11 +325,11 @@
     "lufs": -14.2,
     "true_peak": -2.4,
     "max_volume": -2.4,
-    "size_bytes": 57088024,
-    "bit_rate": 6651031
+    "size_bytes": 56924763,
+    "bit_rate": 6632011
   },
   "speech": {
-    "wer": 0.016,
+    "wer": 0.0106,
     "errors": [
       {
         "type": "delete",
@@ -350,16 +350,6 @@
         ],
         "context": "no real rain from one thousand five hundred seventy all the",
         "proper_noun": false
-      },
-      {
-        "type": "delete",
-        "script": "thousand",
-        "heard": "",
-        "script_words": [
-          "3512"
-        ],
-        "context": "of the andes and three thousand five hundred twelve kilometers out",
-        "proper_noun": false
       }
     ]
   },
@@ -370,12 +360,12 @@
   "uniqueness": {
     "text_sim": 0.442,
     "text_sim_vs": "L002_chile_long",
-    "phash_min_dist": 20
+    "phash_min_dist": 10
   },
   "keyframe_phash": [
-    "578d0a507df86073",
-    "0c833358727c707f",
-    "0b8f14367868687f"
+    "178d1a5269f87073",
+    "11822e5879f478bb",
+    "4b8f14327868687f"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

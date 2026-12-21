@@ -13,7 +13,7 @@
         [
           10.0,
           -30.2,
-          -15.2
+          -15.3
         ],
         [
           26.2,
@@ -233,7 +233,7 @@
   "scenes": [
     {
       "narration": "This is Chile, a country about 4263 kilometers long, squeezed between an ocean and a wall of mountains.",
-      "speech_sec": 8.268,
+      "speech_sec": 8.263,
       "whisper_words": [
         {
           "word": "This",
@@ -245,65 +245,65 @@
           "word": "is",
           "start": 0.16,
           "end": 0.34,
-          "prob": 0.996
+          "prob": 0.995
         },
         {
           "word": "Chile,",
           "start": 0.34,
           "end": 0.62,
-          "prob": 0.951
+          "prob": 0.949
         },
         {
           "word": "a",
-          "start": 1.18,
-          "end": 1.34,
-          "prob": 0.992
+          "start": 1.16,
+          "end": 1.32,
+          "prob": 0.99
         },
         {
           "word": "country",
-          "start": 1.34,
+          "start": 1.32,
           "end": 1.7,
           "prob": 0.996
         },
         {
           "word": "about",
           "start": 1.7,
-          "end": 2.02,
+          "end": 2.0,
           "prob": 0.987
         },
         {
           "word": "4",
-          "start": 2.02,
+          "start": 2.0,
           "end": 2.44,
-          "prob": 0.972
+          "prob": 0.971
         },
         {
           "word": ",263",
           "start": 2.44,
           "end": 3.58,
-          "prob": 0.896
+          "prob": 0.887
         },
         {
           "word": "kilometers",
           "start": 3.58,
-          "end": 4.22,
-          "prob": 0.572
+          "end": 4.2,
+          "prob": 0.551
         },
         {
           "word": "long,",
-          "start": 4.22,
+          "start": 4.2,
           "end": 4.8,
           "prob": 0.994
         },
         {
           "word": "squeezed",
-          "start": 5.72,
-          "end": 5.72,
+          "start": 5.74,
+          "end": 5.74,
           "prob": 0.991
         },
         {
           "word": "between",
-          "start": 5.72,
+          "start": 5.74,
           "end": 6.18,
           "prob": 0.998
         },
@@ -323,19 +323,19 @@
           "word": "and",
           "start": 6.54,
           "end": 7.06,
-          "prob": 0.992
+          "prob": 0.991
         },
         {
           "word": "a",
           "start": 7.06,
           "end": 7.12,
-          "prob": 0.988
+          "prob": 0.986
         },
         {
           "word": "wall",
           "start": 7.12,
           "end": 7.38,
-          "prob": 0.996
+          "prob": 0.995
         },
         {
           "word": "of",
@@ -346,33 +346,33 @@
         {
           "word": "mountains.",
           "start": 7.54,
-          "end": 7.9,
+          "end": 7.92,
           "prob": 0.998
         }
       ],
       "captions": [
         [
           0.0,
-          1.13,
+          1.11,
           "This is Chile,"
         ],
         [
-          1.13,
-          1.97,
+          1.11,
+          1.95,
           "a country about"
         ],
         [
-          1.97,
+          1.95,
           3.53,
           "4263"
         ],
         [
           3.53,
-          5.67,
+          5.69,
           "kilometers long,"
         ],
         [
-          5.67,
+          5.69,
           7.33,
           "squeezed between an ocean and a wall"
         ],
@@ -391,13 +391,13 @@
           "word": "That",
           "start": 0.0,
           "end": 0.14,
-          "prob": 0.913
+          "prob": 0.894
         },
         {
           "word": "wall",
           "start": 0.14,
           "end": 0.36,
-          "prob": 0.985
+          "prob": 0.986
         },
         {
           "word": "is",
@@ -409,47 +409,47 @@
           "word": "the",
           "start": 0.74,
           "end": 0.88,
-          "prob": 0.992
+          "prob": 0.993
         },
         {
           "word": "Andes,",
           "start": 0.88,
           "end": 1.28,
-          "prob": 0.858
+          "prob": 0.853
         },
         {
           "word": "the",
-          "start": 1.7,
+          "start": 1.72,
           "end": 1.94,
           "prob": 0.998
         },
         {
           "word": "longest",
           "start": 1.94,
-          "end": 2.28,
+          "end": 2.3,
           "prob": 0.999
         },
         {
           "word": "continental",
-          "start": 2.28,
-          "end": 2.78,
-          "prob": 0.921
+          "start": 2.3,
+          "end": 2.76,
+          "prob": 0.929
         },
         {
           "word": "mountain",
-          "start": 2.78,
+          "start": 2.76,
           "end": 3.26,
           "prob": 0.982
         },
         {
           "word": "system",
           "start": 3.26,
-          "end": 3.7,
+          "end": 3.68,
           "prob": 0.995
         },
         {
           "word": "in",
-          "start": 3.7,
+          "start": 3.68,
           "end": 3.96,
           "prob": 0.998
         },
@@ -463,17 +463,17 @@
           "word": "world.",
           "start": 4.06,
           "end": 4.34,
-          "prob": 0.999
+          "prob": 0.998
         }
       ],
       "captions": [
         [
           0.0,
-          1.65,
+          1.67,
           "That wall is the Andes,"
         ],
         [
-          1.65,
+          1.67,
           3.91,
           "the longest continental mountain system in"
         ],
@@ -492,7 +492,7 @@
           "word": "Its",
           "start": 0.0,
           "end": 0.14,
-          "prob": 0.783
+          "prob": 0.764
         },
         {
           "word": "tallest",
@@ -504,7 +504,7 @@
           "word": "peak,",
           "start": 0.44,
           "end": 0.82,
-          "prob": 0.979
+          "prob": 0.978
         },
         {
           "word": "Aconcagua,",
@@ -514,38 +514,38 @@
         },
         {
           "word": "rises",
-          "start": 2.24,
+          "start": 2.22,
           "end": 2.64,
-          "prob": 0.994
+          "prob": 0.993
         },
         {
           "word": "6961",
           "start": 2.64,
           "end": 4.5,
-          "prob": 0.836
+          "prob": 0.855
         },
         {
           "word": "meters",
           "start": 4.5,
           "end": 4.8,
-          "prob": 0.743
+          "prob": 0.749
         },
         {
           "word": "into",
           "start": 4.8,
-          "end": 5.18,
-          "prob": 0.993
+          "end": 5.2,
+          "prob": 0.994
         },
         {
           "word": "the",
-          "start": 5.18,
+          "start": 5.2,
           "end": 5.3,
           "prob": 0.999
         },
         {
           "word": "sky.",
           "start": 5.3,
-          "end": 5.54,
+          "end": 5.52,
           "prob": 0.999
         }
       ],
@@ -557,11 +557,11 @@
         ],
         [
           1.23,
-          2.19,
+          2.17,
           "Aconcagua,"
         ],
         [
-          2.19,
+          2.17,
           4.45,
           "rises 6961"
         ],
@@ -580,19 +580,19 @@
           "word": "Up",
           "start": 0.0,
           "end": 0.12,
-          "prob": 0.952
+          "prob": 0.955
         },
         {
           "word": "north",
           "start": 0.12,
           "end": 0.4,
-          "prob": 0.723
+          "prob": 0.72
         },
         {
           "word": "is",
           "start": 0.4,
           "end": 0.74,
-          "prob": 0.992
+          "prob": 0.991
         },
         {
           "word": "the",
@@ -604,7 +604,7 @@
           "word": "Atacama,",
           "start": 0.88,
           "end": 1.28,
-          "prob": 0.911
+          "prob": 0.912
         },
         {
           "word": "the",
@@ -616,19 +616,19 @@
           "word": "driest",
           "start": 1.92,
           "end": 2.36,
-          "prob": 0.932
+          "prob": 0.938
         },
         {
           "word": "non",
           "start": 2.36,
-          "end": 2.64,
-          "prob": 0.913
+          "end": 2.62,
+          "prob": 0.893
         },
         {
           "word": "-polar",
-          "start": 2.64,
+          "start": 2.62,
           "end": 3.04,
-          "prob": 0.899
+          "prob": 0.898
         },
         {
           "word": "desert",
@@ -676,13 +676,13 @@
           "word": "Parts",
           "start": 0.0,
           "end": 0.16,
-          "prob": 0.916
+          "prob": 0.913
         },
         {
           "word": "of",
           "start": 0.16,
           "end": 0.36,
-          "prob": 0.986
+          "prob": 0.989
         },
         {
           "word": "it",
@@ -700,13 +700,13 @@
           "word": "have",
           "start": 0.62,
           "end": 0.76,
-          "prob": 0.996
+          "prob": 0.995
         },
         {
           "word": "had",
           "start": 0.76,
           "end": 0.9,
-          "prob": 0.942
+          "prob": 0.949
         },
         {
           "word": "no",
@@ -718,19 +718,19 @@
           "word": "real",
           "start": 1.18,
           "end": 1.42,
-          "prob": 0.989
+          "prob": 0.991
         },
         {
           "word": "rain",
           "start": 1.42,
           "end": 1.82,
-          "prob": 0.953
+          "prob": 0.962
         },
         {
           "word": "from",
           "start": 1.82,
           "end": 2.12,
-          "prob": 0.996
+          "prob": 0.997
         },
         {
           "word": "1",
@@ -741,7 +741,7 @@
         {
           "word": ",570,",
           "start": 2.4,
-          "end": 3.3,
+          "end": 3.28,
           "prob": 0.974
         },
         {
@@ -766,13 +766,13 @@
           "word": "to",
           "start": 4.98,
           "end": 5.44,
-          "prob": 0.985
+          "prob": 0.986
         },
         {
           "word": "1971.",
           "start": 5.44,
           "end": 6.4,
-          "prob": 0.891
+          "prob": 0.916
         }
       ],
       "captions": [
@@ -806,7 +806,7 @@
           "word": "In",
           "start": 0.0,
           "end": 0.1,
-          "prob": 0.93
+          "prob": 0.92
         },
         {
           "word": "the",
@@ -824,31 +824,31 @@
           "word": "sits",
           "start": 0.38,
           "end": 0.64,
-          "prob": 0.991
+          "prob": 0.992
         },
         {
           "word": "the",
           "start": 0.64,
           "end": 0.94,
-          "prob": 0.947
+          "prob": 0.94
         },
         {
           "word": "capital,",
           "start": 0.94,
           "end": 1.3,
-          "prob": 0.644
+          "prob": 0.682
         },
         {
           "word": "Santiago,",
           "start": 1.74,
-          "end": 1.96,
-          "prob": 0.964
+          "end": 1.98,
+          "prob": 0.96
         },
         {
           "word": "founded",
           "start": 3.2,
           "end": 3.2,
-          "prob": 0.962
+          "prob": 0.971
         },
         {
           "word": "in",
@@ -859,56 +859,56 @@
         {
           "word": "1541.",
           "start": 3.42,
-          "end": 5.0,
-          "prob": 0.855
+          "end": 4.96,
+          "prob": 0.859
         },
         {
           "word": "It",
-          "start": 5.86,
-          "end": 6.04,
-          "prob": 0.97
+          "start": 5.88,
+          "end": 6.06,
+          "prob": 0.972
         },
         {
           "word": "holds",
-          "start": 6.04,
+          "start": 6.06,
           "end": 6.26,
-          "prob": 0.995
+          "prob": 0.996
         },
         {
           "word": "over",
           "start": 6.26,
           "end": 6.62,
-          "prob": 0.991
+          "prob": 0.992
         },
         {
           "word": "a",
           "start": 6.62,
           "end": 6.7,
-          "prob": 0.864
+          "prob": 0.862
         },
         {
           "word": "third",
           "start": 6.7,
           "end": 6.96,
-          "prob": 0.988
+          "prob": 0.989
         },
         {
           "word": "of",
           "start": 6.96,
           "end": 7.12,
-          "prob": 0.99
+          "prob": 0.991
         },
         {
           "word": "all",
           "start": 7.12,
           "end": 7.32,
-          "prob": 0.993
+          "prob": 0.995
         },
         {
           "word": "Chileans.",
           "start": 7.32,
           "end": 7.9,
-          "prob": 0.594
+          "prob": 0.608
         }
       ],
       "captions": [
@@ -924,11 +924,11 @@
         ],
         [
           3.15,
-          5.81,
+          5.83,
           "in 1541."
         ],
         [
-          5.81,
+          5.83,
           8.4,
           "It holds over a third of all Chileans."
         ]
@@ -936,13 +936,13 @@
     },
     {
       "narration": "Chile is home to about 18.5 million people, from big cities to tiny desert towns.",
-      "speech_sec": 6.084,
+      "speech_sec": 6.086,
       "whisper_words": [
         {
           "word": "Chile",
           "start": 0.0,
           "end": 0.18,
-          "prob": 0.547
+          "prob": 0.553
         },
         {
           "word": "is",
@@ -966,7 +966,7 @@
           "word": "about",
           "start": 0.94,
           "end": 1.14,
-          "prob": 0.993
+          "prob": 0.994
         },
         {
           "word": "18",
@@ -990,13 +990,13 @@
           "word": "people,",
           "start": 2.58,
           "end": 3.04,
-          "prob": 0.996
+          "prob": 0.997
         },
         {
           "word": "from",
           "start": 3.44,
           "end": 3.7,
-          "prob": 0.995
+          "prob": 0.996
         },
         {
           "word": "big",
@@ -1008,23 +1008,23 @@
           "word": "cities",
           "start": 3.88,
           "end": 4.18,
-          "prob": 0.999
+          "prob": 0.998
         },
         {
           "word": "to",
           "start": 4.18,
           "end": 4.72,
-          "prob": 0.926
+          "prob": 0.924
         },
         {
           "word": "tiny",
           "start": 4.72,
-          "end": 5.02,
+          "end": 5.0,
           "prob": 0.996
         },
         {
           "word": "desert",
-          "start": 5.02,
+          "start": 5.0,
           "end": 5.34,
           "prob": 0.983
         },
@@ -1061,7 +1061,7 @@
           "word": "On",
           "start": 0.0,
           "end": 0.14,
-          "prob": 0.921
+          "prob": 0.909
         },
         {
           "word": "the",
@@ -1072,26 +1072,26 @@
         {
           "word": "coast,",
           "start": 0.24,
-          "end": 0.5,
-          "prob": 0.977
+          "end": 0.52,
+          "prob": 0.978
         },
         {
           "word": "the",
-          "start": 0.5,
+          "start": 0.92,
           "end": 1.1,
-          "prob": 0.997
+          "prob": 0.996
         },
         {
           "word": "colorful",
           "start": 1.1,
-          "end": 1.38,
-          "prob": 0.947
+          "end": 1.36,
+          "prob": 0.941
         },
         {
           "word": "hills",
-          "start": 1.38,
+          "start": 1.36,
           "end": 1.8,
-          "prob": 0.985
+          "prob": 0.987
         },
         {
           "word": "of",
@@ -1102,12 +1102,12 @@
         {
           "word": "Valparaíso",
           "start": 2.02,
-          "end": 2.74,
-          "prob": 0.558
+          "end": 2.72,
+          "prob": 0.559
         },
         {
           "word": "look",
-          "start": 2.74,
+          "start": 2.72,
           "end": 3.02,
           "prob": 0.973
         },
@@ -1115,7 +1115,7 @@
           "word": "out",
           "start": 3.02,
           "end": 3.2,
-          "prob": 0.99
+          "prob": 0.989
         },
         {
           "word": "over",
@@ -1127,23 +1127,23 @@
           "word": "the",
           "start": 3.42,
           "end": 3.52,
-          "prob": 0.997
+          "prob": 0.998
         },
         {
           "word": "Pacific.",
           "start": 3.52,
           "end": 3.78,
-          "prob": 0.954
+          "prob": 0.956
         }
       ],
       "captions": [
         [
           0.0,
-          0.45,
+          0.87,
           "On the coast,"
         ],
         [
-          0.45,
+          0.87,
           3.15,
           "the colorful hills of Valparaíso look out"
         ],
@@ -1156,49 +1156,49 @@
     },
     {
       "narration": "Way down south, Torres del Paine shows the wild, icy end of the Andes.",
-      "speech_sec": 4.501,
+      "speech_sec": 4.502,
       "whisper_words": [
         {
           "word": "Way",
           "start": 0.0,
           "end": 0.12,
-          "prob": 0.901
+          "prob": 0.907
         },
         {
           "word": "down",
           "start": 0.12,
           "end": 0.38,
-          "prob": 0.951
+          "prob": 0.957
         },
         {
           "word": "south,",
           "start": 0.38,
-          "end": 0.76,
-          "prob": 0.889
+          "end": 0.74,
+          "prob": 0.9
         },
         {
           "word": "Torres",
           "start": 1.18,
-          "end": 1.26,
-          "prob": 0.742
+          "end": 1.28,
+          "prob": 0.74
         },
         {
-          "word": "del",
-          "start": 1.26,
+          "word": "Del",
+          "start": 1.28,
           "end": 1.54,
-          "prob": 0.473
+          "prob": 0.257
         },
         {
           "word": "Paine",
           "start": 1.54,
           "end": 1.9,
-          "prob": 0.576
+          "prob": 0.584
         },
         {
           "word": "shows",
           "start": 1.9,
           "end": 2.18,
-          "prob": 0.991
+          "prob": 0.995
         },
         {
           "word": "the",
@@ -1209,8 +1209,8 @@
         {
           "word": "wild,",
           "start": 2.4,
-          "end": 2.76,
-          "prob": 0.983
+          "end": 2.74,
+          "prob": 0.988
         },
         {
           "word": "icy",
@@ -1228,7 +1228,7 @@
           "word": "of",
           "start": 3.64,
           "end": 3.78,
-          "prob": 0.995
+          "prob": 0.994
         },
         {
           "word": "the",
@@ -1240,7 +1240,7 @@
           "word": "Andes.",
           "start": 3.86,
           "end": 4.36,
-          "prob": 0.93
+          "prob": 0.917
         }
       ],
       "captions": [
@@ -1269,31 +1269,25 @@
           "word": "and",
           "start": 0.0,
           "end": 0.12,
-          "prob": 0.415
+          "prob": 0.397
         },
         {
-          "word": "3",
+          "word": "3512",
           "start": 0.12,
-          "end": 0.4,
-          "prob": 0.407
-        },
-        {
-          "word": ",512",
-          "start": 0.4,
           "end": 1.44,
-          "prob": 0.965
+          "prob": 0.788
         },
         {
           "word": "kilometers",
           "start": 1.44,
-          "end": 1.98,
-          "prob": 0.751
+          "end": 2.0,
+          "prob": 0.623
         },
         {
           "word": "out",
-          "start": 1.98,
+          "start": 2.0,
           "end": 2.58,
-          "prob": 0.989
+          "prob": 0.985
         },
         {
           "word": "at",
@@ -1305,47 +1299,47 @@
           "word": "sea.",
           "start": 2.7,
           "end": 2.9,
-          "prob": 0.997
+          "prob": 0.996
         },
         {
           "word": "Easter",
           "start": 3.88,
           "end": 3.88,
-          "prob": 0.961
+          "prob": 0.963
         },
         {
           "word": "Island",
           "start": 3.88,
-          "end": 4.28,
-          "prob": 0.967
+          "end": 4.26,
+          "prob": 0.976
         },
         {
           "word": "keeps",
-          "start": 4.28,
+          "start": 4.26,
           "end": 4.78,
-          "prob": 0.983
+          "prob": 0.976
         },
         {
           "word": "887",
           "start": 4.78,
-          "end": 6.1,
-          "prob": 0.959
+          "end": 6.06,
+          "prob": 0.952
         },
         {
           "word": "giant",
-          "start": 6.1,
+          "start": 6.06,
           "end": 6.42,
-          "prob": 0.78
+          "prob": 0.747
         },
         {
           "word": "stone",
           "start": 6.42,
-          "end": 6.84,
-          "prob": 0.97
+          "end": 6.86,
+          "prob": 0.958
         },
         {
           "word": "statues.",
-          "start": 6.84,
+          "start": 6.86,
           "end": 7.26,
           "prob": 0.998
         }
@@ -1353,11 +1347,11 @@
       "captions": [
         [
           0.0,
-          1.93,
+          1.95,
           "And 3512 kilometers"
         ],
         [
-          1.93,
+          1.95,
           3.83,
           "out at sea,"
         ],
@@ -1386,13 +1380,13 @@
           "word": "mountains,",
           "start": 0.0,
           "end": 0.3,
-          "prob": 0.538
+          "prob": 0.533
         },
         {
           "word": "desert,",
           "start": 0.8,
           "end": 0.94,
-          "prob": 0.696
+          "prob": 0.72
         },
         {
           "word": "cities",
@@ -1404,7 +1398,7 @@
           "word": "and",
           "start": 1.7,
           "end": 1.92,
-          "prob": 0.723
+          "prob": 0.71
         },
         {
           "word": "islands,",
@@ -1414,7 +1408,7 @@
         },
         {
           "word": "all",
-          "start": 2.68,
+          "start": 2.66,
           "end": 2.98,
           "prob": 0.996
         },
@@ -1422,7 +1416,7 @@
           "word": "in",
           "start": 2.98,
           "end": 3.1,
-          "prob": 0.999
+          "prob": 0.998
         },
         {
           "word": "a",
@@ -1439,12 +1433,12 @@
         {
           "word": "very",
           "start": 3.44,
-          "end": 3.76,
-          "prob": 0.944
+          "end": 3.74,
+          "prob": 0.947
         },
         {
           "word": "long",
-          "start": 3.76,
+          "start": 3.74,
           "end": 4.02,
           "prob": 0.997
         },
@@ -1463,11 +1457,11 @@
         ],
         [
           1.33,
-          2.63,
+          2.61,
           "cities and islands,"
         ],
         [
-          2.63,
+          2.61,
           5.43,
           "all in a single very long country."
         ]
@@ -1475,13 +1469,13 @@
     }
   ],
   "timings_sec": {
-    "facts": 0.14,
-    "tts": 28.29,
-    "whisper": 9.18,
-    "visuals": 97.91,
-    "encode": 2.32,
-    "qc": 7.54,
-    "total": 175.89
+    "facts": 0.11,
+    "tts": 18.05,
+    "whisper": 7.23,
+    "visuals": 77.83,
+    "encode": 2.24,
+    "qc": 7.0,
+    "total": 140.44
   },
   "resources": {
     "cpu_logical": 4,

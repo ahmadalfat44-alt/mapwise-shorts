@@ -176,8 +176,7 @@ scenes:
   - narration: "On the coast, the colorful hills of Valparaíso look out over the Pacific."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Valparaiso", require: [valpara],
-              fallback: {source: commons, wiki: "Historic Quarter of the Seaport City of Valparaíso", fallback: {source: commons, query: "Valparaíso cerro houses"}}}
+      media: {source: commons, wiki: "Historic Quarter of the Seaport City of Valparaíso", fallback: {source: commons, query: "Valparaíso cerro houses"}}
       headline: "Valparaíso"
       locator: {proj: sa_laea, view: chile_central, lonlat: [-71.62, -33.05]}
   - narration: "Way down south, Torres del Paine shows the wild, icy end of the Andes."

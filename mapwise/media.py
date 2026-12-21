@@ -14,8 +14,10 @@ Spec:
       media: {source: pexels, query: "Almaty city aerial", kind: video}
       media: {source: commons, file: "File:Bayterek tower.jpg"}      # atau
       media: {source: commons, query: "Astana skyline"}
+      media: {source: commons, wiki: "Atacama Desert"}   # foto utama artikel Wikipedia (paling akurat untuk tempat)
       media: {source: local, path: assets/media/x.mp4, credit: "...", license: "..."}   # aset milik sendiri
       media: {source: commons, query: "Alaska purchase check 1868", style: archival}   # arsip: nada film lama
+      media: {source: pixabay, query: "...", kind: video, fallback: {source: commons, query: "..."}}  # cadangan bila gagal
 
 Hasil unduhan di-cache (cache/media/<hash>.*) beserta metadata lisensinya.
 """
@@ -114,6 +116,14 @@ def _commons(m: dict) -> dict:
     api = "https://commons.wikimedia.org/w/api.php?"
     base = {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600,
             "format": "json"}
+    if m.get("wiki"):   # foto utama artikel Wikipedia (dipilih editor, menggambarkan tempat itu sendiri)
+        w = json.loads(_get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+            {"action": "query", "prop": "pageimages", "piprop": "name", "titles": m["wiki"], "redirects": 1,
+             "format": "json"})))
+        names = [p.get("pageimage") for p in w.get("query", {}).get("pages", {}).values() if p.get("pageimage")]
+        if not names:
+            raise RuntimeError(f"Wikipedia: artikel '{m['wiki']}' tidak punya foto utama")
+        m = {**m, "file": "File:" + names[0]}
     if m.get("file"):
         q = {**base, "titles": m["file"]}
     else:
@@ -165,7 +175,13 @@ def fetch(m: dict) -> dict:
                 "credit": m.get("credit", "Own footage"), "license": m.get("license", "own"), "source": "own_media",
                 "page": None}
     else:
-        info = {"pexels": _pexels, "pixabay": _pixabay, "commons": _commons}[src](m)
+        try:
+            info = {"pexels": _pexels, "pixabay": _pixabay, "commons": _commons}[src](m)
+        except Exception as e:  # noqa: BLE001
+            if not m.get("fallback"):
+                raise
+            log.warning("media %s gagal (%s): pakai cadangan %s", src, e, m["fallback"])
+            return fetch({**m["fallback"], **({"style": m["style"]} if m.get("style") else {})})
         p = CACHE / f"{k}{info['ext']}"
         p.write_bytes(_get(info.pop("url"), timeout=180))
         info["path"] = str(p)

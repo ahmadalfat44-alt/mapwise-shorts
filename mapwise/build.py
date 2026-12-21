@@ -26,7 +26,7 @@ SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target",
              "log", "_chapter", "media", "inset", "step", "glow_at", "y", "size",
              # animasi video panjang (mapwise.anim): kunci teknis, bukan teks layar
              "do", "camera", "pip", "to", "points", "lonlat", "focus", "pos", "from_prev", "pad", "zoom", "text_color",
-             "until", "at", "dur", "rotate", "items_color"}
+             "until", "at", "dur", "rotate", "items_color", "_media", "locator", "xy"}
 log = logging.getLogger("mapwise")
 
 
@@ -216,15 +216,16 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
         if sc["visual"].get("type") == "footage":
             info = media.fetch(sc["visual"]["media"])
             media_info[i] = info
+            sc["visual"]["_media"] = info   # untuk mesin anim (video panjang)
             if info["credit"] not in spec["sources"]:
                 spec["sources"].append(info["credit"])
             if sc["visual"]["media"].get("ai_generated"):
                 spec["_ai_generated"] = True   # -> containsSyntheticMedia saat upload
             if info["source"] not in spec.setdefault("sources_used", []):
                 spec["sources_used"].append(info["source"])
-    if media_info and long_form:
-        raise ValueError("scene footage hanya untuk Shorts")
-    if media_info and not use_motion:
+    if media_info and long_form and not spec.get("anim"):
+        raise ValueError("scene footage di video panjang butuh anim: true")
+    if media_info and not use_motion and not (long_form and spec.get("anim")):
         raise ValueError("scene footage butuh motion: true")
 
     if long_form and spec.get("anim"):   # video panjang animasi (mapwise.anim): render frame-per-frame

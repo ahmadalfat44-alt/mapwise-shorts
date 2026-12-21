@@ -96,6 +96,9 @@ jobs:
           fi
 
       - name: Produksi video panjang
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           if [ "${{ inputs.test_only }}" = "true" ]; then
             echo "test only" > .no_commit
@@ -119,6 +122,26 @@ jobs:
             logs/
           retention-days: 14
           if-no-files-found: ignore
+
+      - name: Contoh untuk pemilik (uji render, versi kecil di-commit ke samples/)
+        if: ${{ always() && inputs.test_only && inputs.id != '' }}
+        run: |
+          f="renders/draft/${{ inputs.id }}.mp4"
+          if [ ! -f "$f" ]; then echo "tidak ada render"; exit 0; fi
+          mkdir -p samples
+          ffmpeg -v error -y -i "$f" -vf scale=1280:-2 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 96k \
+            -movflags +faststart "samples/${{ inputs.id }}.mp4"
+          for s in 3 12 20 30 40 50; do
+            ffmpeg -v error -y -ss $s -i "$f" -frames:v 1 -vf scale=960:-2 -q:v 4 "samples/${{ inputs.id }}_$s.jpg" || true
+          done
+          cp qc/reports/${{ inputs.id }}*.json samples/ 2>/dev/null || true
+          cp logs/build_${{ inputs.id }}.json samples/ 2>/dev/null || true
+          ls -la samples
+          git config user.name "mapwise-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples
+          git commit -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
+          git pull --rebase -q && git push
 
       - name: Commit catatan (metadata, QC, status upload)
         if: always()

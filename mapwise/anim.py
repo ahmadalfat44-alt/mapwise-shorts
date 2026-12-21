@@ -20,6 +20,11 @@ steps (semua punya 'at' = detik dari awal scene):
   card    {title, sub?}                            kartu judul penuh (intro / bab)
   shade   {until?}                                 gelapkan peta (fokus ke teks)
 
+Scene foto/video asli: {"type": "footage", "media": {...}, "locator"?: {proj, view, select}, "steps"}
+  media seperti mapwise.media (commons/pixabay/pexels/local; hanya berlisensi bebas, kredit tampil di layar +
+  masuk deskripsi). Foto bergerak pelan (Ken Burns), video diputar penuh layar. Step layar (count, year, bars, card,
+  shade, label dengan xy) tetap bisa dipakai; locator = peta kecil di kanan atas yang menandai lokasinya.
+
 Maskot "Pip" (bola dunia kecil buatan Mapwise) di kiri bawah: mulut bergerak mengikuti volume narasi, berkedip,
 ekspresi per scene (pip: happy | wow | think).
 
@@ -491,6 +496,10 @@ class SceneAnim:
     def __init__(self, v: dict, dur: float, prev_cam=None, chapter=None, chapter_no=0, chapter_start=False,
                  prev_headline=None):
         self.v, self.dur = v, dur
+        self.media = v.get("_media") if v.get("type") == "footage" else None
+        self._fsrc, self._loc = None, None
+        if self.media:   # kamera tetap dibuat (untuk adegan sesudahnya), peta tidak digambar
+            v = {**v, "view": v.get("view") or (v.get("locator") or {}).get("view") or "world"}
         self.stage = _stage(v.get("proj", "equal_earth"))
         self.cam = Camera(self.stage, v, dur, prev_cam)
         import copy
@@ -519,6 +528,8 @@ class SceneAnim:
                 lons, lats, cum = geo_line(s["points"])
                 x, y = self.stage.xy(lons, lats)
                 s["_xy"], s["_cum"] = np.column_stack([x, y]), cum
+            if s["do"] in ("pin", "label") and "xy" in s:
+                continue
             if s["do"] in ("pin", "label"):
                 lon, lat = (tuple(s["lonlat"]) if "lonlat" in s else maps.centroid_lonlat(s["select"]))
                 s["_xy"] = np.array([self.stage.xy(lon, lat)])
@@ -565,7 +576,80 @@ class SceneAnim:
             return draw_land(self.stage, (cx, cy, s))
         return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh))
 
+    def _footage(self, t):
+        """Latar foto/video asli 1920x1080 (cover), bergerak pelan."""
+        m = self.media
+        p = min(1.0, max(0.0, t / max(self.dur, 0.01)))
+        if m["kind"] == "video":
+            k = int(round(t * FPS))
+            src = self._fsrc
+            if src is None or src["next"] != k:   # mulai dekode dari detik t (bagian render paralel mulai di tengah)
+                if src:
+                    src["p"].kill()
+                vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
+                pr = subprocess.Popen([FFMPEG, "-v", "error", "-stream_loop", "-1", "-ss", f"{t:.3f}", "-i", m["path"],
+                                       "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                                      stdout=subprocess.PIPE)
+                src = self._fsrc = {"p": pr, "next": k, "last": None}
+            buf = src["p"].stdout.read(W * H * 3)
+            src["next"] = k + 1
+            if len(buf) == W * H * 3:
+                src["last"] = Image.frombytes("RGB", (W, H), buf)
+            img = src["last"] or Image.new("RGB", (W, H))
+            z = 1.0 + 0.05 * ease(p)
+            bw, bh = W / z, H / z
+            img = img.resize((W, H), Image.BILINEAR, box=((W - bw) / 2, (H - bh) / 2, (W + bw) / 2, (H + bh) / 2))
+            return img.convert("RGBA")
+        if self._fsrc is None:
+            im = Image.open(m["path"]).convert("RGB")
+            if m.get("style") == "archival":
+                from PIL import ImageOps
+                im = Image.blend(im, ImageOps.colorize(ImageOps.grayscale(im), "#20160c", "#f3e2c0"), 0.65)
+            sc = max(W / im.width, H / im.height) * 1.16
+            self._fsrc = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
+        im = self._fsrc
+        iw, ih = im.size
+        z = 1.0 + 0.12 * ease(p)
+        bw, bh = W * 1.14 / z, H * 1.14 / z
+        side = 1 if (hash(m["path"]) % 2) else -1
+        cx = iw / 2 + side * (iw - bw) / 2 * 0.6 * ease(p)
+        x0 = min(max(cx - bw / 2, 0), iw - bw)
+        y0 = min(max(ih / 2 - bh / 2, 0), ih - bh)
+        return im.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh)).convert("RGBA")
+
+    def _locator(self):
+        """Peta kecil (kanan atas) yang menandai lokasi foto. Digambar sekali per scene."""
+        if self._loc is None:
+            lc = self.v["locator"]
+            st = _stage(lc.get("proj", "equal_earth"))
+            cam = st.view_cam(lc["view"]) if lc.get("view") else st.box_cam(st.select(key(lc["select"])), pad=3.0)
+            big = draw_land(st, cam)
+            vis = [n for n, _ in disputed_px(st, cam)]
+            box = (W / 2 - 860, FOCUS_Y - 420, W / 2 + 860, FOCUS_Y + 420)
+            if lc.get("select"):
+                px = [to_px(r, cam) for r in st.select(key(lc["select"]))]
+                aa_polys(big, px, fill=rgb(lc.get("color", "accent")), outline=(8, 14, 26, 255), width=2)
+                a = np.concatenate(px)
+                (x0, y0), (x1, y1) = a.min(axis=0), a.max(axis=0)
+                ww = min(W, max((x1 - x0) * 2.4, (y1 - y0) * 1.5 * 2.04, 420))
+                hh = ww / 2.04
+                cx = min(max((x0 + x1) / 2, ww / 2), W - ww / 2)
+                cy = min(max((y0 + y1) / 2, hh / 2), H - hh / 2)
+                box = (cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2)
+            if lc.get("lonlat"):
+                x, y = to_px(np.array([st.xy(*lc["lonlat"])]), cam)[0]
+                d = ImageDraw.Draw(big)
+                d.ellipse((x - 22, y - 22, x + 22, y + 22), fill=rgb(lc.get("color", "accent")), outline=(8, 14, 26, 255),
+                          width=5)
+            sm = big.crop(tuple(int(b) for b in box)).resize((400, 196), Image.LANCZOS)
+            card = Image.new("RGBA", (408, 204), (8, 14, 26, 255))
+            card.alpha_composite(sm, (4, 4))
+            self._loc = (card, vis)
+        return self._loc
+
     def frame(self, t: float, mouth: float, progress: float, chapters_marks=()):
+        if self.media:
+            return self._frame_footage(t, progress, chapters_marks)
         cam = self.cam.at(t)
         img = self._land(t)
         # area sengketa yang terlihat: arsiran sudah ada di peta dasar; di sini hanya dicatat (QC + catatan)
@@ -666,6 +750,48 @@ class SceneAnim:
             elif s["do"] == "card":
                 self._card(img, s, p)
         self._chrome(img, t, progress, chapters_marks, bool(vis))
+        return img
+
+    def _frame_footage(self, t, progress, chapters_marks):
+        img = self._footage(t)
+        img.alpha_composite(Image.new("RGBA", (W, H), (6, 11, 22, 40)))   # sedikit redup: teks tetap terbaca
+        vis = []
+        if self.v.get("locator"):
+            card, vis = self._locator()
+            a = ease((t - 0.3) / 0.5)
+            if a > 0:
+                c = card.copy()
+                c.putalpha(c.getchannel("A").point(lambda x: int(x * a)))
+                img.alpha_composite(c, (40, 96))
+            self.disputed_seen |= set(vis)
+        for s in self.steps:
+            at = float(s.get("at", 0))
+            if t < at or (s.get("until") is not None and t >= float(s["until"])):
+                continue
+            p = t - at
+            do = s["do"]
+            if do == "label" and "xy" in s:
+                pill(img, s["xy"][0], s["xy"][1], s.get("text", ""), size=s.get("size", 40),
+                     fg=s.get("text_color", "white"), scale=back_out(min(1, p / 0.35)), border=s.get("color", "accent"))
+            elif do == "shade":
+                img.alpha_composite(Image.new("RGBA", (W, H), (5, 9, 18, int(150 * ease(p / 0.4)))))
+            elif do == "count":
+                self._count(img, s, p)
+            elif do == "year":
+                self._year(img, s, p)
+            elif do == "bars":
+                self._bars(img, s, p)
+            elif do == "card":
+                self._card(img, s, p)
+        self._chrome(img, t, progress, chapters_marks, bool(vis))
+        cr = self.media.get("short_credit") or self.media.get("credit", "")
+        if cr:
+            d = ImageDraw.Draw(img)
+            f = maps.font("Medium", 20)
+            cr = cr if d.textlength(cr, font=f) < 900 else cr[:80] + "…"
+            w = d.textlength(cr, font=f)
+            d.rounded_rectangle((W - 48 - w, H - 52, W - 28, H - 20), 8, fill=(8, 14, 26, 190))
+            d.text((W - 38 - w, H - 49), cr, font=f, fill=(220, 228, 240, 255))
         return img
 
     def _count(self, img, s, p):

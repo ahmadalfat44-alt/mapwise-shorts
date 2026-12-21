@@ -1,0 +1,209 @@
+# SPEC UJI (tidak pernah diupload): contoh gaya "foto/video asli + peta animasi" untuk dicek pemilik.
+# Permintaan Alfath 2026-12-21: visual realistis (bangunan, pantai, alam). Hanya media berlisensi bebas;
+# foto tempat = foto utama artikel Wikipedia (Wikimedia Commons, PD/CC0/CC BY/CC BY-SA) supaya tempatnya benar.
+id: T002_real_footage_sample
+format: long
+anim: true
+title: "Chile for real: mountains, desert, coast"
+youtube_title: "Chile for real: mountains, desert, coast"
+pillar: borders_records
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, proj_lib, wikipedia, inter_font, kokoro_tts]
+facts:
+  type: multi
+  parts:
+    - type: areas
+      items:
+        chl: {name: Chile, clip: [-77, -57, -65, -17]}
+        lit: {name: Chile, clip: [-77, -24, -65, -21.43]}
+        tar: {name: Chile, clip: [-77, -21.43, -65, -17]}
+        usa: {name: United States of America, clip: [-130, 24, -60, 50]}
+      spans:
+        - {key: chl_len, item: chl, axis: ns, decimals: 0, width_key: chl_w, ratio_key: chl_r}
+        - {key: usa_w, item: usa, axis: ew, decimals: 0}
+      overlays:
+        - {key: chl_on_eur, select: {name: Chile, clip: [-77, -57, -65, -17]}, to: {name: Germany}, axis: ns}
+      values:
+        - {key: lit_k, item: lit, scale: 1000, decimals: 0}
+        - {key: tar_k, item: tar, scale: 1000, decimals: 0}
+  cited:
+    - {key: andes_text, value: "longest continental mountain system in the world", source: wikipedia,
+       url: "https://en.wikipedia.org/wiki/Andes", phrase: "the longest continental mountain system in the world"}
+    - {key: aconcagua_m, value: 6961, source: wikipedia, url: "https://en.wikipedia.org/wiki/Andes",
+       phrase: "Aconcagua ... Elevation: 6,961 m (22,838 ft)"}
+    - {key: treaty_1881, value: 1881, source: wikipedia, url: "https://en.wikipedia.org/wiki/Treaty_of_1881_between_Chile_and_Argentina",
+       phrase: "The boundary-line shall run in that extent over the highest summits of the said Cordilleras which divide the waters (signed 23 July 1881)"}
+    - {key: atacama_km, value: 1600, source: wikipedia, url: "https://en.wikipedia.org/wiki/Atacama_Desert",
+       phrase: "stretching along a 1,600-kilometre-long (1,000-mile) strip of land in northern Chile, west of the Andes"}
+    - {key: atacama_text, value: "driest non-polar desert in the world", source: wikipedia,
+       url: "https://en.wikipedia.org/wiki/Atacama_Desert", phrase: "The Atacama is the driest non-polar desert in the world"}
+    - {key: rain_from, value: 1570, source: wikipedia, url: "https://en.wikipedia.org/wiki/Atacama_Desert",
+       phrase: "Evidence suggests the desert may have received no significant rainfall from 1570 to 1971"}
+    - {key: rain_to, value: 1971, source: wikipedia, url: "https://en.wikipedia.org/wiki/Atacama_Desert",
+       phrase: "Evidence suggests the desert may have received no significant rainfall from 1570 to 1971"}
+    - {key: nitrate_text, value: "Chile saltpeter, used in fertilizers and explosives", source: wikipedia,
+       url: "https://en.wikipedia.org/wiki/Sodium_nitrate",
+       phrase: "is also known as Chile saltpeter ... Most sodium nitrate is used in fertilizers ... Another major use is as a complement to ammonium nitrate in explosives"}
+    - {key: santiago_year, value: 1541, source: wikipedia, url: "https://en.wikipedia.org/wiki/Santiago",
+       phrase: "Pedro de Valdivia founded the colonial city of Santiago del Nuevo Extremo on 12 February 1541"}
+    - {key: santiago_share, value: "over a third", source: wikipedia, url: "https://en.wikipedia.org/wiki/Santiago",
+       phrase: "which comprises more than forty communes and concentrates over a third of the national population"}
+    - {key: indep_year, value: 1818, source: wikipedia, url: "https://en.wikipedia.org/wiki/Chilean_Declaration_of_Independence",
+       phrase: "approved by Supreme Director Bernardo O'Higgins on 12 February 1818"}
+    - {key: chl_pop, value: 18.5, decimals: 1, source: wikipedia, url: "https://en.wikipedia.org/wiki/Chile",
+       phrase: "According to the 2024 census, Chile had an enumerated population of 18.5 million."}
+    - {key: parallel, value: 24, source: wikipedia, url: "https://en.wikipedia.org/wiki/Litoral_Department",
+       phrase: "The treaty of 1874, which established the final boundary between the two nations on the 24° parallel"}
+    - {key: tax_year, value: 1878, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "In February 1878, Bolivia increased taxes on the Chilean mining company."}
+    - {key: war_start, value: 1879, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884"}
+    - {key: war_end, value: 1884, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884"}
+    - {key: ancon_year, value: 1883, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "Chile and Peru signed the Treaty of Ancón on 20 October 1883 ... Peru formally cedes the Tarapacá Department to Chile."}
+    - {key: truce_year, value: 1884, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "Bolivia signed a truce with Chile in 1884."}
+    - {key: peace_year, value: 1904, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "In 1904, Chile and Bolivia signed the Treaty of Peace and Friendship, which established definite boundaries."}
+    - {key: lima_year, value: 1929, source: wikipedia, url: "https://en.wikipedia.org/wiki/Treaty_of_Lima_(1929)",
+       phrase: "Tacna was awarded to Peru, and Chile retained its sovereignty over Arica. ... signed on 3 June 1929 in Lima"}
+    - {key: landlocked_text, value: "Bolivia and Paraguay", source: wikipedia, url: "https://en.wikipedia.org/wiki/Landlocked_country",
+       phrase: "South America only has two landlocked countries: Bolivia and Paraguay."}
+    - {key: navy_text, value: "Lake Titicaca", source: wikipedia, url: "https://en.wikipedia.org/wiki/Bolivian_Navy",
+       phrase: "Bolivia also maintains a naval presence on Lake Titicaca, the highest navigable lake in the world ... Día del Mar (Day of the Sea) in which Bolivia, every year, re-vindicates its claim"}
+    - {key: icj_file, value: 2013, source: wikipedia, url: "https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean",
+       phrase: "brought a petition against Chile before the International Court of Justice (2013)"}
+    - {key: icj_year, value: 2018, source: wikipedia, url: "https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean",
+       phrase: "On 1 October 2018 ... ruled that Chile did not have an obligation to negotiate with Bolivia towards an access to the Pacific Ocean"}
+    - {key: easter_year, value: 1888, source: wikipedia, url: "https://en.wikipedia.org/wiki/Easter_Island",
+       phrase: "Chile annexed Easter Island in 1888."}
+    - {key: easter_km, value: 3512, source: wikipedia, url: "https://en.wikipedia.org/wiki/Easter_Island",
+       phrase: "the nearest continental point lies in central Chile, 3,512 km (2,182 mi) away"}
+    - {key: moai, value: 887, source: wikipedia, url: "https://en.wikipedia.org/wiki/Easter_Island",
+       phrase: "A total of 887 monolithic stone statues have been inventoried on the island and in museum collections."}
+    - {key: antarctic_year, value: 1940, source: wikipedia, url: "https://en.wikipedia.org/wiki/Chilean_Antarctic_Territory",
+       phrase: "The bounds were formalized by Decree No. 1747, enacted on 6 November 1940 ... It comprises the region south of 60°S latitude and between longitudes 53°W and 90°W ... partially overlapping the Antarctic claims of Argentine Republic (Argentine Antarctica) and the United Kingdom (British Antarctic Territory)."}
+    - {key: ant_treaty, value: 1959, source: wikipedia, url: "https://en.wikipedia.org/wiki/Antarctic_Treaty_System",
+       phrase: "from 15 October to 1 December 1959, when the Treaty was signed ... designating the continent as a scientific preserve ... banning military activity ... Territorial claims are to be frozen"}
+    - {key: neighbors_text, value: "Peru, Bolivia, Argentina", source: wikipedia, url: "https://en.wikipedia.org/wiki/Chile",
+       phrase: "sharing borders with Peru to the north, Bolivia to the northeast, Argentina to the east"}
+    - {key: navy_rivers, value: "Amazon tributaries patrolled against smuggling", source: wikipedia, url: "https://en.wikipedia.org/wiki/Bolivian_Navy",
+       phrase: "Bolivia has large rivers which are tributaries to the Amazon which are patrolled to prevent smuggling and drug trafficking."}
+  derive:
+    - {key: chl_usa_pct, expr: "chl_km2 / usa_km2 * 100", decimals: 0, unit: "%",
+       note: "luas Chile daratan utama / luas AS daratan utama (48 negara bagian), EPSG:6933"}
+    - {key: north_pct, expr: "(lit_km2 + tar_km2) / chl_km2 * 100", decimals: 0, unit: "%",
+       note: "pita utara Chile (utara paralel 24°) / luas Chile daratan utama"}
+description: >
+  Chile is about {chl_len} km long. A short sample of real photos of its mountains, desert and coast, mixed with maps.
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com"
+  - "Lengths and areas calculated by Mapwise: geodesic distance on WGS84, areas in an equal-area projection (EPSG:6933). Projection math: PROJ (via pyproj)."
+  - "History and geography facts: Wikipedia (CC BY-SA 4.0) articles War of the Pacific, Litoral Department, Treaty of Lima (1929), Treaty of 1881 between Chile and Argentina, Andes, Atacama Desert, Sodium nitrate, Santiago, Chilean Declaration of Independence, Chile, Landlocked country, Bolivian Navy, Obligation to Negotiate Access to the Pacific Ocean."
+  - "Historical areas shown are approximate: today's Chilean land north of the 24th parallel, split at the mouth of the Loa River."
+  - "Animation and the Pip mascot: original work by Mapwise."
+  - "Photos: Wikimedia Commons (free licenses; author and license shown on screen and listed below)."
+hashtags: ["#chile", "#geography"]
+
+x-sa: &sa {type: anim, proj: sa_laea}
+x-chl: &chl {name: Chile, clip: [-77, -57, -65, -17]}
+x-loc: &loc {proj: sa_laea, view: south_america, select: *chl}
+
+scenes:
+  - chapter: "Real places"
+    narration: "This is Chile, a country about {chl_len} kilometers long, squeezed between an ocean and a wall of mountains."
+    visual:
+      <<: *sa
+      headline: "Chile, for real"
+      pip: wow
+      camera: [{at: 0, view: south_america}, {at: 1.0, view: chile, dur: 2.0}]
+      steps:
+        - {at: 0.4, do: fill, select: *chl, color: accent}
+        - {at: 3.2, do: count, value: "{chl_len}", suffix: " km", sub: "top to bottom", pos: right, y: 240, size: 130}
+  - narration: "That wall is the Andes, the {andes_text}."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Andes"}
+      headline: "The Andes"
+      locator: *loc
+  - narration: "Its tallest peak, Aconcagua, rises {aconcagua_m} meters into the sky."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Aconcagua"}
+      headline: "Aconcagua"
+      pip: wow
+      locator: {proj: sa_laea, view: chile_central, lonlat: [-70.01, -32.65]}
+      steps:
+        - {at: 1.0, do: count, value: "{aconcagua_m}", suffix: " m", sub: "tallest peak of the Andes", pos: right, y: 300, size: 120}
+  - narration: "Up north is the Atacama, the {atacama_text}."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Atacama Desert"}
+      headline: "The Atacama Desert"
+      locator: {proj: sa_laea, view: chile_north, select: {name: Chile, clip: [-77, -27, -65, -17]}}
+  - narration: "Parts of it may have had no real rain from {rain_from} all the way to {rain_to}."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Valle de la Luna (Chile)", fallback: {source: commons, query: "Atacama Desert Chile landscape"}}
+      headline: "No rain for centuries"
+      pip: think
+      steps:
+        - {at: 0.6, do: year, value: "{rain_from}"}
+        - {at: 3.2, do: year, value: "{rain_to}"}
+  - narration: "In the middle sits the capital, Santiago, founded in {santiago_year}. It holds {santiago_share} of all Chileans."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Gran Torre Santiago", fallback: {source: commons, wiki: "Santiago"}}
+      headline: "Santiago, the capital"
+      locator: {proj: sa_laea, view: chile_central, lonlat: [-70.65, -33.45]}
+      steps:
+        - {at: 1.5, do: year, value: "{santiago_year}"}
+  - narration: "On the coast, the colorful hills of Valparaíso look out over the Pacific."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Valparaíso"}
+      headline: "Valparaíso"
+      locator: {proj: sa_laea, view: chile_central, lonlat: [-71.62, -33.05]}
+  - narration: "Way down south, Torres del Paine shows the wild, icy end of the Andes."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Torres del Paine National Park"}
+      headline: "Torres del Paine"
+      pip: wow
+      locator: {proj: sa_laea, view: south_america, lonlat: [-73.0, -51.0]}
+  - narration: "And {easter_km} kilometers out at sea, Easter Island keeps {moai} giant stone statues."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Ahu Tongariki", fallback: {source: commons, wiki: "Moai"}}
+      headline: "Easter Island"
+      locator: {proj: sa_laea, view: pacific_chile, lonlat: [-109.35, -27.12]}
+      steps:
+        - {at: 2.0, do: count, value: "{moai}", sub: "stone statues", pos: right, y: 300, size: 120}
+  - narration: "Mountains, desert, cities and islands, all in a single very long country."
+    visual:
+      <<: *sa
+      headline: "Real places, real maps"
+      camera: [{at: 0, view: chile}, {at: 0.5, view: south_america, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 1.0, do: pin, lonlat: [-70.01, -32.65], label: "Aconcagua", color: white}
+        - {at: 2.0, do: pin, lonlat: [-68.2, -23.5], label: "Atacama", color: yellow}
+        - {at: 3.0, do: pin, lonlat: [-73.0, -51.0], label: "Torres del Paine", color: teal}
+
+lang_id:
+  title: "Chile yang asli: gunung, gurun, pantai"
+  description: >
+    Chile panjangnya sekitar {chl_len} km. Contoh singkat foto asli gunung, gurun, dan pantainya, dipadukan dengan peta.
+  narration:
+    - "Inilah Chile, negara sepanjang sekitar {chl_len} kilometer, terjepit di antara samudra dan dinding pegunungan."
+    - "Dinding itu adalah Andes, pegunungan benua terpanjang di dunia."
+    - "Puncak tertingginya, Aconcagua, menjulang {aconcagua_m} meter ke langit."
+    - "Di utara ada Atacama, gurun non-kutub paling kering di dunia."
+    - "Sebagian wilayahnya mungkin tidak kena hujan berarti dari tahun {rain_from} sampai {rain_to}."
+    - "Di tengah ada ibu kota, Santiago, didirikan tahun {santiago_year}. Lebih dari sepertiga penduduk Chile tinggal di sana."
+    - "Di pantai, bukit-bukit warna-warni Valparaíso menghadap Samudra Pasifik."
+    - "Jauh di selatan, Torres del Paine menunjukkan ujung Andes yang liar dan bersalju."
+    - "Dan {easter_km} kilometer di tengah laut, Pulau Paskah menyimpan {moai} patung batu raksasa."
+    - "Gunung, gurun, kota, dan pulau, semuanya dalam satu negara yang sangat panjang."

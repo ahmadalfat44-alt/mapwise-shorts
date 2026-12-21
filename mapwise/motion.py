@@ -210,7 +210,7 @@ def whoosh(sr: int, dur: float = 0.38, seed: int = 7) -> np.ndarray:
     for i in range(n):                                      # low-pass satu kutub, koefisien berubah
         acc = a[i] * acc + (1 - a[i]) * noise[i]
         y[i] = acc
-    env = np.sin(np.pi * t) ** 1.5
+    env = np.maximum(np.sin(np.pi * t), 0) ** 1.5   # float32: sin(pi) sedikit negatif -> NaN tanpa ini
     y = y * env
     return (y / (np.abs(y).max() + 1e-9)).astype(np.float32)
 

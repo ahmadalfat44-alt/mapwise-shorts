@@ -125,13 +125,13 @@ scenes:
   - narration: "That wall is the Andes, the {andes_text}."
     visual:
       type: footage
-      media: {source: commons, wiki: "Andes"}
+      media: {source: commons, wiki: "Andes", fallback: {source: commons, query: "Andes Chile mountains"}}
       headline: "The Andes"
       locator: *loc
   - narration: "Its tallest peak, Aconcagua, rises {aconcagua_m} meters into the sky."
     visual:
       type: footage
-      media: {source: commons, wiki: "Aconcagua"}
+      media: {source: commons, wiki: "Aconcagua", fallback: {source: commons, query: "Aconcagua mountain"}}
       headline: "Aconcagua"
       pip: wow
       locator: {proj: sa_laea, view: chile_central, lonlat: [-70.01, -32.65]}
@@ -140,7 +140,7 @@ scenes:
   - narration: "Up north is the Atacama, the {atacama_text}."
     visual:
       type: footage
-      media: {source: commons, wiki: "Atacama Desert"}
+      media: {source: commons, wiki: "Atacama Desert", fallback: {source: commons, query: "Atacama Desert landscape"}}
       headline: "The Atacama Desert"
       locator: {proj: sa_laea, view: chile_north, select: {name: Chile, clip: [-77, -27, -65, -17]}}
   - narration: "Parts of it may have had no real rain from {rain_from} all the way to {rain_to}."
@@ -163,13 +163,13 @@ scenes:
   - narration: "On the coast, the colorful hills of Valparaíso look out over the Pacific."
     visual:
       type: footage
-      media: {source: commons, wiki: "Valparaíso"}
+      media: {source: commons, wiki: "Valparaíso", fallback: {source: commons, query: "Valparaiso houses hills"}}
       headline: "Valparaíso"
       locator: {proj: sa_laea, view: chile_central, lonlat: [-71.62, -33.05]}
   - narration: "Way down south, Torres del Paine shows the wild, icy end of the Andes."
     visual:
       type: footage
-      media: {source: commons, wiki: "Torres del Paine National Park"}
+      media: {source: commons, wiki: "Torres del Paine National Park", fallback: {source: commons, query: "Torres del Paine"}}
       headline: "Torres del Paine"
       pip: wow
       locator: {proj: sa_laea, view: south_america, lonlat: [-73.0, -51.0]}

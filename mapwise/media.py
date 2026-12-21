@@ -116,19 +116,34 @@ def _commons(m: dict) -> dict:
     api = "https://commons.wikimedia.org/w/api.php?"
     base = {"action": "query", "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600,
             "format": "json"}
-    if m.get("wiki"):   # foto utama artikel Wikipedia (dipilih editor, menggambarkan tempat itu sendiri)
+    if m.get("wiki"):   # foto dari artikel Wikipedia tempat itu (foto utama dulu; peta/bendera/logo dilewati)
         w = json.loads(_get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
-            {"action": "query", "prop": "pageimages", "piprop": "name", "titles": m["wiki"], "redirects": 1,
-             "format": "json"})))
-        names = [p.get("pageimage") for p in w.get("query", {}).get("pages", {}).values() if p.get("pageimage")]
-        if not names:
-            raise RuntimeError(f"Wikipedia: artikel '{m['wiki']}' tidak punya foto utama")
-        m = {**m, "file": "File:" + names[0]}
-    if m.get("file"):
+            {"action": "query", "prop": "pageimages|images", "piprop": "name", "imlimit": 100, "titles": m["wiki"],
+             "redirects": 1, "format": "json"})))
+        names = []
+        for pg in w.get("query", {}).get("pages", {}).values():
+            if pg.get("pageimage"):
+                names.append("File:" + pg["pageimage"])
+            names += [i["title"] for i in pg.get("images", [])]
+        bad = re.compile(r"map|flag|logo|locator|coat of arms|escudo|icon|symbol|diagram|chart|relief|location|seal",
+                         re.I)
+        seen, cand = set(), []
+        for n in names:
+            if n in seen or not re.search(r"\.jpe?g$", n, re.I) or bad.search(n):
+                continue
+            seen.add(n)
+            cand.append(n)
+        if not cand:
+            raise RuntimeError(f"Wikipedia: artikel '{m['wiki']}' tidak punya foto")
+        q = {**base, "titles": "|".join(cand[:40])}
+        order = {n: k for k, n in enumerate(cand)}
+    elif m.get("file"):
         q = {**base, "titles": m["file"]}
+        order = {}
     else:
         q = {**base, "generator": "search", "gsrnamespace": 6, "gsrlimit": 20,
              "gsrsearch": f"{m['query']} filetype:bitmap"}
+        order = {}
     import time
     pages = {}
     for attempt in range(4):   # API Commons kadang membalas kosong/terbatas: coba lagi dengan jeda
@@ -141,7 +156,7 @@ def _commons(m: dict) -> dict:
             break
         log.warning("Commons: respons kosong (%s), coba lagi", str(res.get("error") or res.get("warnings") or "")[:200])
         time.sleep(3 * (attempt + 1))
-    cands = sorted(pages.values(), key=lambda p: p.get("index", 0))
+    cands = sorted(pages.values(), key=lambda p: order.get(p.get("title"), p.get("index", 0)))
     ok = []
     for p in cands:
         ii = (p.get("imageinfo") or [{}])[0]

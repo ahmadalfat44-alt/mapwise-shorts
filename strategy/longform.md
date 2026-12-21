@@ -4,11 +4,11 @@ Keputusan pemilik (Alfath, 21 Des 2026): "video panjang dengan animasi yang semu
 "tidak membosankan: sejarah, geopolitik, dan peta global", "video panjang 1 hari 1x", "langsung tayang".
 
 ## Format
-- 16:9, 8,5 sampai 10 menit (QC: 480-720 dtk). Sekitar 1.350-1.550 kata narasi (Kokoro af_heart, ~150 kata/menit).
+- 16:9, sekitar 5 menit (QC: 270-390 dtk; keputusan Alfath 21 Des 2026: "5 menit aja cukup"). Sekitar 700-820 kata narasi (Kokoro af_heart, ~150 kata/menit).
 - Spec di `scripts/approved/L<NNN>_<slug>.yaml` dengan `format: long` dan `anim: true`. Contoh lengkap: `L002_chile_long.yaml`.
 - Workflow `long` (tiap hari 15:00 WIB) membangun 1 video dari antrean, QC, upload; tayang publik di slot
   `long_public_slots_utc` (22:00 WIB). Tanpa spec baru di antrean, hari itu tidak ada video panjang.
-- 7-9 bab (`chapter:`), tiap bab 45-90 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
+- 4-6 bab (`chapter:`), tiap bab 40-75 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
 - Penutup: rangkuman per poin, lalu ajakan subscribe singkat ("a new map story every day").
 
 ## Bahasa (umur 10+)

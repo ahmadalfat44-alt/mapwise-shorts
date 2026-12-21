@@ -242,7 +242,7 @@ scenes:
         - {at: 0.6, do: route, points: [[-124.7, 40.5], [-97, 39.5], [-70, 42]], dur: 2.5, color: white, width: 5}
         - {at: 2.0, do: count, value: "{usa_w}", suffix: " km", sub: "USA coast to coast", pos: center, y: 620, size: 110}
         - {at: 6.0, do: label, lonlat: [-97, 35.5], text: "Chile: almost as long", color: accent}
-  - narration: "But here's the twist. Chile has only about {chl_usa_pct} percent of the land of these states. Long, yes. Big, not really."
+  - narration: "Here's the surprise. All of Chile has only about {chl_usa_pct} percent of the land of these states. Long, yes. Big, not really."
     visual:
       <<: *ee
       headline: "Long, but not big"

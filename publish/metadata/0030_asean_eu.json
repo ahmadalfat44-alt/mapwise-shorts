@@ -1,0 +1,54 @@
+{
+  "id": "0030_asean_eu",
+  "title": "ASEAN vs the EU: which has more land? #maps #geography",
+  "description": "Measured in an equal-area projection (Natural Earth data): the 11 ASEAN member countries cover about 4.41 million km²; the 27 EU member countries, counting only their territory in and around Europe (no overseas regions such as French Guiana), cover about 4.12 million km². That makes ASEAN about 7% larger by land area.\n\nSources:\n- Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933).\n- Video by TPMotion on Pixabay\n- Video by Jahhoo on Pixabay\n- Video by Wowa84 on Pixabay\n- Video by Kanenori on Pixabay\n- Video by TravelingOnTheGoYoutubeCh on Pixabay\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #asean",
+  "hashtags": [
+    "#Shorts",
+    "#maps",
+    "#geography",
+    "#asean"
+  ],
+  "localizations": {
+    "id": {
+      "title": "ASEAN vs Uni Eropa: siapa yang daratannya lebih luas? #peta #geografi",
+      "description": "Diukur dengan proyeksi luas-sama (data Natural Earth): 11 negara anggota ASEAN mencakup sekitar 4.41 juta km²; 27 negara anggota Uni Eropa, hanya wilayahnya di Eropa dan sekitarnya (tanpa wilayah seberang laut seperti Guyana Prancis), sekitar 4.12 juta km². Jadi daratan ASEAN sekitar 7% lebih luas.\n\nSumber:\n- Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933).\n- Video by TPMotion on Pixabay\n- Video by Jahhoo on Pixabay\n- Video by Wowa84 on Pixabay\n- Video by Kanenori on Pixabay\n- Video by TravelingOnTheGoYoutubeCh on Pixabay\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #asean"
+    }
+  },
+  "pillar": "size",
+  "format": "short",
+  "sources_used": [
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts",
+    "pixabay"
+  ],
+  "narration_scenes": [
+    "You're in Jakarta. 11 countries here, 27 in Europe. Who has more land?",
+    "Your gut says Europe. Now look closer.",
+    "ASEAN wins. About 4.41 million square kilometers of land.",
+    "The EU, inside Europe, covers about 4.12 million.",
+    "So these islands and rice fields beat all 27 by about 7 percent.",
+    "11 beats 27. Did you guess right?"
+  ],
+  "screen_texts": [
+    "ASEAN vs EU",
+    "11 vs 27",
+    "Your gut says Europe?",
+    "ASEAN wins",
+    "4.41M",
+    "km² of land",
+    "EU, 4.12M km²",
+    "European territory only",
+    "+7% more land",
+    "ASEAN",
+    "Did you guess right?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

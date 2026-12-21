@@ -1,0 +1,105 @@
+{
+  "id": "0030_asean_eu",
+  "generated_at": "2026-12-21T21:30:23+00:00",
+  "facts": {
+    "asean_km2": {
+      "kind": "number",
+      "raw": 4412016.300287225,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4412016",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (11 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "asean_km2_check": {
+      "kind": "number",
+      "raw": 4412018.085361844,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4412018",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "eu_km2": {
+      "kind": "number",
+      "raw": 4116652.418570872,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4116652",
+      "unit": "km²",
+      "method": "jumlah luas poligon NE (27 fitur) di EPSG:6933",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "eu_km2_check": {
+      "kind": "number",
+      "raw": 4116647.306353896,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4116647",
+      "unit": "km²",
+      "method": "cek silang di EPSG:8857",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "asean_mkm2": {
+      "kind": "number",
+      "raw": 4412016.300287225,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "4.41",
+      "unit": "km²",
+      "method": "luas asean di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "eu_mkm2": {
+      "kind": "number",
+      "raw": 4116652.418570872,
+      "scale": 1000000.0,
+      "decimals": 2,
+      "display": "4.12",
+      "unit": "km²",
+      "method": "luas eu di EPSG:6933, dibulatkan",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "n_asean": {
+      "kind": "number",
+      "raw": 11,
+      "scale": 1,
+      "decimals": 0,
+      "display": "11",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'asean' tanpa []",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "n_eu": {
+      "kind": "number",
+      "raw": 27,
+      "scale": 1,
+      "decimals": 0,
+      "display": "27",
+      "unit": "wilayah",
+      "method": "jumlah fitur NE di 'eu' tanpa []",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    },
+    "asean_more_pct": {
+      "kind": "number",
+      "raw": 7.174855967531291,
+      "scale": 1.0,
+      "decimals": 0,
+      "display": "7",
+      "unit": "%",
+      "method": "turunan: (asean_km2 / eu_km2 - 1) * 100 (berapa persen ASEAN lebih luas)",
+      "source": "natural_earth",
+      "accessed": "2026-12-21"
+    }
+  }
+}

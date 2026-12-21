@@ -34,4 +34,4 @@ Permintaan pemilik: berhenti membuat video yang hanya ditonton; penonton harus m
 - Detail indera dan pilihan: suara, cuaca, apa yang kamu lihat, keputusan apa yang kamu ambil.
 - Reveal di detik 4-9 lewat visual (peta/angka) yang menjawab taruhan; penutup loop ke kalimat pertama.
 - Fakta tetap dari sumber terdaftar dengan kutipan; adegan rekaan tidak boleh mengarang fakta (tanggal, angka, kutipan orang).
-- Klip/gambar buatan AI hanya dengan media.ai_generated: true (label "AI recreation" + pengungkapan YouTube otomatis).
+- Adegan sejarah: foto/lukisan arsip asli (Wikimedia Commons, public domain) dengan media.style: archival. Keputusan pemilik 2026-12-21: TIDAK pakai klip AI berbayar. (Bila suatu saat dipakai: media.ai_generated: true wajib.)

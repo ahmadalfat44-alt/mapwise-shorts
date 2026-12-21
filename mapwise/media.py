@@ -13,6 +13,7 @@ Spec:
       media: {source: commons, file: "File:Bayterek tower.jpg"}      # atau
       media: {source: commons, query: "Astana skyline"}
       media: {source: local, path: assets/media/x.mp4, credit: "...", license: "..."}   # aset milik sendiri
+      media: {source: commons, query: "Alaska purchase check 1868", style: archival}   # arsip: nada film lama
 
 Hasil unduhan di-cache (cache/media/<hash>.*) beserta metadata lisensinya.
 """
@@ -136,6 +137,8 @@ def fetch(m: dict) -> dict:
         p = CACHE / f"{k}{info['ext']}"
         p.write_bytes(_get(info.pop("url"), timeout=180))
         info["path"] = str(p)
+    if m.get("style"):
+        info["style"] = m["style"]
     meta_p.write_text(json.dumps(info, indent=2, ensure_ascii=False), encoding="utf-8")
     log.info("media %s: %s (%s)", src, info["credit"], info["license"])
     return info

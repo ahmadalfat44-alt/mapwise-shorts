@@ -143,6 +143,14 @@ class Footage:
             self.last = None
         else:
             im = Image.open(info["path"]).convert("RGB")
+            if info.get("style") == "archival":   # foto/lukisan arsip: nada hangat pudar + vinyet, kesan film lama
+                from PIL import ImageOps
+                g = ImageOps.grayscale(im)
+                im = Image.blend(im, ImageOps.colorize(g, "#20160c", "#f3e2c0"), 0.65)
+                yy, xx = np.mgrid[0:im.height, 0:im.width]
+                r = np.sqrt(((xx - im.width / 2) / (im.width / 2)) ** 2 + ((yy - im.height / 2) / (im.height / 2)) ** 2)
+                vig = np.clip(1.15 - 0.45 * r ** 2, 0.45, 1.0)[..., None]
+                im = Image.fromarray((np.asarray(im) * vig).astype(np.uint8))
             s = max(W / im.width, H / im.height) * 1.15
             self.img = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
 

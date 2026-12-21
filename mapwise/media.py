@@ -136,7 +136,7 @@ def _commons(m: dict) -> dict:
         names = []
         for pg in w.get("query", {}).get("pages", {}).values():
             if pg.get("pageimage"):
-                names.append("File:" + pg["pageimage"])
+                names.append("File:" + pg["pageimage"].replace("_", " "))   # samakan dengan judul Commons
             names += [i["title"] for i in pg.get("images", [])]
         bad = re.compile(r"map|flag|logo|locator|coat of arms|escudo|icon|symbol|diagram|chart|relief|location|seal",
                          re.I)

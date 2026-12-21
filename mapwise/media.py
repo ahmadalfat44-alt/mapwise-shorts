@@ -99,9 +99,12 @@ def _pixabay(m: dict) -> dict:
     kind = m.get("kind", "video")
     skip = int(m.get("pick", 0))
     if kind == "video":
-        q = urllib.parse.urlencode({"key": key, "q": m["query"], "per_page": 20, "safesearch": "true"})
+        q = urllib.parse.urlencode({"key": key, "q": m["query"], "per_page": 50, "safesearch": "true"})
         hits = [h for h in json.loads(_get(f"https://pixabay.com/api/videos/?{q}")).get("hits", [])
                 if 4 <= h.get("duration", 0) <= 60]
+        if m.get("require"):   # klip harus bertag tempat yang disebut (mis. "chile"), supaya tidak salah lokasi
+            req = [r.lower() for r in m["require"]]
+            hits = [h for h in hits if any(r in (h.get("tags") or "").lower() for r in req)]
         if len(hits) <= skip:
             raise RuntimeError(f"Pixabay: tidak ada video untuk '{m['query']}'")
         h = hits[skip]

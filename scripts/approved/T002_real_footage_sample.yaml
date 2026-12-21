@@ -125,7 +125,7 @@ scenes:
   - narration: "That wall is the Andes, the {andes_text}."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Andes mountains Chile",
+      media: {source: pixabay, kind: video, query: "Andes mountains Chile", require: [chile],
               fallback: {source: commons, file: "File:Panoramic view Andes-Chile.jpg", fallback: {source: commons, query: "Andes Chile mountains"}}}
       headline: "The Andes"
       locator: *loc
@@ -142,14 +142,14 @@ scenes:
   - narration: "Up north is the Atacama, the {atacama_text}."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Atacama desert",
+      media: {source: pixabay, kind: video, query: "Atacama desert", require: [atacama],
               fallback: {source: commons, file: "File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 176-178 HDR.JPG"}}
       headline: "The Atacama Desert"
       locator: {proj: sa_laea, view: chile_north, select: {name: Chile, clip: [-77, -27, -65, -17]}}
   - narration: "Parts of it may have had no real rain from {rain_from} all the way to {rain_to}."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Atacama night sky",
+      media: {source: pixabay, kind: video, query: "Atacama night sky", require: [atacama, chile],
               fallback: {source: commons, file: "File:ALMA and the centre of the Milky Way.jpg"}}
       headline: "No rain for centuries"
       subhead: "Clear, dry skies over the Atacama"
@@ -160,7 +160,7 @@ scenes:
   - narration: "In the middle sits the capital, Santiago, founded in {santiago_year}. It holds {santiago_share} of all Chileans."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Santiago Chile city",
+      media: {source: pixabay, kind: video, query: "Santiago Chile city", require: [santiago],
               fallback: {source: commons, wiki: "Gran Torre Santiago", fallback: {source: commons, wiki: "Santiago"}}}
       headline: "Santiago, the capital"
       locator: {proj: sa_laea, view: chile_central, lonlat: [-70.65, -33.45]}
@@ -169,21 +169,21 @@ scenes:
   - narration: "Chile is home to about {chl_pop} million people, from big cities to tiny desert towns."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Santiago Chile people street",
+      media: {source: pixabay, kind: video, query: "Chile people street", require: [chile],
               fallback: {source: commons, wiki: "Plaza de Armas (Santiago)", fallback: {source: commons, query: "Plaza de Armas Santiago Chile people"}}}
       headline: "{chl_pop} million people"
       pip: happy
   - narration: "On the coast, the colorful hills of Valparaíso look out over the Pacific."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Valparaiso Chile",
+      media: {source: pixabay, kind: video, query: "Valparaiso", require: [valpara],
               fallback: {source: commons, wiki: "Historic Quarter of the Seaport City of Valparaíso", fallback: {source: commons, query: "Valparaíso cerro houses"}}}
       headline: "Valparaíso"
       locator: {proj: sa_laea, view: chile_central, lonlat: [-71.62, -33.05]}
   - narration: "Way down south, Torres del Paine shows the wild, icy end of the Andes."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Torres del Paine",
+      media: {source: pixabay, kind: video, query: "Torres del Paine", require: [paine, patagonia],
               fallback: {source: commons, wiki: "Cuernos del Paine", fallback: {source: commons, query: "Cuernos del Paine Torres del Paine"}}}
       headline: "Torres del Paine"
       pip: wow
@@ -191,7 +191,7 @@ scenes:
   - narration: "And {easter_km} kilometers out at sea, Easter Island keeps {moai} giant stone statues."
     visual:
       type: footage
-      media: {source: pixabay, kind: video, query: "Easter Island moai",
+      media: {source: pixabay, kind: video, query: "Easter Island moai", require: [moai, easter island, rapa nui],
               fallback: {source: commons, wiki: "Ahu Tongariki", fallback: {source: commons, wiki: "Moai"}}}
       headline: "Easter Island"
       locator: {proj: sa_laea, view: pacific_chile, lonlat: [-109.35, -27.12]}

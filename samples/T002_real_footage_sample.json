@@ -1,7 +1,7 @@
 {
   "id": "T002_real_footage_sample",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/T002_real_footage_sample.mp4",
-  "checked_at": "2026-12-21T12:31:23+00:00",
+  "checked_at": "2026-12-21T12:35:46+00:00",
   "passed_automatic": false,
   "n_checks": 37,
   "n_failed": 5,
@@ -76,7 +76,7 @@
       "group": "teknis",
       "check": "tanpa clipping",
       "ok": true,
-      "value": -2.3,
+      "value": -2.4,
       "expected": "< -0.1 dBFS",
       "severity": "error"
     },
@@ -92,7 +92,7 @@
       "group": "teknis",
       "check": "true peak <= -1,5 dBTP",
       "ok": true,
-      "value": -2.3,
+      "value": -2.4,
       "expected": "<= -1.5",
       "severity": "error"
     },
@@ -156,7 +156,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 20 bit (vs 0011_indonesia_europe)",
+      "value": "jarak min 16 bit (vs 0011_indonesia_europe)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -323,10 +323,10 @@
   "technical": {
     "duration": 68.667,
     "lufs": -14.2,
-    "true_peak": -2.3,
-    "max_volume": -2.3,
-    "size_bytes": 57000147,
-    "bit_rate": 6640793
+    "true_peak": -2.4,
+    "max_volume": -2.4,
+    "size_bytes": 56954898,
+    "bit_rate": 6635522
   },
   "speech": {
     "wer": 0.0106,
@@ -360,12 +360,12 @@
   "uniqueness": {
     "text_sim": 0.442,
     "text_sim_vs": "L002_chile_long",
-    "phash_min_dist": 20
+    "phash_min_dist": 16
   },
   "keyframe_phash": [
-    "578d0a507df86073",
+    "178d1a5269f87073",
     "338d4eb26c707859",
-    "0b8f14367868687f"
+    "4b8f14327868687f"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

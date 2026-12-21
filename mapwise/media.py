@@ -151,7 +151,8 @@ def _commons(m: dict) -> dict:
         log.info("media wiki '%s': kandidat %s", m["wiki"], cand[:8])
         q = {**base, "titles": "|".join(cand[:40])}
         order = {n: k for k, n in enumerate(cand)}
-    elif m.get("file"):
+    elif m.get("file"):   # file dipilih penulis: tidak disaring orientasinya
+        m = {**m, "_explicit": True}
         q = {**base, "titles": m["file"]}
         order = {}
     else:
@@ -178,7 +179,7 @@ def _commons(m: dict) -> dict:
         lic = _strip(md.get("LicenseShortName", {}).get("value"))
         if not COMMONS_OK.search(lic) or ii.get("width", 0) < 1000:
             continue
-        if m.get("orient") == "landscape" and ii.get("width", 0) < 1.2 * ii.get("height", 0):
+        if m.get("orient") == "landscape" and not m.get("_explicit") and ii.get("width", 0) < 1.2 * ii.get("height", 0):
             continue   # video panjang 16:9: foto potret terpotong jadi aneh
         artist = _strip(md.get("Artist", {}).get("value")) or "unknown"
         ok.append({"url": ii.get("thumburl") or ii["url"], "ext": ".jpg", "kind": "image",

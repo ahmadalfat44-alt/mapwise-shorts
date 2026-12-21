@@ -60,7 +60,7 @@ scenes:
 - narration: Now walk all of Pluto. Its entire surface, about {pluto_mkm2} million.
   visual:
     type: footage
-    media: {source: commons, query: Pluto surface Sputnik Planitia}
+    media: {source: commons, query: Pluto surface Sputnik Planitia, pick: 1}
     headline: Pluto, {pluto_mkm2}M km²
 - narration: Pluto wins, but only by about {pluto_more_pct} percent.
   visual:

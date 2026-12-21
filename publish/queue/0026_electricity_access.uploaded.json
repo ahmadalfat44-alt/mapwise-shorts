@@ -1,0 +1,23 @@
+{
+  "id": "0026_electricity_access",
+  "youtube_video_id": "6rHVmjNnG1U",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-20T13:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/6rHVmjNnG1U/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "publish_at": "2026-12-20T13:00:00Z",
+  "requested_publish_at": "2026-12-20T13:00:00Z",
+  "uploaded_at": "2026-12-20T05:48:57+00:00",
+  "sha256": "295f5f8f65696ba4c210ced05cd2420e2762d291418ee22abecf465c34c4626a"
+}

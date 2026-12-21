@@ -1,0 +1,45 @@
+name: research
+# Riset Shorts viral (hanya baca, YouTube Data API). Hasil di-commit ke research/viral/.
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "rentang terbit (hari)"
+        required: false
+        default: "365"
+  schedule:
+    - cron: "30 2 * * 1"   # tiap Senin 09:30 WIB
+
+permissions:
+  contents: write
+
+concurrency:
+  group: produce
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+      CI: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update -q >/dev/null && sudo apt-get install -y -q ffmpeg >/dev/null && pip install -q google-api-python-client google-auth-oauthlib pyyaml
+      - name: Siapkan token
+        env:
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: mkdir -p config && umask 077 && printf '%s' "$TOKEN_JSON" > config/token.json
+      - run: python tools/research_viral.py --days "${{ inputs.days || '365' }}"
+      - run: rm -rf config
+      - name: Commit hasil
+        run: |
+          git config user.name mapwise-bot
+          git config user.email mapwise-bot@users.noreply.github.com
+          git add research/viral
+          git commit -m "research: Shorts viral $(date -u +%F)" || exit 0
+          git pull --rebase -q && git push -q

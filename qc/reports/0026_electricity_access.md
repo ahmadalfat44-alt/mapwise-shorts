@@ -2,7 +2,7 @@
 
 Judul: Where do people still live without electricity? #data #maps  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0026_electricity_access.mp4`  
-Durasi 29.767 dtk · -14.3 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan teks 0.256 · jarak pHash min 6
+Durasi 34.867 dtk · -14.2 LUFS · true peak -2.1 dB · WER 1.0% · kemiripan teks 0.22 · jarak pHash min 8
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -10,21 +10,21 @@ Durasi 29.767 dtk · -14.3 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan te
 | teknis | 30 fps | OK | 30/1 | 30/1 |
 | teknis | codec h264 | OK | h264 | h264 |
 | teknis | audio AAC 48 kHz | OK | aac 48000 | aac 48000 |
-| teknis | durasi 15-60 dtk | OK | 29.77 | 15-60 |
+| teknis | durasi 15-60 dtk | OK | 34.87 | 15-60 |
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
-| teknis | tanpa clipping | OK | -2.4 | < -0.1 dBFS |
-| teknis | loudness -14 ±0,5 LUFS | OK | -14.3 | -14.5..-13.5 |
-| teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
+| teknis | tanpa clipping | OK | -2.1 | < -0.1 dBFS |
+| teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
+| teknis | true peak <= -1,5 dBTP | OK | -2.1 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0116 | <= 0.1 |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0102 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 38 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | fakta | tidak ada angka dalam bentuk kata (tak terlacak) | OK | tidak ada | 0 |
-| keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.256 (vs 0003_life_expectancy) | < 0.5 |
-| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 6 bit (vs 0023_oldest_population) | >= 6 |
+| keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.22 (vs 0023_oldest_population) | < 0.5 |
+| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 8 bit (vs 0006_internet) | >= 6 |
 | keunikan | pilar berbeda dari video sebelumnya | OK | economy (sebelumnya 0025_g20_population: econ_geo) | berbeda |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | world_bank_wdi; natural_earth; inter_font; kokoro_tts | semua terdaftar |
 | lisensi | aset wajib tercatat (peta, font, suara) | OK | lengkap | lengkap |

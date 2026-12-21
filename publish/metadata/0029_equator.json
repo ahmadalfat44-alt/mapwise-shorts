@@ -8,6 +8,12 @@
     "#geography",
     "#equator"
   ],
+  "localizations": {
+    "id": {
+      "title": "Negara mana saja yang dilewati garis khatulistiwa? #peta #geografi",
+      "description": "Pada poligon negara Natural Earth yang detail, garis khatulistiwa melewati 10 negara: Ecuador, Colombia, Brazil, Gabon, Republic of the Congo, DR Congo, Uganda, Kenya, Somalia, dan Indonesia. Brazil punya bentangan terpanjang (sekitar 2215 km). Sekitar 79% khatulistiwa berada di luar poligon negara mana pun (laut lepas). Pulau sangat kecil yang tidak ada di data tidak dihitung.\n\nSumber:\n- Map data: Natural Earth 1:10m (public domain). Crossings and lengths calculated by Mapwise (geodesic, WGS84).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #maps #geography #equator"
+    }
+  },
   "pillar": "quirks",
   "format": "short",
   "sources_used": [
@@ -16,40 +22,25 @@
     "kokoro_tts"
   ],
   "narration_scenes": [
-    "The equator wraps around the whole Earth. Which countries does it actually cross?",
-    "On our map data, it passes through 10 countries.",
+    "The equator crosses only 10 countries. Can you name them all?",
     "In South America: Ecuador, Colombia and Brazil.",
     "In Africa: Gabon, Republic of the Congo, DR Congo, Uganda, Kenya and Somalia.",
-    "And in Asia, only Indonesia.",
-    "Brazil has the longest stretch, about 2215 kilometers.",
-    "Still, about 79 percent of the equator runs over open sea.",
-    "Have you ever stood on the equator? Tell me in the comments."
+    "And in Asia, only one country: Indonesia.",
+    "The rest, about 79 percent of the line, is ocean.",
+    "How many of the 10 did you get? Watch again."
   ],
   "screen_texts": [
-    "The equator",
-    "10 countries",
+    "Only 10 countries",
     "South America",
     "Africa",
     "Asia",
-    "Longest stretch",
-    "Km of equator inside each country",
-    "Brazil",
-    "2215",
-    "Indonesia",
-    "1465",
-    "DR Congo",
-    "1331",
-    "Kenya",
-    "785",
-    "Colombia",
-    "607",
     "Mostly sea",
     "79%",
     "of the equator is open sea",
-    "Your turn"
+    "Your score?"
   ],
   "voice": "af_heart",
-  "encoder": "qsv",
+  "encoder": "x264",
   "ai_disclosure": {
     "altered_or_synthetic_realistic": false,
     "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",

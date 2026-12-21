@@ -3,3 +3,21 @@
 #   "Ya, otomatis kalau QC bersih" = upload PRIVAT otomatis bila QC 0 gagal dan 0 peringatan.
 upload_enabled: true
 auto_approve_private: true
+
+# Keputusan pemilik 2026-12-20T02:12:34Z: "Kedepan nya gua mau lu punya jadwal sendiri buat post tanpa perlu izin gua".
+# auto_public_schedule: video yang QC-nya 0 gagal DAN 0 peringatan, tanpa .sensitive_ok, diupload privat dengan
+# jadwal tayang (publishAt): YouTube sendiri yang membuatnya PUBLIK pada slot berikutnya. Satu video per slot.
+# Matikan dengan false: upload kembali privat biasa. Jadwal yang sudah dibuat bisa dibatalkan di YouTube Studio.
+auto_public_schedule: true
+public_slots_utc: ["00:00", "13:00", "18:00"]   # 07:00, 20:00 & 01:00 WIB (malam AS, malam Indonesia/sore Eropa, siang AS)
+
+# Repost ke TikTok & Instagram Reels (persetujuan pemilik 2026-12-20, poin 5 "Repost ke TikTok dan Reels").
+# Hanya video yang SUDAH PUBLIK di YouTube. Workflow .github/workflows/crosspost.yml, skrip tools/crosspost.py.
+crosspost:
+  enabled: true               # nyala sejak 2026-12-20 (TikTok lolos uji draf)
+  tiktok: inbox               # inbox = draf ke inbox app TikTok, pemilik tekan Post | direct = langsung (butuh audit TikTok) | off
+  tiktok_privacy: PUBLIC_TO_EVERYONE   # hanya untuk mode direct
+  tiktok_ai_label: true       # label konten AI di TikTok (suara narasi AI), hanya mode direct
+  instagram: off              # true | off  (nyalakan setelah secret INSTAGRAM_ACCESS_TOKEN diisi)
+  max_per_run: 2              # 2 putaran/hari -> maks 4 draf TikTok/hari (batas TikTok: 5 draf tertunda per 24 jam)
+  since: ""                   # kosong = termasuk video lama yang sudah publik; isi "2026-12-20" untuk mulai dari video baru saja

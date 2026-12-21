@@ -5,6 +5,7 @@
 import argparse
 import json
 import os
+import re
 import logging
 import shutil
 import sys
@@ -13,7 +14,7 @@ import time
 import numpy as np
 import soundfile as sf
 
-from . import align, captions, facts as facts_mod, maps, metadata, monitor, qc, render, tts
+from . import align, captions, facts as facts_mod, maps, metadata, monitor, motion, qc, render, tts
 from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT
 from .spec import fill, load_spec
 
@@ -87,6 +88,43 @@ def thumbnail(spec, fs, fx, out_path):
     return {"path": str(out_path), "size": img.size, "bytes": out_path.stat().st_size}
 
 
+def _srt_ts(t: float) -> str:
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def write_srt_id(spec, scenes, fx, starts, speech, out_path):
+    """Subtitle Indonesia (file .srt terpisah, tidak dibakar ke video) dari spec lang_id.narration per scene."""
+    tr = (spec.get("lang_id") or {}).get("narration")
+    if not tr:
+        if out_path.exists():
+            out_path.unlink()
+        return None
+    if len(tr) != len(scenes):
+        raise ValueError(f"lang_id.narration punya {len(tr)} baris, scene ada {len(scenes)}")
+    tr = [fill(x, fx) for x in tr]
+    if "subscribe" in scenes[-1]["narration"].lower() and "subscribe" not in tr[-1].lower():
+        tr[-1] = tr[-1].rstrip() + " Dan subscribe untuk kejutan peta lainnya."
+    cues = []
+    for text, f0, sp in zip(tr, starts, speech):
+        chunks = []
+        for sent in re.split(r"(?<=[.?!])\s+", text.strip()):   # per kalimat, lalu potongan <= 8 kata seimbang
+            w = sent.split()
+            k = max(1, -(-len(w) // 8))
+            size = -(-len(w) // k)
+            chunks += [" ".join(w[i:i + size]) for i in range(0, len(w), size)]
+        total = sum(len(c) for c in chunks) or 1
+        t = f0 / FPS
+        for c in chunks:   # waktu sebanding jumlah huruf
+            d = sp * len(c) / total
+            cues.append((t, t + d, c))
+            t += d
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text("\n".join(f"{k}\n{_srt_ts(a)} --> {_srt_ts(b)}\n{c}\n" for k, (a, b, c) in enumerate(cues, 1)),
+                        encoding="utf-8")
+    return {"path": str(out_path), "cues": len(cues)}
+
+
 def build(spec_path, voice=None, encoder="qsv") -> dict:
     t_all = time.perf_counter()
     spec = load_spec(spec_path)
@@ -112,6 +150,10 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     fx = fs.template()
     log.info("fakta: %s", fx)
     scenes = [_fill_deep(sc, fx) for sc in spec["scenes"]]
+    # ajakan subscribe di akhir setiap Short (keputusan pemilik 2026-12-20); spec bisa mematikan dengan cta: false
+    # suara CTA default mati (analisa retensi 2026-12-20: penutup harus loop); teks "SUBSCRIBE" tetap tampil
+    if not long_form and spec.get("cta_voice", False) and "subscribe" not in scenes[-1]["narration"].lower():
+        scenes[-1]["narration"] = scenes[-1]["narration"].rstrip() + " And subscribe for more map surprises."
     timings["facts"] = time.perf_counter() - t
     chapter_names, cur = [], None   # bab: scene dengan field 'chapter' memulai bab baru
     for sc in scenes:
@@ -146,9 +188,16 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
         total_frames += f
         durs.append(f / FPS)
     narration_wav = work / "narration.wav"
-    sf.write(str(narration_wav), np.concatenate(audio), sr, subtype="PCM_16")
+    voice_track = np.concatenate(audio)
+    sf.write(str(narration_wav), voice_track, sr, subtype="PCM_16")
     AUDIO_VOICE.mkdir(parents=True, exist_ok=True)
     shutil.copy(narration_wav, AUDIO_VOICE / f"{vid}_{voice}.wav")
+    use_motion = not long_form and spec.get("motion", True)
+    maps.DEFER_LEGEND = use_motion
+    mix_wav = narration_wav
+    if use_motion:   # whoosh di setiap pergantian scene, dicampur sebelum normalisasi loudness
+        mix_wav = work / "mix.wav"
+        sf.write(str(mix_wav), motion.mix_sfx(voice_track, sr, [f0 / FPS for f0 in starts[1:]]), sr, subtype="PCM_16")
     log.info("total durasi: %.2f dtk (%d frame)", total_frames / FPS, total_frames)
 
     chapters = [{"start_sec": round(f0 / FPS, 2), "start": fmt_ts(f0 / FPS), "title": sc["chapter"]}
@@ -161,15 +210,16 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     # 3. visual + subtitle (sinkron kata) -> frame unik + daftar concat
     mon.mark("visuals")
     t = time.perf_counter()
-    entries, cache, cap_bottom_max, cap_log, disp_log, holds = [], {}, 0, [], [], []
+    entries, cache, cap_bottom_max, cap_log, disp_log, holds, plan = [], {}, 0, [], [], [], []
     for i, (sc, dur, f0) in enumerate(zip(scenes, durs, starts), 1):
         segs = maps.scene_segments(sc["visual"], dur, fs)
         # durasi terlama visual tanpa perubahan (subtitle tidak dihitung); segmen berurutan = gambar berbeda
         holds.append({"scene": i, "max_hold_sec": round(max(min(b, dur) - a for a, b, _ in segs), 2)})
         disp_log.append({"visible": list(maps.LAST_DISPUTED), "styled": bool(maps.LAST_DISPUTED)})
         wt = align.align(sc["narration"], whisper[i - 1], speech[i - 1])
-        caps = captions.timed_aligned(sc["narration"], wt, dur)
-        cap_log.append([(round(a, 2), round(b, 2), c) for a, b, c in caps])
+        caps = (captions.timed_aligned if long_form else captions.timed_words)(sc["narration"], wt, dur)
+        cap_log.append([(round(a, 2), round(b, 2), c if isinstance(c, str) else c[0]) for a, b, c in caps
+                        if isinstance(c, str) or c[1] == 0])
         cuts = sorted({0.0, dur, *[s[0] for s in segs], *[s[1] for s in segs],
                        *[c[0] for c in caps], *[c[1] for c in caps]})
         cuts = [c for c in cuts if 0 <= c <= dur]
@@ -187,6 +237,7 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
                 img.convert("RGB").save(path, compress_level=1)
                 cache[key] = path
             entries.append((cache[key], (fb - fa) / FPS))
+            plan.append((cache[key], fb - fa, i - 1, fa - f0, int(round(dur * FPS)), bool(disp_log[-1]["visible"])))
     lst = work / "frames.ffconcat"
     with open(lst, "w", encoding="utf-8") as fh:
         fh.write("ffconcat version 1.0\n")
@@ -201,9 +252,14 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     t = time.perf_counter()
     RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
     out = RENDERS_DRAFT / f"{vid}.mp4"
-    enc = render.encode(str(lst), str(narration_wav), str(out), encoder=encoder)
+    enc = render.encode(str(lst), str(mix_wav), str(out), encoder=encoder,
+                        motion_plan=(plan, sum(x[1] for x in plan)) if use_motion else None)
     timings["encode"] = time.perf_counter() - t
     log.info("encode: %s -> %s", enc["encoder"], out)
+
+    srt_id = write_srt_id(spec, scenes, fx, starts, speech, RENDERS_DRAFT / f"{vid}.id.srt")
+    if srt_id:
+        log.info("subtitle Indonesia: %s", srt_id)
 
     thumb = None
     if spec.get("thumbnail"):

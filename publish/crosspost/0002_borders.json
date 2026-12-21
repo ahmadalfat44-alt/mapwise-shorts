@@ -1,0 +1,9 @@
+{
+  "id": "0002_borders",
+  "tiktok": {
+    "status": "error",
+    "error": "refresh token TikTok ditolak: invalid_grant Refresh token is invalid or expired.",
+    "at": "2026-12-20T18:43:56+00:00",
+    "attempts": 1
+  }
+}

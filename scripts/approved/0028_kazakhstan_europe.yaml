@@ -1,83 +1,153 @@
 # Mapwise Short 0028 (size, ide #53). Natural Earth 1:50m; negara Eropa dipotong ke kotak Eropa (tanpa wilayah seberang laut).
+# Disusun ulang 2026-12-20 sesuai analisa retensi: hook tanpa jawaban, reveal di detik 4-9, 20-25 dtk, penutup loop.
 id: 0028_kazakhstan_europe
-title: "Is Kazakhstan bigger than Western Europe?"
-youtube_title: "Is Kazakhstan bigger than Western Europe? #maps #geography"
+title: Is Kazakhstan bigger than Western Europe?
+youtube_title: 'Is Kazakhstan bigger than Western Europe? #maps #geography'
 pillar: size
 voice: af_heart
 speed: 1.0
-sources_used: [natural_earth, inter_font, kokoro_tts]
+sources_used:
+- natural_earth
+- inter_font
+- kokoro_tts
 facts:
   type: areas
   items:
-    kz: {name: Kazakhstan}
-    six: {name: [France, Spain, Germany, Italy, United Kingdom, Poland], clip: [-11, 34, 30, 62]}
+    kz:
+      name: Kazakhstan
+    six:
+      name:
+      - France
+      - Spain
+      - Germany
+      - Italy
+      - United Kingdom
+      - Poland
+      clip:
+      - -11
+      - 34
+      - 30
+      - 62
   counts:
-    - {key: n_six, item: six}
+  - key: n_six
+    item: six
   values:
-    - {key: kz_mkm2, item: kz, scale: 1000000, decimals: 2}
-    - {key: six_mkm2, item: six, scale: 1000000, decimals: 2}
+  - key: kz_mkm2
+    item: kz
+    scale: 1000000
+    decimals: 2
+  - key: six_mkm2
+    item: six
+    scale: 1000000
+    decimals: 2
   ratios:
-    - {key: kz_six, num: kz, den: six, decimals: 1}
-    - {key: kz_six_merc_pct, num: kz, den: six, percent: true, apparent: true}
-description: >
-  Measured in an equal-area projection (Natural Earth data, European mainland and nearby islands only): Kazakhstan about {kz_mkm2} million km²;
-  France, Spain, Germany, Italy, the United Kingdom and Poland together about {six_mkm2} million km², so Kazakhstan is about {kz_six} times their combined size.
+  - key: kz_six
+    num: kz
+    den: six
+    decimals: 1
+  - key: kz_six_merc_pct
+    num: kz
+    den: six
+    percent: true
+    apparent: true
+description: 'Measured in an equal-area projection (Natural Earth data, European mainland and nearby islands only): Kazakhstan about {kz_mkm2}
+  million km²; France, Spain, Germany, Italy, the United Kingdom and Poland together about {six_mkm2} million km², so Kazakhstan is about {kz_six}
+  times their combined size.
+
+  '
 sources:
-  - "Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933); apparent size in Web Mercator (EPSG:3857)."
-hashtags: ["#Shorts", "#maps", "#geography", "#kazakhstan"]
+- 'Map data: Natural Earth (public domain). Areas calculated by Mapwise in an equal-area projection (EPSG:6933); apparent size in Web Mercator
+  (EPSG:3857).'
+hashtags:
+- '#Shorts'
+- '#maps'
+- '#geography'
+- '#kazakhstan'
 scenes:
-  - narration: "How big is Kazakhstan, really?"
-    visual:
-      type: map
-      proj: mercator
-      view: europe_asia
-      headline: "Kazakhstan"
-      subhead: "Web Mercator map"
-      highlight:
-        - {select: {name: Kazakhstan}, color: accent, label: Kazakhstan, label_color: accent}
-  - narration: "Let's slide it over Western Europe, at true scale."
-    visual:
-      type: true_size
-      proj: europe_laea
-      view: europe_atlantic
-      headline: "True size"
-      subhead: "Kazakhstan moved, real scale"
-      move: {select: {name: Kazakhstan}, to: {name: Germany}, start: 0.2, duration: 2.4}
-  - narration: "It's bigger than France, Spain, Germany, Italy, the United Kingdom and Poland combined."
-    visual:
-      type: map
-      proj: europe_laea
-      view: europe_atlantic
-      headline: "Those {n_six}, combined"
-      highlight:
-        - {select: {name: [France, Spain, Germany, Italy, United Kingdom, Poland], clip: [-11, 34, 30, 62]}, color: accent2}
-  - narration: "Kazakhstan covers about {kz_mkm2} million square kilometers. Those {n_six} together, about {six_mkm2} million."
-    visual:
-      type: map
-      proj: eurasia_laea
-      view: eurasia
-      headline: "Land area, equal-area"
-      subhead: "Kazakhstan {kz_mkm2}M km² · those {n_six} {six_mkm2}M km²"
-      big_text_at: 3.0
-      big_text: "{kz_mkm2}M"
-      big_sub: "km², Kazakhstan"
-      highlight:
-        - {select: {name: Kazakhstan}, color: accent}
-  - narration: "So Kazakhstan is about {kz_six} times their combined size."
-    visual:
-      type: true_size
-      proj: europe_laea
-      view: europe_atlantic
-      animate: false
-      headline: "Still bigger"
-      big_text: "{kz_six}x"
-      big_sub: "their combined area"
-      move: {select: {name: Kazakhstan}, to: {name: Germany}}
-  - narration: "Which country would you compare it with next? Tell me in the comments."
-    visual:
-      type: map
-      proj: eurasia_laea
-      view: eurasia
-      headline: "Your turn"
-      highlight:
-        - {select: {name: Kazakhstan}, color: accent, label: Kazakhstan, label_color: accent}
+- narration: This country is bigger than {n_six} big European countries combined. Can you guess which?
+  visual:
+    type: map
+    proj: europe_laea
+    view: europe_atlantic
+    headline: Bigger than all {n_six}?
+    highlight:
+    - select:
+        name:
+        - France
+        - Spain
+        - Germany
+        - Italy
+        - United Kingdom
+        - Poland
+        clip:
+        - -11
+        - 34
+        - 30
+        - 62
+      color: accent2
+- narration: It's Kazakhstan. Watch it slide over Western Europe, at true scale.
+  visual:
+    type: true_size
+    proj: europe_laea
+    view: europe_atlantic
+    headline: Kazakhstan, true size
+    subhead: Kazakhstan moved, real scale
+    move:
+      select:
+        name: Kazakhstan
+      to:
+        name: Germany
+      start: 0.2
+      duration: 2.4
+- narration: It covers France, Spain, Germany, Italy, the United Kingdom and Poland, with room to spare.
+  visual:
+    type: true_size
+    proj: europe_laea
+    view: europe_atlantic
+    animate: false
+    headline: All {n_six} fit inside
+    big_text: '{kz_six}x'
+    big_sub: their combined area
+    move:
+      select:
+        name: Kazakhstan
+      to:
+        name: Germany
+- narration: About {kz_mkm2} million square kilometers, against {six_mkm2} million for those {n_six}.
+  visual:
+    type: map
+    proj: eurasia_laea
+    view: eurasia
+    headline: Land area, equal-area
+    subhead: Kazakhstan {kz_mkm2}M km² · those {n_six} {six_mkm2}M km²
+    big_text_at: 3.0
+    big_text: '{kz_mkm2}M'
+    big_sub: km², Kazakhstan
+    highlight:
+    - select:
+        name: Kazakhstan
+      color: accent
+- narration: So next time someone asks which country beats them all, show them this map.
+  visual:
+    type: map
+    proj: mercator
+    view: europe_asia
+    headline: Kazakhstan
+    subhead: null
+    highlight:
+    - select:
+        name: Kazakhstan
+      color: accent
+      label: Kazakhstan
+      label_color: accent
+lang_id:
+  title: 'Apakah Kazakhstan lebih besar dari Eropa Barat? #peta #geografi'
+  description: 'Diukur dengan proyeksi luas-sama (data Natural Earth, hanya daratan Eropa dan pulau terdekat): Kazakhstan sekitar {kz_mkm2} juta
+    km²; Prancis, Spanyol, Jerman, Italia, Inggris, dan Polandia bersama-sama sekitar {six_mkm2} juta km², jadi Kazakhstan sekitar {kz_six} kali
+    luas gabungan mereka.'
+  narration:
+  - Negara ini lebih besar dari {n_six} negara besar Eropa digabung. Bisa tebak yang mana?
+  - Itu Kazakhstan. Lihat saat digeser ke atas Eropa Barat, dengan skala asli.
+  - Prancis, Spanyol, Jerman, Italia, Inggris, dan Polandia muat semua, masih ada sisa.
+  - Sekitar {kz_mkm2} juta kilometer persegi, lawan {six_mkm2} juta untuk keenam negara itu.
+  - Jadi kalau ada yang tanya negara mana yang mengalahkan semuanya, tunjukkan peta ini.

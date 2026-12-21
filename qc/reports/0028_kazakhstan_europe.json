@@ -1,7 +1,7 @@
 {
   "id": "0028_kazakhstan_europe",
-  "file": "D:\\ShortsFactory\\renders\\draft\\0028_kazakhstan_europe.mp4",
-  "checked_at": "2026-12-18T17:05:26+00:00",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0028_kazakhstan_europe.mp4",
+  "checked_at": "2026-12-20T19:50:08+00:00",
   "passed_automatic": true,
   "n_checks": 33,
   "n_failed": 0,
@@ -43,7 +43,7 @@
       "group": "teknis",
       "check": "durasi 15-60 dtk",
       "ok": true,
-      "value": 26.93,
+      "value": 26.57,
       "expected": "15-60",
       "severity": "error"
     },
@@ -83,7 +83,7 @@
       "group": "teknis",
       "check": "loudness -14 ±0,5 LUFS",
       "ok": true,
-      "value": -14.2,
+      "value": -14.1,
       "expected": "-14.5..-13.5",
       "severity": "error"
     },
@@ -91,7 +91,7 @@
       "group": "teknis",
       "check": "true peak <= -1,5 dBTP",
       "ok": true,
-      "value": -2.4,
+      "value": -2.5,
       "expected": "<= -1.5",
       "severity": "error"
     },
@@ -147,7 +147,7 @@
       "group": "keunikan",
       "check": "kemiripan teks (TF-IDF cosine) < 0.5",
       "ok": true,
-      "value": "0.312 (vs 0011_indonesia_europe)",
+      "value": "0.243 (vs 0011_indonesia_europe)",
       "expected": "< 0.5",
       "severity": "error"
     },
@@ -307,12 +307,12 @@
     }
   ],
   "technical": {
-    "duration": 26.933,
-    "lufs": -14.2,
-    "true_peak": -2.4,
+    "duration": 26.567,
+    "lufs": -14.1,
+    "true_peak": -2.5,
     "max_volume": -2.5,
-    "size_bytes": 4220295,
-    "bit_rate": 1253552
+    "size_bytes": 25712662,
+    "bit_rate": 7742834
   },
   "speech": {
     "wer": 0.0,
@@ -323,14 +323,14 @@
     "unsourced": []
   },
   "uniqueness": {
-    "text_sim": 0.312,
+    "text_sim": 0.243,
     "text_sim_vs": "0011_indonesia_europe",
     "phash_min_dist": 12
   },
   "keyframe_phash": [
-    "1b9f6764989a3065",
-    "56c131ddcc81393e",
-    "0b9b6c6c9b936164"
+    "0e8b71c5cf9c3027",
+    "038b6c649b93796c",
+    "419b1ec07fdc812b"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

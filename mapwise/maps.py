@@ -25,6 +25,7 @@ from . import facts  # noqa: E402
 from .paths import FONTS  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
+DEFER_LEGEND = False
 SAFE_BOTTOM = int(H * 0.85)          # 1632: jangan ada teks di bawah ini
 MAP_BOX = (0, 330, 1080, 1270)       # l, t, r, b
 CAPTION_TOP = 1440
@@ -289,7 +290,7 @@ def text_layer(img: Image.Image, v: dict, t: float, labels_px=(), subhead=None) 
         _center_text(d, L["sub_y"], sh, font("Medium", L["sub_size"]), THEME["muted"])
     for (x, y), (text, c, dy) in labels_px:
         _pill(d, x, y + dy, text, font("Bold", L["label_size"]), color(c))
-    if v.get("_disputed"):
+    if v.get("_disputed") and not DEFER_LEGEND:   # mode motion: catatan digambar mapwise.motion (tidak ikut zoom)
         note = "Hatched: disputed areas"
         f = font("Medium", 28)
         w = d.textlength(note, font=f)
@@ -313,6 +314,9 @@ def text_layer(img: Image.Image, v: dict, t: float, labels_px=(), subhead=None) 
 def caption_layer(img: Image.Image, text: str) -> tuple[Image.Image, int]:
     """Bakar subtitle; kembalikan (gambar, y bawah subtitle) untuk QC area aman."""
     img = img.copy()
+    hi = None
+    if isinstance(text, tuple):   # (frasa, indeks kata aktif): subtitle karaoke
+        text, hi = text
     if not text:
         return img, 0
     d = ImageDraw.Draw(img)
@@ -332,9 +336,18 @@ def caption_layer(img: Image.Image, text: str) -> tuple[Image.Image, int]:
             break
         size -= 6
     y = CAPTION_TOP
+    k = 0
     for ln in lines:
         w = d.textlength(ln, font=f)
-        d.text(((W - w) / 2, y), ln, font=f, fill="#ffffff", stroke_width=8, stroke_fill="#000000")
+        if hi is None:
+            d.text(((W - w) / 2, y), ln, font=f, fill="#ffffff", stroke_width=8, stroke_fill="#000000")
+        else:
+            x, space = (W - w) / 2, d.textlength(" ", font=f)
+            for word in ln.split():
+                col = THEME["accent"] if k == hi else "#ffffff"
+                d.text((x, y), word, font=f, fill=col, stroke_width=8, stroke_fill="#000000")
+                x += d.textlength(word, font=f) + space
+                k += 1
         y += int(size * 1.2)
     return img, y
 

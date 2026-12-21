@@ -1,8 +1,8 @@
 # QC 0029_equator: LOLOS
 
 Judul: Which countries does the equator cross? #maps #geography  
-File: `D:\ShortsFactory\renders\draft\0029_equator.mp4`  
-Durasi 32.2 dtk · -14.2 LUFS · true peak -2.3 dB · WER 2.4% · kemiripan teks 0.157 · jarak pHash min 12
+File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0029_equator.mp4`  
+Durasi 22.967 dtk · -14.2 LUFS · true peak -2.4 dB · WER 3.4% · kemiripan teks 0.167 · jarak pHash min 12
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -10,21 +10,21 @@ Durasi 32.2 dtk · -14.2 LUFS · true peak -2.3 dB · WER 2.4% · kemiripan teks
 | teknis | 30 fps | OK | 30/1 | 30/1 |
 | teknis | codec h264 | OK | h264 | h264 |
 | teknis | audio AAC 48 kHz | OK | aac 48000 | aac 48000 |
-| teknis | durasi 15-60 dtk | OK | 32.2 | 15-60 |
+| teknis | durasi 15-60 dtk | OK | 22.97 | 15-60 |
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
-| teknis | tanpa clipping | OK | -2.3 | < -0.1 dBFS |
+| teknis | tanpa clipping | OK | -2.4 | < -0.1 dBFS |
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
-| teknis | true peak <= -1,5 dBTP | OK | -2.3 | <= -1.5 |
+| teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0241 | <= 0.1 |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0339 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 36 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | fakta | tidak ada angka dalam bentuk kata (tak terlacak) | OK | tidak ada | 0 |
-| keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.157 (vs L001_map_projections) | < 0.5 |
-| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 12 bit (vs 0012_chile_shape) | >= 6 |
+| keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.167 (vs L001_map_projections) | < 0.5 |
+| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 12 bit (vs 0013_half_humanity) | >= 6 |
 | keunikan | pilar berbeda dari video sebelumnya | OK | quirks (sebelumnya 0028_kazakhstan_europe: size) | berbeda |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | natural_earth; inter_font; kokoro_tts | semua terdaftar |
 | lisensi | aset wajib tercatat (peta, font, suara) | OK | lengkap | lengkap |
@@ -41,8 +41,7 @@ Durasi 32.2 dtk · -14.2 LUFS · true peak -2.3 dB · WER 2.4% · kemiripan teks
 | kebijakan | bahasa netral (kata opini/berpihak) | OK | tidak ada | 0 (peringatan saja) |
 
 Selisih transkrip Whisper vs naskah:
-- delete: naskah 'thousand' / terdengar ''
-- replace: naskah 'sea' / terdengar 'c'
+- insert: naskah '' / terdengar 'malia yeah'
 
 ## Review manual pemilik
 

@@ -59,6 +59,25 @@ def timed_aligned(text: str, word_times: list[tuple[float, float]], scene_dur: f
     return out
 
 
+def timed_words(text: str, word_times: list[tuple[float, float]], scene_dur: float):
+    """Seperti timed_aligned, tapi tiap frasa dipecah per kata: [(t0, t1, (frasa, indeks kata yang sedang diucapkan))].
+    Dipakai Shorts untuk subtitle 'karaoke' (kata aktif berwarna aksen)."""
+    w = text.split()
+    out = []
+    phrases = timed_aligned(text, word_times, scene_dur)
+    k = 0
+    for p0, p1, phrase in phrases:
+        n = len(phrase.split())
+        idx = list(range(k, k + n))
+        k += n
+        starts = [p0] + [max(p0, min(p1, word_times[i][0] - 0.03)) for i in idx[1:]]
+        for j in range(n):
+            a, b = starts[j], (starts[j + 1] if j + 1 < n else p1)
+            if b - a > 1e-3:
+                out.append((a, b, (phrase, j)))
+    return out
+
+
 def timed(text: str, speech_dur: float):
     """Fallback lama: waktu proporsional panjang frasa."""
     parts = chunk(text)

@@ -1,0 +1,30 @@
+{
+  "id": "0028_kazakhstan_europe",
+  "youtube_video_id": "5xAYI1v0piY",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-23T13:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/5xAYI1v0piY/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2026-12-23T13:00:00Z",
+  "requested_publish_at": "2026-12-23T13:00:00Z",
+  "uploaded_at": "2026-12-20T19:50:13+00:00",
+  "sha256": "baea6f5a7fefdc4b5a75f5076ffee3994b91ab603fab144157438d6108687baf"
+}

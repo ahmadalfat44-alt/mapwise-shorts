@@ -1,8 +1,8 @@
 # QC 0027_point_roberts: LOLOS
 
 Judul: Why is Point Roberts cut off from the US? #history #maps  
-File: `D:\ShortsFactory\renders\draft\0027_point_roberts.mp4`  
-Durasi 29.3 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.1% · kemiripan teks 0.141 · jarak pHash min 12
+File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0027_point_roberts.mp4`  
+Durasi 29.333 dtk · -14.1 LUFS · true peak -2.4 dB · WER 2.1% · kemiripan teks 0.141 · jarak pHash min 14
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -10,21 +10,21 @@ Durasi 29.3 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.1% · kemiripan teks
 | teknis | 30 fps | OK | 30/1 | 30/1 |
 | teknis | codec h264 | OK | h264 | h264 |
 | teknis | audio AAC 48 kHz | OK | aac 48000 | aac 48000 |
-| teknis | durasi 15-60 dtk | OK | 29.3 | 15-60 |
+| teknis | durasi 15-60 dtk | OK | 29.33 | 15-60 |
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
-| teknis | tanpa clipping | OK | -2.5 | < -0.1 dBFS |
-| teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
+| teknis | tanpa clipping | OK | -2.4 | < -0.1 dBFS |
+| teknis | loudness -14 ±0,5 LUFS | OK | -14.1 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0108 | <= 0.1 |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0215 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 5 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | fakta | tidak ada angka dalam bentuk kata (tak terlacak) | OK | tidak ada | 0 |
 | keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.141 (vs 0022_longest_border) | < 0.5 |
-| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 12 bit (vs 0017_australia_usa) | >= 6 |
+| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 14 bit (vs 0017_australia_usa) | >= 6 |
 | keunikan | pilar berbeda dari video sebelumnya | OK | history_maps (sebelumnya 0026_electricity_access: economy) | berbeda |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | natural_earth; wikipedia; inter_font; kokoro_tts | semua terdaftar |
 | lisensi | aset wajib tercatat (peta, font, suara) | OK | lengkap | lengkap |
@@ -41,7 +41,7 @@ Durasi 29.3 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.1% · kemiripan teks
 | kebijakan | bahasa netral (kata opini/berpihak) | OK | tidak ada | 0 (peringatan saja) |
 
 Selisih transkrip Whisper vs naskah:
-- replace: naskah 'kilometers' / terdengar 'kilometres'
+- replace: naskah 'forty kilometers' / terdengar '40km'
 
 ## Review manual pemilik
 

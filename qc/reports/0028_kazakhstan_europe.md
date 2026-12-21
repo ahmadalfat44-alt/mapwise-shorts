@@ -1,8 +1,8 @@
 # QC 0028_kazakhstan_europe: LOLOS
 
 Judul: Is Kazakhstan bigger than Western Europe? #maps #geography  
-File: `D:\ShortsFactory\renders\draft\0028_kazakhstan_europe.mp4`  
-Durasi 26.933 dtk · -14.2 LUFS · true peak -2.4 dB · WER 0.0% · kemiripan teks 0.312 · jarak pHash min 12
+File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0028_kazakhstan_europe.mp4`  
+Durasi 26.567 dtk · -14.1 LUFS · true peak -2.5 dB · WER 0.0% · kemiripan teks 0.243 · jarak pHash min 12
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -10,20 +10,20 @@ Durasi 26.933 dtk · -14.2 LUFS · true peak -2.4 dB · WER 0.0% · kemiripan te
 | teknis | 30 fps | OK | 30/1 | 30/1 |
 | teknis | codec h264 | OK | h264 | h264 |
 | teknis | audio AAC 48 kHz | OK | aac 48000 | aac 48000 |
-| teknis | durasi 15-60 dtk | OK | 26.93 | 15-60 |
+| teknis | durasi 15-60 dtk | OK | 26.57 | 15-60 |
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
 | teknis | tanpa clipping | OK | -2.5 | < -0.1 dBFS |
-| teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
-| teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
+| teknis | loudness -14 ±0,5 LUFS | OK | -14.1 | -14.5..-13.5 |
+| teknis | true peak <= -1,5 dBTP | OK | -2.5 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1536 | < 1632px |
 | ucapan | WER transkrip vs naskah <= 10% | OK | 0.0 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 9 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | fakta | tidak ada angka dalam bentuk kata (tak terlacak) | OK | tidak ada | 0 |
-| keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.312 (vs 0011_indonesia_europe) | < 0.5 |
+| keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.243 (vs 0011_indonesia_europe) | < 0.5 |
 | keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 12 bit (vs 0015_gdp_per_person) | >= 6 |
 | keunikan | pilar berbeda dari video sebelumnya | OK | size (sebelumnya 0027_point_roberts: history_maps) | berbeda |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | natural_earth; inter_font; kokoro_tts | semua terdaftar |

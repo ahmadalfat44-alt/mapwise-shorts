@@ -1,92 +1,131 @@
 # Mapwise Short 0026 (economy, ide #56). World Bank WDI EG.ELC.ACCS.ZS (CC BY 4.0); tahun dipilih otomatis.
+# Disusun ulang 2026-12-20 sesuai analisa retensi: hook tanpa jawaban, reveal di detik 4-9, 20-25 dtk, penutup loop.
 id: 0026_electricity_access
-title: "Where do people still live without electricity?"
-youtube_title: "Where do people still live without electricity? #data #maps"
+title: Where do people still live without electricity?
+youtube_title: 'Where do people still live without electricity? #data #maps'
 pillar: economy
 voice: af_heart
 speed: 1.0
-sources_used: [world_bank_wdi, natural_earth, inter_font, kokoro_tts]
+sources_used:
+- world_bank_wdi
+- natural_earth
+- inter_font
+- kokoro_tts
 facts:
   type: worldbank_rank
   indicator: EG.ELC.ACCS.ZS
-  unit: "%"
+  unit: '%'
   decimals: 1
   top: 5
   count_ge: 100
   derive:
-    - {key: no_access_pct, expr: "100 - world_value", decimals: 1, unit: "%", source: world_bank_wdi}
-    - {key: full_pct, expr: "ge_threshold", decimals: 0, unit: "%", source: world_bank_wdi}
-description: >
-  Access to electricity, % of population, {year} (World Bank): world {world_value}%, so about {no_access_pct}% without access.
-  {n_ge} economies reported {full_pct}%. Lowest: {low1_name} {low1_value}%, {low2_name} {low2_value}%, {low3_name} {low3_value}%.
+  - key: no_access_pct
+    expr: 100 - world_value
+    decimals: 1
+    unit: '%'
+    source: world_bank_wdi
+  - key: full_pct
+    expr: ge_threshold
+    decimals: 0
+    unit: '%'
+    source: world_bank_wdi
+description: 'Access to electricity, % of population, {year} (World Bank): world {world_value}%, so about {no_access_pct}% without access. {n_ge}
+  economies reported {full_pct}%. Lowest: {low1_name} {low1_value}%, {low2_name} {low2_value}%, {low3_name} {low3_value}%.
+
+  '
 sources:
-  - "The World Bank: World Development Indicators: Access to electricity (% of population), indicator EG.ELC.ACCS.ZS, data for {year}. License: CC BY 4.0."
-  - "Map data: Natural Earth (public domain)."
-hashtags: ["#Shorts", "#data", "#energy", "#maps"]
+- 'The World Bank: World Development Indicators: Access to electricity (% of population), indicator EG.ELC.ACCS.ZS, data for {year}. License:
+  CC BY 4.0.'
+- 'Map data: Natural Earth (public domain).'
+hashtags:
+- '#Shorts'
+- '#data'
+- '#energy'
+- '#maps'
 scenes:
-  - narration: "Where do people still live without electricity at home?"
-    visual:
-      type: choropleth
-      proj: equal_earth
-      view: world
-      headline: "Access to electricity"
-      subhead: "Share of people, {year}"
-      legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
-  - narration: "In {year}, about {world_value} percent of the world's people had access to electricity."
-    visual:
-      type: choropleth
-      proj: equal_earth
-      view: world
-      headline: "World: {world_value}%"
-      legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
-      big_text: "{world_value}%"
-      big_sub: "with access, {year}"
-  - narration: "That leaves about {no_access_pct} percent without it."
-    visual:
-      type: choropleth
-      proj: equal_earth
-      view: world
-      headline: "Still without"
-      legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
-      big_text: "{no_access_pct}%"
-      big_sub: "without access, {year}"
-  - narration: "{n_ge} economies reported {full_pct} percent access."
-    visual:
-      type: choropleth
-      proj: equal_earth
-      view: atlantic_wide
-      headline: "Full access"
-      subhead: "{n_ge} economies at {full_pct}%"
-      legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
-  - narration: "The lowest rates were in {low1_name}, about {low1_value} percent, then {low2_name} and {low3_name}."
-    visual:
-      type: choropleth
-      proj: africa_laea
-      view: africa
-      headline: "Lowest access, {year}"
-      legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
-      marks:
-        - {iso3: "{low1_iso3}", text: "{low1_name}", color: text, dy: 60}
-        - {iso3: "{low2_iso3}", text: "{low2_name}", color: text, dy: -60}
-        - {iso3: "{low3_iso3}", text: "{low3_name}", color: text, dy: 60}
-  - narration: "Here is the bottom of the list, side by side."
-    visual:
-      type: ranking
-      headline: "Lowest access, {year}"
-      subhead: "Share of people"
-      reveal: 1.0
-      axis_min: 0
-      unit: "%"
-      items:
-        - {label: "{low1_name}", value: "{low1_value}", highlight: true}
-        - {label: "{low2_name}", value: "{low2_value}"}
-        - {label: "{low3_name}", value: "{low3_value}"}
-        - {label: "{low4_name}", value: "{low4_value}"}
-        - {label: "{low5_name}", value: "{low5_value}"}
-  - narration: "How reliable is the power where you live? Tell me in the comments."
-    visual:
-      type: choropleth
-      proj: africa_laea
-      view: africa
-      headline: "Your turn"
-      legend: {min: "{low1_value}%", max: "{full_pct}%", title: "Access"}
+- narration: In one country, only {low1_value} percent of people have electricity at home. Guess which?
+  visual:
+    type: choropleth
+    proj: equal_earth
+    view: world
+    headline: Only {low1_value}% have power
+    subhead: Share of people, {year}
+    legend:
+      min: '{low1_value}%'
+      max: '{full_pct}%'
+      title: Access
+- narration: It's {low1_name}. Then {low2_name} and {low3_name}.
+  visual:
+    type: choropleth
+    proj: africa_laea
+    view: africa
+    headline: Lowest access, {year}
+    legend:
+      min: '{low1_value}%'
+      max: '{full_pct}%'
+      title: Access
+    marks:
+    - iso3: '{low1_iso3}'
+      text: '{low1_name}'
+      color: text
+      dy: 60
+    - iso3: '{low2_iso3}'
+      text: '{low2_name}'
+      color: text
+      dy: -60
+    - iso3: '{low3_iso3}'
+      text: '{low3_name}'
+      color: text
+      dy: 60
+- narration: Here is the bottom of the list, side by side.
+  visual:
+    type: ranking
+    headline: Lowest access, {year}
+    subhead: Share of people
+    reveal: 1.0
+    axis_min: 0
+    unit: '%'
+    items:
+    - label: '{low1_name}'
+      value: '{low1_value}'
+      highlight: true
+    - label: '{low2_name}'
+      value: '{low2_value}'
+    - label: '{low3_name}'
+      value: '{low3_value}'
+    - label: '{low4_name}'
+      value: '{low4_value}'
+    - label: '{low5_name}'
+      value: '{low5_value}'
+- narration: Worldwide it's about {world_value} percent, so {no_access_pct} percent still live without it.
+  visual:
+    type: choropleth
+    proj: equal_earth
+    view: world
+    headline: 'World: {world_value}%'
+    legend:
+      min: '{low1_value}%'
+      max: '{full_pct}%'
+      title: Access
+    big_text: '{world_value}%'
+    big_sub: with access, {year}
+- narration: 'Now look again at that first number: only {low1_value} percent.'
+  visual:
+    type: choropleth
+    proj: africa_laea
+    view: africa
+    headline: Only {low1_value}%
+    legend:
+      min: '{low1_value}%'
+      max: '{full_pct}%'
+      title: Access
+lang_id:
+  title: 'Di mana orang masih hidup tanpa listrik? #data #peta'
+  description: 'Akses listrik, % penduduk, {year} (Bank Dunia): dunia {world_value}%, jadi sekitar {no_access_pct}% belum punya akses. {n_ge}
+    ekonomi mencatat {full_pct}%. Terendah: {low1_name} {low1_value}%, {low2_name} {low2_value}%, {low3_name} {low3_value}%.'
+  narration:
+  - Di satu negara, cuma {low1_value} persen penduduk yang punya listrik di rumah. Tebak negara mana?
+  - Itu {low1_name}. Lalu {low2_name} dan {low3_name}.
+  - Ini daftar paling bawah, berdampingan.
+  - Di seluruh dunia sekitar {world_value} persen, jadi {no_access_pct} persen masih hidup tanpa listrik.
+  - 'Sekarang lihat lagi angka pertama tadi: cuma {low1_value} persen.'

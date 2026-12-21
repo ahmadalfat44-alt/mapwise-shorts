@@ -1,7 +1,7 @@
 {
   "id": "0029_equator",
-  "file": "D:\\ShortsFactory\\renders\\draft\\0029_equator.mp4",
-  "checked_at": "2026-12-18T16:57:38+00:00",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0029_equator.mp4",
+  "checked_at": "2026-12-20T22:09:25+00:00",
   "passed_automatic": true,
   "n_checks": 33,
   "n_failed": 0,
@@ -43,7 +43,7 @@
       "group": "teknis",
       "check": "durasi 15-60 dtk",
       "ok": true,
-      "value": 32.2,
+      "value": 22.97,
       "expected": "15-60",
       "severity": "error"
     },
@@ -75,7 +75,7 @@
       "group": "teknis",
       "check": "tanpa clipping",
       "ok": true,
-      "value": -2.3,
+      "value": -2.4,
       "expected": "< -0.1 dBFS",
       "severity": "error"
     },
@@ -91,7 +91,7 @@
       "group": "teknis",
       "check": "true peak <= -1,5 dBTP",
       "ok": true,
-      "value": -2.3,
+      "value": -2.4,
       "expected": "<= -1.5",
       "severity": "error"
     },
@@ -107,7 +107,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0241,
+      "value": 0.0339,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -147,7 +147,7 @@
       "group": "keunikan",
       "check": "kemiripan teks (TF-IDF cosine) < 0.5",
       "ok": true,
-      "value": "0.157 (vs L001_map_projections)",
+      "value": "0.167 (vs L001_map_projections)",
       "expected": "< 0.5",
       "severity": "error"
     },
@@ -155,7 +155,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 12 bit (vs 0012_chile_shape)",
+      "value": "jarak min 12 bit (vs 0013_half_humanity)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -310,32 +310,21 @@
     }
   ],
   "technical": {
-    "duration": 32.2,
+    "duration": 22.967,
     "lufs": -14.2,
-    "true_peak": -2.3,
-    "max_volume": -2.3,
-    "size_bytes": 3069688,
-    "bit_rate": 762655
+    "true_peak": -2.4,
+    "max_volume": -2.4,
+    "size_bytes": 19800615,
+    "bit_rate": 6897166
   },
   "speech": {
-    "wer": 0.0241,
+    "wer": 0.0339,
     "errors": [
       {
-        "type": "delete",
-        "script": "thousand",
-        "heard": "",
-        "script_words": [
-          "2215"
-        ],
-        "proper_noun": false
-      },
-      {
-        "type": "replace",
-        "script": "sea",
-        "heard": "c",
-        "script_words": [
-          "sea."
-        ],
+        "type": "insert",
+        "script": "",
+        "heard": "malia yeah",
+        "script_words": [],
         "proper_noun": false
       }
     ]
@@ -345,14 +334,14 @@
     "unsourced": []
   },
   "uniqueness": {
-    "text_sim": 0.157,
+    "text_sim": 0.167,
     "text_sim_vs": "L001_map_projections",
     "phash_min_dist": 12
   },
   "keyframe_phash": [
-    "5cde03036cdc1f13",
-    "119c6e6a1b916567",
-    "46ce39388ec46b39"
+    "1393dcce0b913d2c",
+    "1998666f19956467",
+    "05c77a788485737a"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

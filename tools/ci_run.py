@@ -10,7 +10,9 @@ Aturan upload (di atas semua gerbang uploader.py yang tetap berlaku):
 - persetujuan: qc/approvals/<id>.approved dari pemilik, ATAU persetujuan tetap pemilik lewat
   auto_approve_private: true di automation.yaml, yang hanya berlaku bila QC 0 gagal DAN 0 peringatan;
 - video dengan peringatan QC tidak diupload: dibuatkan qc/hold/<id>.hold untuk dicek pemilik;
-- status selalu private (uploader menolak public tanpa .public_ok, dan jalur ini tidak pernah membuatnya).
+- status private; bila auto_public_schedule: true (keputusan pemilik 2026-12-20) dan QC 0 gagal/0 peringatan tanpa
+  .sensitive_ok, ditulis qc/approvals/<id>.schedule = slot public_slots_utc berikutnya yang masih kosong, lalu
+  uploader mengirim publishAt sehingga YouTube menayangkannya publik pada slot itu. Jalur ini tidak membuat .public_ok.
 """
 import argparse
 import json
@@ -81,14 +83,120 @@ def run_one(vid: str, do_upload: bool, auto_ok: bool) -> dict:
         appr.write_text(f"auto-approved {now()} under owner's standing approval (automation.yaml "
                         f"auto_approve_private, decision 2026-12-18T16:36:39Z): private upload only, QC 0 failed / 0 warnings\n",
                         encoding="utf-8")
+    sched = maybe_schedule(vid, qc)
+    if sched:
+        res["jadwal"] = sched
     u = subprocess.run([PY, "-m", "mapwise.publish.uploader", vid], cwd=ROOT)
     rec_p = QUEUE / f"{vid}.uploaded.json"
     if u.returncode == 0 and rec_p.exists():
         rec = json.loads(rec_p.read_text(encoding="utf-8"))
-        res["upload"] = f"{rec['privacy']} {rec['studio']}"
+        res["upload"] = f"{rec['privacy']} {rec['studio']}" + (f" (tayang publik {rec['publish_at']})" if rec.get("publish_at") else "")
     else:
         res["upload"] = f"GAGAL (exit {u.returncode})"
     return res
+
+
+def load_cfg() -> dict:
+    import yaml
+    p = ROOT / "automation.yaml"
+    return (yaml.safe_load(p.read_text(encoding="utf-8")) or {}) if p.exists() else {}
+
+
+def next_slot(slots: list[str], taken: set[datetime], after: datetime) -> datetime:
+    from datetime import timedelta
+    day = after.replace(hour=0, minute=0, second=0, microsecond=0)
+    for d in range(60):
+        for hm in sorted(slots):
+            h, m = map(int, hm.split(":"))
+            t = day + timedelta(days=d, hours=h, minutes=m)
+            if t > after and t not in taken:
+                return t
+    raise RuntimeError("tidak ada slot kosong 60 hari ke depan")
+
+
+def maybe_schedule(vid: str, qc: dict) -> str | None:
+    """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC)."""
+    from datetime import timedelta
+    cfg = load_cfg()
+    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings"):
+        return None
+    if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
+        return None
+    taken, last = set(), datetime.now(timezone.utc)
+    for r in QUEUE.glob("*.uploaded.json"):
+        pa = json.loads(r.read_text(encoding="utf-8")).get("publish_at")
+        if pa:
+            t = datetime.fromisoformat(pa.replace("Z", "+00:00"))
+            taken.add(t)
+            last = max(last, t)
+    after = max(datetime.now(timezone.utc) + timedelta(hours=1), last)
+    t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
+    iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+    APPROVALS.mkdir(parents=True, exist_ok=True)
+    (APPROVALS / f"{vid}.schedule").write_text(iso + "\n", encoding="utf-8")
+    return iso
+
+
+def schedule_existing() -> int:
+    """Video lama (sudah diupload, masih privat, tanpa jadwal) dijadwalkan tayang publik di slot kosong berikutnya.
+    Keputusan pemilik 2026-12-20 (posting terjadwal tanpa izin per video). Dilewati: video L*, .sensitive_ok, ditahan."""
+    sys.path.insert(0, str(ROOT))
+    from datetime import timedelta
+    from googleapiclient.discovery import build
+    from mapwise.google_auth import credentials
+    cfg = load_cfg()
+    if not cfg.get("auto_public_schedule"):
+        print("auto_public_schedule mati: tidak ada yang dijadwalkan")
+        (ROOT / ".no_commit").write_text("schedule off\n", encoding="utf-8")
+        return 0
+    yt = build("youtube", "v3", credentials=credentials(interactive=False), cache_discovery=False)
+    recs = {}
+    for p in sorted(QUEUE.glob("*.uploaded.json")):
+        r = json.loads(p.read_text(encoding="utf-8"))
+        vid = r["id"]
+        if vid.startswith("L") or not r.get("youtube_video_id") or r.get("publish_at"):
+            continue
+        if (APPROVALS / f"{vid}.sensitive_ok").exists() or (HOLD / f"{vid}.hold").exists():
+            continue
+        recs[r["youtube_video_id"]] = (p, r)
+    live = {}
+    ids = list(recs)
+    for i in range(0, len(ids), 50):
+        for it in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute().get("items", []):
+            live[it["id"]] = it["status"]
+    taken = set()
+    for p in QUEUE.glob("*.uploaded.json"):
+        pa = json.loads(p.read_text(encoding="utf-8")).get("publish_at")
+        if pa:
+            taken.add(datetime.fromisoformat(pa.replace("Z", "+00:00")))
+    after = datetime.now(timezone.utc) + timedelta(hours=1)
+    lines = ["| id | status | jadwal tayang (UTC) |", "|---|---|---|"]
+    for yid, (p, r) in recs.items():
+        st = live.get(yid)
+        if not st:
+            lines.append(f"| {r['id']} | tidak ditemukan di YouTube | - |")
+            continue
+        if st.get("privacyStatus") != "private" or st.get("publishAt"):
+            lines.append(f"| {r['id']} | {st.get('privacyStatus')} (dibiarkan) | {st.get('publishAt') or '-'} |")
+            continue
+        t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
+        taken.add(t)
+        iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+        body = {"id": yid, "status": {k: v for k, v in st.items()
+                                      if k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
+                                               "containsSyntheticMedia")}}
+        body["status"].update(privacyStatus="private", publishAt=iso)
+        resp = yt.videos().update(part="status", body=body).execute()
+        got = resp.get("status", {}).get("publishAt")
+        r["publish_at"] = got
+        r["scheduled_existing_at"] = now()
+        p.write_text(json.dumps(r, indent=2), encoding="utf-8")
+        lines.append(f"| {r['id']} | dijadwalkan | {got or 'GAGAL'} |")
+    out = "\n".join(lines)
+    print(out)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(out + "\n")
+    return 0
 
 
 def main():
@@ -97,14 +205,20 @@ def main():
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--id", default="")
     ap.add_argument("--check-auth", action="store_true", help="hanya cek token YouTube (baca channel), tanpa build/upload")
+    ap.add_argument("--schedule-existing", action="store_true",
+                    help="jadwalkan tayang publik video yang sudah diupload dan masih privat (butuh scope youtube.force-ssl)")
     a = ap.parse_args()
+    if a.schedule_existing:
+        return schedule_existing()
     if a.check_auth:
         sys.path.insert(0, str(ROOT))
         from googleapiclient.discovery import build
         from mapwise.google_auth import credentials
         ch = build("youtube", "v3", credentials=credentials(interactive=False), cache_discovery=False)
         items = ch.channels().list(part="snippet", mine=True).execute().get("items", [])
-        msg = f"AUTH OK: channel {items[0]['snippet']['title']}" if items else "AUTH OK tapi channel tidak ditemukan"
+        creds = ch._http.credentials
+        msg = (f"AUTH OK: channel {items[0]['snippet']['title']}" if items else "AUTH OK tapi channel tidak ditemukan")
+        msg += " | izin subtitle/jadwal: " + ("ADA" if "https://www.googleapis.com/auth/youtube.force-ssl" in (creds.scopes or []) else "belum")
         print(msg)
         if os.environ.get("GITHUB_STEP_SUMMARY"):
             open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(msg + "\n")

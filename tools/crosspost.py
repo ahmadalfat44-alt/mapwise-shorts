@@ -210,8 +210,10 @@ def get_video(vid: str) -> tuple[Path, str]:
         raise RuntimeError(f"render ulang gagal (exit {b.returncode})")
     qc = json.loads((ROOT / "qc" / "reports" / f"{vid}.json").read_text(encoding="utf-8"))
     # Cek keunikan (kemiripan dengan video LAIN) tidak relevan di sini: video ini sudah lolos QC dan tayang di
-    # YouTube; video yang dibuat sesudahnya (mis. versi panjang L001) wajar mirip. Cek lain tetap wajib lolos.
-    failed = [c for c in qc.get("checks", []) if not c.get("ok") and c.get("group") != "keunikan"]
+    # YouTube; video yang dibuat sesudahnya (mis. versi panjang L001) wajar mirip. Cek "info" (mis. format
+    # retensi yang ditambahkan sesudah video ini dibuat) juga tidak menahan, sama seperti di upload YouTube.
+    failed = [c for c in qc.get("checks", []) if not c.get("ok") and c.get("group") != "keunikan"
+              and c.get("severity") != "info"]
     if failed:
         raise RuntimeError("render ulang tidak lolos QC: " + "; ".join(c["check"] for c in failed)[:200])
     return p, "render ulang (QC lolos" + (", keunikan diabaikan" if qc.get("n_failed") else "") + ")"

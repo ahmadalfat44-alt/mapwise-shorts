@@ -41,19 +41,19 @@ hashtags:
 - '#geography'
 - '#borneo'
 scenes:
-- narration: Borneo or Kalimantan? You're standing in this jungle. Which one is it?
+- narration: Borneo or Kalimantan? You're in this jungle. Which is it?
   visual:
     type: footage
     media: {source: pixabay, query: Borneo rainforest, kind: video}
     headline: Borneo or Kalimantan?
-- narration: First, Borneo is the island. About {borneo_kkm2} thousand square kilometers.
+- narration: First, Borneo is the island, about {borneo_kkm2} thousand square kilometers.
   visual:
     type: footage
     media: {source: pixabay, query: tropical river jungle aerial, kind: video}
     step: 1
     headline: Borneo = the island
     glow: {text: '{borneo_kkm2}k km²', color: accent, size: 140}
-- narration: Second, {n_states} countries share it. Indonesia has about {id_pct} percent.
+- narration: Second, {n_states} countries share it. Indonesia has {id_pct} percent.
   visual:
     type: map
     proj: sea_laea
@@ -71,19 +71,19 @@ scenes:
     - select: {name: Brunei}
       color: '#e5484d'
       label: Brunei {bn_pct}%
-- narration: Malaysia's Sabah and Sarawak have about {my_pct}, and Brunei about {bn_pct}.
+- narration: Malaysia about {my_pct}, Brunei about {bn_pct}.
   visual:
     type: footage
     media: {source: pixabay, query: Malaysia city, kind: video}
     headline: Malaysia {my_pct}% · Brunei {bn_pct}%
-- narration: Third, Kalimantan is the island's Indonesian name, and also Indonesia's region there.
+- narration: Third, Kalimantan is its Indonesian name, and Indonesia's region there.
   visual:
     type: footage
     media: {source: pixabay, query: river boat village Indonesia, kind: video}
     step: 3
     headline: Kalimantan = both
     glow: {text: KALIMANTAN, color: accent, size: 120}
-- narration: Borneo, the island. Kalimantan, its Indonesian name. Which one do you say?
+- narration: Borneo, the island. Kalimantan, its Indonesian name. Which do you say?
   visual:
     type: footage
     media: {source: pixabay, query: orangutan, kind: video}
@@ -100,9 +100,9 @@ lang_id:
     {id_pct}% wilayah Indonesia, sekitar {my_pct}% negara bagian Sabah dan Sarawak di Malaysia, dan sekitar {bn_pct}% Brunei. Dalam bahasa
     Indonesia pulau ini juga disebut Kalimantan, yang juga nama wilayah Indonesia di pulau itu.'
   narration:
-  - Borneo atau Kalimantan? Kamu berdiri di hutan ini. Yang mana namanya?
+  - Borneo atau Kalimantan? Kamu ada di hutan ini. Yang mana?
   - Pertama, Borneo adalah pulaunya. Sekitar {borneo_kkm2} ribu kilometer persegi.
-  - Kedua, {n_states} negara berbagi pulau ini. Indonesia punya sekitar {id_pct} persen.
-  - Sabah dan Sarawak milik Malaysia sekitar {my_pct}, dan Brunei sekitar {bn_pct}.
-  - Ketiga, Kalimantan adalah nama pulau ini dalam bahasa Indonesia, sekaligus nama wilayah Indonesia di sana.
-  - Borneo, pulaunya. Kalimantan, nama Indonesianya. Kamu biasa sebut yang mana?
+  - Kedua, {n_states} negara berbagi pulau ini. Indonesia punya {id_pct} persen.
+  - Malaysia sekitar {my_pct}, Brunei sekitar {bn_pct}.
+  - Ketiga, Kalimantan adalah nama Indonesianya, sekaligus nama wilayah Indonesia di sana.
+  - Borneo, pulaunya. Kalimantan, nama Indonesianya. Kamu sebut yang mana?

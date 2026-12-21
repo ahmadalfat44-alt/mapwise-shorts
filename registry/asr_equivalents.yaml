@@ -1,3 +1,5 @@
 # Ejaan alternatif Whisper untuk nama yang diucapkan benar oleh TTS (homofon). Dipakai QC ucapan (align.wer):
 # token transkrip yang ada di daftar diganti ke ejaan naskah sebelum dibandingkan. Tambah hanya setelah didengar.
 winkel: [winkle, winkels]
+# Kokoro (en-us) mengucapkan "Kalimantan" sebagai /kˈælɪmˌæntən/ (dicek dari fonem tokenizer 2026-12-21); Whisper menulisnya "calamantan".
+kalimantan: [calamantan, kalamantan]

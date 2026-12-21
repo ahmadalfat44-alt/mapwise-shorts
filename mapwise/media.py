@@ -107,7 +107,8 @@ def _pixabay(m: dict) -> dict:
         h = hits[skip]
         vs = [v for v in h["videos"].values() if v.get("url") and v.get("height")]
         v = sorted(vs, key=lambda v: (v["height"] < 1080, abs(v["height"] - 1080)))[0]
-        return {"url": v["url"], "ext": ".mp4", "kind": "video", "page": h.get("pageURL"),
+        log.info("pixabay video '%s': tag=%s halaman=%s", m["query"], h.get("tags"), h.get("pageURL"))
+        return {"url": v["url"], "ext": ".mp4", "kind": "video", "page": h.get("pageURL"), "tags": h.get("tags"),
                 "credit": f"Video by {h.get('user', 'unknown')} on Pixabay", "license": "Pixabay Content License",
                 "source": "pixabay"}
     q = urllib.parse.urlencode({"key": key, "q": m["query"], "per_page": 20, "image_type": "photo",

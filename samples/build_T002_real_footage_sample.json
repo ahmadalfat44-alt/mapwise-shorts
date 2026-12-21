@@ -1,0 +1,1487 @@
+{
+  "id": "T002_real_footage_sample",
+  "spec": "/home/runner/work/mapwise-shorts/mapwise-shorts/scripts/approved/T002_real_footage_sample.yaml",
+  "output": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/T002_real_footage_sample.mp4",
+  "voice": "af_heart",
+  "encode": {
+    "encoder": "x264",
+    "loudness_pre": {
+      "gain_db": 26.2,
+      "lufs_pre_aac": -14.2,
+      "tp_pre_aac": -2.5,
+      "iterations": [
+        [
+          10.0,
+          -30.2,
+          -15.3
+        ],
+        [
+          26.2,
+          -14.2,
+          -2.5
+        ]
+      ]
+    },
+    "gain_db": 26.2,
+    "audio_chain": "acompressor=threshold=0.02:ratio=6:attack=1:release=60:knee=4,volume=26.20dB,aresample=192000,alimiter=limit=0.75:attack=1:release=60:level=false,aresample=48000",
+    "fallback_used": false,
+    "anim": true
+  },
+  "facts": {
+    "chl_km2": "737427",
+    "chl_km2_check": "737418",
+    "lit_km2": "78800",
+    "lit_km2_check": "78800",
+    "tar_km2": "60747",
+    "tar_km2_check": "60744",
+    "usa_km2": "7940174",
+    "usa_km2_check": "7940179",
+    "lit_k": "79",
+    "tar_k": "61",
+    "chl_len": "4263",
+    "chl_w": "173",
+    "chl_r": "25",
+    "usa_w": "4335",
+    "chl_on_eur_s": "Libya",
+    "chl_on_eur_n": "Norway",
+    "andes_text": "longest continental mountain system in the world",
+    "aconcagua_m": "6961",
+    "treaty_1881": "1881",
+    "atacama_km": "1600",
+    "atacama_text": "driest non-polar desert in the world",
+    "rain_from": "1570",
+    "rain_to": "1971",
+    "nitrate_text": "Chile saltpeter, used in fertilizers and explosives",
+    "santiago_year": "1541",
+    "santiago_share": "over a third",
+    "indep_year": "1818",
+    "chl_pop": "18.5",
+    "parallel": "24",
+    "tax_year": "1878",
+    "war_start": "1879",
+    "war_end": "1884",
+    "ancon_year": "1883",
+    "truce_year": "1884",
+    "peace_year": "1904",
+    "lima_year": "1929",
+    "landlocked_text": "Bolivia and Paraguay",
+    "navy_text": "Lake Titicaca",
+    "icj_file": "2013",
+    "icj_year": "2018",
+    "easter_year": "1888",
+    "easter_km": "3512",
+    "moai": "887",
+    "antarctic_year": "1940",
+    "ant_treaty": "1959",
+    "neighbors_text": "Peru, Bolivia, Argentina",
+    "navy_rivers": "Amazon tributaries patrolled against smuggling",
+    "chl_usa_pct": "9",
+    "north_pct": "19"
+  },
+  "scene_durations": [
+    8.567,
+    4.8,
+    6.1,
+    4.533,
+    7.167,
+    8.4,
+    6.4,
+    4.467,
+    4.8,
+    8.0,
+    5.433
+  ],
+  "unique_frames": 2060,
+  "caption_bottom_max": 980,
+  "disputed_style_version": 1,
+  "disputed": [
+    {
+      "visible": [
+        "Abyei",
+        "Courantyne Headwaters",
+        "Falkland Is.",
+        "Lawa Headwaters",
+        "W. Sahara"
+      ],
+      "styled": true
+    },
+    {
+      "visible": [
+        "Abyei",
+        "Courantyne Headwaters",
+        "Falkland Is.",
+        "Lawa Headwaters",
+        "W. Sahara"
+      ],
+      "styled": true
+    },
+    {
+      "visible": [],
+      "styled": true
+    },
+    {
+      "visible": [],
+      "styled": true
+    },
+    {
+      "visible": [],
+      "styled": true
+    },
+    {
+      "visible": [],
+      "styled": true
+    },
+    {
+      "visible": [],
+      "styled": true
+    },
+    {
+      "visible": [],
+      "styled": true
+    },
+    {
+      "visible": [
+        "Abyei",
+        "Courantyne Headwaters",
+        "Falkland Is.",
+        "Lawa Headwaters",
+        "W. Sahara"
+      ],
+      "styled": true
+    },
+    {
+      "visible": [
+        "Falkland Is."
+      ],
+      "styled": true
+    },
+    {
+      "visible": [
+        "Abyei",
+        "Courantyne Headwaters",
+        "Falkland Is.",
+        "Lawa Headwaters",
+        "W. Sahara"
+      ],
+      "styled": true
+    }
+  ],
+  "pillar": "borders_records",
+  "data_justification": null,
+  "format": "long",
+  "anim": true,
+  "chapters": [
+    {
+      "start_sec": 0.0,
+      "start": "00:00",
+      "title": "Real places",
+      "duration_sec": 68.67
+    }
+  ],
+  "visual_holds": [
+    {
+      "scene": 1,
+      "max_hold_sec": 5.37
+    },
+    {
+      "scene": 2,
+      "max_hold_sec": 3.4
+    },
+    {
+      "scene": 3,
+      "max_hold_sec": 4.7
+    },
+    {
+      "scene": 4,
+      "max_hold_sec": 3.13
+    },
+    {
+      "scene": 5,
+      "max_hold_sec": 3.97
+    },
+    {
+      "scene": 6,
+      "max_hold_sec": 6.9
+    },
+    {
+      "scene": 7,
+      "max_hold_sec": 5.0
+    },
+    {
+      "scene": 8,
+      "max_hold_sec": 3.07
+    },
+    {
+      "scene": 9,
+      "max_hold_sec": 3.4
+    },
+    {
+      "scene": 10,
+      "max_hold_sec": 6.0
+    },
+    {
+      "scene": 11,
+      "max_hold_sec": 1.93
+    }
+  ],
+  "thumbnail": null,
+  "derived_from": null,
+  "srt_id": {
+    "path": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/T002_real_footage_sample.id.srt",
+    "cues": 21
+  },
+  "scenes": [
+    {
+      "narration": "This is Chile, a country about 4263 kilometers long, squeezed between an ocean and a wall of mountains.",
+      "speech_sec": 8.269,
+      "whisper_words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.16,
+          "prob": 0.926
+        },
+        {
+          "word": "is",
+          "start": 0.16,
+          "end": 0.34,
+          "prob": 0.996
+        },
+        {
+          "word": "Chile,",
+          "start": 0.34,
+          "end": 0.62,
+          "prob": 0.955
+        },
+        {
+          "word": "a",
+          "start": 1.16,
+          "end": 1.34,
+          "prob": 0.991
+        },
+        {
+          "word": "country",
+          "start": 1.34,
+          "end": 1.72,
+          "prob": 0.996
+        },
+        {
+          "word": "about",
+          "start": 1.72,
+          "end": 2.0,
+          "prob": 0.987
+        },
+        {
+          "word": "4",
+          "start": 2.0,
+          "end": 2.44,
+          "prob": 0.97
+        },
+        {
+          "word": ",263",
+          "start": 2.44,
+          "end": 3.58,
+          "prob": 0.9
+        },
+        {
+          "word": "kilometers",
+          "start": 3.58,
+          "end": 4.22,
+          "prob": 0.603
+        },
+        {
+          "word": "long,",
+          "start": 4.22,
+          "end": 4.8,
+          "prob": 0.994
+        },
+        {
+          "word": "squeezed",
+          "start": 5.72,
+          "end": 5.72,
+          "prob": 0.991
+        },
+        {
+          "word": "between",
+          "start": 5.72,
+          "end": 6.18,
+          "prob": 0.998
+        },
+        {
+          "word": "an",
+          "start": 6.18,
+          "end": 6.34,
+          "prob": 0.997
+        },
+        {
+          "word": "ocean",
+          "start": 6.34,
+          "end": 6.56,
+          "prob": 0.998
+        },
+        {
+          "word": "and",
+          "start": 6.56,
+          "end": 7.06,
+          "prob": 0.99
+        },
+        {
+          "word": "a",
+          "start": 7.06,
+          "end": 7.12,
+          "prob": 0.987
+        },
+        {
+          "word": "wall",
+          "start": 7.12,
+          "end": 7.38,
+          "prob": 0.996
+        },
+        {
+          "word": "of",
+          "start": 7.38,
+          "end": 7.54,
+          "prob": 0.999
+        },
+        {
+          "word": "mountains.",
+          "start": 7.54,
+          "end": 7.92,
+          "prob": 0.998
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.11,
+          "This is Chile,"
+        ],
+        [
+          1.11,
+          1.95,
+          "a country about"
+        ],
+        [
+          1.95,
+          3.53,
+          "4263"
+        ],
+        [
+          3.53,
+          5.67,
+          "kilometers long,"
+        ],
+        [
+          5.67,
+          7.33,
+          "squeezed between an ocean and a wall"
+        ],
+        [
+          7.33,
+          8.57,
+          "of mountains."
+        ]
+      ]
+    },
+    {
+      "narration": "That wall is the Andes, the longest continental mountain system in the world.",
+      "speech_sec": 4.513,
+      "whisper_words": [
+        {
+          "word": "That",
+          "start": 0.0,
+          "end": 0.14,
+          "prob": 0.914
+        },
+        {
+          "word": "wall",
+          "start": 0.14,
+          "end": 0.36,
+          "prob": 0.987
+        },
+        {
+          "word": "is",
+          "start": 0.36,
+          "end": 0.74,
+          "prob": 0.997
+        },
+        {
+          "word": "the",
+          "start": 0.74,
+          "end": 0.88,
+          "prob": 0.992
+        },
+        {
+          "word": "Andes,",
+          "start": 0.88,
+          "end": 1.28,
+          "prob": 0.873
+        },
+        {
+          "word": "the",
+          "start": 1.7,
+          "end": 1.94,
+          "prob": 0.998
+        },
+        {
+          "word": "longest",
+          "start": 1.94,
+          "end": 2.3,
+          "prob": 0.999
+        },
+        {
+          "word": "continental",
+          "start": 2.3,
+          "end": 2.76,
+          "prob": 0.927
+        },
+        {
+          "word": "mountain",
+          "start": 2.76,
+          "end": 3.26,
+          "prob": 0.982
+        },
+        {
+          "word": "system",
+          "start": 3.26,
+          "end": 3.7,
+          "prob": 0.995
+        },
+        {
+          "word": "in",
+          "start": 3.7,
+          "end": 3.98,
+          "prob": 0.999
+        },
+        {
+          "word": "the",
+          "start": 3.98,
+          "end": 4.06,
+          "prob": 0.999
+        },
+        {
+          "word": "world.",
+          "start": 4.06,
+          "end": 4.36,
+          "prob": 0.999
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.65,
+          "That wall is the Andes,"
+        ],
+        [
+          1.65,
+          3.93,
+          "the longest continental mountain system in"
+        ],
+        [
+          3.93,
+          4.8,
+          "the world."
+        ]
+      ]
+    },
+    {
+      "narration": "Its tallest peak, Aconcagua, rises 6961 meters into the sky.",
+      "speech_sec": 5.799,
+      "whisper_words": [
+        {
+          "word": "Its",
+          "start": 0.0,
+          "end": 0.14,
+          "prob": 0.766
+        },
+        {
+          "word": "tallest",
+          "start": 0.14,
+          "end": 0.44,
+          "prob": 0.996
+        },
+        {
+          "word": "peak,",
+          "start": 0.44,
+          "end": 0.82,
+          "prob": 0.974
+        },
+        {
+          "word": "Aconcagua,",
+          "start": 1.3,
+          "end": 1.88,
+          "prob": 0.568
+        },
+        {
+          "word": "rises",
+          "start": 2.22,
+          "end": 2.64,
+          "prob": 0.993
+        },
+        {
+          "word": "6961",
+          "start": 2.64,
+          "end": 4.5,
+          "prob": 0.858
+        },
+        {
+          "word": "meters",
+          "start": 4.5,
+          "end": 4.8,
+          "prob": 0.759
+        },
+        {
+          "word": "into",
+          "start": 4.8,
+          "end": 5.2,
+          "prob": 0.993
+        },
+        {
+          "word": "the",
+          "start": 5.2,
+          "end": 5.3,
+          "prob": 0.999
+        },
+        {
+          "word": "sky.",
+          "start": 5.3,
+          "end": 5.54,
+          "prob": 0.999
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.25,
+          "Its tallest peak,"
+        ],
+        [
+          1.25,
+          4.45,
+          "Aconcagua, rises 6961"
+        ],
+        [
+          4.45,
+          6.1,
+          "meters into the sky."
+        ]
+      ]
+    },
+    {
+      "narration": "Up north is the Atacama, the driest non-polar desert in the world.",
+      "speech_sec": 4.229,
+      "whisper_words": [
+        {
+          "word": "Up",
+          "start": 0.0,
+          "end": 0.12,
+          "prob": 0.952
+        },
+        {
+          "word": "north",
+          "start": 0.12,
+          "end": 0.4,
+          "prob": 0.708
+        },
+        {
+          "word": "is",
+          "start": 0.4,
+          "end": 0.74,
+          "prob": 0.991
+        },
+        {
+          "word": "the",
+          "start": 0.74,
+          "end": 0.86,
+          "prob": 0.993
+        },
+        {
+          "word": "Atacama,",
+          "start": 0.86,
+          "end": 1.3,
+          "prob": 0.918
+        },
+        {
+          "word": "the",
+          "start": 1.82,
+          "end": 1.92,
+          "prob": 0.998
+        },
+        {
+          "word": "driest",
+          "start": 1.92,
+          "end": 2.36,
+          "prob": 0.943
+        },
+        {
+          "word": "non",
+          "start": 2.36,
+          "end": 2.64,
+          "prob": 0.903
+        },
+        {
+          "word": "-polar",
+          "start": 2.64,
+          "end": 3.04,
+          "prob": 0.891
+        },
+        {
+          "word": "desert",
+          "start": 3.04,
+          "end": 3.32,
+          "prob": 0.98
+        },
+        {
+          "word": "in",
+          "start": 3.32,
+          "end": 3.66,
+          "prob": 0.998
+        },
+        {
+          "word": "the",
+          "start": 3.66,
+          "end": 3.76,
+          "prob": 0.999
+        },
+        {
+          "word": "world.",
+          "start": 3.76,
+          "end": 4.0,
+          "prob": 0.999
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.77,
+          "Up north is the Atacama,"
+        ],
+        [
+          1.77,
+          4.53,
+          "the driest non-polar desert in the world."
+        ]
+      ]
+    },
+    {
+      "narration": "Parts of it may have had no real rain from 1570 all the way to 1971.",
+      "speech_sec": 6.851,
+      "whisper_words": [
+        {
+          "word": "Parts",
+          "start": 0.0,
+          "end": 0.16,
+          "prob": 0.919
+        },
+        {
+          "word": "of",
+          "start": 0.16,
+          "end": 0.36,
+          "prob": 0.987
+        },
+        {
+          "word": "it",
+          "start": 0.36,
+          "end": 0.46,
+          "prob": 0.998
+        },
+        {
+          "word": "may",
+          "start": 0.46,
+          "end": 0.62,
+          "prob": 0.984
+        },
+        {
+          "word": "have",
+          "start": 0.62,
+          "end": 0.76,
+          "prob": 0.996
+        },
+        {
+          "word": "had",
+          "start": 0.76,
+          "end": 0.9,
+          "prob": 0.952
+        },
+        {
+          "word": "no",
+          "start": 0.9,
+          "end": 1.18,
+          "prob": 0.996
+        },
+        {
+          "word": "real",
+          "start": 1.18,
+          "end": 1.42,
+          "prob": 0.989
+        },
+        {
+          "word": "rain",
+          "start": 1.42,
+          "end": 1.84,
+          "prob": 0.954
+        },
+        {
+          "word": "from",
+          "start": 1.84,
+          "end": 2.12,
+          "prob": 0.997
+        },
+        {
+          "word": "1",
+          "start": 2.12,
+          "end": 2.4,
+          "prob": 0.603
+        },
+        {
+          "word": ",570",
+          "start": 2.4,
+          "end": 3.28,
+          "prob": 0.974
+        },
+        {
+          "word": "all",
+          "start": 3.28,
+          "end": 4.64,
+          "prob": 0.607
+        },
+        {
+          "word": "the",
+          "start": 4.64,
+          "end": 4.8,
+          "prob": 0.999
+        },
+        {
+          "word": "way",
+          "start": 4.8,
+          "end": 5.0,
+          "prob": 0.999
+        },
+        {
+          "word": "to",
+          "start": 5.0,
+          "end": 5.44,
+          "prob": 0.991
+        },
+        {
+          "word": "1971.",
+          "start": 5.44,
+          "end": 6.4,
+          "prob": 0.868
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.13,
+          "Parts of it may have had no"
+        ],
+        [
+          1.13,
+          2.07,
+          "real rain from"
+        ],
+        [
+          2.07,
+          4.95,
+          "1570 all the way"
+        ],
+        [
+          4.95,
+          7.17,
+          "to 1971."
+        ]
+      ]
+    },
+    {
+      "narration": "In the middle sits the capital, Santiago, founded in 1541. It holds over a third of all Chileans.",
+      "speech_sec": 8.097,
+      "whisper_words": [
+        {
+          "word": "In",
+          "start": 0.0,
+          "end": 0.1,
+          "prob": 0.923
+        },
+        {
+          "word": "the",
+          "start": 0.1,
+          "end": 0.18,
+          "prob": 0.996
+        },
+        {
+          "word": "middle",
+          "start": 0.18,
+          "end": 0.38,
+          "prob": 0.959
+        },
+        {
+          "word": "sits",
+          "start": 0.38,
+          "end": 0.64,
+          "prob": 0.992
+        },
+        {
+          "word": "the",
+          "start": 0.64,
+          "end": 0.94,
+          "prob": 0.945
+        },
+        {
+          "word": "capital,",
+          "start": 0.94,
+          "end": 1.3,
+          "prob": 0.663
+        },
+        {
+          "word": "Santiago,",
+          "start": 1.74,
+          "end": 1.98,
+          "prob": 0.962
+        },
+        {
+          "word": "founded",
+          "start": 3.2,
+          "end": 3.2,
+          "prob": 0.967
+        },
+        {
+          "word": "in",
+          "start": 3.2,
+          "end": 3.42,
+          "prob": 0.998
+        },
+        {
+          "word": "1541.",
+          "start": 3.42,
+          "end": 4.98,
+          "prob": 0.857
+        },
+        {
+          "word": "It",
+          "start": 5.86,
+          "end": 6.04,
+          "prob": 0.973
+        },
+        {
+          "word": "holds",
+          "start": 6.04,
+          "end": 6.26,
+          "prob": 0.995
+        },
+        {
+          "word": "over",
+          "start": 6.26,
+          "end": 6.62,
+          "prob": 0.992
+        },
+        {
+          "word": "a",
+          "start": 6.62,
+          "end": 6.72,
+          "prob": 0.867
+        },
+        {
+          "word": "third",
+          "start": 6.72,
+          "end": 6.94,
+          "prob": 0.989
+        },
+        {
+          "word": "of",
+          "start": 6.94,
+          "end": 7.1,
+          "prob": 0.991
+        },
+        {
+          "word": "all",
+          "start": 7.1,
+          "end": 7.32,
+          "prob": 0.994
+        },
+        {
+          "word": "Chileans.",
+          "start": 7.32,
+          "end": 7.9,
+          "prob": 0.628
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.69,
+          "In the middle sits the capital,"
+        ],
+        [
+          1.69,
+          3.15,
+          "Santiago, founded"
+        ],
+        [
+          3.15,
+          5.81,
+          "in 1541."
+        ],
+        [
+          5.81,
+          8.4,
+          "It holds over a third of all Chileans."
+        ]
+      ]
+    },
+    {
+      "narration": "Chile is home to about 18.5 million people, from big cities to tiny desert towns.",
+      "speech_sec": 6.086,
+      "whisper_words": [
+        {
+          "word": "Chile",
+          "start": 0.0,
+          "end": 0.18,
+          "prob": 0.527
+        },
+        {
+          "word": "is",
+          "start": 0.18,
+          "end": 0.46,
+          "prob": 0.999
+        },
+        {
+          "word": "home",
+          "start": 0.46,
+          "end": 0.66,
+          "prob": 0.999
+        },
+        {
+          "word": "to",
+          "start": 0.66,
+          "end": 0.94,
+          "prob": 0.999
+        },
+        {
+          "word": "about",
+          "start": 0.94,
+          "end": 1.14,
+          "prob": 0.993
+        },
+        {
+          "word": "18",
+          "start": 1.14,
+          "end": 1.5,
+          "prob": 0.981
+        },
+        {
+          "word": ".5",
+          "start": 1.5,
+          "end": 2.38,
+          "prob": 0.991
+        },
+        {
+          "word": "million",
+          "start": 2.38,
+          "end": 2.58,
+          "prob": 0.995
+        },
+        {
+          "word": "people,",
+          "start": 2.58,
+          "end": 3.04,
+          "prob": 0.996
+        },
+        {
+          "word": "from",
+          "start": 3.44,
+          "end": 3.7,
+          "prob": 0.995
+        },
+        {
+          "word": "big",
+          "start": 3.7,
+          "end": 3.88,
+          "prob": 0.995
+        },
+        {
+          "word": "cities",
+          "start": 3.88,
+          "end": 4.18,
+          "prob": 0.999
+        },
+        {
+          "word": "to",
+          "start": 4.18,
+          "end": 4.72,
+          "prob": 0.924
+        },
+        {
+          "word": "tiny",
+          "start": 4.72,
+          "end": 5.0,
+          "prob": 0.996
+        },
+        {
+          "word": "desert",
+          "start": 5.0,
+          "end": 5.34,
+          "prob": 0.983
+        },
+        {
+          "word": "towns.",
+          "start": 5.34,
+          "end": 5.78,
+          "prob": 0.998
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          2.53,
+          "Chile is home to about 18.5 million"
+        ],
+        [
+          2.53,
+          4.13,
+          "people, from big cities"
+        ],
+        [
+          4.13,
+          6.4,
+          "to tiny desert towns."
+        ]
+      ]
+    },
+    {
+      "narration": "On the coast, the colorful hills of Valparaíso look out over the Pacific.",
+      "speech_sec": 4.169,
+      "whisper_words": [
+        {
+          "word": "On",
+          "start": 0.0,
+          "end": 0.14,
+          "prob": 0.916
+        },
+        {
+          "word": "the",
+          "start": 0.14,
+          "end": 0.24,
+          "prob": 0.998
+        },
+        {
+          "word": "coast,",
+          "start": 0.24,
+          "end": 0.5,
+          "prob": 0.98
+        },
+        {
+          "word": "the",
+          "start": 0.5,
+          "end": 1.1,
+          "prob": 0.997
+        },
+        {
+          "word": "colorful",
+          "start": 1.1,
+          "end": 1.36,
+          "prob": 0.941
+        },
+        {
+          "word": "hills",
+          "start": 1.36,
+          "end": 1.78,
+          "prob": 0.987
+        },
+        {
+          "word": "of",
+          "start": 1.78,
+          "end": 2.02,
+          "prob": 0.998
+        },
+        {
+          "word": "Valparaíso",
+          "start": 2.02,
+          "end": 2.74,
+          "prob": 0.56
+        },
+        {
+          "word": "look",
+          "start": 2.74,
+          "end": 3.02,
+          "prob": 0.973
+        },
+        {
+          "word": "out",
+          "start": 3.02,
+          "end": 3.2,
+          "prob": 0.987
+        },
+        {
+          "word": "over",
+          "start": 3.2,
+          "end": 3.42,
+          "prob": 0.993
+        },
+        {
+          "word": "the",
+          "start": 3.42,
+          "end": 3.52,
+          "prob": 0.997
+        },
+        {
+          "word": "Pacific.",
+          "start": 3.52,
+          "end": 3.78,
+          "prob": 0.959
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          0.45,
+          "On the coast,"
+        ],
+        [
+          0.45,
+          3.15,
+          "the colorful hills of Valparaíso look out"
+        ],
+        [
+          3.15,
+          4.47,
+          "over the Pacific."
+        ]
+      ]
+    },
+    {
+      "narration": "Way down south, Torres del Paine shows the wild, icy end of the Andes.",
+      "speech_sec": 4.501,
+      "whisper_words": [
+        {
+          "word": "Way",
+          "start": 0.0,
+          "end": 0.12,
+          "prob": 0.908
+        },
+        {
+          "word": "down",
+          "start": 0.12,
+          "end": 0.38,
+          "prob": 0.955
+        },
+        {
+          "word": "south,",
+          "start": 0.38,
+          "end": 0.74,
+          "prob": 0.893
+        },
+        {
+          "word": "Torres",
+          "start": 1.18,
+          "end": 1.26,
+          "prob": 0.744
+        },
+        {
+          "word": "del",
+          "start": 1.26,
+          "end": 1.56,
+          "prob": 0.519
+        },
+        {
+          "word": "Paine",
+          "start": 1.56,
+          "end": 1.9,
+          "prob": 0.591
+        },
+        {
+          "word": "shows",
+          "start": 1.9,
+          "end": 2.18,
+          "prob": 0.991
+        },
+        {
+          "word": "the",
+          "start": 2.18,
+          "end": 2.4,
+          "prob": 0.997
+        },
+        {
+          "word": "wild,",
+          "start": 2.4,
+          "end": 2.76,
+          "prob": 0.986
+        },
+        {
+          "word": "icy",
+          "start": 3.12,
+          "end": 3.24,
+          "prob": 0.999
+        },
+        {
+          "word": "end",
+          "start": 3.24,
+          "end": 3.64,
+          "prob": 0.996
+        },
+        {
+          "word": "of",
+          "start": 3.64,
+          "end": 3.78,
+          "prob": 0.994
+        },
+        {
+          "word": "the",
+          "start": 3.78,
+          "end": 3.86,
+          "prob": 0.997
+        },
+        {
+          "word": "Andes.",
+          "start": 3.86,
+          "end": 4.36,
+          "prob": 0.932
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.13,
+          "Way down south,"
+        ],
+        [
+          1.13,
+          3.07,
+          "Torres del Paine shows the wild,"
+        ],
+        [
+          3.07,
+          4.8,
+          "icy end of the Andes."
+        ]
+      ]
+    },
+    {
+      "narration": "And 3512 kilometers out at sea, Easter Island keeps 887 giant stone statues.",
+      "speech_sec": 7.711,
+      "whisper_words": [
+        {
+          "word": "and",
+          "start": 0.0,
+          "end": 0.12,
+          "prob": 0.419
+        },
+        {
+          "word": "3",
+          "start": 0.12,
+          "end": 0.4,
+          "prob": 0.327
+        },
+        {
+          "word": ",512",
+          "start": 0.4,
+          "end": 1.44,
+          "prob": 0.967
+        },
+        {
+          "word": "kilometers",
+          "start": 1.44,
+          "end": 1.98,
+          "prob": 0.729
+        },
+        {
+          "word": "out",
+          "start": 1.98,
+          "end": 2.58,
+          "prob": 0.991
+        },
+        {
+          "word": "at",
+          "start": 2.58,
+          "end": 2.7,
+          "prob": 0.998
+        },
+        {
+          "word": "sea,",
+          "start": 2.7,
+          "end": 2.9,
+          "prob": 0.997
+        },
+        {
+          "word": "Easter",
+          "start": 3.86,
+          "end": 3.88,
+          "prob": 0.981
+        },
+        {
+          "word": "Island",
+          "start": 3.88,
+          "end": 4.3,
+          "prob": 0.968
+        },
+        {
+          "word": "keeps",
+          "start": 4.3,
+          "end": 4.78,
+          "prob": 0.971
+        },
+        {
+          "word": "887",
+          "start": 4.78,
+          "end": 5.94,
+          "prob": 0.963
+        },
+        {
+          "word": "giant",
+          "start": 5.94,
+          "end": 6.44,
+          "prob": 0.792
+        },
+        {
+          "word": "stone",
+          "start": 6.44,
+          "end": 6.84,
+          "prob": 0.969
+        },
+        {
+          "word": "statues.",
+          "start": 6.84,
+          "end": 7.3,
+          "prob": 0.997
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.93,
+          "And 3512 kilometers"
+        ],
+        [
+          1.93,
+          3.81,
+          "out at sea,"
+        ],
+        [
+          3.81,
+          4.73,
+          "Easter Island keeps"
+        ],
+        [
+          4.73,
+          6.39,
+          "887 giant"
+        ],
+        [
+          6.39,
+          8.0,
+          "stone statues."
+        ]
+      ]
+    },
+    {
+      "narration": "Mountains, desert, cities and islands, all in a single very long country.",
+      "speech_sec": 4.726,
+      "whisper_words": [
+        {
+          "word": "mountains,",
+          "start": 0.0,
+          "end": 0.3,
+          "prob": 0.52
+        },
+        {
+          "word": "desert,",
+          "start": 0.8,
+          "end": 0.94,
+          "prob": 0.671
+        },
+        {
+          "word": "cities",
+          "start": 1.38,
+          "end": 1.7,
+          "prob": 0.997
+        },
+        {
+          "word": "and",
+          "start": 1.7,
+          "end": 1.92,
+          "prob": 0.701
+        },
+        {
+          "word": "islands,",
+          "start": 1.92,
+          "end": 2.18,
+          "prob": 0.996
+        },
+        {
+          "word": "all",
+          "start": 2.68,
+          "end": 2.98,
+          "prob": 0.996
+        },
+        {
+          "word": "in",
+          "start": 2.98,
+          "end": 3.1,
+          "prob": 0.999
+        },
+        {
+          "word": "a",
+          "start": 3.1,
+          "end": 3.16,
+          "prob": 0.997
+        },
+        {
+          "word": "single",
+          "start": 3.16,
+          "end": 3.42,
+          "prob": 0.998
+        },
+        {
+          "word": "very",
+          "start": 3.42,
+          "end": 3.76,
+          "prob": 0.932
+        },
+        {
+          "word": "long",
+          "start": 3.76,
+          "end": 4.02,
+          "prob": 0.997
+        },
+        {
+          "word": "country.",
+          "start": 4.02,
+          "end": 4.52,
+          "prob": 0.998
+        }
+      ],
+      "captions": [
+        [
+          0.0,
+          1.33,
+          "Mountains, desert,"
+        ],
+        [
+          1.33,
+          2.63,
+          "cities and islands,"
+        ],
+        [
+          2.63,
+          5.43,
+          "all in a single very long country."
+        ]
+      ]
+    }
+  ],
+  "timings_sec": {
+    "facts": 0.15,
+    "tts": 24.79,
+    "whisper": 11.14,
+    "visuals": 106.43,
+    "encode": 2.96,
+    "qc": 9.41,
+    "total": 193.8
+  },
+  "resources": {
+    "cpu_logical": 4,
+    "ram_total_gb": null,
+    "stages": {}
+  },
+  "qc_passed_automatic": false
+}

@@ -164,20 +164,20 @@ scenes:
   - narration: "Chile is home to about {chl_pop} million people, from big cities to tiny desert towns."
     visual:
       type: footage
-      media: {source: commons, wiki: "Plaza de Armas, Santiago",
-              fallback: {source: pixabay, query: "Santiago Chile", kind: video}}
+      media: {source: commons, wiki: "Plaza de Armas (Santiago)",
+              fallback: {source: commons, query: "Plaza de Armas Santiago Chile people"}}
       headline: "{chl_pop} million people"
       pip: happy
   - narration: "On the coast, the colorful hills of Valparaíso look out over the Pacific."
     visual:
       type: footage
-      media: {source: commons, wiki: "Valparaíso", fallback: {source: commons, query: "Valparaiso houses hills"}}
+      media: {source: commons, wiki: "Historic Quarter of the Seaport City of Valparaíso", fallback: {source: commons, query: "Valparaíso cerro houses"}}
       headline: "Valparaíso"
       locator: {proj: sa_laea, view: chile_central, lonlat: [-71.62, -33.05]}
   - narration: "Way down south, Torres del Paine shows the wild, icy end of the Andes."
     visual:
       type: footage
-      media: {source: commons, wiki: "Torres del Paine National Park", fallback: {source: commons, query: "Torres del Paine"}}
+      media: {source: commons, wiki: "Cuernos del Paine", fallback: {source: commons, query: "Cuernos del Paine Torres del Paine"}}
       headline: "Torres del Paine"
       pip: wow
       locator: {proj: sa_laea, view: south_america, lonlat: [-73.0, -51.0]}

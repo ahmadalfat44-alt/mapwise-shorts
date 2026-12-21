@@ -148,6 +148,7 @@ def _commons(m: dict) -> dict:
             cand.append(n)
         if not cand:
             raise RuntimeError(f"Wikipedia: artikel '{m['wiki']}' tidak punya foto")
+        log.info("media wiki '%s': kandidat %s", m["wiki"], cand[:8])
         q = {**base, "titles": "|".join(cand[:40])}
         order = {n: k for k, n in enumerate(cand)}
     elif m.get("file"):

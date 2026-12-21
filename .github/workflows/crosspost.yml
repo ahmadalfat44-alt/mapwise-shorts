@@ -94,8 +94,8 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           TIKTOK_AUTH_CODE: ${{ inputs.tiktok_code }}
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-          SECRETS_PAT: ${{ secrets.SECRETS_PAT }}
-          MODE: ${{ inputs.mode || 'post' }}
+          SECRETS_PAT: ${{ secrets.SECRETS_PAT || secrets.SECRET_PAT }}
+          MODE: ${{ inputs.tiktok_code && inputs.mode == 'check' && 'post' || inputs.mode || 'post' }}
           VID: ${{ inputs.id }}
           ONLY: ${{ inputs.only }}
         run: |

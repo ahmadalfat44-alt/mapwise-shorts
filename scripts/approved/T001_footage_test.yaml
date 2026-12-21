@@ -93,7 +93,7 @@ scenes:
     type: footage
     media:
       source: commons
-      query: Astana Baiterek
+      query: Bayterek tower
     headline: All {n_six} fit inside
     inset:
       proj: eurasia_laea

@@ -41,9 +41,22 @@ VIDEO_EXT = {".mp4", ".mov", ".webm"}
 
 
 def _get(url: str, headers=None, timeout=60) -> bytes:
+    import time
+    import urllib.error
     req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for attempt in range(6):   # Wikimedia membatasi laju (HTTP 429): tunggu lalu coba lagi
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                data = r.read()
+            if "wikimedia.org" in url or "wikipedia.org" in url:
+                time.sleep(1.0)
+            return data
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 5:
+                raise
+            wait = float(e.headers.get("Retry-After") or 0) or 5 * (attempt + 1)
+            log.warning("HTTP %s dari %s: tunggu %.0f dtk", e.code, urllib.parse.urlparse(url).netloc, wait)
+            time.sleep(min(wait, 60))
 
 
 def _key(m: dict) -> str:

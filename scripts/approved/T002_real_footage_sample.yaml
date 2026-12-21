@@ -125,7 +125,7 @@ scenes:
   - narration: "That wall is the Andes, the {andes_text}."
     visual:
       type: footage
-      media: {source: commons, wiki: "Andes", fallback: {source: commons, query: "Andes Chile mountains"}}
+      media: {source: commons, file: "File:Panoramic view Andes-Chile.jpg", fallback: {source: commons, query: "Andes Chile mountains"}}
       headline: "The Andes"
       locator: *loc
   - narration: "Its tallest peak, Aconcagua, rises {aconcagua_m} meters into the sky."
@@ -140,14 +140,15 @@ scenes:
   - narration: "Up north is the Atacama, the {atacama_text}."
     visual:
       type: footage
-      media: {source: commons, wiki: "Atacama Desert", fallback: {source: commons, query: "Atacama Desert landscape"}}
+      media: {source: commons, file: "File:Anfiteatro, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 176-178 HDR.JPG"}
       headline: "The Atacama Desert"
       locator: {proj: sa_laea, view: chile_north, select: {name: Chile, clip: [-77, -27, -65, -17]}}
   - narration: "Parts of it may have had no real rain from {rain_from} all the way to {rain_to}."
     visual:
       type: footage
-      media: {source: commons, wiki: "Valle de la Luna (Chile)", fallback: {source: commons, query: "Atacama Desert Chile landscape"}}
+      media: {source: commons, file: "File:ALMA and the centre of the Milky Way.jpg"}
       headline: "No rain for centuries"
+      subhead: "Clear, dry skies over the Atacama"
       pip: think
       steps:
         - {at: 0.6, do: year, value: "{rain_from}"}
@@ -160,6 +161,13 @@ scenes:
       locator: {proj: sa_laea, view: chile_central, lonlat: [-70.65, -33.45]}
       steps:
         - {at: 1.5, do: year, value: "{santiago_year}"}
+  - narration: "Chile is home to about {chl_pop} million people, from big cities to tiny desert towns."
+    visual:
+      type: footage
+      media: {source: commons, wiki: "Plaza de Armas, Santiago",
+              fallback: {source: pixabay, query: "Santiago Chile", kind: video}}
+      headline: "{chl_pop} million people"
+      pip: happy
   - narration: "On the coast, the colorful hills of Valparaíso look out over the Pacific."
     visual:
       type: footage
@@ -203,6 +211,7 @@ lang_id:
     - "Di utara ada Atacama, gurun non-kutub paling kering di dunia."
     - "Sebagian wilayahnya mungkin tidak kena hujan berarti dari tahun {rain_from} sampai {rain_to}."
     - "Di tengah ada ibu kota, Santiago, didirikan tahun {santiago_year}. Lebih dari sepertiga penduduk Chile tinggal di sana."
+    - "Chile adalah rumah bagi sekitar {chl_pop} juta orang, dari kota besar sampai kota kecil di gurun."
     - "Di pantai, bukit-bukit warna-warni Valparaíso menghadap Samudra Pasifik."
     - "Jauh di selatan, Torres del Paine menunjukkan ujung Andes yang liar dan bersalju."
     - "Dan {easter_km} kilometer di tengah laut, Pulau Paskah menyimpan {moai} patung batu raksasa."

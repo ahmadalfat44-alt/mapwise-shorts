@@ -74,7 +74,7 @@ scenes:
 - narration: Malaysia's Sabah and Sarawak have about {my_pct}, and Brunei about {bn_pct}.
   visual:
     type: footage
-    media: {source: pixabay, query: Kota Kinabalu, kind: video}
+    media: {source: pixabay, query: Malaysia city, kind: video}
     headline: Malaysia {my_pct}% · Brunei {bn_pct}%
 - narration: Third, Kalimantan is the island's Indonesian name, and also Indonesia's region there.
   visual:

@@ -38,18 +38,18 @@ hashtags:
 - '#history'
 - '#tunguska'
 scenes:
-- narration: June {ev_day}, {ev_year}. You're in Siberia. A witness said the sky split in two.
+- narration: You're in Siberia, on a summer morning. A witness says the sky split apart.
   visual:
     type: footage
-    media: {source: commons, query: Tunguska event fallen trees, style: archival}
-    headline: Siberia, {ev_year}
+    media: {source: commons, file: 'File:Tunguska Ereignis-1.jpg', style: archival}
+    headline: Siberia, {ev_day} June {ev_year}
 - narration: Then a blast flattens {area_km2} square kilometers of forest.
   visual:
     type: footage
     media: {source: pixabay, query: taiga forest aerial, kind: video}
     headline: Forest flattened
     glow: {text: '{area_km2} km²', color: accent, size: 140}
-- narration: Scientists finally arrive in {kulik_year}. They find no crater.
+- narration: Scientists arrive years later. They find no crater.
   visual:
     type: map
     proj: eurasia_laea
@@ -64,9 +64,9 @@ scenes:
 - narration: Just trees, all pointing away from one center, like a giant butterfly.
   visual:
     type: footage
-    media: {source: commons, query: Tunguska Kulik expedition, style: archival, pick: 1}
+    media: {source: commons, file: 'File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG', style: archival}
     headline: Pointing away from one center
-- narration: Most scientists say an asteroid exploded {alt_lo} to {alt_hi} kilometers up. Others say a comet.
+- narration: Most scientists say an asteroid exploded {alt_lo} to {alt_hi} kilometers up. Some say a comet.
   visual:
     type: footage
     media: {source: pixabay, query: meteor night sky, kind: video}
@@ -75,7 +75,7 @@ scenes:
 - narration: No crater. No big fragment. So what split the sky?
   visual:
     type: footage
-    media: {source: commons, query: Tunguska event fallen trees, style: archival}
+    media: {source: commons, file: 'File:Tunguska Ereignis-1.jpg', style: archival}
     headline: What split the sky?
     inset:
       proj: eurasia_laea
@@ -90,9 +90,9 @@ lang_id:
     pusat. Konsensus ilmiah: asteroid kecil meledak di udara, sekitar {alt_lo}-{alt_hi} km di atas tanah. Penjelasan lain antara lain komet
     kecil; gagasan bahwa Danau Cheko adalah kawahnya ditolak studi {cheko_year}. Fakta dari Wikipedia.'
   narration:
-  - '{ev_day} Juni {ev_year}. Kamu ada di Siberia. Seorang saksi bilang langit terbelah dua.'
+  - Kamu ada di Siberia, pagi hari di musim panas. Seorang saksi bilang langit terbelah.
   - Lalu sebuah ledakan merebahkan {area_km2} kilometer persegi hutan.
-  - Ilmuwan baru tiba tahun {kulik_year}. Mereka tidak menemukan kawah.
+  - Bertahun-tahun kemudian ilmuwan tiba. Mereka tidak menemukan kawah.
   - Hanya pohon, semua rebah menjauhi satu titik, seperti kupu-kupu raksasa.
-  - Kebanyakan ilmuwan bilang asteroid meledak {alt_lo} sampai {alt_hi} kilometer di udara. Yang lain bilang komet.
+  - Kebanyakan ilmuwan bilang asteroid meledak {alt_lo} sampai {alt_hi} kilometer di udara. Sebagian bilang komet.
   - Tanpa kawah. Tanpa pecahan besar. Jadi, apa yang membelah langit?

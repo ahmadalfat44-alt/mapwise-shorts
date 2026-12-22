@@ -24,9 +24,11 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
   tanpa .public_ok, tanpa menghapus video, tanpa mengubah secret.
 
 ## Short dari video panjang (keputusan pemilik 2026-12-22: 1 video panjang per hari, potongannya jadi Short)
+- Urutan wajib: video panjang dibuat DULU, lalu 2 Short potongannya yang memancing rasa penasaran ke video panjang.
+  Kedua Short itu mengisi 2 slot harian (07:00 & 20:00 WIB). Tidak ada lagi Short mandiri; tugas harian Penulis Naskah
+  dimatikan 2026-12-22.
 - Jalur video panjang membuat Short potongan sebagai spec biasa scripts/approved/<nnnn>_<slug>.yaml (id angka, bukan L)
   dengan `derived_from: <id video panjang>`, 20-27 dtk, lang_id, footage dari rencana induk.
 - Rencananya plans/<nnnn>_<slug>.md cukup berisi "Status: SIAP PRODUKSI" dan baris
   "Rencana induk: plans/<id video panjang>.md" (rencana induk harus SIAP PRODUKSI), plus catatan potongan & paket YouTube Short.
-- Antrean, jadwal 07:00/20:00 WIB, dan QC sama dengan Short lain. Penulis Naskah tidak menulis Short untuk topik yang
-  sedang/sudah dikerjakan jalur video panjang (cek plans/ dan scripts/approved/ milik video panjang).
+- Antrean, jadwal 07:00/20:00 WIB, dan QC sama dengan Short lain.

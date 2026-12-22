@@ -20,6 +20,16 @@ Fakta terverifikasi (dipakai di naskah):
 | Pola pohon | radial, mirip kupu-kupu | "knocked down away from the centre, creating a large radial pattern"; "resembling a gigantic spread-eagled butterfly" |
 | Saksi Vanavara | ±65 km di selatan | "approximately 65 km (40 mi) south of the explosion"; "the sky split in two" |
 
+Cek silang ke sumber akademik (2026-12-22):
+- Chyba, Thomas & Zahnle, "The 1908 Tunguska explosion: atmospheric disruption of a stony asteroid", Nature 361 (1993),
+  abstrak via NASA NTRS ntrs.nasa.gov/citations/19930040324: "released 10 to 20 megatons ... at an altitude of about 10 km";
+  "Comets and carbonaceous asteroids of the appropriate energy disrupt too high." Cocok dengan rentang 5-10 km dan konsensus asteroid batu.
+- Boslough & Crawford, "Low-altitude airbursts and the impact threat", Int. J. Impact Engineering 35 (2008):
+  luas hutan rebah dalam literatur "an area of 2000 km2" (kita: 2.150 km², sama orde; narasi tetap 2.150 sesuai Wikipedia);
+  energi "could actually be 5 megatons or lower"; deposisi energi maksimum "about 9 km above the surface". Cocok.
+- Perbedaan yang dicatat: angka luas 2.000 vs 2.150 km² (beda definisi batas); energi 3-30 Mt sangat diperdebatkan, sengaja tidak dipakai.
+- Kawah: tidak ada dalam kedua sumber akademik di atas (Boslough tidak membahas); tetap dari Wikipedia + pernyataan Chyba bahwa benda pecah di udara.
+
 Tidak dipakai (diragukan / tidak pasti): "80 juta pohon" (halaman menyebut klaim ini kemungkinan keliru); jumlah korban (hanya kesaksian "up to three people may have died"); energi 3-30 megaton (rentang terlalu lebar untuk Short).
 
 Penjelasan bersaing (disajikan adil, diberi label):

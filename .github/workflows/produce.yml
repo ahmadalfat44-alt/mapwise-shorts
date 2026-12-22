@@ -150,8 +150,8 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
-      - name: Contoh untuk pemilik (uji render, versi kecil di-commit ke samples/)
-        if: ${{ always() && inputs.test_only && inputs.id != '' }}
+      - name: Contoh untuk pemilik (uji render, versi kecil ke branch mapwise-samples)
+        if: ${{ always() && inputs.test_only && inputs.id != '' && github.ref_name != 'main' }}
         run: |
           f="renders/draft/${{ inputs.id }}.mp4"
           if [ ! -f "$f" ]; then echo "tidak ada render"; exit 0; fi
@@ -166,9 +166,11 @@ jobs:
           ls -la samples
           git config user.name "mapwise-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # ke branch terpisah mapwise-samples (bukan branch PR, tidak pernah main)
+          git checkout -q -B mapwise-samples
           git add -f samples
-          git commit -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
-          git pull --rebase -q && git push
+          git commit -q -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
+          git push -q -f origin mapwise-samples
 
       - name: Lembar kandidat footage ke branch uji
         if: ${{ inputs.candidates && github.ref_name != 'main' }}

@@ -71,7 +71,7 @@ Tiap cerita menjawab: apa yang terjadi, siapa yang terlibat, bukti apa yang ada,
 penjelasan apa saja yang bersaing, dan apa yang bisa disimpulkan secara wajar.
 
 ## Video panjang dulu, lalu 2 Short (Alfath, 22 Des 2026)
-Urutan tiap hari: video panjang dibuat dan lolos QC dulu. Dari video itu dibuat 2 Short (9:16, ~45-55 dtk), masing-masing
+Urutan tiap hari: video panjang dibuat dan lolos QC dulu. Dari video itu dibuat 2 Short (9:16, 20-27 dtk, sama dengan strategy/editorial.md dan QC retensi), masing-masing
 memotong momen paling menegangkan atau pertanyaan yang belum terjawab, dan diakhiri ajakan menonton video panjangnya
 (tautan video panjang di deskripsi + komentar tersemat bila tersedia). Short tidak membocorkan kesimpulan.
 Rencana kedua Short ditulis di plans/<id>.md bagian STEP 8.

@@ -26,6 +26,7 @@ LONG_DUR = (270, 390)   # permintaan pemilik 2026-12-22: video panjang sekitar 5
 NOT_RUN = {
     "angka dalam bentuk kata": "narasi sejarah memakai angka dalam kata; tiap klaim ditelusuri di tabel fakta plans/<id>.md",
     "retensi & longform": "mengukur struktur spec mapwise.build, yang tidak dipakai film ini",
+    "pilar berbeda (hanya Short turunan)": "keputusan pemilik 2026-12-22: tiap video panjang dipotong jadi 2 Short",
     "rotasi/kesegaran econ_geo": "bukan econ_geo",
 }
 
@@ -53,6 +54,8 @@ def qc(vid: str) -> dict:
     def add(group, check, ok, value, expected, severity="error"):
         if check.startswith("tidak ada angka dalam bentuk kata"):
             return
+        if meta.get("derived_from") and check.startswith("pilar berbeda"):
+            return      # keputusan pemilik 2026-12-22: 2 Short per video panjang, jadi pilarnya pasti sama
         results.append({"group": group, "check": check, "ok": bool(ok), "value": value, "expected": expected,
                         "severity": severity})
 

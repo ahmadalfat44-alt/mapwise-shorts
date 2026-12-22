@@ -1,0 +1,72 @@
+{
+ "fps": 30,
+ "duration": 24.533333333333335,
+ "shots": [
+  {
+   "id": "cover",
+   "a": 0.0,
+   "b": 10.1667,
+   "chapter": null
+  },
+  {
+   "id": "spin",
+   "a": 10.1667,
+   "b": 15.7,
+   "chapter": null
+  },
+  {
+   "id": "ike",
+   "a": 15.7,
+   "b": 20.4,
+   "chapter": null
+  },
+  {
+   "id": "chute",
+   "a": 20.4,
+   "b": 24.5333,
+   "chapter": null
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "shot": "cover",
+   "t": 0.15,
+   "d": 3.945,
+   "en": "This page was typed one day after an American plane vanished.",
+   "id": "Halaman ini diketik sehari setelah sebuah pesawat Amerika menghilang."
+  },
+  {
+   "n": 1,
+   "shot": "cover",
+   "t": 4.245,
+   "d": 5.678,
+   "en": "It says the plane was on a weather mission. It even gives the pilot's last radio call.",
+   "id": "Isinya: pesawat itu sedang misi cuaca. Bahkan ada panggilan radio terakhir pilotnya."
+  },
+  {
+   "n": 2,
+   "shot": "spin",
+   "t": 10.217,
+   "d": 5.181,
+   "en": "None of that happened. It was a spy plane, hit deep inside the Soviet Union.",
+   "id": "Semua itu tidak terjadi. Itu pesawat mata-mata, terkena jauh di dalam Uni Soviet."
+  },
+  {
+   "n": 3,
+   "shot": "ike",
+   "t": 15.75,
+   "d": 4.054,
+   "en": "But officials were sure of one thing. No pilot could have survived.",
+   "id": "Tapi para pejabat yakin satu hal. Tak ada pilot yang bisa selamat."
+  },
+  {
+   "n": 4,
+   "shot": "chute",
+   "t": 20.7,
+   "d": 0.948,
+   "en": "They were wrong.",
+   "id": "Mereka salah."
+  }
+ ]
+}

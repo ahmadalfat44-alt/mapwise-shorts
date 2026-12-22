@@ -17,7 +17,7 @@ import voice as V  # noqa: E402
 
 FPS, BASE = 30, V.OUT
 REC = "3D RECONSTRUCTION"
-END = dict(s="FULL STORY", sub="on Mapswise World", size=120, x=.5, y=.40, ty=.40, align="center", color="#ffc24a", subsize=46, tk=.85)
+END = dict(s="FULL STORY", sub="on Mapwise", size=120, x=.5, y=.40, ty=.40, align="center", color="#ffc24a", subsize=46, tk=.85)
 
 S1 = [
     ("cover", .15, [("This page was typed one day after an American plane vanished.", "Halaman ini diketik sehari setelah sebuah pesawat Amerika menghilang.", .15),

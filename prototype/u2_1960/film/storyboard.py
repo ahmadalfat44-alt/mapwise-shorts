@@ -95,7 +95,7 @@ V = {
     "end_doc": desk([{"tex": "release.jpg", "w": 1.4, "x": .95, "z": -.25, "rot": 12, "curl": .012}, {"tex": "statement.jpg", "w": 1.35, "x": -1.15, "z": -.2, "rot": -14, "curl": .012}, {"tex": "memo.jpg", "w": 1.35, "x": .5, "z": .45, "rot": 5, "curl": .012}, {"tex": "cover.jpg", "w": 1.5, "x": -.05, "z": 0, "rot": -3, "curl": .012}],
                     [(0, 0, -.1, 3.4, 34, -14, 0), (6.8, 0, -.45, 1.7, 30, -4, 0), (D["end_doc"], -.05, -.62, .85, 26, 4, 0)], [mark(.225, .8, .1555, L["end_doc"][1] + .4, 1.8, sheet=3)], src="DECLASSIFIED DOCUMENTS · EISENHOWER LIBRARY", fadeOut=.4),
     "end_sky": flight([(0, 8, 7, 62, 0, 5, -10, 16, 34, 0, 0), (D["end_sky"], -10, 4, 50, 0, 6, -10, 16, 34, 0, 0)], [(0, -6, -4, -40, 0, 0, -3), (D["end_sky"], 10, -2, -95, 0, -3, -5)], fadeIn=.6, fadeOut=1.4, badge=REC,
-                      texts=[text("WHICH ACCOUNT DO YOU TRUST?", .5, D["end_sky"] - .6, size=76, x=.5, y=.28, align="center", sub="Documents linked in the description  ·  Subscribe to Mapswise World", subsize=30, sp=2)]),
+                      texts=[text("WHICH ACCOUNT DO YOU TRUST?", .5, D["end_sky"] - .6, size=76, x=.5, y=.28, align="center", sub="Documents linked in the description  ·  Subscribe to Mapwise", subsize=30, sp=2)]),
 }
 
 

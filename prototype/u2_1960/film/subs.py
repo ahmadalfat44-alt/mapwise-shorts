@@ -1,9 +1,10 @@
 """Subtitle EN dan ID dari timeline.json: python3 prototype/u2_1960/film/subs.py -> renders/u2/u2_en.srt, u2_id.srt, bab.txt"""
 import json
 import re
+import sys
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parents[3] / "renders/u2"
+OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[3] / "renders/u2"     # Short: build_s1, build_s2
 T = json.loads((OUT / "timeline.json").read_text())
 
 
@@ -57,5 +58,7 @@ for lang in ("en", "id"):
     (OUT / f"u2_{lang}.srt").write_text("\n".join(f"{i}\n{stamp(a)} --> {stamp(b)}\n{wrap(p)}\n" for i, (a, b, p) in enumerate(cues, 1)))
     cps = max((len(p) / (b - a), p) for a, b, p in cues)
     print(lang, len(cues), "kartu, tercepat %.1f huruf/dtk:" % cps[0], cps[1])
+if len(sys.argv) > 1:
+    sys.exit()
 (OUT / "bab.txt").write_text("\n".join(f"{int(s['a']) // 60}:{int(s['a']) % 60:02d} {s['chapter']}" for s in T["shots"] if s["chapter"]) + "\n")
 print((OUT / "bab.txt").read_text())

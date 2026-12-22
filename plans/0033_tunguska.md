@@ -1,5 +1,5 @@
 # Rencana produksi 0033_tunguska
-Status: DRAF
+Status: DRAF (render & QC lolos 2026-12-22; menunggu OK Alfath untuk video pertama alur baru)
 
 Topik: Peristiwa Tunguska 1908 (fokus editorial #5 peristiwa tak terjelaskan, #8 misteri ilmiah). Short 9:16, 20-27 dtk.
 
@@ -72,7 +72,16 @@ ditolak pemilik (2026-12-21), jadi tidak dipakai.
 Kriteria tolak footage: watermark, kota/manusia modern, warna tidak cocok, resolusi < 1000 px.
 
 ## STEP 5 — Footage
-(diisi dari hasil build nyata)
+Dikurasi dari lembar kandidat (tools/media_candidates.py, 8 kandidat per kueri). Revisi storyboard jadi 5 scene.
+| # | Berkas | Lisensi / kredit | Catatan |
+|---|---|---|---|
+| 1 | Pixabay video id-216058 (kueri "taiga forest aerial", pick 6) | Pixabay Content License, Drone_Aventura | hutan & sungai berkabut musim panas; lokasi tidak spesifik Siberia (stok) |
+| 2 | File:Tunguska Ereignis-1.jpg | Public domain, foto ekspedisi Leonid Kulik, Wikimedia Commons | foto asli lokasi; Ken Burns + gaya arsip |
+| 3 | Peta Natural Earth | Public domain | titik Tunguska 60.90 N, 101.91 E |
+| 4 | Peta Natural Earth + angka besar | Public domain | grafik, bukan footage |
+| 5 | File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG | Public domain, Wikimedia Commons | rawa Tunguska, foto arsip sekitar 1930 |
+Ditolak: salju (peristiwa terjadi Juni), tiang ski lift, pohon berdiri, animasi luar angkasa CG/AI (tidak realistis),
+gambar peta buatan AI dari Commons. Tidak ada footage meteor realistis gratis; diganti grafik ketinggian.
 
 ## STEP 6 — Narasi & subtitle
 Kokoro af_heart, speed 1.0, karaoke EN di layar, SRT Indonesia dari lang_id.
@@ -81,10 +90,13 @@ Kokoro af_heart, speed 1.0, karaoke EN di layar, SRT Indonesia dari lang_id.
 Potongan per scene mengikuti narasi; whoosh di tiap potongan; tanpa musik.
 
 ## STEP 8 — Render
-(diisi dari hasil build nyata)
+GitHub Actions run 50971253127 (branch rencana-0033): 1080x1920, 30 fps, H.264 + AAC 48 kHz, 24,8 dtk, SRT Indonesia.
+Versi panjang: dikerjakan jalur video panjang (thread terpisah).
 
 ## STEP 9 — QC
-(diisi dari hasil build nyata)
+QC otomatis 37/37 lolos, 0 peringatan (WER 1,6%, loudness -14 LUFS, true peak -2,5 dBTP, kemiripan teks 0,18).
+Cek visual (previews/0033_tunguska/sheet.jpg, 8 frame): teks terbaca, tidak ada watermark, label peta tidak bertumpuk.
+Kelemahan yang diketahui: scene 1 stok generik (bukan Siberia), scene 4 grafik datar; batas footage gratis.
 
 ## STEP 10 — Paket YouTube
 - Judul: "What exploded over Siberia in 1908? #mystery #history"

@@ -15,6 +15,7 @@ Aturan upload (di atas semua gerbang uploader.py yang tetap berlaku):
   uploader mengirim publishAt sehingga YouTube menayangkannya publik pada slot itu. Jalur ini tidak membuat .public_ok.
 """
 import argparse
+import re
 import json
 import os
 import subprocess
@@ -60,7 +61,13 @@ def plan_ready(vid: str) -> bool:
     if not p.exists():
         return False
     t = p.read_text(encoding="utf-8")
-    return "Status: SIAP PRODUKSI" in t and all(h in t for h in PLAN_STEPS)
+    if "Status: SIAP PRODUKSI" not in t:
+        return False
+    if all(h in t for h in PLAN_STEPS):
+        return True
+    # Short potongan video panjang (keputusan pemilik 2026-12-22): cukup merujuk rencana induk yang sudah siap
+    m = re.search(r"Rencana induk:\s*plans/([\w-]+)\.md", t)
+    return bool(m) and m.group(1) != vid and plan_ready(m.group(1))
 
 
 def hold(vid: str, reason: str):

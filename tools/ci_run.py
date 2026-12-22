@@ -62,6 +62,9 @@ def pending_long() -> list[str]:
         vid = p.stem
         if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
             continue
+        if (QUEUE / f"{vid}.intent.json").exists():   # upload sebelumnya terputus: cek Studio dulu, jangan dobel
+            print(f"lewati {vid}: hasil upload sebelumnya belum pasti (publish/queue/{vid}.intent.json)")
+            continue
         try:
             if not (yaml.safe_load(p.read_text(encoding="utf-8")) or {}).get("anim"):
                 continue

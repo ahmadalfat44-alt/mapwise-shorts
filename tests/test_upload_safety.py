@@ -128,3 +128,15 @@ def test_tiktok_jatah_percobaan(tmp_path, monkeypatch, login_error, upload_error
     monkeypatch.setattr(sys, "argv", ["crosspost.py"])
     assert cp.main() == code
     assert json.loads((tmp_path / f"{VID}.json").read_text()).get("tiktok", {}).get("attempts") == attempts
+
+
+def test_antrean_video_panjang_melewati_upload_tak_pasti(tmp_path, monkeypatch):
+    from tools import ci_run
+    for name in ("SPECS", "QUEUE", "HOLD"):
+        (tmp_path / name).mkdir()
+        monkeypatch.setattr(ci_run, name, tmp_path / name)
+    monkeypatch.setattr(ci_run, "plan_ready", lambda vid: True)
+    (tmp_path / "SPECS" / "L099_uji.yaml").write_text("anim: true\n")
+    assert ci_run.pending_long() == ["L099_uji"]
+    (tmp_path / "QUEUE" / "L099_uji.intent.json").write_text("{}")
+    assert ci_run.pending_long() == []

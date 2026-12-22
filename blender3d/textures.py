@@ -18,6 +18,7 @@ import scene_spec as sp
 CACHE = Path(__file__).resolve().parent / "cache"
 NE2 = "https://naturalearth.s3.amazonaws.com/10m_raster/NE2_LR_LC_SR_W.zip"
 DEM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
+S2 = "/vsicurl/https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs"
 Image.MAX_IMAGE_PIXELS = None
 
 
@@ -115,6 +116,46 @@ def terrain_albedo(h, m_px, snowline, path, up=3):
     rock = np.array([50, 43, 38]) * tone + np.clip((snowline - 500 - big) / 1500, 0, 1)[..., None] * np.array([12, 14, 3])
     white = np.array([226, 231, 240]) * (.9 + .1 * fine[..., None])
     save(rock * (1 - snow) + white * snow, path, quality=94)
+
+
+def satellite(s, x0, y0, path, n=8192):
+    """Citra asli Sentinel-2 L2A (10 m) dari arsip terbuka AWS, diproyeksikan persis ke kotak ubin terrain."""
+    import rasterio
+    from rasterio.transform import from_bounds as to_box
+    from rasterio.warp import Resampling, reproject, transform_bounds
+    from rasterio.windows import Window
+    from rasterio.windows import from_bounds as to_window
+
+    half, w = 20037508.342789244, 2 * 20037508.342789244 / 2 ** s["zoom"]
+    box = (x0 * w - half, half - (y0 + s["tiles"]) * w, (x0 + s["tiles"]) * w - half, half - y0 * w)
+
+    def band(job):
+        item, b = job
+        tile, date = item.split("_")[1:3]
+        url = f"{S2}/{tile[:2]}/{tile[2]}/{tile[3:]}/{date[:4]}/{int(date[4:6])}/{item}/{b}.tif"
+        out = np.zeros((n, n), np.uint16)
+        with rasterio.open(url) as src:         # ambil potongan sekali jalan, lalu proyeksikan di memori
+            win = to_window(*transform_bounds("EPSG:3857", src.crs, *box), src.transform)
+            win = win.round_offsets().round_lengths().intersection(Window(0, 0, src.width, src.height))
+            reproject(src.read(1, window=win), out, src_transform=src.window_transform(win), src_crs=src.crs, src_nodata=0,
+                      dst_transform=to_box(*box, n, n), dst_crs="EPSG:3857", dst_nodata=0, resampling=Resampling.cubic)
+        return out
+
+    jobs = [(i, b) for b in ("B04", "B03", "B02") for i in s["imagery"]]
+    with rasterio.Env(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR", GDAL_HTTP_MAX_RETRY=4, GDAL_HTTP_RETRY_DELAY=2,
+                      CPL_VSIL_CURL_CHUNK_SIZE=1048576), ThreadPoolExecutor(6) as ex:
+        got = list(ex.map(band, jobs))
+    k, out = len(s["imagery"]), np.zeros((n, n, 3), np.uint8)
+    for c in range(3):
+        a = got[c * k]
+        for b in got[c * k + 1:(c + 1) * k]:
+            a = np.where(a == 0, b, a)
+        if (a == 0).mean() > .001:
+            raise sp.SpecError(f"citra satelit tidak menutup area: {(a == 0).mean():.1%} kosong")
+        r = a.astype(np.float32) / 10000                        # reflektansi permukaan
+        r = np.clip(r / (1 + .25 * r) * 1.02, 0, 1)             # salju terang tetap punya detail
+        out[..., c] = np.where(r <= .0031308, r * 12.92, 1.055 * r ** (1 / 2.4) - .055) * 255
+    Image.fromarray(out).save(path, quality=94)
 
 
 if __name__ == "__main__":

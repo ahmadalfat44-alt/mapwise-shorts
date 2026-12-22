@@ -1,16 +1,19 @@
 {
   "id": "B002_everest",
   "template": "terrain",
-  "duration": 10,
+  "duration": 11,
   "samples": 12,
-  "note": "Real elevation data. Surface colours are illustrative.",
-  "sources": ["Terrain Tiles on AWS (Mapzen/Tilezen; SRTM and others)"],
+  "note": "Real elevation data and real satellite imagery from 13 November 2023.",
+  "sources": ["Terrain Tiles on AWS (Mapzen/Tilezen; SRTM and others)", "Contains modified Copernicus Sentinel data 2023"],
+  "imagery": ["S2A_45RVL_20231113_0_L2A", "S2A_45RVM_20231113_0_L2A", "S2A_45RWL_20231113_0_L2A", "S2A_45RWM_20231113_0_L2A"],
   "center": [86.925, 27.988],
-  "sun": {"azimuth": 250, "elevation": 24},
-  "marker_km": 0.09,
+  "sun": {"azimuth": 175, "elevation": 34},
+  "marker_km": 0.07,
+  "look_below_km": 1.1,
+  "haze_start": 0.28,
   "camera": [
     {"t": 0, "bearing": 200, "dist_km": 27, "height_km": 3.6},
-    {"t": 10, "bearing": 238, "dist_km": 16, "height_km": 2.2}
+    {"t": 11, "bearing": 238, "dist_km": 16, "height_km": 2.2}
   ],
   "markers": [[86.925, 27.988]]
 }

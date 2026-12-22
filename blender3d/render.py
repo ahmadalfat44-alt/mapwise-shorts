@@ -116,7 +116,7 @@ class Globe:
         sea = n.img(c / "ocean.png", False)
         land = n("ShaderNodeGamma", (0, n.img(c / "earth.jpg")), (1, 2.3)).outputs[0]
         mix = n("ShaderNodeMix", (0, sea), (6, land), (7, (.004, .018, .05, 1)), data_type="RGBA").outputs[2]
-        b = n("ShaderNodeBsdfPrincipled", ("Base Color", mix), ("Roughness", n.ramp(sea, 0, 1, .9, .38)))
+        b = n("ShaderNodeBsdfPrincipled", ("Base Color", mix), ("Roughness", n.ramp(sea, 0, 1, .9, .5)), ("Specular IOR Level", .3))
         n("ShaderNodeOutputMaterial", (0, b.outputs[0]))
         self.surface = sphere("earth", 1, 180, m)
         m, n = material("clouds")
@@ -203,7 +203,7 @@ class Globe:
 
 
 class Terrain:
-    """Medan dari data elevasi asli, 1 unit = 10 km. Warna dibuat dari ketinggian dan kemiringan."""
+    """Medan dari data elevasi asli, 1 unit = 10 km. Warna dari citra Sentinel-2, atau dari ketinggian dan kemiringan."""
 
     def __init__(self, s, cam, sun, world):
         self.s, self.cam = s, cam
@@ -213,7 +213,12 @@ class Terrain:
         self.size = 40075.017 * math.cos(math.radians(s["center"][1])) / 2 ** z * k * KM
         self.ex = s["exaggeration"]
         path = tx.CACHE / f"{s['id']}_warna.jpg"
-        tx.terrain_albedo(h, self.size / KM * 1000 / n0, s.get("snowline", 5300), path)
+        if s.get("imagery"):
+            path = tx.CACHE / f"satelit_{z}-{self.x0}-{self.y0}-{k}_{'_'.join(s['imagery'])}.jpg"
+            if not path.exists():
+                tx.satellite(s, self.x0, self.y0, path)
+        else:
+            tx.terrain_albedo(h, self.size / KM * 1000 / n0, s.get("snowline", 5300), path)
         step = 1 if n0 <= 1536 else 2
         g = h[::step, ::step]
         r = (np.arange(g.shape[0]) * step + .5) / n0          # pusat piksel
@@ -223,7 +228,7 @@ class Terrain:
         b = n("ShaderNodeBsdfPrincipled", ("Base Color", n.img(path)), ("Roughness", .85))
         sky = tuple(s.get("sky", (.42, .5, .66)))
         far = self.size * .75
-        fog = n.ramp(n("ShaderNodeCameraData").outputs["View Distance"], far * .12, far, 0, .9)
+        fog = n.ramp(n("ShaderNodeCameraData").outputs["View Distance"], far * s.get("haze_start", .12), far, 0, .9)
         haze = n("ShaderNodeEmission", (0, (*sky, 1)), (1, .75))
         n("ShaderNodeOutputMaterial", (0, n("ShaderNodeMixShader", (0, fog), (1, b.outputs[0]), (2, haze.outputs[0])).outputs[0]))
         self.surface = add(grid_mesh("medan", co, np.stack([u, 1 - d], -1)), "medan", m)
@@ -233,7 +238,11 @@ class Terrain:
         sun.rotation_mode = "QUATERNION"
         sun.rotation_quaternion = (-frm).to_track_quat("-Z", "Y")
         w = Nodes(world.node_tree)
-        w("ShaderNodeOutputWorld", (0, w("ShaderNodeBackground", (0, (*sky, 1)), (1, .75)).outputs[0]))
+        up = w("ShaderNodeSeparateXYZ", (0, w("ShaderNodeTexCoord").outputs["Generated"])).outputs[2]
+        grad = w("ShaderNodeMix", (0, w.ramp(up, 0, .17, 0, 1)))                  # pucat di cakrawala, biru pekat di atas
+        grad.data_type = "RGBA"
+        grad.inputs[6].default_value, grad.inputs[7].default_value = (*sky, 1), (*s.get("sky_top", (.05, .13, .34)), 1)
+        w("ShaderNodeOutputWorld", (0, w("ShaderNodeBackground", (0, grad.outputs[2]), (1, .75)).outputs[0]))
         cam.data.lens = s.get("lens", 40)
         cam.data.clip_start = .01
         self.dots = []
@@ -258,7 +267,7 @@ class Terrain:
         c = sp.camera_at(self.s, t)
         p = self.point(*self.s["center"])
         a = math.radians(c["bearing"])      # arah kamera dari titik pusat: 0 = utara, 90 = timur
-        aim(self.cam, p + Vector((math.sin(a) * c["dist_km"], math.cos(a) * c["dist_km"], c["height_km"])) * KM, p)
+        aim(self.cam, p + Vector((math.sin(a) * c["dist_km"], math.cos(a) * c["dist_km"], c["height_km"])) * KM, p - Vector((0, 0, self.s.get("look_below_km", 0) * KM)))
 
 
 def read_back(scene3d, cam, s):

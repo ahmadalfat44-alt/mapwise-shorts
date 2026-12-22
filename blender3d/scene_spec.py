@@ -2,6 +2,7 @@
 """Baca, periksa, dan sampel adegan 3D (JSON). Tanpa bpy, supaya bisa dites dan dipakai penulis storyboard."""
 import json
 import math
+import re
 from pathlib import Path
 
 TEMPLATES = {
@@ -67,6 +68,11 @@ def validate(s: dict) -> dict:
         s.setdefault("exaggeration", 1.0)
         if s["exaggeration"] != 1 and "exaggerat" not in s.get("note", "").lower():
             err.append("exaggeration bukan 1: 'note' wajib menyebut relief exaggerated untuk label di layar")
+        for m in s.get("imagery", []):
+            if not re.fullmatch(r"S2[A-D]_\d{2}[A-Z]{3}_\d{8}_\d_L2A", str(m)):
+                err.append(f"imagery: '{m}' bukan nama citra Sentinel-2 L2A")
+        if s.get("imagery") and not any("Copernicus Sentinel" in x for x in s["sources"]):
+            err.append("imagery: 'sources' wajib menyebut Copernicus Sentinel data")
     for i, m in enumerate(s["markers"]):
         _lonlat(m, f"markers[{i}]", err)
     if err:

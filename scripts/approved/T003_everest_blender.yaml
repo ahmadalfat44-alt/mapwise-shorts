@@ -9,7 +9,7 @@ youtube_title: "The summit Nepal and China share"
 pillar: borders_records
 voice: af_heart
 speed: 1.0
-sources_used: [natural_earth, terrain_tiles_aws, own_media, wikipedia, inter_font, kokoro_tts]
+sources_used: [natural_earth, terrain_tiles_aws, copernicus_sentinel2, own_media, wikipedia, inter_font, kokoro_tts]
 facts:
   type: cited_only
   cited:
@@ -25,7 +25,8 @@ sources:
   - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m and Natural Earth II raster - naturalearthdata.com"
   - "Elevation: Terrain Tiles (Tilezen, AWS Open Data), from SRTM, GMTED2010, ETOPO1 (NOAA) and Copernicus data."
   - "Facts: Wikipedia (CC BY-SA 4.0), article Mount Everest."
-  - "3D scenes made by Mapwise with Blender. Clouds and surface colours are illustrative."
+  - "3D scenes made by Mapwise with Blender. Clouds are illustrative."
+  - "Satellite imagery: contains modified Copernicus Sentinel data 2023 (Sentinel-2, 13 November 2023)."
 hashtags: ["#everest", "#nepal", "#geography"]
 
 scenes:
@@ -36,10 +37,10 @@ scenes:
       media: {source: local, path: blender3d/out/B003_nepal_globe.mp4, credit: "3D scene: Mapwise. Clouds illustrative", license: own}
       headline: "Where Nepal meets China"
       pip: wow
-  - narration: "Mount Everest, built here from real elevation data. Measured in {survey_year} at {everest_m} meters."
+  - narration: "Mount Everest, built from real satellite images and elevation data. Measured in {survey_year} at {everest_m} meters."
     visual:
       type: footage
-      media: {source: local, path: blender3d/out/B002_everest.mp4, credit: "3D scene: Mapwise. Real elevation, illustrative colours", license: own}
+      media: {source: local, path: blender3d/out/B002_everest.mp4, credit: "3D scene: Mapwise. Contains modified Copernicus Sentinel data 2023", license: own}
       headline: "Mount Everest"
       pip: happy
       steps:
@@ -62,5 +63,5 @@ lang_id:
     Tinggi Gunung Everest {everest_m} meter, dan perbatasan Nepal dan China melintasi puncaknya.
   narration:
     - "Ikuti kamera turun ke perbatasan Nepal dan China. Di sinilah gunung tertinggi di atas permukaan laut."
-    - "Gunung Everest, dibuat dari data elevasi asli. Diukur tahun {survey_year} setinggi {everest_m} meter."
+    - "Gunung Everest, dibuat dari citra satelit dan data elevasi asli. Diukur tahun {survey_year} setinggi {everest_m} meter."
     - "Perbatasannya tepat melintasi puncak. Jadi Nepal dan China berbagi puncak dunia."

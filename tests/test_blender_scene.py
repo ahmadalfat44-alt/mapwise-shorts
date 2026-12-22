@@ -45,6 +45,14 @@ def test_exaggeration_needs_label():
     sp.validate({**s, "exaggeration": 2, "note": "Relief exaggerated 2x."})
 
 
+def test_imagery_needs_credit_and_valid_name():
+    s = json.loads((B / "scenes" / "B002_everest.json").read_text())
+    with pytest.raises(sp.SpecError, match="Copernicus Sentinel"):
+        sp.validate({**s, "sources": ["Terrain Tiles"]})
+    with pytest.raises(sp.SpecError, match="imagery"):
+        sp.validate({**s, "imagery": ["../lain"]})
+
+
 @pytest.mark.parametrize("n, k", [(150, 8), (7, 8), (1, 1), (751, 6)])
 def test_shards_cover_all(n, k):
     r = [i for a, b in sp.shards(n, k) for i in range(a, b)]

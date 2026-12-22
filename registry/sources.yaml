@@ -91,6 +91,12 @@ anefo:
   url: https://www.nationaalarchief.nl/
   license: CC0
   attribution_required: false
+copernicus_sentinel2:
+  name: Copernicus Sentinel-2 L2A (Sentinel-2 COGs, AWS Open Data)
+  url: https://registry.opendata.aws/sentinel-2-l2a-cogs/
+  license: Free, full and open Copernicus Sentinel data licence
+  attribution_required: true
+  must_contain: ["Copernicus Sentinel"]
 terrain_tiles_aws:
   name: Terrain Tiles on AWS (Tilezen/Mapzen)
   url: https://github.com/tilezen/joerd/blob/master/docs/attribution.md

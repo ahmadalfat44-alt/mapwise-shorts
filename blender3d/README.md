@@ -21,9 +21,12 @@ Kamera berupa kunci waktu `t` (detik), digerakkan halus di antaranya. Koordinat 
 | Template | `camera` | `sun` | Tambahan |
 |---|---|---|---|
 | `globe` | `lon`, `lat`, `dist` (jari-jari bumi dari pusat), `look_lon`, `look_lat`, `look` (0 pusat bumi, 1 permukaan) | `lon`, `lat` | `route {points, draw}`, `markers` |
-| `terrain` | `bearing` (arah kamera dari titik pusat), `dist_km`, `height_km` | `azimuth`, `elevation` | `center`, `zoom`, `tiles`, `snowline`, `exaggeration`, `markers` |
+| `terrain` | `bearing` (arah kamera dari titik pusat), `dist_km`, `height_km` | `azimuth`, `elevation` | `center`, `zoom`, `tiles`, `snowline`, `exaggeration`, `markers`, `imagery`, `look_below_km`, `haze_start`, `sky_top` |
 
-Kejujuran visual: awan dan warna terrain dibuat dengan kode, bukan citra satelit. `exaggeration` selain 1 ditolak
+`imagery` = daftar nama citra Sentinel-2 L2A satu tanggal yang menutup seluruh area (pilih awan mendekati 0%). Arah `sun`
+disamakan dengan matahari saat pemotretan supaya bayangan di citra dan bayangan 3D searah. Kreditnya wajib tampil.
+
+Kejujuran visual: awan selalu dibuat dengan kode, warna terrain juga bila tanpa `imagery`. `exaggeration` selain 1 ditolak
 bila `note` tidak menyebutnya.
 
 Lisensi folder ini GPL-3.0-or-later (syarat API Python Blender). Hasil rendernya bebas dipakai.

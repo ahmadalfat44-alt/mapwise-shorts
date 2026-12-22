@@ -3,6 +3,8 @@
 Keputusan pemilik (Alfath, 21 Des 2026): "video panjang dengan animasi yang semua paham, umur 10 tahun ke atas",
 "tidak membosankan: sejarah, geopolitik, dan peta global", "video panjang 1 hari 1x", "langsung tayang".
 
+Frekuensi diubah pemilik 22 Des 2026: 1 naskah video panjang per 48 jam (strategy/editorial.md, "Jadwal penulis & status naskah").
+
 ## Format
 - 16:9, sekitar 5 menit (QC: 270-390 dtk; keputusan Alfath 21 Des 2026: "5 menit aja cukup"). Sekitar 700-820 kata narasi (Kokoro af_heart, ~150 kata/menit).
 - Spec di `scripts/approved/L<NNN>_<slug>.yaml` dengan `format: long` dan `anim: true`. Contoh lengkap: `L002_chile_long.yaml`.
@@ -71,7 +73,7 @@ Tiap cerita menjawab: apa yang terjadi, siapa yang terlibat, bukti apa yang ada,
 penjelasan apa saja yang bersaing, dan apa yang bisa disimpulkan secara wajar.
 
 ## Video panjang dulu, lalu 2 Short (Alfath, 22 Des 2026)
-Urutan tiap hari: video panjang dibuat dan lolos QC dulu. Dari video itu dibuat 2 Short (9:16, 20-27 dtk, sama dengan strategy/editorial.md dan QC retensi), masing-masing
+Urutan tiap siklus: video panjang dibuat dan lolos QC dulu. Dari video itu dibuat 2 Short (9:16, 20-27 dtk, sama dengan strategy/editorial.md dan QC retensi), masing-masing
 memotong momen paling menegangkan atau pertanyaan yang belum terjawab, dan diakhiri ajakan menonton video panjangnya
 (tautan video panjang di deskripsi + komentar tersemat bila tersedia). Short tidak membocorkan kesimpulan.
 Rencana kedua Short ditulis di plans/<id>.md bagian STEP 8.

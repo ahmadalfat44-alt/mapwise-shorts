@@ -23,7 +23,17 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
 - Aturan lama tetap: sumber terdaftar di registry/sources.yaml dengan kutipan, registry/sensitive_terms.yaml,
   tanpa .public_ok, tanpa menghapus video, tanpa mengubah secret.
 
-## Short dari video panjang (keputusan pemilik 2026-12-22: 1 video panjang per hari, potongannya jadi Short)
+## Jadwal penulis & status naskah (keputusan pemilik 2026-12-22, menggantikan target 1 video panjang per hari)
+- 1 naskah video panjang baru per 48 jam, dipotong jadi 2 Short. Siklus pertama 24 Des 2026 (tugas sekali jalan 08:30 WIB),
+  lalu 11:17 WIB tiap 48 jam mulai 26 Des. Jadwal build dan tayang tidak berubah; slot tanpa video dilewati.
+- Prioritas tema: misteri geografis, fenomena dunia, lokasi tersembunyi, fakta geografis menarik; di dalam fokus topik di atas.
+- Ide harus baru: tidak sama dengan plans/, scripts/approved/, publish/, strategy/ideas.yaml (status used), atau PR terbuka.
+- Baris "Status:" di plans/<id>.md: IDEA -> RESEARCH -> SCRIPT READY -> REVIEW -> SIAP PRODUKSI (= APPROVED) -> PRODUCTION.
+  Penulis berhenti di REVIEW. SIAP PRODUKSI hanya setelah pemilik setuju; mesin membaca tepat tulisan itu. PRODUCTION dicatat
+  di baris "Riwayat:" (baris Status tetap SIAP PRODUKSI, karena mesin memeriksanya lagi saat menjadwalkan tayang).
+- Naskah lama tidak ditimpa. Siklus gagal: catat di log tim, tidak ada naskah pengganti di siklus yang sama.
+
+## Short dari video panjang (keputusan pemilik 2026-12-22: potongan video panjang jadi Short)
 - Urutan wajib: video panjang dibuat DULU, lalu 2 Short potongannya yang memancing rasa penasaran ke video panjang.
   Kedua Short itu mengisi 2 slot harian (07:00 & 20:00 WIB). Tidak ada lagi Short mandiri; tugas harian Penulis Naskah
   dimatikan 2026-12-22.

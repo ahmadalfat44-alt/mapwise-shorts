@@ -86,7 +86,7 @@ def plan_ready(vid: str) -> bool:
     if not p.exists():
         return False
     t = p.read_text(encoding="utf-8")
-    if "Status: SIAP PRODUKSI" not in t:
+    if not re.search(r"^Status: SIAP PRODUKSI\b", t, re.M):   # hanya baris status; komentar TEMPLATE tidak dihitung
         return False
     if all(h in t for h in PLAN_STEPS):
         return True

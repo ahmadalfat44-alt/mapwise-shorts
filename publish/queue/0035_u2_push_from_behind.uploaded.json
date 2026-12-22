@@ -1,0 +1,31 @@
+{
+  "id": "0035_u2_push_from_behind",
+  "youtube_video_id": "tfkTNmInJ6c",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-24T13:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/tfkTNmInJ6c/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2026-12-24T13:00:00Z",
+  "requested_publish_at": "2026-12-24T13:00:00Z",
+  "uploaded_at": "2026-12-22T12:51:43+00:00",
+  "sha256": "c01eccc17563e19a84820fc4286254aee3ff33a9e03eb6ef3e2992064be37d89"
+}

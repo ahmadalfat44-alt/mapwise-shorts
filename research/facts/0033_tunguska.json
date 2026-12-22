@@ -1,0 +1,90 @@
+{
+  "id": "0033_tunguska",
+  "generated_at": "2026-12-22T04:40:01+00:00",
+  "facts": {
+    "ev_day": {
+      "kind": "number",
+      "raw": 30,
+      "scale": 1,
+      "decimals": 0,
+      "display": "30",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"on the morning of 30 June [O.S. 17 June] 1908\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    "ev_year": {
+      "kind": "number",
+      "raw": 1908,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1908",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"on the morning of 30 June [O.S. 17 June] 1908\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    "area_km2": {
+      "kind": "number",
+      "raw": 2150,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2150",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"Occurring over an area of 2,150 km2\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    "kulik_year": {
+      "kind": "number",
+      "raw": 1927,
+      "scale": 1,
+      "decimals": 0,
+      "display": "1927",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"Kulik led a scientific expedition to the Tunguska blast site in 1927.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    "alt_lo": {
+      "kind": "number",
+      "raw": 5,
+      "scale": 1,
+      "decimals": 0,
+      "display": "5",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"exploded at an altitude of 5–10 km\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    "cheko_year": {
+      "kind": "number",
+      "raw": 2017,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2017",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"pointed to a rejection of the theory that the Tunguska event created Lake Cheko\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    },
+    "alt_hi": {
+      "kind": "number",
+      "raw": 10,
+      "scale": 1,
+      "decimals": 0,
+      "display": "10",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tunguska_event (diverifikasi 2026-12-22): \"exploded at an altitude of 5–10 km\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-22",
+      "url": "https://en.wikipedia.org/wiki/Tunguska_event"
+    }
+  }
+}

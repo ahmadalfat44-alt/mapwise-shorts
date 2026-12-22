@@ -15,6 +15,7 @@ Aturan upload (di atas semua gerbang uploader.py yang tetap berlaku):
   uploader mengirim publishAt sehingga YouTube menayangkannya publik pada slot itu. Jalur ini tidak membuat .public_ok.
 """
 import argparse
+import re
 import json
 import os
 import subprocess
@@ -60,7 +61,13 @@ def plan_ready(vid: str) -> bool:
     if not p.exists():
         return False
     t = p.read_text(encoding="utf-8")
-    return "Status: SIAP PRODUKSI" in t and all(h in t for h in PLAN_STEPS)
+    if "Status: SIAP PRODUKSI" not in t:
+        return False
+    if all(h in t for h in PLAN_STEPS):
+        return True
+    # Short potongan video panjang (keputusan pemilik 2026-12-22): cukup merujuk rencana induk yang sudah siap
+    m = re.search(r"Rencana induk:\s*plans/([\w-]+)\.md", t)
+    return bool(m) and m.group(1) != vid and plan_ready(m.group(1))
 
 
 def hold(vid: str, reason: str):
@@ -134,7 +141,7 @@ def maybe_schedule(vid: str, qc: dict) -> str | None:
     """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC)."""
     from datetime import timedelta
     cfg = load_cfg()
-    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings"):
+    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings") or not plan_ready(vid):
         return None
     if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
         return None
@@ -205,6 +212,21 @@ def schedule_existing() -> int:
             lines.append(f"| {r['id']} | dihapus dari YouTube (dicatat, slot dikosongkan) | - |")
             continue
         moving = yid in resl
+        if not plan_ready(r["id"]):   # alur 10 langkah (2026-12-22): tanpa rencana lengkap tidak ditayangkan; tetap privat
+            if st.get("publishAt"):
+                body = {"id": yid, "status": {k: v for k, v in st.items()
+                                              if k in ("embeddable", "license", "publicStatsViewable",
+                                                       "selfDeclaredMadeForKids", "containsSyntheticMedia")}}
+                body["status"].update(privacyStatus="private")
+                yt.videos().update(part="status", body=body).execute()
+                r.setdefault("publish_at_history", []).append(r.get("publish_at"))
+                r["publish_at"] = None
+                r["unscheduled_no_plan_at"] = now()
+                p.write_text(json.dumps(r, indent=2), encoding="utf-8")
+                lines.append(f"| {r['id']} | jadwal dibatalkan, tetap privat (belum ada rencana 10 langkah) | - |")
+            else:
+                lines.append(f"| {r['id']} | {st.get('privacyStatus')}, tidak dijadwalkan (belum ada rencana 10 langkah) | - |")
+            continue
         if st.get("privacyStatus") != "private" or (st.get("publishAt") and not moving):
             lines.append(f"| {r['id']} | {st.get('privacyStatus')} (dibiarkan) | {st.get('publishAt') or '-'} |")
             continue
@@ -263,6 +285,9 @@ def main():
     if a.id and (QUEUE / f"{a.id}.uploaded.json").exists():
         # uji render ulang video yang sudah diupload: jangan upload dan jangan menimpa catatan aslinya
         (ROOT / ".no_commit").write_text("test render of an already-uploaded video\n", encoding="utf-8")
+        a.upload = False
+    if a.id and a.upload and not plan_ready(a.id):   # alur 10 langkah: build boleh (uji), upload tidak
+        print(f"{a.id}: rencana belum SIAP PRODUKSI, build saja tanpa upload")
         a.upload = False
     results = [run_one(v, a.upload, auto_ok) for v in ids]
     lines = ["| id | build | QC | upload |", "|---|---|---|---|"]

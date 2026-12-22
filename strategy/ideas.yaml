@@ -21,6 +21,7 @@ pillar_aliases:
   econ_geo: [econ_geo]
   history_maps: [history_maps]
   geopolitics: [geopolitics]
+  mystery: [mystery]   # fokus pemilik 2026-12-22: misteri, dokumen deklasifikasi, sejarah tersembunyi (strategy/editorial.md)
 ideas:
   # --- Ukuran ---
   - {id: 1, pillar: size, question: "How big is Indonesia compared to Europe?", sources: [natural_earth], status: used, video: 0011_indonesia_europe}
@@ -112,3 +113,5 @@ ideas:
   - {id: 76, pillar: history_maps, priority: 1, question: "Nusantara vs Dutch East Indies vs Indonesia: what's the difference?", sources: [natural_earth, wikipedia], status: available, note: "hanya sejarah nama & wilayah, netral; jangan bahas ibu kota baru"}
   - {id: 77, pillar: geopolitics, priority: 2, question: "Middle East vs Arab world vs MENA: what's the difference?", sources: [natural_earth, wikipedia], status: available, note: "hindari konflik aktif & sengketa; cek sensitive_terms"}
   - {id: 78, pillar: geopolitics, priority: 2, question: "Borneo vs Kalimantan: same island?", sources: [natural_earth, wikipedia], status: used, video: 0031_borneo_kalimantan, note: "pulau dibagi 3 negara; sudut Indonesia"}
+  # --- Misteri & sejarah tersembunyi (strategy/editorial.md, 2026-12-22) ---
+  - {id: 79, pillar: mystery, priority: 1, question: "What exploded over Siberia in 1908?", sources: [wikipedia, wikimedia_commons], status: used, video: 0033_tunguska, note: "Tunguska; konsensus asteroid vs komet, tanpa kawah; plans/0033_tunguska.md"}

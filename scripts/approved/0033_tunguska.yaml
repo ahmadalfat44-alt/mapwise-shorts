@@ -1,0 +1,92 @@
+# Mapwise Short 0033 (mystery, alur 10 langkah: plans/0033_tunguska.md). Fakta: Wikipedia "Tunguska event" (dicek 2026-12-22).
+# Visual: foto arsip ekspedisi Kulik (Wikimedia Commons, PD) + video Pixabay + peta Natural Earth.
+id: 0033_tunguska
+title: What exploded over Siberia in 1908?
+youtube_title: 'What exploded over Siberia in 1908? #mystery #history'
+pillar: mystery
+voice: af_heart
+speed: 1.0
+sources_used:
+- wikipedia
+- wikimedia_commons
+- pixabay
+- natural_earth
+- inter_font
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - {key: ev_day, value: 30, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'on the morning of 30 June [O.S. 17 June] 1908'}
+  - {key: ev_year, value: 1908, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'on the morning of 30 June [O.S. 17 June] 1908'}
+  - {key: area_km2, value: 2150, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'Occurring over an area of 2,150 km2'}
+  - {key: kulik_year, value: 1927, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'Kulik led a scientific expedition to the Tunguska blast site in 1927.'}
+  - {key: alt_lo, value: 5, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'exploded at an altitude of 5–10 km'}
+  - {key: cheko_year, value: 2017, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'pointed to a rejection of the theory that the Tunguska event created Lake Cheko'}
+  - {key: alt_hi, value: 10, source: wikipedia, verified: '2026-12-22', url: 'https://en.wikipedia.org/wiki/Tunguska_event', phrase: 'exploded at an altitude of 5–10 km'}
+description: 'On the morning of {ev_day} June {ev_year}, an explosion near the Podkamennaya Tunguska River in Siberia flattened forest over
+  about {area_km2} km². When Leonid Kulik''s scientific expedition reached the site in {kulik_year}, there was no crater at ground zero; trees
+  lay in a radial pattern pointing away from the centre. Scientific consensus: a small asteroid exploded in the air, about {alt_lo}-{alt_hi} km up.
+  Alternative explanations include a small comet; the idea that Lake Cheko is the crater was rejected by a {cheko_year} study. Facts from Wikipedia.
+
+  '
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), Tunguska event - en.wikipedia.org/wiki/Tunguska_event, checked 2026-12-22.'
+- 'Cross-checked: Chyba, Thomas & Zahnle, Nature 361 (1993); Boslough & Crawford, Int. J. Impact Engineering 35 (2008).'
+- 'Map data: Natural Earth (public domain).'
+hashtags:
+- '#Shorts'
+- '#mystery'
+- '#history'
+- '#tunguska'
+scenes:
+- narration: Siberia. A summer morning. A witness says the sky split apart.
+  visual:
+    type: footage
+    media: {source: pixabay, query: taiga forest aerial, kind: video, pick: 6}
+    headline: Siberia, {ev_day} June {ev_year}
+- narration: A blast flattens {area_km2} square kilometers of forest. The trees all point away from one center.
+  visual:
+    type: footage
+    media: {source: commons, file: 'File:Tunguska Ereignis-1.jpg', style: archival}
+    headline: Forest flattened
+    glow: {text: '{area_km2} km²', color: accent, size: 140}
+- narration: Scientists arrive years later. They find no crater.
+  visual:
+    type: map
+    proj: eurasia_laea
+    view: siberia
+    headline: No crater
+    subhead: Expedition, {kulik_year}
+    highlight:
+    - select: {name: Russia, minus_disputed: true}
+      color: accent2
+    marks:
+    - {lonlat: [101.91, 60.90], text: Tunguska, color: accent}
+- narration: Most scientists say an asteroid exploded {alt_lo} to {alt_hi} kilometers up. Some say a comet.
+  visual:
+    type: map
+    proj: eurasia_laea
+    view: siberia
+    headline: 'Leading explanation: asteroid'
+    subhead: 'Alternative: a small comet'
+    big_text_at: 0.5
+    big_text: '{alt_lo}–{alt_hi} km'
+    big_sub: above the ground
+- narration: No crater. No big fragment. So what split the sky?
+  visual:
+    type: footage
+    media: {source: commons, file: 'File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG', style: archival}
+    headline: What split the sky?
+    subhead: Tunguska bogs, archive photo
+lang_id:
+  title: 'Apa yang meledak di atas Siberia tahun 1908? #misteri #sejarah'
+  description: 'Pagi hari {ev_day} Juni {ev_year}, sebuah ledakan di dekat Sungai Podkamennaya Tunguska, Siberia, merebahkan hutan seluas sekitar
+    {area_km2} km². Saat ekspedisi ilmiah Leonid Kulik tiba tahun {kulik_year}, tidak ada kawah di titik pusat; pohon-pohon rebah menjauhi
+    pusat. Konsensus ilmiah: asteroid kecil meledak di udara, sekitar {alt_lo}-{alt_hi} km di atas tanah. Penjelasan lain antara lain komet
+    kecil; gagasan bahwa Danau Cheko adalah kawahnya ditolak studi {cheko_year}. Fakta dari Wikipedia.'
+  narration:
+  - Siberia. Pagi di musim panas. Seorang saksi bilang langit terbelah.
+  - Sebuah ledakan merebahkan {area_km2} kilometer persegi hutan. Semua pohon rebah menjauhi satu titik.
+  - Bertahun-tahun kemudian ilmuwan tiba. Mereka tidak menemukan kawah.
+  - Kebanyakan ilmuwan bilang asteroid meledak {alt_lo} sampai {alt_hi} kilometer di udara. Sebagian bilang komet.
+  - Tanpa kawah. Tanpa pecahan besar. Jadi, apa yang membelah langit?

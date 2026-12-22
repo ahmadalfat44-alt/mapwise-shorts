@@ -1,0 +1,34 @@
+# Fokus konten & aturan editorial (keputusan pemilik 2026-12-22, berlaku untuk Short dan video panjang)
+
+## Alur wajib 10 langkah (tanpa ini video tidak dibuat; dicek tools/ci_run.py plan_ready)
+Tulis plans/<id>.md dari plans/TEMPLATE.md: 1 riset & verifikasi fakta, 2 naskah dokumenter, 3 storyboard per scene,
+4 prompt visual sinematik, 5 footage, 6 narasi & subtitle, 7 edit & sinkron audio, 8 render, 9 QC, 10 paket YouTube
+(judul, deskripsi, konsep thumbnail, tag). Kualitas visual di atas jumlah scene. Cek tool yang benar-benar tersedia,
+biaya, dan batasnya sebelum memilih workflow; tanpa tool berbayar tanpa izin. Jangan klaim selesai sebelum render berhasil.
+Tujuan tiap keputusan: MAKE EVERY SCENE FEEL REAL, ALIVE, AND CINEMATIC.
+
+## Fokus topik
+1 misteri sejarah, 2 rahasia pemerintah & dokumen deklasifikasi, 3 konspirasi geopolitik, 4 perkumpulan rahasia &
+organisasi bersejarah, 5 peristiwa tak terjelaskan, 6 badan intelijen & operasi rahasia, 7 sejarah tersembunyi &
+narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
+
+## Aturan editorial
+- Investigasi dulu sebelum naskah. Utamakan sumber primer, arsip, dokumen resmi, riset akademik, jurnalisme kredibel.
+- Pisahkan fakta terverifikasi dari tuduhan, spekulasi, dan teori konspirasi (di narasi dan di layar).
+- Jangan pernah mengarang bukti, sumber, kutipan, atau peristiwa.
+- Sajikan penjelasan yang bersaing secara adil; jangan otomatis menerima versi resmi maupun klaim konspirasi.
+- Ketegangan dari cara bercerita, bukan informasi rekaan. Beri penonton cukup bukti untuk menyimpulkan sendiri.
+- Tiap cerita menjawab: apa yang terjadi, siapa yang terlibat, bukti apa yang ada, apa yang belum terjelaskan,
+  penjelasan apa saja yang bersaing, apa yang bisa disimpulkan secara wajar.
+- Aturan lama tetap: sumber terdaftar di registry/sources.yaml dengan kutipan, registry/sensitive_terms.yaml,
+  tanpa .public_ok, tanpa menghapus video, tanpa mengubah secret.
+
+## Short dari video panjang (keputusan pemilik 2026-12-22: 1 video panjang per hari, potongannya jadi Short)
+- Urutan wajib: video panjang dibuat DULU, lalu 2 Short potongannya yang memancing rasa penasaran ke video panjang.
+  Kedua Short itu mengisi 2 slot harian (07:00 & 20:00 WIB). Tidak ada lagi Short mandiri; tugas harian Penulis Naskah
+  dimatikan 2026-12-22.
+- Jalur video panjang membuat Short potongan sebagai spec biasa scripts/approved/<nnnn>_<slug>.yaml (id angka, bukan L)
+  dengan `derived_from: <id video panjang>`, 20-27 dtk, lang_id, footage dari rencana induk.
+- Rencananya plans/<nnnn>_<slug>.md cukup berisi "Status: SIAP PRODUKSI" dan baris
+  "Rencana induk: plans/<id video panjang>.md" (rencana induk harus SIAP PRODUKSI), plus catatan potongan & paket YouTube Short.
+- Antrean, jadwal 07:00/20:00 WIB, dan QC sama dengan Short lain.

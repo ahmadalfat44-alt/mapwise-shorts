@@ -56,3 +56,16 @@ Jangan langsung membuat video tanpa perencanaan. Urutan:
 
 Tujuan tiap keputusan: setiap adegan terasa nyata, hidup, dan sinematik. Kualitas visual di atas jumlah adegan.
 Jangan klaim selesai sebelum video benar-benar terender dan lolos QC.
+
+## Fokus konten & aturan editorial (Alfath, 22 Des 2026)
+Topik: misteri sejarah; rahasia pemerintah & dokumen yang sudah dibuka (declassified); konspirasi geopolitik;
+perkumpulan rahasia & organisasi sejarah; kejadian yang belum terjelaskan; badan intelijen & operasi rahasia;
+sejarah tersembunyi & narasi kontroversial; misteri ilmiah.
+Aturan:
+- Riset tiap topik sebelum menulis naskah. Utamakan sumber primer, arsip, dokumen resmi, riset akademik, jurnalisme kredibel.
+- Pisahkan fakta terverifikasi dari tuduhan, spekulasi, dan teori konspirasi (sebut labelnya di narasi).
+- Jangan mengarang bukti, sumber, kutipan, atau kejadian.
+- Sajikan penjelasan yang bersaing secara adil; jangan otomatis menerima versi resmi maupun klaim konspirasi.
+- Ketegangan dari cara bercerita, bukan dari info karangan. Beri penonton cukup bukti untuk menyimpulkan sendiri.
+Tiap cerita menjawab: apa yang terjadi, siapa yang terlibat, bukti apa yang ada, apa yang belum terjelaskan,
+penjelasan apa saja yang bersaing, dan apa yang bisa disimpulkan secara wajar.

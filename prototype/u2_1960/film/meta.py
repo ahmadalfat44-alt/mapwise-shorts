@@ -50,9 +50,12 @@ def write(vid, base, fmt, title, desc, hashtags, bottom, loc=None, parent=None):
     (R / f"research/facts/{vid}.json").write_text(json.dumps({"id": vid, "facts": f}, indent=2, ensure_ascii=False) + "\n")
 
 
-SHORT_SRC = """Sources: Eisenhower Library (U-2 documents, U.S. National Archives); CIA history of the U-2 program, chapter 4; statement concerning Francis Gary Powers, 1962; Wikipedia, 1960 U-2 incident.
-Images: Eisenhower Library; White House; U.S. Air Force; NASA; FBI; Library of Congress (Warren K. Leffler).
-Scenes marked "3D RECONSTRUCTION" are computer made. Narration is an AI voice (Kokoro)."""
+SHORT_SRC = """Sources:
+- Documents: Eisenhower Library / U.S. National Archives, U-2 Spy Plane Incident.
+- CIA history of the U-2 program, chapter 4; statement concerning Francis Gary Powers, 1962.
+- Facts: Wikipedia (CC BY-SA 4.0), 1960 U-2 incident.
+- Images: White House; U.S. Air Force; NASA; FBI; Library of Congress (Warren K. Leffler). Scenes marked "3D RECONSTRUCTION" are computer made.
+- Narration: AI-generated voice (Kokoro TTS)."""
 SHORTS = [
     ("0034_u2_cover_page", "s1", "This page was typed before they knew the pilot was alive #history #coldwar",
      "On May 2, 1960, one day after a U-2 spy plane was lost over the Soviet Union, a top secret page described a weather flight. Officials believed the pilot could not have survived.",

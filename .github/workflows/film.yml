@@ -15,14 +15,16 @@ env:
 jobs:
   maps:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
         include:
           - {dir: map_route, scene: map_scene, range: "0:200", n: 1}
           - {dir: map_route, scene: map_scene, range: "200:400", n: 2}
-          - {dir: map_route, scene: map_scene, range: "400:600", n: 3}
+          - {dir: map_route, scene: map_scene, range: "400:470", n: 3}
+          - {dir: map_route, scene: map_scene, range: "470:535", n: 6}
+          - {dir: map_route, scene: map_scene, range: "535:600", n: 7}
           - {dir: map_lie, scene: map_lie, range: "0:171", n: 4}
           - {dir: map_lie, scene: map_lie, range: "171:342", n: 5}
     steps:

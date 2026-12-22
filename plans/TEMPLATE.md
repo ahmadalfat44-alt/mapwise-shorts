@@ -1,5 +1,7 @@
 # Rencana produksi <id>
-Status: DRAF   <!-- ganti ke "Status: SIAP PRODUKSI" hanya bila semua langkah 1-4 dan 10 terisi dan dicek -->
+Status: IDEA   <!-- alur di strategy/editorial.md; SIAP PRODUKSI (= APPROVED) hanya setelah pemilik setuju -->
+Siklus: <YYYY-MM-DD>   <!-- tanggal WIB siklus penulis -->
+Riwayat: IDEA <YYYY-MM-DD HH:MM WIB>
 
 ## STEP 1 — Riset & verifikasi fakta
 Tiap fakta: nilai, sumber terdaftar (registry/sources.yaml), URL, kutipan pendukung, tanggal cek.

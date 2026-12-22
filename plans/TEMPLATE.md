@@ -1,0 +1,34 @@
+# Rencana produksi <id>
+Status: DRAF   <!-- ganti ke "Status: SIAP PRODUKSI" hanya bila semua langkah 1-4 dan 10 terisi dan dicek -->
+
+## STEP 1 — Riset & verifikasi fakta
+Tiap fakta: nilai, sumber terdaftar (registry/sources.yaml), URL, kutipan pendukung, tanggal cek.
+
+## STEP 2 — Naskah dokumenter
+Narasi per scene (EN + ID), 20-27 dtk untuk Short. Hook tanpa jawaban, reveal detik 4-9, penutup loop.
+
+## STEP 3 — Storyboard per scene
+Untuk tiap scene: durasi, apa yang terlihat, gerak kamera, teks di layar, transisi.
+
+## STEP 4 — Prompt visual sinematik
+Per scene: deskripsi shot (lensa, cahaya, waktu, cuaca, suasana, subjek manusia), kata kunci pencarian footage
+(Pixabay/Commons) atau berkas yang dipilih, plus alasan kenapa shot itu terasa nyata. Tool yang tersedia & biaya
+(lihat strategy/tools.md). Tanpa tool berbayar tanpa izin pemilik.
+
+## STEP 5 — Footage
+Berkas terpilih per scene + lisensi/kredit. Ditolak bila buram, watermark, tidak cocok cerita.
+
+## STEP 6 — Narasi & subtitle
+Suara, kecepatan, subtitle karaoke EN + SRT Indonesia.
+
+## STEP 7 — Edit & sinkron audio
+Catatan potongan, whoosh, musik (jika ada).
+
+## STEP 8 — Render
+Versi Short (9:16). Versi panjang bila ada (dikerjakan jalur video panjang).
+
+## STEP 9 — QC
+Hasil QC otomatis (harus 0 gagal, 0 peringatan) + cek visual manual per scene (frame diambil dari render).
+
+## STEP 10 — Paket YouTube
+Judul, deskripsi, konsep thumbnail, tag.

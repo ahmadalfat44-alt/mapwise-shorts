@@ -42,3 +42,5 @@ U.S. Geological Survey; ETOPO1: U.S. National Oceanic and Atmospheric Administra
 DigitalGlobe, Inc., imagery, funded under NSF awards 1043681, 1559691, and 1542736; EU-DEM: Produced using Copernicus data and
 information funded by the European Union - EU-DEM layers; Norway: © Kartverket; Austria: © offene Daten Österreichs –
 Digitales Geländemodell (DGM) Österreich. ([daftar lengkap](https://github.com/tilezen/joerd/blob/master/docs/attribution.md))
+
+Suara: narasi AI Kokoro (Apache-2.0, suara am_michael); musik dan efek disintesis sendiri di `sound.py`, tanpa sampel pihak ketiga.

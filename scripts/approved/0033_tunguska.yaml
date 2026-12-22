@@ -71,8 +71,6 @@ scenes:
     big_text_at: 0.5
     big_text: '{alt_lo}–{alt_hi} km'
     big_sub: above the ground
-    marks:
-    - {lonlat: [101.91, 60.90], text: Tunguska, color: accent}
 - narration: No crater. No big fragment. So what split the sky?
   visual:
     type: footage

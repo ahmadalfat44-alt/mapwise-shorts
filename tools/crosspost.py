@@ -103,7 +103,7 @@ MAX_ATTEMPTS = 3
 def done(rec: dict, platform: str) -> bool:
     """Sudah terkirim, atau sudah gagal MAX_ATTEMPTS kali (berhenti mencoba; hapus catatannya untuk mengulang)."""
     r = rec.get(platform) or {}
-    return r.get("status") in ("inbox", "published") or r.get("attempts", 0) >= MAX_ATTEMPTS
+    return r.get("status") in ("inbox", "published", "unavailable") or r.get("attempts", 0) >= MAX_ATTEMPTS
 
 
 # ---------------------------------------------------------------- YouTube: hanya yang sudah publik
@@ -122,10 +122,11 @@ def youtube_public(ids: dict[str, str]) -> dict[str, str]:
 
 
 def uses_footage(vid: str) -> bool:
-    """Format baru (2026-12-21): video realistis dengan footage orang/tempat sungguhan."""
+    """Format baru (2026-12-21): video realistis dengan footage orang/tempat sungguhan, atau Short yang dipotong
+    dari film/video panjang (workflow film-short, mulai 2026-12-22)."""
     spec = SPECS / f"{vid}.yaml"
     if not spec.exists():
-        return False
+        return source_run(vid)[0] == "film-short"
     scenes = (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("scenes") or []
     return any(isinstance(sc, dict) and (sc.get("visual") or {}).get("type") == "footage" for sc in scenes)
 
@@ -173,14 +174,22 @@ def gh_headers(token: str | None = None) -> dict:
             "X-GitHub-Api-Version": "2022-11-28"}
 
 
-def produce_run_id(vid: str) -> str | None:
-    """Run produce yang mengupload video: dari pesan commit 'produce: catatan run <id>'."""
+RUN_PREFIXES = {"produce: catatan run ": "produce", "film-short: catatan run ": "film-short"}
+
+
+def source_run(vid: str) -> tuple[str, str] | tuple[None, None]:
+    """Run yang mengupload video, dari pesan commit '<workflow>: catatan run <id>': (workflow, run_id)."""
     r = subprocess.run(["git", "log", "--diff-filter=A", "--format=%s", "--",
                         f"publish/queue/{vid}.uploaded.json"], cwd=ROOT, capture_output=True, text=True)
     for line in r.stdout.splitlines():
-        if line.startswith("produce: catatan run "):
-            return line.rsplit(" ", 1)[-1]
-    return None
+        for prefix, kind in RUN_PREFIXES.items():
+            if line.startswith(prefix):
+                return kind, line.rsplit(" ", 1)[-1]
+    return None, None
+
+
+def produce_run_id(vid: str) -> str | None:
+    return source_run(vid)[1]
 
 
 def from_artifact(vid: str) -> Path | None:
@@ -191,7 +200,8 @@ def from_artifact(vid: str) -> Path | None:
     if r.status_code != 200:
         return None
     for a in r.json().get("artifacts", []):
-        if a["name"] != f"renders-{run}" or a.get("expired"):
+        # produce: renders-<run>; film-short (matrix): renders-<run>-<id>
+        if a["name"] not in (f"renders-{run}", f"renders-{run}-{vid}") or a.get("expired"):
             continue
         z = requests.get(a["archive_download_url"], headers=gh_headers(), timeout=300)
         if z.status_code != 200:
@@ -207,6 +217,10 @@ def from_artifact(vid: str) -> Path | None:
     return None
 
 
+class Unavailable(RuntimeError):
+    """MP4 tidak bisa didapat sama sekali: dicatat sekali, tidak dicoba lagi, run tidak dianggap gagal."""
+
+
 def get_video(vid: str) -> tuple[Path, str]:
     want = json.loads((QUEUE / f"{vid}.uploaded.json").read_text(encoding="utf-8")).get("sha256")
     p = RENDERS / f"{vid}.mp4"
@@ -215,6 +229,9 @@ def get_video(vid: str) -> tuple[Path, str]:
     p = from_artifact(vid)
     if p:
         return p, "artifact run produce" + ("" if sha256(p) == want else " (beda sha)")
+    if not (SPECS / f"{vid}.yaml").exists():
+        raise Unavailable("MP4 tidak tersimpan sebagai artifact (Short dari film-short sebelum 2026-12-22, "
+                           "atau artifact sudah lewat 14 hari) dan tidak ada spec untuk render ulang")
     print(f"{vid}: artifact tidak ada/kedaluwarsa, render ulang dari spec")
     b = subprocess.run([sys.executable, "-m", "mapwise.build", str(SPECS / f"{vid}.yaml"), "--encoder", "x264"], cwd=ROOT)
     p = RENDERS / f"{vid}.mp4"
@@ -515,6 +532,12 @@ def main() -> int:
         res = {}
         try:
             mp4, src = get_video(v)
+        except Unavailable as e:
+            for p in platforms:
+                rec[p] = {"status": "unavailable", "error": str(e)[:300], "at": now()}
+            save_record(v, rec)
+            lines.append(f"| {v} | dilewati: {e} | - | - |")
+            continue
         except Exception as e:  # noqa: BLE001
             lines.append(f"| {v} | GAGAL: {e} | - | - |")
             bad += 1

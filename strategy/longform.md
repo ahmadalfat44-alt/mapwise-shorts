@@ -4,6 +4,7 @@ Keputusan pemilik (Alfath, 21 Des 2026): "video panjang dengan animasi yang semu
 "tidak membosankan: sejarah, geopolitik, dan peta global", "video panjang 1 hari 1x", "langsung tayang".
 
 Frekuensi diubah pemilik 22 Des 2026: 1 naskah video panjang per 48 jam (strategy/editorial.md, "Jadwal penulis & status naskah").
+"Langsung tayang" tidak berlaku lagi sejak 22 Des 2026: tiap video butuh izin tayang pemilik (strategy/editorial.md, "Izin tayang per video").
 
 ## Format
 - 16:9, sekitar 5 menit (QC: 270-390 dtk; keputusan Alfath 21 Des 2026: "5 menit aja cukup"). Sekitar 700-820 kata narasi (Kokoro af_heart, ~150 kata/menit).

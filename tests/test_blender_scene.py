@@ -78,3 +78,15 @@ def test_qc_catches_flash_and_missing(tmp_path):
     assert not _frames(tmp_path, flash=15)["tanpa lompatan atau kedip"]
     (tmp_path / "b").mkdir()
     assert not _frames(tmp_path / "b", drop=4)["semua frame ada"]
+
+
+def test_plan_limits_servers_and_covers_frames():
+    import plan
+    r = plan.make({"scenes": ["B001_globe", "B002_everest"], "shards": 99, "film": "T003_everest_blender"})
+    m = json.loads(r["matrix"])
+    assert len(m) == plan.MAX_SHARDS
+    for x in ("B001_globe", "B002_everest"):
+        got = [i for j in m if j["scene"] == x for i in range(j["from"], j["to"])]
+        assert got == list(range(sp.n_frames(sp.load(B / "scenes" / f"{x}.json"))))
+    with pytest.raises(ValueError):
+        plan.make({"scenes": ["B001_globe"], "film": "L003_u2_1960"})

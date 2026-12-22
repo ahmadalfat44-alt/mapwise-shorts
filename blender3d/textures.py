@@ -98,17 +98,23 @@ def terrain(s):
     return np.vstack([np.hstack(t[j * k:j * k + k]) for j in range(k)]), x0, y0
 
 
-def terrain_albedo(h, m_px, snowline, path):
-    """Warna dari ketinggian dan kemiringan. Ini warna buatan, bukan citra satelit."""
+def terrain_albedo(h, m_px, snowline, path, up=3):
+    """Warna dari ketinggian dan kemiringan, detail halus dari noise. Ini warna buatan, bukan citra satelit."""
     rng = np.random.default_rng(5)
-    n = h.shape[0]
-    gy, gx = np.gradient(h, m_px)
-    up = 1 / np.sqrt(1 + gx ** 2 + gy ** 2)
-    a, d = fbm(rng, n, n, 7, 12), fbm(rng, n, n, 5, 48)
-    snow = (np.clip((h + (a - .5) * 1500 - snowline) / 900, 0, 1) * np.clip((up - .55) / .2, 0, 1))[..., None]
-    rock = np.array([40, 33, 28]) * (.6 + d[..., None])
-    rock = rock + np.clip((snowline - 500 - h) / 1500, 0, 1)[..., None] * np.array([14, 16, 2])
-    save(rock * (1 - snow) + np.array([228, 232, 240]) * (.93 + .07 * d[..., None]) * snow, path, quality=95)
+    n = h.shape[0] * up
+    big = np.asarray(Image.fromarray(h).resize((n, n), Image.BICUBIC))
+    a, d = fbm(rng, n, n, 8, 12), fbm(rng, n, n, 5, 96)
+    fine = fbm(rng, n, n, 4, 288)
+    rough = big + (d - .5) * 90 + (fine - .5) * 45         # tonjolan batu di bawah resolusi data, hanya untuk warna
+    gy, gx = np.gradient(rough, m_px / up)
+    flat = 1 / np.sqrt(1 + gx ** 2 + gy ** 2)
+    snow = np.clip((big + (a - .5) * 1600 + (d - .5) * 700 - snowline) / 350, 0, 1) * np.clip((flat - .5) / .13, 0, 1)
+    snow = snow[..., None]
+    band = .5 + .5 * np.sin((big + (a - .5) * 260) / 34)   # lapisan batu mendatar
+    tone = (.45 + .55 * d + .35 * fine + .22 * band)[..., None]
+    rock = np.array([50, 43, 38]) * tone + np.clip((snowline - 500 - big) / 1500, 0, 1)[..., None] * np.array([12, 14, 3])
+    white = np.array([226, 231, 240]) * (.9 + .1 * fine[..., None])
+    save(rock * (1 - snow) + white * snow, path, quality=94)
 
 
 if __name__ == "__main__":

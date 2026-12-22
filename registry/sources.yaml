@@ -69,3 +69,9 @@ pixabay:
   url: https://pixabay.com/service/license-summary/
   license: Pixabay Content License (free for commercial use, no attribution required; credited anyway)
   attribution_required: false
+terrain_tiles_aws:
+  name: Terrain Tiles on AWS (Mapzen/Tilezen) - elevation for 3D terrain scenes
+  url: https://registry.opendata.aws/terrain-tiles/
+  license: Open data; attribution required (SRTM, GMTED2010, ETOPO1 and regional sources)
+  attribution_required: true
+  must_contain: ["Terrain Tiles"]

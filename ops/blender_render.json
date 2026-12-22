@@ -1,1 +1,1 @@
-{"scene": "blender3d/scenes/B001_globe.json", "shards": 8}
+{"scenes": ["B003_nepal_globe", "B002_everest"], "shards": 8, "film": "T003_everest_blender"}

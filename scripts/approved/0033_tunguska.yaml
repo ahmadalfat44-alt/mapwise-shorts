@@ -46,7 +46,7 @@ scenes:
 - narration: Then a blast flattens {area_km2} square kilometers of forest.
   visual:
     type: footage
-    media: {source: pixabay, query: taiga forest aerial, kind: video}
+    media: {source: pixabay, query: green pine forest aerial summer, kind: video}
     headline: Forest flattened
     glow: {text: '{area_km2} km²', color: accent, size: 140}
 - narration: Scientists arrive years later. They find no crater.
@@ -64,12 +64,12 @@ scenes:
 - narration: Just trees, all pointing away from one center, like a giant butterfly.
   visual:
     type: footage
-    media: {source: commons, file: 'File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG', style: archival}
+    media: {source: pixabay, query: fallen trees forest storm, kind: video, style: archival}
     headline: Pointing away from one center
 - narration: Most scientists say an asteroid exploded {alt_lo} to {alt_hi} kilometers up. Some say a comet.
   visual:
     type: footage
-    media: {source: pixabay, query: meteor night sky, kind: video}
+    media: {source: pixabay, query: shooting star meteor, kind: video}
     headline: 'Leading explanation: asteroid'
     subhead: 'Alternative: a small comet'
 - narration: No crater. No big fragment. So what split the sky?

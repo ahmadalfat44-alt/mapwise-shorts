@@ -35,7 +35,7 @@ def speech(build: dict, add):
     r = align.wer(ref, hyp)
     add("ucapan", f"WER transkrip vs naskah <= {WER_MAX:.0%}", r["wer"] <= WER_MAX, r["wer"], f"<= {WER_MAX}")
     names = [e for e in r["errors"] if e["proper_noun"] and e["type"] != "insert"]
-    add("ucapan", "nama tempat terucap benar", not names, [f"{e['script']} -> {e['heard'] or '∅'}" for e in names],
+    add("ucapan", "nama tempat terucap benar", not names, [f"{e['script']} -> {e['heard'] or '∅'} (… {e.get('context', '')} …)" for e in names],
         "tidak ada")
     return r
 

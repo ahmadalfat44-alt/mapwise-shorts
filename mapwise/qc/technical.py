@@ -11,7 +11,7 @@ SILENCE_MAX = 1.5    # dtk
 # Profil video: Shorts (default lama) dan video panjang 16:9.
 PROFILES = {
     "short": dict(res=(1080, 1920), dur=(15, 60), freeze=FREEZE_MAX),
-    "long": dict(res=(1920, 1080), dur=(480, 720), freeze=8.0),
+    "long": dict(res=(1920, 1080), dur=(270, 390), freeze=8.0),
 }
 
 

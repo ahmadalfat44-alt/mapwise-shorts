@@ -1,0 +1,1001 @@
+# Mapwise Explained L002 (video panjang animasi, 16:9). Pengembangan Short 0012_chile_shape.
+# Format baru 21 Des 2026 (permintaan Alfath): animasi, bahasa sederhana untuk umur 10 tahun ke atas, sejarah + geopolitik + peta.
+# Angka dari Natural Earth 1:50m (luas EPSG:6933, panjang geodesik WGS84) atau dikutip dari Wikipedia (URL + frasa di facts.json).
+# Pita wilayah sejarah (pantai Bolivia, Tarapacá/Arica) = daratan Chile hari ini dipotong menurut garis lintang dari kutipan
+# (paralel 24° dan muara Sungai Loa ~21,43° LS), disebut "roughly" di naskah.
+id: L002_chile_long
+format: long
+anim: true
+derived_from: 0012_chile_shape
+title: "Why is Chile so long? The mountains, desert and war that shaped it"
+youtube_title: "Why is Chile so long? The mountains, desert and war that shaped it"
+pillar: borders_records
+voice: af_heart
+speed: 1.0
+sources_used: [natural_earth, proj_lib, wikipedia, inter_font, kokoro_tts]
+facts:
+  type: multi
+  parts:
+    - type: areas
+      items:
+        chl: {name: Chile, clip: [-77, -57, -65, -17]}
+        lit: {name: Chile, clip: [-77, -24, -65, -21.43]}
+        tar: {name: Chile, clip: [-77, -21.43, -65, -17]}
+        usa: {name: United States of America, clip: [-130, 24, -60, 50]}
+      spans:
+        - {key: chl_len, item: chl, axis: ns, decimals: 0, width_key: chl_w, ratio_key: chl_r}
+        - {key: usa_w, item: usa, axis: ew, decimals: 0}
+      overlays:
+        - {key: chl_on_eur, select: {name: Chile, clip: [-77, -57, -65, -17]}, to: {name: Germany}, axis: ns}
+      values:
+        - {key: lit_k, item: lit, scale: 1000, decimals: 0}
+        - {key: tar_k, item: tar, scale: 1000, decimals: 0}
+  cited:
+    - {key: andes_text, value: "longest continental mountain system in the world", source: wikipedia,
+       url: "https://en.wikipedia.org/wiki/Andes", phrase: "the longest continental mountain system in the world"}
+    - {key: aconcagua_m, value: 6961, source: wikipedia, url: "https://en.wikipedia.org/wiki/Andes",
+       phrase: "Aconcagua ... Elevation: 6,961 m (22,838 ft)"}
+    - {key: treaty_1881, value: 1881, source: wikipedia, url: "https://en.wikipedia.org/wiki/Treaty_of_1881_between_Chile_and_Argentina",
+       phrase: "The boundary-line shall run in that extent over the highest summits of the said Cordilleras which divide the waters (signed 23 July 1881)"}
+    - {key: atacama_km, value: 1600, source: wikipedia, url: "https://en.wikipedia.org/wiki/Atacama_Desert",
+       phrase: "stretching along a 1,600-kilometre-long (1,000-mile) strip of land in northern Chile, west of the Andes"}
+    - {key: atacama_text, value: "driest non-polar desert in the world", source: wikipedia,
+       url: "https://en.wikipedia.org/wiki/Atacama_Desert", phrase: "The Atacama is the driest non-polar desert in the world"}
+    - {key: rain_from, value: 1570, source: wikipedia, url: "https://en.wikipedia.org/wiki/Atacama_Desert",
+       phrase: "Evidence suggests the desert may have received no significant rainfall from 1570 to 1971"}
+    - {key: rain_to, value: 1971, source: wikipedia, url: "https://en.wikipedia.org/wiki/Atacama_Desert",
+       phrase: "Evidence suggests the desert may have received no significant rainfall from 1570 to 1971"}
+    - {key: nitrate_text, value: "Chile saltpeter, used in fertilizers and explosives", source: wikipedia,
+       url: "https://en.wikipedia.org/wiki/Sodium_nitrate",
+       phrase: "is also known as Chile saltpeter ... Most sodium nitrate is used in fertilizers ... Another major use is as a complement to ammonium nitrate in explosives"}
+    - {key: santiago_year, value: 1541, source: wikipedia, url: "https://en.wikipedia.org/wiki/Santiago",
+       phrase: "Pedro de Valdivia founded the colonial city of Santiago del Nuevo Extremo on 12 February 1541"}
+    - {key: santiago_share, value: "over a third", source: wikipedia, url: "https://en.wikipedia.org/wiki/Santiago",
+       phrase: "which comprises more than forty communes and concentrates over a third of the national population"}
+    - {key: indep_year, value: 1818, source: wikipedia, url: "https://en.wikipedia.org/wiki/Chilean_Declaration_of_Independence",
+       phrase: "approved by Supreme Director Bernardo O'Higgins on 12 February 1818"}
+    - {key: chl_pop, value: 18.5, decimals: 1, source: wikipedia, url: "https://en.wikipedia.org/wiki/Chile",
+       phrase: "According to the 2024 census, Chile had an enumerated population of 18.5 million."}
+    - {key: parallel, value: 24, source: wikipedia, url: "https://en.wikipedia.org/wiki/Litoral_Department",
+       phrase: "The treaty of 1874, which established the final boundary between the two nations on the 24° parallel"}
+    - {key: tax_year, value: 1878, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "In February 1878, Bolivia increased taxes on the Chilean mining company."}
+    - {key: war_start, value: 1879, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884"}
+    - {key: war_end, value: 1884, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "a war between Chile and a Bolivian–Peruvian alliance from 1879 to 1884"}
+    - {key: ancon_year, value: 1883, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "Chile and Peru signed the Treaty of Ancón on 20 October 1883 ... Peru formally cedes the Tarapacá Department to Chile."}
+    - {key: truce_year, value: 1884, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "Bolivia signed a truce with Chile in 1884."}
+    - {key: peace_year, value: 1904, source: wikipedia, url: "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+       phrase: "In 1904, Chile and Bolivia signed the Treaty of Peace and Friendship, which established definite boundaries."}
+    - {key: lima_year, value: 1929, source: wikipedia, url: "https://en.wikipedia.org/wiki/Treaty_of_Lima_(1929)",
+       phrase: "Tacna was awarded to Peru, and Chile retained its sovereignty over Arica. ... signed on 3 June 1929 in Lima"}
+    - {key: landlocked_text, value: "Bolivia and Paraguay", source: wikipedia, url: "https://en.wikipedia.org/wiki/Landlocked_country",
+       phrase: "South America only has two landlocked countries: Bolivia and Paraguay."}
+    - {key: navy_text, value: "Lake Titicaca", source: wikipedia, url: "https://en.wikipedia.org/wiki/Bolivian_Navy",
+       phrase: "Bolivia also maintains a naval presence on Lake Titicaca, the highest navigable lake in the world ... Día del Mar (Day of the Sea) in which Bolivia, every year, re-vindicates its claim"}
+    - {key: icj_file, value: 2013, source: wikipedia, url: "https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean",
+       phrase: "brought a petition against Chile before the International Court of Justice (2013)"}
+    - {key: icj_year, value: 2018, source: wikipedia, url: "https://en.wikipedia.org/wiki/Obligation_to_Negotiate_Access_to_the_Pacific_Ocean",
+       phrase: "On 1 October 2018 ... ruled that Chile did not have an obligation to negotiate with Bolivia towards an access to the Pacific Ocean"}
+    - {key: easter_year, value: 1888, source: wikipedia, url: "https://en.wikipedia.org/wiki/Easter_Island",
+       phrase: "Chile annexed Easter Island in 1888."}
+    - {key: easter_km, value: 3512, source: wikipedia, url: "https://en.wikipedia.org/wiki/Easter_Island",
+       phrase: "the nearest continental point lies in central Chile, 3,512 km (2,182 mi) away"}
+    - {key: moai, value: 887, source: wikipedia, url: "https://en.wikipedia.org/wiki/Easter_Island",
+       phrase: "A total of 887 monolithic stone statues have been inventoried on the island and in museum collections."}
+    - {key: antarctic_year, value: 1940, source: wikipedia, url: "https://en.wikipedia.org/wiki/Chilean_Antarctic_Territory",
+       phrase: "The bounds were formalized by Decree No. 1747, enacted on 6 November 1940 ... It comprises the region south of 60°S latitude and between longitudes 53°W and 90°W ... partially overlapping the Antarctic claims of Argentine Republic (Argentine Antarctica) and the United Kingdom (British Antarctic Territory)."}
+    - {key: ant_treaty, value: 1959, source: wikipedia, url: "https://en.wikipedia.org/wiki/Antarctic_Treaty_System",
+       phrase: "from 15 October to 1 December 1959, when the Treaty was signed ... designating the continent as a scientific preserve ... banning military activity ... Territorial claims are to be frozen"}
+    - {key: neighbors_text, value: "Peru, Bolivia, Argentina", source: wikipedia, url: "https://en.wikipedia.org/wiki/Chile",
+       phrase: "sharing borders with Peru to the north, Bolivia to the northeast, Argentina to the east"}
+    - {key: navy_rivers, value: "Amazon tributaries patrolled against smuggling", source: wikipedia, url: "https://en.wikipedia.org/wiki/Bolivian_Navy",
+       phrase: "Bolivia has large rivers which are tributaries to the Amazon which are patrolled to prevent smuggling and drug trafficking."}
+  derive:
+    - {key: chl_usa_pct, expr: "chl_km2 / usa_km2 * 100", decimals: 0, unit: "%",
+       note: "luas Chile daratan utama / luas AS daratan utama (48 negara bagian), EPSG:6933"}
+    - {key: north_pct, expr: "(lit_km2 + tar_km2) / chl_km2 * 100", decimals: 0, unit: "%",
+       note: "pita utara Chile (utara paralel 24°) / luas Chile daratan utama"}
+description: >
+  Chile is about {chl_len} km long but on average only about {chl_w} km wide. Why? In this animated story we follow
+  the Andes, the Atacama Desert and the War of the Pacific ({war_start}-{war_end}), the war that left Bolivia without a
+  coast. Laid across the United States, Chile is almost as long as the US is wide ({usa_w} km), yet it has only about
+  {chl_usa_pct}% of the area. Made simple enough for kids and grown-ups alike.
+sources:
+  - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m - naturalearthdata.com"
+  - "Lengths and areas calculated by Mapwise: geodesic distance on WGS84, areas in an equal-area projection (EPSG:6933). Projection math: PROJ (via pyproj)."
+  - "History and geography facts: Wikipedia (CC BY-SA 4.0) articles War of the Pacific, Litoral Department, Treaty of Lima (1929), Treaty of 1881 between Chile and Argentina, Andes, Atacama Desert, Sodium nitrate, Santiago, Chilean Declaration of Independence, Chile, Landlocked country, Bolivian Navy, Obligation to Negotiate Access to the Pacific Ocean."
+  - "Historical areas shown are approximate: today's Chilean land north of the 24th parallel, split at the mouth of the Loa River."
+  - "Animation and the Pip mascot: original work by Mapwise."
+hashtags: ["#chile", "#geography", "#history", "#maps"]
+thumbnail:
+  visual: {type: map, proj: sa_laea, view: south_america,
+           highlight: [{select: {name: Chile}, color: accent}]}
+  size: 150
+  y: 330
+  lines: [["WHY SO LONG?", "accent"]]
+
+x-sa: &sa {type: anim, proj: sa_laea}
+x-ee: &ee {type: anim, proj: equal_earth}
+x-chl: &chl {name: Chile, clip: [-77, -57, -65, -17]}
+x-chl-old: &chlold {name: Chile, clip: [-77, -57, -65, -24]}
+x-lit: &lit {name: Chile, clip: [-77, -24, -65, -21.43]}
+x-tar: &tar {name: Chile, clip: [-77, -21.43, -65, -17]}
+
+scenes:
+  # ================= Intro =================
+  - chapter: "Intro"
+    narration: "Look at this country. It's shaped like a super long, super thin noodle. This is Chile."
+    visual:
+      <<: *ee
+      headline: "A country shaped like a noodle"
+      pip: wow
+      camera: [{at: 0, view: world}, {at: 1.2, view: americas, dur: 1.8}, {at: 3.4, focus: *chl, dur: 1.6}]
+      steps:
+        - {at: 0.8, do: fill, select: *chl, color: accent}
+        - {at: 4.4, do: label, select: *chl, text: "Chile", color: accent, dy: -40}
+  - narration: "From top to bottom, Chile runs about {chl_len} kilometers. But on average, it's only about {chl_w} kilometers wide."
+    visual:
+      <<: *sa
+      headline: "Long... and thin"
+      camera: [{at: 0, view: chile}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: route, points: [[-70.3, -17.6], [-70.4, -23.6], [-71.4, -30], [-71.6, -36], [-73.3, -42], [-74.6, -48], [-73.5, -52], [-69.5, -54.6], [-67.6, -55.9]], dur: 3.0, color: white, width: 6}
+        - {at: 1.2, do: count, value: "{chl_len}", suffix: " km", sub: "top to bottom", pos: right, y: 240, size: 140}
+        - {at: 5.0, do: count, value: "{chl_w}", suffix: " km", sub: "average width", pos: left, y: 560, size: 120}
+  - narration: "Lay it over Europe at its true size, and it reaches from {chl_on_eur_n} all the way down to {chl_on_eur_s}, in Africa."
+    visual:
+      <<: *ee
+      headline: "Chile on top of Europe"
+      pip: wow
+      camera: [{at: 0, view: europe_tall}]
+      steps:
+        - {at: 0.2, do: drag, select: *chl, to: {name: Germany}, dur: 3.2, color: accent, label: "Chile"}
+        - {at: 4.0, do: label, lonlat: [10, 64], text: "{chl_on_eur_n}", color: teal}
+        - {at: 5.0, do: label, lonlat: [17, 27], text: "{chl_on_eur_s}", color: teal}
+  - narration: "So how does a country end up with such a strange shape?"
+    visual:
+      <<: *sa
+      headline: "How did this happen?"
+      pip: think
+      camera: [{at: 0, view: south_america}, {at: 0.3, view: chile, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+  - narration: "The answer is a mix of giant mountains, a super dry desert, and a war that changed the map. Let's find out, one piece at a time."
+    visual:
+      <<: *sa
+      camera: [{at: 0, view: south_america}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.4, do: card, kicker: "MAPWISE EXPLAINED", title: "Why is Chile so long?", sub: "Mountains, a desert, and a war"}
+        - {at: 4.5, do: outline, select: *chl, color: white}
+  - narration: "By the end of this video, you'll know the whole story. And you'll never look at this map the same way again."
+    visual:
+      <<: *sa
+      headline: "Ready?"
+      pip: happy
+      camera: [{at: 0, view: south_america}, {at: 0.5, view: chile, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 3.6, do: outline, select: *chl, color: white}
+
+  # ================= How long? =================
+  - chapter: "How long is Chile, really?"
+    narration: "First, let's measure it properly. We'll compare its length and its width side by side."
+    visual:
+      <<: *sa
+      headline: "Measure it"
+      camera: [{at: 0, view: chile}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 2.8, do: bars, unit: " km", y: 380, items: [{label: "Length", value: "{chl_len}", color: accent}, {label: "Width", value: "{chl_w}", color: teal}]}
+  - narration: "Meet the neighbors. Peru is to the north, Bolivia to the northeast, and Argentina runs along the whole east side."
+    visual:
+      <<: *sa
+      headline: "Chile's neighbors"
+      camera: [{at: 0, view: chile}, {at: 0.5, view: south_america, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 1.5, do: fill, select: {name: Peru}, color: red, label: "Peru"}
+        - {at: 3.0, do: fill, select: {name: Bolivia}, color: green, label: "Bolivia"}
+        - {at: 4.6, do: fill, select: {name: Argentina}, color: blue, label: "Argentina"}
+  - narration: "That makes Chile about {chl_r} times longer than it is wide. If Chile were a pencil, it would be a really skinny one."
+    visual:
+      <<: *sa
+      headline: "About {chl_r} times longer than wide"
+      pip: happy
+      camera: [{at: 0, view: chile}, {at: 3.0, view: chile_central, dur: 2.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.6, do: count, value: "{chl_r}", suffix: "x", sub: "longer than wide", pos: right, y: 300, size: 150}
+  - narration: "Quick guess before the next part. Is Chile longer or shorter than the United States is wide? Make your guess now."
+    visual:
+      <<: *ee
+      headline: "Quick guess!"
+      pip: think
+      camera: [{at: 0, view: americas}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent, label: "Chile"}
+        - {at: 1.5, do: fill, select: {name: United States of America, clip: [-130, 24, -60, 50]}, color: accent2, label: "USA"}
+        - {at: 4.0, do: card, kicker: "QUICK GUESS", title: "Longer or shorter?", sub: "Chile's length vs the USA's width", size: 96}
+  - narration: "Now let's try something fun. Let's pick Chile up, turn it on its side, and lay it across the United States."
+    visual:
+      <<: *ee
+      headline: "Chile vs the United States"
+      pip: wow
+      camera: [{at: 0, view: americas}, {at: 3.0, view: usa_wide, dur: 2.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: United States of America, clip: [-130, 24, -60, 50]}, color: accent2}
+        - {at: 0.8, do: drag, select: *chl, to: [-97, 39], dur: 4.0, rotate: -90, color: accent, label: "Chile"}
+  - narration: "The United States is about {usa_w} kilometers wide, from the Pacific coast to the Atlantic coast. And Chile? It's almost as long."
+    visual:
+      <<: *ee
+      headline: "Almost coast to coast"
+      camera: [{at: 0, view: usa_wide}]
+      steps:
+        - {at: 0, do: fill, select: {name: United States of America, clip: [-130, 24, -60, 50]}, color: accent2}
+        - {at: 0, do: drag, select: *chl, to: [-97, 39], dur: 0.01, rotate: -90, color: accent}
+        - {at: 0.6, do: route, points: [[-124.7, 40.5], [-97, 39.5], [-70, 42]], dur: 2.5, color: white, width: 5}
+        - {at: 2.0, do: count, value: "{usa_w}", suffix: " km", sub: "USA coast to coast", pos: center, y: 620, size: 110}
+        - {at: 6.0, do: label, lonlat: [-97, 35.5], text: "Chile: almost as long", color: accent}
+  - narration: "Here's the surprise. All of Chile has only about {chl_usa_pct} percent of the land of these states. Long, yes. Big, not really."
+    visual:
+      <<: *ee
+      headline: "Long, but not big"
+      pip: think
+      camera: [{at: 0, view: usa_wide}]
+      steps:
+        - {at: 0, do: fill, select: {name: United States of America, clip: [-130, 24, -60, 50]}, color: accent2}
+        - {at: 0, do: drag, select: *chl, to: [-97, 39], dur: 0.01, rotate: -90, color: accent}
+        - {at: 1.2, do: count, value: "{chl_usa_pct}", suffix: "%", sub: "of the area", pos: center, y: 600, size: 130}
+  - narration: "So the big question is: what keeps Chile so thin? Let's start in the east."
+    visual:
+      <<: *sa
+      headline: "What keeps it thin?"
+      pip: think
+      camera: [{at: 0, view: chile}, {at: 1.5, view: andes_mid, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+
+  # ================= Andes =================
+  - chapter: "A wall of mountains"
+    narration: "See this long line along Chile's eastern side? That's the Andes mountains."
+    visual:
+      <<: *sa
+      headline: "The Andes"
+      camera: [{at: 0, view: andes_mid}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 1.0, do: route, points: [[-69.5, -24.5], [-68.8, -27.5], [-70.0, -30.5], [-70.0, -32.7], [-70.4, -35.5], [-71.0, -38.5], [-71.6, -41.5]], dur: 3.5, color: white, width: 9, label: "Andes"}
+  - narration: "They're the longest mountain range found on any continent. Picture a giant wall of rock and snow."
+    visual:
+      <<: *sa
+      headline: "The longest mountain range on land"
+      pip: wow
+      camera: [{at: 0, view: andes_mid}, {at: 1.5, view: south_america, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 0.3, do: route, points: [[-74.5, 10.5], [-77.5, 1], [-78.5, -6], [-75, -13], [-69.5, -17], [-68.5, -22], [-69.5, -27], [-70.0, -32.7], [-71.0, -38.5], [-72, -45], [-73, -50], [-71, -53.5]], dur: 3.8, color: white, width: 8}
+  - narration: "Its tallest peak is called Aconcagua. It rises about {aconcagua_m} meters into the sky. It stands just across the border, in Argentina."
+    visual:
+      <<: *sa
+      headline: "Aconcagua"
+      camera: [{at: 0, view: chile_central}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 0.6, do: pin, lonlat: [-70.01, -32.65], label: "Aconcagua", color: white}
+        - {at: 2.2, do: count, value: "{aconcagua_m}", suffix: " m", sub: "tall", pos: right, y: 300, size: 130}
+        - {at: 6.0, do: label, lonlat: [-66.5, -36.5], text: "Argentina", color: blue}
+  - narration: "Mountains this high are really hard to cross. For a long time, they worked like a giant fence between Chile and its neighbors."
+    visual:
+      <<: *sa
+      headline: "A natural fence"
+      pip: think
+      camera: [{at: 0, view: chile_central}, {at: 2.5, view: andes_mid, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 0.5, do: label, lonlat: [-72.2, -33.5], text: "Chile", color: accent}
+        - {at: 1.0, do: label, lonlat: [-65.5, -33.5], text: "Argentina", color: blue}
+  - narration: "In {treaty_1881}, Chile and Argentina agreed on a simple rule for their border."
+    visual:
+      <<: *sa
+      headline: "Drawing the border"
+      camera: [{at: 0, view: andes_mid}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 0.3, do: year, value: "{treaty_1881}", sub: "Border treaty"}
+  - narration: "The line would follow the highest peaks that split the water. Rain flowing west goes toward Chile. Rain flowing east goes toward Argentina."
+    visual:
+      <<: *sa
+      headline: "Follow the highest peaks"
+      camera: [{at: 0, view: andes_mid}, {at: 3.5, view: chile_central, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 0.4, do: route, points: [[-69.5, -24.5], [-68.8, -27.5], [-70.0, -30.5], [-70.0, -32.7], [-70.4, -35.5], [-71.0, -38.5], [-71.6, -41.5]], dur: 2.5, color: white, width: 7}
+        - {at: 3.2, do: route, points: [[-70.3, -33.0], [-71.6, -33.0]], dur: 1.2, color: teal, width: 8, label: "Rain flows west"}
+        - {at: 5.4, do: route, points: [[-69.8, -34.5], [-67.8, -34.5]], dur: 1.2, color: yellow, width: 8, label: "Rain flows east"}
+  - narration: "So on one side, Chile has the mountains. On the other side, it has the Pacific Ocean."
+    visual:
+      <<: *sa
+      headline: "Mountains + ocean"
+      camera: [{at: 0, view: chile}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 0.5, do: label, lonlat: [-68.5, -30], text: "Andes", color: white}
+        - {at: 2.6, do: label, lonlat: [-77, -36], text: "Pacific Ocean", color: teal}
+  - narration: "Squeezed between them, Chile could grow long. But it could never grow very wide."
+    visual:
+      <<: *sa
+      headline: "Squeezed"
+      pip: happy
+      camera: [{at: 0, view: chile}, {at: 1.0, view: chile_central, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: outline, select: *chl, color: white}
+
+  # ================= Atacama =================
+  - chapter: "The driest desert"
+    narration: "Now, let's fly up to the far north of Chile."
+    visual:
+      <<: *sa
+      headline: "Going north"
+      camera: [{at: 0, view: chile_central}, {at: 0.4, view: chile_north, dur: 2.4}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+  - narration: "This is the Atacama Desert. It stretches along about {atacama_km} kilometers of land in northern Chile."
+    visual:
+      <<: *sa
+      headline: "The Atacama Desert"
+      camera: [{at: 0, view: chile_north}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.5, do: fill, select: {name: Chile, clip: [-77, -30, -65, -17]}, color: yellow}
+        - {at: 1.2, do: label, lonlat: [-69.6, -23.5], text: "Atacama", color: yellow}
+        - {at: 2.8, do: count, value: "{atacama_km}", suffix: " km", sub: "long strip of land", pos: right, y: 300, size: 130}
+  - narration: "It's the driest desert on Earth, outside of the frozen polar regions."
+    visual:
+      <<: *sa
+      headline: "Driest desert outside the poles"
+      pip: wow
+      camera: [{at: 0, view: chile_north}, {at: 0.5, lonlat: [-69.8, -23.5], zoom: 1.5, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Chile, clip: [-77, -30, -65, -17]}, color: yellow}
+  - narration: "Some weather stations there have never recorded a single drop of rain. Not once."
+    visual:
+      <<: *sa
+      headline: "Never recorded rain"
+      pip: wow
+      camera: [{at: 0, lonlat: [-69.8, -23.5], zoom: 1.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Chile, clip: [-77, -30, -65, -17]}, color: yellow}
+        - {at: 0.8, do: pin, lonlat: [-69.2, -22.5], label: "No rain, ever", color: white}
+  - narration: "Scientists even think parts of it may have had no real rain from {rain_from} all the way to {rain_to}."
+    visual:
+      <<: *sa
+      headline: "Hundreds of dry years"
+      camera: [{at: 0, lonlat: [-69.8, -23.5], zoom: 1.5}, {at: 1.0, view: chile_north, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Chile, clip: [-77, -30, -65, -17]}, color: yellow}
+        - {at: 1.6, do: year, value: "{rain_from}", sub: "Dry...", until: 4.0}
+        - {at: 4.0, do: year, value: "{rain_to}", sub: "...still dry"}
+  - narration: "Almost nothing grows there. But under the ground was something very valuable: nitrate, a salt that people used to make fertilizer and explosives."
+    visual:
+      <<: *sa
+      headline: "Treasure under the sand"
+      pip: think
+      camera: [{at: 0, view: chile_north}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Chile, clip: [-77, -30, -65, -17]}, color: yellow}
+        - {at: 2.8, do: pin, lonlat: [-69.9, -21.5], label: "Nitrate", color: white}
+        - {at: 5.5, do: label, lonlat: [-66.5, -24.5], text: "Fertilizer + explosives", color: yellow}
+  - narration: "Farmers around the world wanted it, so it was worth a lot of money. Remember this salt. It's about to start a war."
+    visual:
+      <<: *sa
+      headline: "Worth fighting for?"
+      pip: wow
+      camera: [{at: 0, view: chile_north}, {at: 2.5, lonlat: [-69.9, -21.5], zoom: 1.4, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Chile, clip: [-77, -30, -65, -17]}, color: yellow}
+        - {at: 0, do: pin, lonlat: [-69.9, -21.5], label: "Nitrate", color: white}
+
+  # ================= Where Chile began =================
+  - chapter: "Where Chile began"
+    narration: "But before the war, we need to go back further. Chile didn't start in the desert. It started in the middle."
+    visual:
+      <<: *sa
+      headline: "Back to the start"
+      camera: [{at: 0, view: chile}, {at: 2.5, view: chile_central, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+  - narration: "In {santiago_year}, a Spanish conquistador named Pedro de Valdivia founded a city here. Its name was Santiago."
+    visual:
+      <<: *sa
+      headline: "Santiago is founded"
+      camera: [{at: 0, view: chile_central}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0.3, do: year, value: "{santiago_year}", sub: "Santiago founded"}
+        - {at: 2.5, do: pin, lonlat: [-70.65, -33.45], label: "Santiago", color: white}
+  - narration: "Rivers flow down from the mountains around it, so the land was good for farming. People settled here and the colony grew."
+    visual:
+      <<: *sa
+      headline: "Good land for farms"
+      pip: happy
+      camera: [{at: 0, view: chile_central}, {at: 2.0, lonlat: [-70.9, -34.0], zoom: 1.6, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: pin, lonlat: [-70.65, -33.45], label: "Santiago", color: white}
+        - {at: 1.0, do: route, points: [[-70.2, -33.3], [-70.9, -33.6], [-71.6, -33.6]], dur: 1.6, color: blue, width: 6}
+        - {at: 2.2, do: route, points: [[-70.3, -34.4], [-71.0, -34.6], [-72.0, -34.5]], dur: 1.6, color: blue, width: 6}
+  - narration: "In {indep_year}, Chile declared its independence from Spain and became its own country."
+    visual:
+      <<: *sa
+      headline: "Independence"
+      camera: [{at: 0, lonlat: [-70.9, -34.0], zoom: 1.6}, {at: 0.5, view: chile_central, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0.3, do: year, value: "{indep_year}", sub: "Independence"}
+  - narration: "Even today, Santiago is the heart of Chile. Out of about {chl_pop} million people, {santiago_share} live in its region."
+    visual:
+      <<: *sa
+      headline: "The heart of Chile"
+      camera: [{at: 0, view: chile_central}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.4, do: pin, lonlat: [-70.65, -33.45], label: "Santiago", color: white}
+        - {at: 1.8, do: count, value: "{chl_pop}", suffix: " million", sub: "people in Chile", pos: right, y: 260, size: 120}
+  - narration: "From this middle part, Chile spread out along the coast. And up in the north, things were about to get tense."
+    visual:
+      <<: *sa
+      headline: "Growing along the coast"
+      pip: think
+      camera: [{at: 0, view: chile_central}, {at: 2.0, view: chile, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0.8, do: route, points: [[-71.2, -33.4], [-71.3, -29.5], [-70.6, -26]], dur: 2.5, color: white, width: 6}
+        - {at: 1.2, do: route, points: [[-71.8, -34.5], [-72.9, -38.7], [-73.2, -41.5]], dur: 2.5, color: white, width: 6}
+
+  # ================= The war =================
+  - chapter: "The war that moved the map"
+    narration: "Back then, the map looked different. Chile's land ended around here."
+    visual:
+      <<: *sa
+      headline: "The old map"
+      camera: [{at: 0, view: chile}, {at: 1.0, view: bolivia_region, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 3.2, do: label, lonlat: [-70.4, -24.6], text: "Chile", color: accent}
+  - narration: "North of it, Bolivia had its own strip of coast, with ports on the Pacific Ocean."
+    visual:
+      <<: *sa
+      headline: "Bolivia had a coast"
+      camera: [{at: 0, view: bolivia_region}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0.3, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 1.0, do: fill, select: *lit, color: green, label: "Bolivia's coast"}
+        - {at: 3.0, do: pin, lonlat: [-70.4, -23.65], label: "Antofagasta", color: white}
+  - narration: "Both countries had agreed on a border at the {parallel}th parallel, an imaginary line across the globe."
+    visual:
+      <<: *sa
+      headline: "The old border"
+      camera: [{at: 0, view: bolivia_region}, {at: 1.5, view: chile_north, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 1.0, do: route, points: [[-75, -24], [-66, -24]], dur: 2.0, color: white, width: 5, label: "{parallel}° south"}
+  - narration: "Even further north, the land around Tarapacá belonged to Peru."
+    visual:
+      <<: *sa
+      headline: "And Peru's land"
+      camera: [{at: 0, view: chile_north}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 0.3, do: fill, select: {name: Peru}, color: red}
+        - {at: 0.8, do: fill, select: *tar, color: red, label: "Tarapacá (Peru)"}
+  - narration: "In this desert, Chilean companies were digging up nitrate. It was a huge business."
+    visual:
+      <<: *sa
+      headline: "Chilean miners in the desert"
+      camera: [{at: 0, view: chile_north}, {at: 1.5, lonlat: [-69.8, -23.0], zoom: 1.4, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0, do: fill, select: *tar, color: red}
+        - {at: 0.8, do: pin, lonlat: [-69.9, -22.9], label: "Nitrate mines", color: white}
+  - narration: "Then, in February {tax_year}, Bolivia raised the taxes on a Chilean mining company. Chile protested, and the argument grew."
+    visual:
+      <<: *sa
+      headline: "A fight over taxes"
+      pip: think
+      camera: [{at: 0, lonlat: [-69.8, -23.0], zoom: 1.4}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0, do: fill, select: *tar, color: red}
+        - {at: 0.4, do: year, value: "{tax_year}", sub: "New tax"}
+        - {at: 3.5, do: pin, lonlat: [-69.9, -22.9], label: "Taxes go up", color: yellow}
+  - narration: "In {war_start}, it turned into a war. Chile fought against Bolivia and Peru together. It's called the War of the Pacific."
+    visual:
+      <<: *sa
+      headline: "The War of the Pacific"
+      pip: wow
+      camera: [{at: 0, view: chile_north}, {at: 2.0, view: bolivia_region, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0, do: fill, select: *tar, color: red}
+        - {at: 0.3, do: year, value: "{war_start}", sub: "War begins"}
+        - {at: 3.0, do: label, lonlat: [-72.5, -27], text: "Chile", color: accent}
+        - {at: 3.6, do: label, lonlat: [-64.5, -17], text: "Bolivia + Peru", color: green}
+  - narration: "The fighting lasted until {war_end}. When it ended, Chile had won, and the map was about to change."
+    visual:
+      <<: *sa
+      headline: "The war ends"
+      camera: [{at: 0, view: bolivia_region}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0, do: fill, select: *tar, color: red}
+        - {at: 0.3, do: year, value: "{war_end}", sub: "War ends"}
+        - {at: 2.5, do: outline, select: *chl, color: white}
+  - narration: "In {ancon_year}, Peru handed the Tarapacá region over to Chile."
+    visual:
+      <<: *sa
+      headline: "Tarapacá goes to Chile"
+      camera: [{at: 0, view: chile_north}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0, do: fill, select: *tar, color: red, until: 1.5}
+        - {at: 0.3, do: year, value: "{ancon_year}", sub: "Treaty of Ancón"}
+        - {at: 1.5, do: fill, select: *tar, color: accent, label: "Now Chile"}
+  - narration: "Bolivia signed a truce in {truce_year}. Then in {peace_year}, a peace treaty made the new border official. Bolivia's whole coast now belonged to Chile."
+    visual:
+      <<: *sa
+      headline: "Bolivia loses its coast"
+      pip: think
+      camera: [{at: 0, view: chile_north}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: *lit, color: green, until: 5.0}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0, do: fill, select: *tar, color: accent}
+        - {at: 0.3, do: year, value: "{truce_year}", sub: "Truce", until: 2.6}
+        - {at: 2.6, do: year, value: "{peace_year}", sub: "Peace treaty"}
+        - {at: 5.0, do: fill, select: *lit, color: accent, label: "Now Chile"}
+  - narration: "One last piece came in {lima_year}. A new treaty decided that Arica would stay with Chile, and Tacna would go back to Peru."
+    visual:
+      <<: *sa
+      headline: "The last piece"
+      camera: [{at: 0, view: chile_north}, {at: 1.5, lonlat: [-70.0, -18.6], zoom: 2.4, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0.3, do: year, value: "{lima_year}", sub: "Treaty of Lima"}
+        - {at: 4.2, do: pin, lonlat: [-70.3, -18.48], label: "Arica: Chile", color: accent}
+        - {at: 5.6, do: pin, lonlat: [-70.25, -18.0], label: "Tacna: Peru", color: red}
+  - narration: "Look at what Chile gained in the north. Roughly {lit_k} thousand square kilometers from Bolivia, and about {tar_k} thousand from Peru."
+    visual:
+      <<: *sa
+      headline: "What changed"
+      camera: [{at: 0, lonlat: [-70.0, -18.6], zoom: 2.4}, {at: 0.3, view: chile_north, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0, do: fill, select: {name: Peru}, color: red}
+        - {at: 0.5, do: fill, select: *lit, color: yellow, label: "≈{lit_k}k km² from Bolivia"}
+        - {at: 3.0, do: fill, select: *tar, color: teal, label: "≈{tar_k}k km² from Peru"}
+  - narration: "Together, that's about {north_pct} percent of Chile today. And that's how the long country got even longer."
+    visual:
+      <<: *sa
+      headline: "Even longer"
+      pip: wow
+      camera: [{at: 0, view: chile_north}, {at: 1.5, view: chile, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0, do: fill, select: *lit, color: yellow}
+        - {at: 0, do: fill, select: *tar, color: teal}
+        - {at: 0.6, do: count, value: "{north_pct}", suffix: "%", sub: "of Chile today", pos: right, y: 280, size: 140}
+
+  - narration: "Peru lost land too, but it kept most of its long coastline. Now, a quick quiz: after this war, which country had no coast left at all?"
+    visual:
+      <<: *sa
+      headline: "Quick quiz"
+      pip: think
+      camera: [{at: 0, view: chile}, {at: 0.5, view: bolivia_region, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: fill, select: {name: Peru}, color: red, label: "Peru keeps its coast", dy: 90}
+        - {at: 4.5, do: card, kicker: "QUICK QUIZ", title: "Who lost the sea?", sub: "Think about it...", size: 100}
+
+  # ================= Bolivia =================
+  - chapter: "A country without a coast"
+    narration: "For Bolivia, losing the war had a huge cost."
+    visual:
+      <<: *sa
+      headline: "Bolivia today"
+      camera: [{at: 0, view: chile}, {at: 0.5, view: south_america, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: fill, select: {name: Bolivia}, color: green, label: "Bolivia"}
+  - narration: "It lost its entire coastline. Today, only Bolivia and Paraguay have no coast at all in South America."
+    visual:
+      <<: *sa
+      headline: "No coast"
+      pip: think
+      camera: [{at: 0, view: south_america}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green, label: "Bolivia"}
+        - {at: 3.0, do: fill, select: {name: Paraguay}, color: purple, label: "Paraguay"}
+  - narration: "Imagine if your country used to have beaches and ports, and then suddenly it didn't."
+    visual:
+      <<: *sa
+      headline: "Imagine losing the sea"
+      camera: [{at: 0, view: south_america}, {at: 1.0, view: bolivia_region, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 1.5, do: route, points: [[-68.15, -16.5], [-70.4, -23.65]], dur: 2.0, color: white, width: 6, label: "The old way to the sea"}
+  - narration: "Bolivia never forgot. It still has a navy, which sails on Lake Titicaca and on big rivers. And every year, it marks a Day of the Sea."
+    visual:
+      <<: *sa
+      headline: "A navy without a sea"
+      pip: wow
+      camera: [{at: 0, view: bolivia_region}, {at: 2.5, lonlat: [-69.2, -16.0], zoom: 2.2, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 3.5, do: pin, lonlat: [-69.4, -15.9], label: "Lake Titicaca", color: blue}
+        - {at: 6.5, do: label, lonlat: [-66.5, -17.3], text: "Day of the Sea", color: white}
+  - narration: "Its sailors also patrol big rivers that flow toward the Amazon, to stop smugglers."
+    visual:
+      <<: *sa
+      headline: "River patrols"
+      camera: [{at: 0, lonlat: [-69.2, -16.0], zoom: 2.2}, {at: 0.3, view: bolivia_region, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 1.0, do: route, points: [[-65.0, -17.0], [-65.4, -13.5], [-65.3, -10.8]], dur: 2.5, color: blue, width: 6, label: "Rivers to the Amazon"}
+  - narration: "In {icj_file}, Bolivia took the question to the International Court of Justice, the world's top court for arguments between countries."
+    visual:
+      <<: *sa
+      headline: "To the world court"
+      camera: [{at: 0, lonlat: [-69.2, -16.0], zoom: 2.2}, {at: 0.3, view: bolivia_region, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0.4, do: year, value: "{icj_file}", sub: "Case filed"}
+        - {at: 4.0, do: card, kicker: "THE HAGUE", title: "International Court of Justice", sub: "Bolivia v. Chile", size: 80}
+  - narration: "Bolivia asked the court to make Chile negotiate a way to the ocean."
+    visual:
+      <<: *sa
+      headline: "The question"
+      pip: think
+      camera: [{at: 0, view: bolivia_region}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0.5, do: route, points: [[-68.15, -16.5], [-70.3, -18.48]], dur: 2.0, color: yellow, width: 6, label: "A way to the sea?"}
+  - narration: "In {icj_year}, the court gave its answer. Chile did not have to negotiate."
+    visual:
+      <<: *sa
+      headline: "The ruling"
+      camera: [{at: 0, view: bolivia_region}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0.3, do: year, value: "{icj_year}", sub: "Ruling"}
+        - {at: 2.6, do: label, lonlat: [-71.5, -21], text: "No obligation to negotiate", color: white}
+  - narration: "So the border stays where it is. But for many Bolivians, the sea is still a big topic today."
+    visual:
+      <<: *sa
+      headline: "Still a big topic"
+      camera: [{at: 0, view: bolivia_region}, {at: 1.5, view: south_america, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 0.5, do: outline, select: {name: Bolivia}, color: white}
+
+  # ================= Beyond the mainland =================
+  - chapter: "Chile beyond the mainland"
+    narration: "Before we wrap up, here's a bonus. Chile isn't only that long, thin strip. It also reaches far out into the ocean."
+    visual:
+      <<: *sa
+      headline: "Bonus: Chile at sea"
+      pip: wow
+      camera: [{at: 0, view: south_america}, {at: 2.5, view: pacific_chile, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+  - narration: "Way out in the Pacific sits Easter Island, which the local people call Rapa Nui. Chile took control of it in {easter_year}."
+    visual:
+      <<: *sa
+      headline: "Easter Island (Rapa Nui)"
+      camera: [{at: 0, view: pacific_chile}, {at: 1.5, lonlat: [-109.35, -27.12], zoom: 2.0, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 1.0, do: pin, lonlat: [-109.35, -27.12], label: "Easter Island", color: white}
+        - {at: 4.5, do: year, value: "{easter_year}", sub: "Part of Chile"}
+  - narration: "On a map, it's so small you can barely see it. So let's zoom right in."
+    visual:
+      <<: *sa
+      headline: "Tiny dot, big story"
+      pip: wow
+      camera: [{at: 0, lonlat: [-109.35, -27.12], zoom: 2.0}, {at: 0.4, lonlat: [-109.35, -27.12], zoom: 30.0, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+  - narration: "The nearest point of mainland Chile is about {easter_km} kilometers away. That's a really long trip for a tiny island."
+    visual:
+      <<: *sa
+      headline: "Far, far away"
+      camera: [{at: 0, lonlat: [-109.35, -27.12], zoom: 30.0}, {at: 0.3, view: pacific_chile, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0, do: pin, lonlat: [-109.35, -27.12], label: "Easter Island", color: white}
+        - {at: 1.0, do: route, points: [[-109.35, -27.12], [-71.6, -33.0]], dur: 2.5, color: yellow, width: 6, label: "{easter_km} km"}
+  - narration: "The island is famous for its giant stone statues, called moai. Researchers have counted {moai} of them, on the island and in museums."
+    visual:
+      <<: *sa
+      headline: "The moai"
+      pip: wow
+      camera: [{at: 0, view: pacific_chile}, {at: 0.5, lonlat: [-109.35, -27.12], zoom: 20.0, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0.6, do: pin, lonlat: [-109.35, -27.12], label: "Rapa Nui", color: white}
+        - {at: 3.4, do: count, value: "{moai}", sub: "moai statues counted", pos: right, y: 280, size: 140}
+  - narration: "Chile also looks south, across the stormy sea, toward the icy continent of Antarctica."
+    visual:
+      type: anim
+      proj: antarctic_laea
+      headline: "Looking south"
+      camera: [{at: 0, view: antarctic_chile, zoom: 0.7}, {at: 0.5, view: antarctic_chile, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 1.5, do: label, lonlat: [-60, -78], text: "Antarctica", color: white}
+  - narration: "In {antarctic_year}, Chile claimed a slice of Antarctica, shaped like a giant wedge."
+    visual:
+      type: anim
+      proj: antarctic_laea
+      headline: "A slice of ice"
+      camera: [{at: 0, view: antarctic_chile}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0.3, do: year, value: "{antarctic_year}", sub: "Chile's claim"}
+        - {at: 1.5, do: area, points: [[-90, -60], [-53, -60], [-53, -89.9], [-90, -89.9]], color: accent, alpha: 170, label: "Chile's claim"}
+  - narration: "But Argentina and the United Kingdom claim parts of the very same area. Their slices overlap."
+    visual:
+      type: anim
+      proj: antarctic_laea
+      headline: "Overlapping claims"
+      pip: think
+      camera: [{at: 0, view: antarctic_chile}, {at: 1.0, view: antarctic_chile, zoom: 1.15, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0, do: area, points: [[-90, -60], [-53, -60], [-53, -89.9], [-90, -89.9]], color: accent, alpha: 170}
+        - {at: 0.8, do: fill, select: {name: Argentina}, color: blue, label: "Argentina"}
+        - {at: 2.2, do: label, lonlat: [-60, -73], text: "Argentina + UK claim here too", color: white}
+  - narration: "So in {ant_treaty}, countries signed the Antarctic Treaty. It keeps the whole continent for science and peace, and it freezes these claims."
+    visual:
+      type: anim
+      proj: antarctic_laea
+      headline: "The Antarctic Treaty"
+      camera: [{at: 0, view: antarctic_chile, zoom: 1.15}, {at: 0.5, view: antarctic_chile, zoom: 0.8, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0, do: area, points: [[-90, -60], [-53, -60], [-53, -89.9], [-90, -89.9]], color: accent, alpha: 170}
+        - {at: 0.3, do: year, value: "{ant_treaty}", sub: "Antarctic Treaty"}
+        - {at: 3.5, do: label, lonlat: [0, -82], text: "Science + peace", color: teal}
+  - narration: "Under the treaty, no country can use Antarctica for military activity. It's a place for research."
+    visual:
+      type: anim
+      proj: antarctic_laea
+      headline: "No military activity"
+      camera: [{at: 0, view: antarctic_chile, zoom: 0.8}, {at: 1.0, view: antarctic_chile, zoom: 0.95, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0, do: area, points: [[-90, -60], [-53, -60], [-53, -89.9], [-90, -89.9]], color: accent, alpha: 170}
+        - {at: 1.2, do: label, lonlat: [-20, -80], text: "Research only", color: teal}
+  - narration: "Nobody can make a new claim, and nobody can grow an old one. So for now, these arguments are literally on ice."
+    visual:
+      type: anim
+      proj: antarctic_laea
+      headline: "Arguments on ice"
+      pip: happy
+      camera: [{at: 0, view: antarctic_chile, zoom: 0.8}]
+      steps:
+        - {at: 0, do: fill, select: {name: Chile}, color: accent}
+        - {at: 0, do: area, points: [[-90, -60], [-53, -60], [-53, -89.9], [-90, -89.9]], color: accent, alpha: 170}
+        - {at: 0.5, do: outline, select: {name: Chile}, color: white}
+        - {at: 2.8, do: label, lonlat: [-70, -75], text: "Claims frozen", color: blue}
+
+  # ================= Recap =================
+  - chapter: "So, why is Chile so long?"
+    narration: "So, let's put it all together. Why is Chile so long?"
+    visual:
+      <<: *sa
+      camera: [{at: 0, view: south_america}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: card, kicker: "RECAP", title: "Why is Chile so long?"}
+  - narration: "In the east, the Andes stand like a wall, and the border follows their highest peaks."
+    visual:
+      <<: *sa
+      headline: "East: the Andes"
+      camera: [{at: 0, view: chile}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.3, do: fill, select: {name: Argentina}, color: blue}
+        - {at: 1.0, do: route, points: [[-68.5, -22], [-69.5, -27], [-70.0, -32.7], [-71.0, -38.5], [-72, -45], [-73, -50]], dur: 3.0, color: white, width: 8, label: "Andes"}
+  - narration: "In the west, there's the Pacific Ocean."
+    visual:
+      <<: *sa
+      headline: "West: the Pacific"
+      camera: [{at: 0, view: chile}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.4, do: label, lonlat: [-77, -38], text: "Pacific Ocean", color: teal}
+  - narration: "In the north, a war over a rich desert pushed the border further up the map."
+    visual:
+      <<: *sa
+      headline: "North: the war"
+      camera: [{at: 0, view: chile}, {at: 0.8, view: chile_north, dur: 2.2}]
+      steps:
+        - {at: 0, do: fill, select: *chlold, color: accent}
+        - {at: 0.5, do: fill, select: *lit, color: yellow}
+        - {at: 1.0, do: fill, select: *tar, color: teal}
+        - {at: 2.0, do: year, value: "{war_start}", sub: "War of the Pacific"}
+  - narration: "And in the middle, the country began around Santiago and grew along the coast."
+    visual:
+      <<: *sa
+      headline: "Middle: where it began"
+      camera: [{at: 0, view: chile_north}, {at: 0.4, view: chile_central, dur: 2.2}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 1.5, do: pin, lonlat: [-70.65, -33.45], label: "Santiago", color: white}
+  - narration: "Mountains on one side, ocean on the other, and history stretching it at the ends. That's how you get a country {chl_len} kilometers long, but only about {chl_w} kilometers wide."
+    visual:
+      <<: *sa
+      headline: "Long and thin"
+      pip: happy
+      camera: [{at: 0, view: chile_central}, {at: 0.5, view: chile, dur: 2.5}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 3.5, do: count, value: "{chl_len}", suffix: " km", sub: "long", pos: right, y: 240, size: 130}
+        - {at: 7.0, do: count, value: "{chl_w}", suffix: " km", sub: "wide", pos: left, y: 560, size: 110}
+  - narration: "Next time you look at a map, pick any border and ask: why is it right here? There's almost always a story."
+    visual:
+      <<: *ee
+      headline: "Every border has a story"
+      pip: happy
+      camera: [{at: 0, view: americas}, {at: 0.5, view: world, dur: 3.0}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 2.0, do: fill, select: {name: Bolivia}, color: green}
+        - {at: 3.0, do: fill, select: {name: Italy}, color: teal}
+        - {at: 4.0, do: fill, select: {name: Indonesia}, color: purple}
+  - narration: "If you liked this story, subscribe. A new map story drops here every day."
+    visual:
+      <<: *ee
+      headline: "New map story every day"
+      pip: happy
+      camera: [{at: 0, view: world}]
+      steps:
+        - {at: 0, do: fill, select: *chl, color: accent}
+        - {at: 0.5, do: card, kicker: "MAPWISE", title: "Subscribe for daily map stories", size: 84}
+
+lang_id:
+  title: "Kenapa Chile sangat panjang? Gunung, gurun, dan perang yang membentuknya"
+  description: >
+    Chile panjangnya sekitar {chl_len} km tetapi lebarnya rata-rata hanya sekitar {chl_w} km. Kenapa? Cerita animasi ini
+    mengikuti Andes, Gurun Atacama, dan Perang Pasifik ({war_start}-{war_end}), perang yang membuat Bolivia kehilangan
+    pantainya. Dibuat sederhana untuk penonton umur 10 tahun ke atas.
+  narration:
+    - "Lihat negara ini. Bentuknya seperti mi yang sangat panjang dan tipis. Inilah Chile."
+    - "Dari ujung atas ke bawah, Chile sekitar {chl_len} kilometer. Tapi rata-rata lebarnya hanya sekitar {chl_w} kilometer."
+    - "Letakkan di atas Eropa dengan ukuran aslinya, dan ia membentang dari {chl_on_eur_n} sampai {chl_on_eur_s}, di Afrika."
+    - "Jadi, bagaimana sebuah negara bisa punya bentuk seaneh ini?"
+    - "Jawabannya campuran gunung raksasa, gurun yang sangat kering, dan perang yang mengubah peta. Kita bahas satu per satu."
+    - "Di akhir video ini, kamu akan tahu ceritanya. Dan kamu tidak akan melihat peta ini dengan cara yang sama lagi."
+    - "Pertama, kita ukur dengan benar. Kita bandingkan panjang dan lebarnya."
+    - "Kenalan dengan tetangganya. Peru di utara, Bolivia di timur laut, dan Argentina di sepanjang sisi timur."
+    - "Artinya Chile sekitar {chl_r} kali lebih panjang daripada lebarnya. Kalau Chile pensil, pensilnya kurus sekali."
+    - "Tebak dulu sebelum bagian berikutnya. Apakah Chile lebih panjang atau lebih pendek dari lebar Amerika Serikat? Tebak sekarang."
+    - "Sekarang yang seru. Kita angkat Chile, putar ke samping, dan taruh melintang di Amerika Serikat."
+    - "Lebar Amerika Serikat sekitar {usa_w} kilometer, dari pantai Pasifik ke pantai Atlantik. Dan Chile? Hampir sepanjang itu."
+    - "Tapi ini kejutannya. Luas Chile hanya sekitar {chl_usa_pct} persen dari luas negara-negara bagian ini. Panjang, ya. Besar, tidak juga."
+    - "Jadi pertanyaan besarnya: apa yang membuat Chile tetap tipis? Kita mulai dari timur."
+    - "Lihat garis panjang di sisi timur Chile? Itu Pegunungan Andes."
+    - "Andes adalah pegunungan terpanjang di daratan mana pun. Bayangkan tembok raksasa dari batu dan salju."
+    - "Puncak tertingginya bernama Aconcagua, tingginya sekitar {aconcagua_m} meter. Letaknya tepat di seberang perbatasan, di Argentina."
+    - "Gunung setinggi ini sangat sulit diseberangi. Lama sekali, ia berfungsi seperti pagar raksasa antara Chile dan tetangganya."
+    - "Pada {treaty_1881}, Chile dan Argentina sepakat soal aturan sederhana untuk perbatasan mereka."
+    - "Garisnya mengikuti puncak-puncak tertinggi yang membagi aliran air. Hujan yang mengalir ke barat menuju Chile, yang ke timur menuju Argentina."
+    - "Jadi di satu sisi, Chile punya pegunungan. Di sisi lain, ada Samudra Pasifik."
+    - "Terjepit di antara keduanya, Chile bisa tumbuh memanjang. Tapi tidak pernah bisa melebar."
+    - "Sekarang, kita terbang ke ujung utara Chile."
+    - "Ini Gurun Atacama. Membentang sepanjang sekitar {atacama_km} kilometer di Chile utara."
+    - "Ini gurun terkering di Bumi, di luar wilayah kutub yang beku."
+    - "Beberapa stasiun cuaca di sana tidak pernah mencatat setetes hujan pun. Tidak sekali pun."
+    - "Ilmuwan bahkan menduga sebagian wilayahnya mungkin tidak mendapat hujan berarti dari {rain_from} sampai {rain_to}."
+    - "Hampir tidak ada yang tumbuh di sana. Tapi di bawah tanahnya ada sesuatu yang berharga: nitrat, garam untuk pupuk dan bahan peledak."
+    - "Petani di seluruh dunia menginginkannya, jadi harganya mahal. Ingat garam ini. Ia akan memicu perang."
+    - "Tapi sebelum perang, kita mundur lebih jauh. Chile tidak dimulai di gurun. Ia dimulai di tengah."
+    - "Pada {santiago_year}, penakluk Spanyol bernama Pedro de Valdivia mendirikan kota di sini. Namanya Santiago."
+    - "Sungai mengalir turun dari pegunungan di sekitarnya, jadi tanahnya cocok untuk bertani. Orang menetap dan koloninya berkembang."
+    - "Pada {indep_year}, Chile menyatakan merdeka dari Spanyol dan menjadi negara sendiri."
+    - "Sampai sekarang, Santiago adalah jantung Chile. Dari sekitar {chl_pop} juta penduduk, lebih dari sepertiga tinggal di wilayahnya."
+    - "Dari bagian tengah ini, Chile menyebar di sepanjang pantai. Dan di utara, keadaan mulai memanas."
+    - "Dulu, petanya berbeda. Wilayah Chile berakhir kira-kira di sini."
+    - "Di utaranya, Bolivia punya jalur pantai sendiri, dengan pelabuhan di Samudra Pasifik."
+    - "Kedua negara sepakat perbatasannya di paralel {parallel}, garis khayal yang melingkari bumi."
+    - "Lebih ke utara lagi, tanah di sekitar Tarapacá milik Peru."
+    - "Di gurun ini, perusahaan Chile menambang nitrat. Bisnisnya sangat besar."
+    - "Lalu, pada Februari {tax_year}, Bolivia menaikkan pajak untuk sebuah perusahaan tambang Chile. Chile memprotes, dan perselisihan membesar."
+    - "Pada {war_start}, itu berubah menjadi perang. Chile melawan Bolivia dan Peru sekaligus. Namanya Perang Pasifik."
+    - "Pertempuran berlangsung sampai {war_end}. Saat berakhir, Chile menang, dan peta akan berubah."
+    - "Pada {ancon_year}, Peru menyerahkan wilayah Tarapacá kepada Chile."
+    - "Bolivia menandatangani gencatan senjata pada {truce_year}. Lalu pada {peace_year}, perjanjian damai meresmikan perbatasan baru. Seluruh pantai Bolivia kini milik Chile."
+    - "Bagian terakhir datang pada {lima_year}. Perjanjian baru memutuskan Arica tetap milik Chile, dan Tacna kembali ke Peru."
+    - "Lihat yang didapat Chile di utara. Kira-kira {lit_k} ribu kilometer persegi dari Bolivia, dan sekitar {tar_k} ribu dari Peru."
+    - "Totalnya sekitar {north_pct} persen dari Chile hari ini. Begitulah negara panjang ini jadi makin panjang."
+    - "Peru juga kehilangan wilayah, tapi masih memegang sebagian besar pantainya yang panjang. Sekarang kuis cepat: setelah perang ini, negara mana yang tidak punya pantai sama sekali?"
+    - "Bagi Bolivia, kalah perang berarti kehilangan besar."
+    - "Ia kehilangan seluruh pantainya. Sekarang, di Amerika Selatan hanya Bolivia dan Paraguay yang tidak punya pantai sama sekali."
+    - "Bayangkan kalau negaramu dulu punya pantai dan pelabuhan, lalu tiba-tiba tidak punya."
+    - "Bolivia tidak pernah lupa. Ia masih punya angkatan laut yang berlayar di Danau Titicaca dan sungai-sungai besar. Dan tiap tahun ada Hari Laut."
+    - "Pelautnya juga berpatroli di sungai-sungai besar yang mengalir ke Amazon, untuk menghentikan penyelundup."
+    - "Pada {icj_file}, Bolivia membawa masalah ini ke Mahkamah Internasional, pengadilan tertinggi dunia untuk perselisihan antarnegara."
+    - "Bolivia meminta mahkamah mewajibkan Chile merundingkan jalan ke laut."
+    - "Pada {icj_year}, mahkamah memberi jawaban. Chile tidak wajib berunding."
+    - "Jadi perbatasannya tetap. Tapi bagi banyak orang Bolivia, laut masih jadi topik besar sampai hari ini."
+    - "Sebelum selesai, ini bonusnya. Chile bukan cuma jalur panjang dan tipis itu. Ia juga menjangkau jauh ke tengah laut."
+    - "Jauh di Pasifik ada Pulau Paskah, yang oleh penduduknya disebut Rapa Nui. Chile menguasainya pada {easter_year}."
+    - "Di peta, pulaunya sangat kecil sampai hampir tidak terlihat. Jadi mari kita perbesar."
+    - "Titik terdekat daratan utama Chile sekitar {easter_km} kilometer jauhnya. Perjalanan yang sangat jauh untuk pulau sekecil itu."
+    - "Pulau ini terkenal dengan patung batu raksasanya, moai. Peneliti sudah menghitung {moai} patung, di pulau dan di museum."
+    - "Chile juga memandang ke selatan, melintasi laut yang ganas, ke benua es Antarktika."
+    - "Pada {antarctic_year}, Chile mengklaim sepotong Antarktika, bentuknya seperti irisan raksasa."
+    - "Tapi Argentina dan Inggris juga mengklaim sebagian wilayah yang sama. Irisan mereka tumpang tindih."
+    - "Maka pada {ant_treaty}, negara-negara menandatangani Traktat Antarktika. Benua itu dijaga untuk sains dan perdamaian, dan klaim-klaim ini dibekukan."
+    - "Menurut traktat itu, tidak ada negara yang boleh memakai Antarktika untuk kegiatan militer. Tempat ini untuk penelitian."
+    - "Tidak ada yang boleh membuat klaim baru, dan tidak ada yang boleh memperbesar klaim lama. Jadi untuk sekarang, perdebatannya benar-benar membeku."
+    - "Jadi, mari kita satukan semuanya. Kenapa Chile sangat panjang?"
+    - "Di timur, Andes berdiri seperti tembok, dan perbatasannya mengikuti puncak tertingginya."
+    - "Di barat, ada Samudra Pasifik."
+    - "Di utara, perang memperebutkan gurun yang kaya mendorong perbatasan lebih jauh ke atas peta."
+    - "Dan di tengah, negara ini dimulai di sekitar Santiago lalu tumbuh di sepanjang pantai."
+    - "Gunung di satu sisi, laut di sisi lain, dan sejarah yang menariknya di kedua ujung. Itulah negara sepanjang {chl_len} kilometer, tapi lebarnya hanya sekitar {chl_w} kilometer."
+    - "Lain kali kamu melihat peta, pilih satu perbatasan dan tanya: kenapa ada di sini? Hampir selalu ada ceritanya."
+    - "Kalau kamu suka cerita ini, subscribe. Cerita peta baru tayang di sini setiap hari."

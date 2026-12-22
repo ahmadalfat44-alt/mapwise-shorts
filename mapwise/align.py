@@ -177,7 +177,7 @@ def wer(ref: str, hyp_words: list[str]) -> dict:
         n_err += max(a1 - a0, b1 - b0)
         src_words = sorted({rw[ro[k]] for k in range(a0, a1)}) if a1 > a0 else []
         errs.append({"type": tag, "script": " ".join(rt[a0:a1]), "heard": " ".join(ht[b0:b1]),
-                     "script_words": src_words,
+                     "script_words": src_words, "context": " ".join(rt[max(0, a0 - 5):a1 + 5]),
                      "proper_noun": any(re.sub(r"[^\w'-]", "", w).replace("'s", "").lower() in lex
                                         for w in src_words)})
     return {"wer": round(n_err / max(1, len(rt)), 4), "ref_tokens": len(rt), "errors": errs}

@@ -23,7 +23,7 @@ permissions:
 
 concurrency:
   group: blender-render-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   plan:

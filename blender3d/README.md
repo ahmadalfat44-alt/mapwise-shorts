@@ -22,6 +22,12 @@ Kamera berupa kunci waktu `t` (detik), digerakkan halus di antaranya. Koordinat 
 |---|---|---|---|
 | `globe` | `lon`, `lat`, `dist` (jari-jari bumi dari pusat), `look_lon`, `look_lat`, `look` (0 pusat bumi, 1 permukaan) | `lon`, `lat` | `route {points, draw}`, `markers` |
 | `terrain` | `bearing` (arah kamera dari titik pusat), `dist_km`, `height_km` | `azimuth`, `elevation` | `center`, `zoom`, `tiles`, `snowline`, `exaggeration`, `markers`, `imagery`, `look_below_km`, `haze_start`, `sky_top` |
+| `climber` | `bearing` (0 = tepat di belakang pendaki), `dist`, `height`, `shift`, `tilt` (meter) | `azimuth`, `elevation` | `center` (titik pandang), `above_m`, `look_at`, `lens`, `fstop`, `start`, plus pilihan `terrain` |
+
+`climber` = satu pendaki 3D berjalan di punggungan salju buatan, menghadap medan asli. Orangnya bukan tokoh nyata, jadi `note`
+wajib menyebut reconstruction. Bentuk tubuh dari MakeHuman (paket Ubuntu 1.1.1, diunduh saat render dan dicek sha256, tidak
+disimpan di repo; pengembangnya menyatakan aset inti [CC0](https://static.makehumancommunity.org/makehuman/faq/are_makehuman_files_free.html)).
+Pakaian, ransel, dan gerak langkah dibuat dengan kode di `person.py`.
 
 `imagery` = daftar nama citra Sentinel-2 L2A satu tanggal yang menutup seluruh area (pilih awan mendekati 0%). Arah `sun`
 disamakan dengan matahari saat pemotretan supaya bayangan di citra dan bayangan 3D searah. Kreditnya wajib tampil.

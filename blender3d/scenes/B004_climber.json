@@ -1,0 +1,64 @@
+{
+ "id": "B004_climber",
+ "template": "climber",
+ "duration": 6,
+ "samples": 16,
+ "note": "3D reconstruction. The climber and the snow ridge are illustrative. Everest: real elevation and satellite data.",
+ "sources": [
+  "Terrain Tiles on AWS (Mapzen/Tilezen; SRTM and others)",
+  "Contains modified Copernicus Sentinel data 2023",
+  "MakeHuman base mesh"
+ ],
+ "imagery": [
+  "S2A_45RVL_20231113_0_L2A",
+  "S2A_45RVM_20231113_0_L2A",
+  "S2A_45RWL_20231113_0_L2A",
+  "S2A_45RWM_20231113_0_L2A"
+ ],
+ "center": [
+  86.838,
+  28.012
+ ],
+ "look_at": [
+  86.925,
+  27.988
+ ],
+ "above_m": 60,
+ "sun": {
+  "azimuth": 175,
+  "elevation": 34
+ },
+ "haze_start": 0.28,
+ "sky_top": [
+  0.03,
+  0.09,
+  0.27
+ ],
+ "lens": 26,
+ "fstop": 2.8,
+ "start": 6,
+ "camera": [
+  {
+   "t": 0,
+   "bearing": 34,
+   "dist": 3.7,
+   "height": 0.55,
+   "shift": -0.5,
+   "tilt": 0.35
+  },
+  {
+   "t": 6,
+   "bearing": 20,
+   "dist": 2.9,
+   "height": 0.6,
+   "shift": -0.7,
+   "tilt": 0.45
+  }
+ ],
+ "markers": [
+  [
+   86.925,
+   27.988
+  ]
+ ]
+}

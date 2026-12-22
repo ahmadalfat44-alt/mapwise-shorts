@@ -45,6 +45,14 @@ def test_exaggeration_needs_label():
     sp.validate({**s, "exaggeration": 2, "note": "Relief exaggerated 2x."})
 
 
+def test_climber_needs_reconstruction_label():
+    s = json.loads((B / "scenes" / "B004_climber.json").read_text())
+    with pytest.raises(sp.SpecError, match="reconstruction"):
+        sp.validate({**s, "note": "Climber on Everest."})
+    with pytest.raises(sp.SpecError, match="look_at"):
+        sp.validate({**s, "look_at": None})
+
+
 def test_imagery_needs_credit_and_valid_name():
     s = json.loads((B / "scenes" / "B002_everest.json").read_text())
     with pytest.raises(sp.SpecError, match="Copernicus Sentinel"):

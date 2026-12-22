@@ -8,6 +8,7 @@ from pathlib import Path
 TEMPLATES = {
     "globe": {"lon", "lat", "dist", "look_lon", "look_lat", "look"},
     "terrain": {"bearing", "dist_km", "height_km"},
+    "climber": {"bearing", "dist", "height", "shift", "tilt"},
 }
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
@@ -61,6 +62,10 @@ def validate(s: dict) -> dict:
                 _lonlat(p, f"route.points[{i}]", err)
     else:
         _lonlat(s.get("center"), "center", err)
+        if tpl == "climber":
+            _lonlat(s.get("look_at"), "look_at", err)
+            if "reconstruction" not in s.get("note", "").lower():
+                err.append("climber: 'note' wajib menyebut reconstruction, orangnya buatan")
         if not {"azimuth", "elevation"} <= set(s.get("sun", {})):
             err.append("sun: butuh azimuth dan elevation")
         s.setdefault("zoom", 11)

@@ -25,6 +25,7 @@ LIMITS = {
     "noise": 2.4,
     "geo_globe": 0.05,     # derajat
     "geo_terrain": 0.005,
+    "geo_climber": 0.01,
     "detik_per_frame": 90.0,
 }
 

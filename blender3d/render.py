@@ -16,12 +16,11 @@ from pathlib import Path
 import bpy
 import numpy as np
 from bpy_extras.object_utils import world_to_camera_view
-from mathutils import Vector
+from mathutils import Matrix, Vector
 
 import scene_spec as sp
 import textures as tx
 
-KM = 0.1    # terrain: 1 unit Blender = 10 km
 
 
 class Nodes:
@@ -205,12 +204,14 @@ class Globe:
 class Terrain:
     """Medan dari data elevasi asli, 1 unit = 10 km. Warna dari citra Sentinel-2, atau dari ketinggian dan kemiringan."""
 
+    KM = .1                          # 1 unit Blender = 10 km
+
     def __init__(self, s, cam, sun, world):
         self.s, self.cam = s, cam
         self.h, self.x0, self.y0 = tx.terrain(s)
         h, z, k = self.h, s["zoom"], s["tiles"]
         n0 = h.shape[0]
-        self.size = 40075.017 * math.cos(math.radians(s["center"][1])) / 2 ** z * k * KM
+        self.size = 40075.017 * math.cos(math.radians(s["center"][1])) / 2 ** z * k * self.KM
         self.ex = s["exaggeration"]
         path = tx.CACHE / f"{s['id']}_warna.jpg"
         if s.get("imagery"):
@@ -218,12 +219,12 @@ class Terrain:
             if not path.exists():
                 tx.satellite(s, self.x0, self.y0, path)
         else:
-            tx.terrain_albedo(h, self.size / KM * 1000 / n0, s.get("snowline", 5300), path)
+            tx.terrain_albedo(h, self.size / self.KM * 1000 / n0, s.get("snowline", 5300), path)
         step = 1 if n0 <= 1536 else 2
         g = h[::step, ::step]
         r = (np.arange(g.shape[0]) * step + .5) / n0          # pusat piksel
         u, d = np.meshgrid(r, r)
-        co = np.stack([(u - .5) * self.size, (.5 - d) * self.size, g / 1000 * KM * self.ex], -1)
+        co = np.stack([(u - .5) * self.size, (.5 - d) * self.size, g / 1000 * self.KM * self.ex], -1)
         m, n = material("medan")
         b = n("ShaderNodeBsdfPrincipled", ("Base Color", n.img(path)), ("Roughness", .85))
         sky = tuple(s.get("sky", (.42, .5, .66)))
@@ -239,15 +240,15 @@ class Terrain:
         sun.rotation_quaternion = (-frm).to_track_quat("-Z", "Y")
         w = Nodes(world.node_tree)
         up = w("ShaderNodeSeparateXYZ", (0, w("ShaderNodeTexCoord").outputs["Generated"])).outputs[2]
-        grad = w("ShaderNodeMix", (0, w.ramp(up, 0, .17, 0, 1)))                  # pucat di cakrawala, biru pekat di atas
+        grad = w("ShaderNodeMix", (0, w("ShaderNodeMapRange", (0, up), (1, -.03), (2, s.get("sky_fade", .2)), interpolation_type="SMOOTHERSTEP").outputs[0]))                  # pucat di cakrawala, biru pekat di atas
         grad.data_type = "RGBA"
         grad.inputs[6].default_value, grad.inputs[7].default_value = (*sky, 1), (*s.get("sky_top", (.05, .13, .34)), 1)
         w("ShaderNodeOutputWorld", (0, w("ShaderNodeBackground", (0, grad.outputs[2]), (1, .75)).outputs[0]))
         cam.data.lens = s.get("lens", 40)
         cam.data.clip_start = .01
         self.dots = []
-        for p in s["markers"]:
-            o = sphere("titik", s.get("marker_km", .25) * KM, 16, glow("titik", (1, .4, .08), 4))
+        for p in s["markers"] if s["template"] == "terrain" else []:
+            o = sphere("titik", s.get("marker_km", .25) * self.KM, 16, glow("titik", (1, .4, .08), 4))
             o.location = self.point(*p)
             self.dots.append(o)
 
@@ -257,7 +258,7 @@ class Terrain:
         if not (0 <= u < 1 and 0 <= d < 1):
             raise sp.SpecError(f"titik {lon},{lat} di luar area terrain")
         n = self.h.shape[0]
-        return Vector(((u - .5) * self.size, (.5 - d) * self.size, self.h[int(d * n), int(u * n)] / 1000 * KM * self.ex))
+        return Vector(((u - .5) * self.size, (.5 - d) * self.size, self.h[int(d * n), int(u * n)] / 1000 * self.KM * self.ex))
 
     def uv_lonlat(self, u, v):
         k = self.s["tiles"]
@@ -267,7 +268,146 @@ class Terrain:
         c = sp.camera_at(self.s, t)
         p = self.point(*self.s["center"])
         a = math.radians(c["bearing"])      # arah kamera dari titik pusat: 0 = utara, 90 = timur
-        aim(self.cam, p + Vector((math.sin(a) * c["dist_km"], math.cos(a) * c["dist_km"], c["height_km"])) * KM, p - Vector((0, 0, self.s.get("look_below_km", 0) * KM)))
+        aim(self.cam, p + Vector((math.sin(a) * c["dist_km"], math.cos(a) * c["dist_km"], c["height_km"])) * self.KM, p - Vector((0, 0, self.s.get("look_below_km", 0) * self.KM)))
+
+
+class Climber(Terrain):
+    """Pendaki 3D berjalan di punggungan salju buatan, menghadap `look_at` di medan asli. Satuan meter, pendaki di titik nol."""
+
+    KM = 1000
+
+    def __init__(self, s, cam, sun, world):
+        import person
+        self.m = Matrix()
+        super().__init__(s, cam, sun, world)
+        eye = super().point(*s["center"]) + Vector((0, 0, s.get("above_m", 60)))
+        d = super().point(*s["look_at"]) - eye
+        turn = Matrix.Rotation(math.atan2(d.x, d.y), 4, "Z")            # +Y lokal menghadap look_at
+        self.m = turn @ Matrix.Translation(-eye)
+        self.surface.data.transform(self.m)
+        sun.rotation_quaternion = turn.to_quaternion() @ sun.rotation_quaternion
+        cam.data.clip_start, cam.data.clip_end = .05, 3e5
+        cam.data.dof.use_dof, cam.data.dof.aperture_fstop = True, s.get("fstop", 2.8)
+        rng = np.random.default_rng(11)
+        self.bumps = [(rng.uniform(-1, 1, 2) * k, rng.uniform(0, 6.3), .05 / k ** .9) for k in (.35, .5, .8, 1.3, 2, 3.1) for _ in range(3)]
+        self.walk = person
+        bpy.context.scene.view_settings.exposure = .3
+        self.snow(s)
+        self.person = person.Person(self.ground, self.cloth())
+        self.flakes = self.drift(rng)
+
+    def ground(self, x, y):
+        z = .07 * y - .012 * x * x + .05 * x
+        for k, p, a in self.bumps:
+            z = z + a * np.sin(k[0] * x + k[1] * y * .6 + p)
+        far = np.maximum(np.hypot(x, y - 2) - 9, 0)                    # punggungan menurun di sekelilingnya
+        return z - .035 * far ** 1.7
+
+    def snow(self, s):
+        n = 900
+        q = np.linspace(-1, 1, n)
+        ax = 5 * q + 45 * q ** 5                                       # rapat di dekat pendaki, renggang di tepi
+        x, y = np.meshgrid(ax, ax + 1)
+        rng = np.random.default_rng(4)
+        z = self.ground(x, y)
+        for span, amp in ((24, .16), (7, .045)):                        # gundukan dalam ukuran meter, bukan ukuran petak
+            z = z + (self.lookup(tx.fbm(rng, 1024, 1024, 7, 4), x / span, y / span) - .5) * amp
+        self.xyz, self.trail = np.stack([x, y, z], -1).astype(np.float32), None
+        m, k = material("salju")
+        co = k("ShaderNodeTexCoord").outputs["Object"]
+        fine = k("ShaderNodeTexNoise", ("Vector", co), ("Scale", 38), ("Detail", 6)).outputs[0]
+        wave = k("ShaderNodeTexNoise", ("Vector", k("ShaderNodeMapping", ("Vector", co), ("Scale", (1.2, 5, 1))).outputs[0]), ("Scale", 2.2), ("Detail", 8)).outputs[0]
+        h = k.math("ADD", k.math("MULTIPLY", fine, .012), k.math("MULTIPLY", wave, .07))
+        nrm = k("ShaderNodeBump", ("Height", h), ("Strength", .8), ("Distance", 1)).outputs[0]
+        b = k("ShaderNodeBsdfPrincipled", ("Base Color", (.86, .89, .94, 1)), ("Roughness", .55), ("Normal", nrm))
+        k("ShaderNodeOutputMaterial", (0, b.outputs[0]))
+        self.bed = add(grid_mesh("salju", self.xyz, np.zeros((n, n, 2))), "salju", m)
+
+    @staticmethod
+    def lookup(a, u, v):
+        """Baca noise secara bilinear, diulang dengan cermin supaya tidak ada sambungan."""
+        k = a.shape[0] - 1
+        u, v = (np.abs((c + 1) % 2 - 1) * k for c in (u + .31, v + .47))
+        i, j = np.minimum(u.astype(int), k - 1), np.minimum(v.astype(int), k - 1)
+        p, q = u - i, v - j
+        return (a[j, i] * (1 - p) + a[j, i + 1] * p) * (1 - q) + (a[j + 1, i] * (1 - p) + a[j + 1, i + 1] * p) * q
+
+    def footprints(self, t):
+        """Jejak muncul saat kaki menapak: langkah ke-i mendarat pada i kali STEP_T."""
+        last = math.floor(t / self.walk.STEP_T + 1e-6)
+        if last == self.trail:
+            return
+        self.trail, co = last, self.xyz.copy()
+        for i in range(last - 16, last + 1):
+            fx, fy = (-.125 if i % 2 == 0 else .125), i * self.walk.STEP
+            r = np.hypot((co[..., 0] - fx) / .078, (co[..., 1] - fy - .03) / .175)
+            co[..., 2] += .02 * np.exp(-((r - 1.4) / .3) ** 2) - .05 * np.exp(-r ** 6)
+        self.bed.data.vertices.foreach_set("co", co.ravel())
+        self.bed.data.update()
+
+    def cloth(self):
+        def plain(name, color, rough=.6, metal=0.0, bump=0.0):
+            m, k = material(name)
+            b = k("ShaderNodeBsdfPrincipled", ("Base Color", (*color, 1)), ("Roughness", rough), ("Metallic", metal))
+            if bump:
+                nz = k("ShaderNodeTexNoise", ("Vector", k("ShaderNodeTexCoord").outputs["Object"]), ("Scale", 22), ("Detail", 6)).outputs[0]
+                k.t.links.new(k("ShaderNodeBump", ("Height", nz), ("Strength", .7), ("Distance", bump)).outputs[0], b.inputs["Normal"])
+            k("ShaderNodeOutputMaterial", (0, b.outputs[0]))
+            return m
+        mats = {n: plain(n, *v) for n, v in {
+            "dark": ((.022, .022, .026), .75, 0, .01), "boot": ((.035, .035, .04), .6, 0, .008), "mask": ((.03, .03, .035), .85, 0, .006),
+            "pack": ((.012, .05, .10), .7, 0, .03), "pack2": ((.02, .09, .15), .7, 0, .03), "mat": ((.42, .30, .03), .8, 0, .01),
+            "metal": ((.55, .56, .58), .3, .9), "lens": ((.05, .02, .01), .06, .8)}.items()}
+        m, k = material("jaket")
+        ring = k("ShaderNodeAttribute", attribute_name="ring").outputs["Fac"]
+        pos = k("ShaderNodeAttribute", attribute_name="pos").outputs["Vector"]
+        wob = k("ShaderNodeTexNoise", ("Vector", pos), ("Scale", 9), ("Detail", 3)).outputs[0]
+        s = k.math("ADD", k.math("MULTIPLY", ring, math.pi / .07), k.math("MULTIPLY", wob, .9))
+        puff = k.math("POWER", k.math("ABSOLUTE", k("ShaderNodeMath", (0, s), operation="SINE").outputs[0], 0), .45)
+        fold = k("ShaderNodeTexNoise", ("Vector", pos), ("Scale", 30), ("Detail", 5), ("Distortion", .8)).outputs[0]
+        fine = k("ShaderNodeBump", ("Height", fold), ("Strength", .8), ("Distance", .012)).outputs[0]
+        col = k("ShaderNodeMix", (0, puff), data_type="RGBA")
+        col.inputs[6].default_value, col.inputs[7].default_value = (.30, .03, .004, 1), (.80, .115, .012, 1)
+        b = k("ShaderNodeBsdfPrincipled", ("Base Color", col.outputs[2]), ("Roughness", .42), ("Normal", fine))
+        dis = k("ShaderNodeDisplacement", ("Height", puff), ("Midlevel", .6), ("Scale", .009)).outputs[0]
+        k("ShaderNodeOutputMaterial", (0, b.outputs[0]), (2, dis))
+        m.displacement_method = "BOTH"
+        return {**mats, "suit": m}
+
+    def drift(self, rng):
+        n = 300
+        self.fp = np.stack([rng.uniform(-7, 7, n), rng.uniform(-6, 9, n), rng.uniform(0, 1, n) ** 2 * .75], 1)
+        self.fv = np.stack([rng.uniform(-3.4, -2, n), rng.uniform(.2, .8, n), rng.uniform(-.25, .1, n)], 1)
+        r = rng.uniform(.0012, .003, n)[:, None, None]
+        self.fo = np.array([[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]], float)[None] * r
+        self.fo[:, 0] -= self.fv * .009                                 # memanjang searah angin, seperti kabur gerak
+        self.fo[:, 1] += self.fv * .009
+        f = np.array([[0, 2, 4], [2, 1, 4], [1, 3, 4], [3, 0, 4], [2, 0, 5], [1, 2, 5], [3, 1, 5], [0, 3, 5]])
+        me = bpy.data.meshes.new("serpih")
+        me.from_pydata(np.zeros((n * 6, 3)).tolist(), [], (f[None] + np.arange(n)[:, None, None] * 6).reshape(-1, 3).tolist())
+        m, k = material("serpih")
+        k("ShaderNodeOutputMaterial", (0, k("ShaderNodeBsdfPrincipled", ("Base Color", (.95, .96, 1, 1)), ("Roughness", .5)).outputs[0]))
+        return add(me, "serpih", m)
+
+    def point(self, lon, lat):
+        return self.m @ super().point(lon, lat)
+
+    def update(self, t):
+        c = sp.camera_at(self.s, t)
+        self.person.pose(t + self.s.get("start", 0))
+        self.footprints(t + self.s.get("start", 0))
+        at = Vector(self.person.at.tolist())
+        a = math.radians(c["bearing"])                                 # 0 = tepat di belakang pendaki, positif = dari kanan
+        pos = at + Vector((math.sin(a) * c["dist"], -math.cos(a) * c["dist"], c["height"]))
+        pos.z = max(pos.z, float(self.ground(pos.x, pos.y)) + .25)
+        aim(self.cam, pos, at + Vector((c["shift"], 6, c["tilt"])))
+        self.cam.data.lens = self.s.get("lens", 35)
+        self.cam.data.dof.focus_distance = (at - pos).length
+        p = self.fp + self.fv * t
+        lo, sz = np.array([-7, -6, -.2]), np.array([14, 15, 1.0])
+        p = (p - lo) % sz + lo + np.array(at)[None] * [0, 1, 1] - [0, 0, .9]
+        self.flakes.data.vertices.foreach_set("co", (p[:, None] + self.fo).astype(np.float32).ravel())
+        self.flakes.data.update()
 
 
 def read_back(scene3d, cam, s):
@@ -298,7 +438,7 @@ def read_back(scene3d, cam, s):
                     w = np.array([(1 - a) * (1 - b), a * (1 - b), a * b, (1 - a) * b])
                 q = (np.array([uv[i].uv[:] for i in li]) * (w / w.sum())[:, None]).sum(0)
                 r["got"] = [round(x, 4) for x in scene3d.uv_lonlat(*q)]
-                r["visible"] = (loc - scene3d.point(lon, lat)).length < .03
+                r["visible"] = (loc - scene3d.point(lon, lat)).length < getattr(scene3d, "KM", .1) * .3
         out.append(r)
     return out
 
@@ -322,7 +462,7 @@ def setup(s, scale):
     sc.camera = cam
     sun = add(bpy.data.lights.new("matahari", "SUN"), "matahari")
     sc.world = bpy.data.worlds.new("langit")
-    return {"globe": Globe, "terrain": Terrain}[s["template"]](s, cam, sun, sc.world), cam
+    return {"globe": Globe, "terrain": Terrain, "climber": Climber}[s["template"]](s, cam, sun, sc.world), cam
 
 
 def main():

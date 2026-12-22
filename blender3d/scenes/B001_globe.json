@@ -1,0 +1,15 @@
+{
+  "id": "B001_globe",
+  "template": "globe",
+  "duration": 5,
+  "samples": 12,
+  "note": "Clouds are illustrative. Approximate route.",
+  "sources": ["Natural Earth II (public domain)"],
+  "sun": {"lon": 25, "lat": 22},
+  "camera": [
+    {"t": 0, "lon": 28, "lat": 10, "dist": 4.6, "look_lon": 45, "look_lat": 15, "look": 0.05},
+    {"t": 5, "lon": 58, "lat": 30, "dist": 2.0, "look_lon": 66, "look_lat": 44, "look": 0.95}
+  ],
+  "route": {"points": [[71.58, 33.99], [61.5, 54.9], [60.3, 56.6]], "draw": [1.6, 4.4]},
+  "markers": [[71.58, 33.99], [60.3, 56.6]]
+}

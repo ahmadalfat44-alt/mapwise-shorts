@@ -27,3 +27,7 @@ research/facts/T*
 qc/approvals/T*
 publish/queue/T*
 previews/
+
+# tekstur dan hasil render Blender
+blender3d/cache/
+blender3d/out/

@@ -1,0 +1,15 @@
+{
+  "id": "B002_everest",
+  "template": "terrain",
+  "duration": 5,
+  "samples": 12,
+  "note": "Real elevation data. Surface colours are illustrative.",
+  "sources": ["Terrain Tiles on AWS (Mapzen/Tilezen; SRTM and others)"],
+  "center": [86.925, 27.988],
+  "sun": {"azimuth": 245, "elevation": 20},
+  "camera": [
+    {"t": 0, "bearing": 205, "dist_km": 30, "height_km": 5.5},
+    {"t": 5, "bearing": 235, "dist_km": 21, "height_km": 3.6}
+  ],
+  "markers": [[86.925, 27.988]]
+}

@@ -1,5 +1,5 @@
 # Rencana produksi 0033_tunguska
-Status: DRAF (render & QC lolos 2026-12-22; menunggu OK Alfath untuk video pertama alur baru)
+Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-22 lewat kartu keputusan -->
 
 Topik: Peristiwa Tunguska 1908 (fokus editorial #5 peristiwa tak terjelaskan, #8 misteri ilmiah). Short 9:16, 20-27 dtk.
 

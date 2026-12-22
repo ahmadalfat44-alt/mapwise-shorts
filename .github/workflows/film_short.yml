@@ -76,6 +76,15 @@ jobs:
       - name: Hapus kredensial
         if: always()
         run: rm -rf config
+      # MP4 final untuk repost TikTok/Reels (tools/crosspost.py mencarinya lewat commit "film-short: catatan run N").
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: renders-${{ github.run_id }}-${{ matrix.id }}
+          path: renders/draft/${{ matrix.id }}.mp4
+          retention-days: 14
+          if-no-files-found: ignore
+          compression-level: 0
       - name: Commit catatan
         if: always()
         run: |

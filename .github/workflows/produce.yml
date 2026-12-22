@@ -46,7 +46,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 90
     env:
       SHORTS_ROOT: ${{ github.workspace }}
       MAPWISE_ENCODER: x264
@@ -150,6 +150,29 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
+      - name: Contoh untuk pemilik (uji render, versi kecil ke branch mapwise-samples)
+        if: ${{ always() && inputs.test_only && inputs.id != '' && github.ref_name != 'main' }}
+        run: |
+          f="renders/draft/${{ inputs.id }}.mp4"
+          if [ ! -f "$f" ]; then echo "tidak ada render"; exit 0; fi
+          mkdir -p samples
+          ffmpeg -v error -y -i "$f" -vf scale=1280:-2 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 96k \
+            -movflags +faststart "samples/${{ inputs.id }}.mp4"
+          for s in 3 12 20 30 40 50; do
+            ffmpeg -v error -y -ss $s -i "$f" -frames:v 1 -vf scale=960:-2 -q:v 4 "samples/${{ inputs.id }}_$s.jpg" || true
+          done
+          cp qc/reports/${{ inputs.id }}*.json samples/ 2>/dev/null || true
+          cp logs/build_${{ inputs.id }}.json samples/ 2>/dev/null || true
+          ls -la samples
+          git config user.name "mapwise-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # ke branch terpisah mapwise-samples (bukan branch PR, tidak pernah main)
+          git checkout -q -B mapwise-samples
+          git add -f samples
+          git commit -q -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
+          git push -q -f origin mapwise-samples
+          git checkout -q -
+
       - name: Lembar kandidat footage ke branch uji
         if: ${{ inputs.candidates && github.ref_name != 'main' }}
         env:
@@ -190,4 +213,9 @@ jobs:
           git add publish/metadata publish/queue qc/reports qc/approvals qc/hold research/facts 2>/dev/null || true
           if git diff --cached --quiet; then echo "tidak ada perubahan"; exit 0; fi
           git commit -m "produce: catatan run ${{ github.run_id }}"
-          git pull --rebase -q && git push
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "::error::catatan run gagal di-push; jangan jalankan ulang sebelum catatannya masuk main"; exit 1

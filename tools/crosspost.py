@@ -498,8 +498,16 @@ def main() -> int:
                 print(f"\n===== {v} -> {p} =====\n{caption(meta, p)}")
         return 0
 
-    logged = set()
     bad = 0
+    for p in list(platforms):   # login dulu: token rusak bukan salah videonya, jadi tidak mengurangi jatah percobaan
+        try:
+            tt.login() if p == "tiktok" else ig.login(refresh=True)
+        except Exception as e:  # noqa: BLE001
+            say(f"{p}: login GAGAL, tidak ada video yang dicoba: {e}")
+            platforms.remove(p)
+            bad += 1
+    if not platforms:
+        return 1
     lines = ["| id | sumber video | TikTok | Instagram |", "|---|---|---|---|"]
     for v in vids:
         rec = record(v)
@@ -516,9 +524,6 @@ def main() -> int:
                 res[p] = "sudah"
                 continue
             try:
-                if p not in logged:
-                    tt.login() if p == "tiktok" else ig.login(refresh=True)
-                    logged.add(p)
                 out = tt.upload(mp4, caption(meta, p), cfg) if p == "tiktok" else ig.upload(mp4, caption(meta, p))
                 rec[p] = out
                 res[p] = {"inbox": "draf di inbox TikTok", "published": "tayang"}[out["status"]] + \
@@ -527,6 +532,10 @@ def main() -> int:
                     # Mode draf tidak membawa caption: tampilkan supaya tinggal copy ke app TikTok.
                     summary.append(f"\n### Caption TikTok untuk {v}\n\n```\n{caption(meta, 'tiktok')}\n```")
             except Exception as e:  # noqa: BLE001
+                if "spam_risk_too_many_pending_share" in str(e):   # 5 draf menunggu: coba lagi setelah pemilik posting
+                    say("TikTok: batas 5 draf belum diposting per 24 jam. Posting draf di app TikTok dulu.")
+                    res[p] = "ditunda: draf TikTok penuh"
+                    continue
                 prev = rec.get(p) or {}
                 rec[p] = {"status": "error", "error": str(e)[:300], "at": now(),
                           "attempts": prev.get("attempts", 0) + 1}

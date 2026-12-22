@@ -1,0 +1,29 @@
+{
+  "id": "L002_chile_long",
+  "youtube_video_id": "N4qklA6Zdnk",
+  "privacy": "public",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "public",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": null
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/N4qklA6Zdnk/edit",
+  "requested_privacy": "public",
+  "thumbnail": "gagal: HTTP 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": null,
+  "requested_publish_at": null,
+  "uploaded_at": "2026-12-21T10:38:13+00:00",
+  "sha256": "5b9ba63d842df68a4e204e4a591d4739a52cb0eb8ffe6ad89542c013099808ea"
+}

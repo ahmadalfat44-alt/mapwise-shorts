@@ -80,7 +80,26 @@ def sensitive(vid: str, meta: dict, add):
     val = hits or "tidak ada"
     if hits and ok_file.exists():
         val = hits + [f"disetujui pemilik: {ok_file.name}"]
+    elif hits and _history_ok(vid, hits):
+        ok = True
+        val = hits + ["izin tetap pemilik (automation.yaml long_history_ok): hanya istilah perang sejarah umum"]
     add("kebijakan", "topik sensitif (atau persetujuan .sensitive_ok)", ok, val, f"0 istilah dari {Path(src).name}")
+
+
+HISTORY_TERMS = {"war", "invasion", "invaded", "occupation", "occupied", "annexation", "annexed", "ceasefire"}
+
+
+def _history_ok(vid: str, hits: list[str]) -> bool:
+    """Video panjang sejarah (L...): boleh lolos tanpa .sensitive_ok bila pemilik menyalakan long_history_ok DAN semua
+    temuan hanya istilah perang umum (bukan nama konflik aktif, pemilu, atau wilayah sengketa di daftar)."""
+    if not vid.startswith("L"):
+        return False
+    cfg_p = ROOT / "automation.yaml"
+    cfg = (yaml.safe_load(cfg_p.read_text(encoding="utf-8")) or {}) if cfg_p.exists() else {}
+    if not cfg.get("long_history_ok"):
+        return False
+    return all(re.search(r"'(.+)' \(war_conflict\)$", h) and re.search(r"'(.+)' \(", h).group(1).lower() in HISTORY_TERMS
+               for h in hits)
 
 
 def disputed(build: dict, add):

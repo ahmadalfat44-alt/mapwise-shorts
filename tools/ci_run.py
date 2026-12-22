@@ -44,8 +44,33 @@ def pending() -> list[str]:
             continue
         if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
             continue
+        if (QUEUE / f"{vid}.intent.json").exists():   # upload sebelumnya terputus: cek Studio dulu, jangan dobel
+            print(f"lewati {vid}: hasil upload sebelumnya belum pasti (publish/queue/{vid}.intent.json)")
+            continue
         if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22): tanpa rencana produksi lengkap, tidak dibuat
             print(f"lewati {vid}: plans/{vid}.md belum 'Status: SIAP PRODUKSI'")
+            continue
+        out.append(vid)
+    return out
+
+
+def pending_long() -> list[str]:
+    """Video panjang animasi (L..., anim: true) yang belum diupload/ditahan. Satu per hari lewat workflow long."""
+    import yaml
+    out = []
+    for p in sorted(SPECS.glob("L*.yaml")):
+        vid = p.stem
+        if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
+            continue
+        if (QUEUE / f"{vid}.intent.json").exists():   # upload sebelumnya terputus: cek Studio dulu, jangan dobel
+            print(f"lewati {vid}: hasil upload sebelumnya belum pasti (publish/queue/{vid}.intent.json)")
+            continue
+        try:
+            if not (yaml.safe_load(p.read_text(encoding="utf-8")) or {}).get("anim"):
+                continue
+        except Exception:
+            continue
+        if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22) berlaku juga untuk video panjang
             continue
         out.append(vid)
     return out
@@ -138,15 +163,19 @@ def next_slot(slots: list[str], taken: set[datetime], after: datetime) -> dateti
 
 
 def maybe_schedule(vid: str, qc: dict) -> str | None:
-    """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC)."""
+    """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC).
+    Video panjang (L...) punya slot sendiri (long_public_slots_utc) dan tidak memakan slot Shorts."""
     from datetime import timedelta
     cfg = load_cfg()
+    is_long = vid.startswith("L")
     if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings") or not plan_ready(vid):
         return None
     if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
         return None
     taken, last = set(), datetime.now(timezone.utc)
     for r in QUEUE.glob("*.uploaded.json"):
+        if r.name.startswith("L") != is_long:
+            continue
         rec = json.loads(r.read_text(encoding="utf-8"))
         pa = None if rec.get("removed_on_youtube") else rec.get("publish_at")   # video dihapus pemilik: slotnya kosong
         if pa:
@@ -154,7 +183,8 @@ def maybe_schedule(vid: str, qc: dict) -> str | None:
             taken.add(t)
             last = max(last, t)
     after = max(datetime.now(timezone.utc) + timedelta(hours=1), last)
-    t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
+    slots = (cfg.get("long_public_slots_utc") or ["15:00"]) if is_long else (cfg.get("public_slots_utc") or ["13:00"])
+    t = next_slot(slots, taken, after)
     iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
     APPROVALS.mkdir(parents=True, exist_ok=True)
     (APPROVALS / f"{vid}.schedule").write_text(iso + "\n", encoding="utf-8")
@@ -260,6 +290,7 @@ def main():
     ap.add_argument("--max", type=int, default=1)
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--id", default="")
+    ap.add_argument("--long", action="store_true", help="antrean video panjang animasi (L..., anim: true)")
     ap.add_argument("--check-auth", action="store_true", help="hanya cek token YouTube (baca channel), tanpa build/upload")
     ap.add_argument("--schedule-existing", action="store_true",
                     help="jadwalkan tayang publik video yang sudah diupload dan masih privat (butuh scope youtube.force-ssl)")
@@ -281,7 +312,8 @@ def main():
         (ROOT / ".no_commit").write_text("auth check\n", encoding="utf-8")
         return 0
     auto_ok = os.environ.get("AUTO_APPROVE_PRIVATE", "").lower() == "true"
-    ids = [a.id] if a.id else pending()[: a.max]
+    queue = pending_long if a.long else pending
+    ids = [a.id] if a.id else queue()[: a.max]
     if a.id and (QUEUE / f"{a.id}.uploaded.json").exists():
         # uji render ulang video yang sudah diupload: jangan upload dan jangan menimpa catatan aslinya
         (ROOT / ".no_commit").write_text("test render of an already-uploaded video\n", encoding="utf-8")
@@ -289,12 +321,19 @@ def main():
     if a.id and a.upload and not plan_ready(a.id):   # alur 10 langkah: build boleh (uji), upload tidak
         print(f"{a.id}: rencana belum SIAP PRODUKSI, build saja tanpa upload")
         a.upload = False
+    if a.upload and ids:
+        sys.path.insert(0, str(ROOT))
+        from mapwise.publish.uploader import breaker_open
+        until = breaker_open()
+        if until:   # batas upload channel: jangan render ulang tiap slot hanya untuk ditolak lagi
+            print(f"Upload dijeda sampai {until} (batas upload YouTube). Antrean tetap: {', '.join(ids)}")
+            return 0
     results = [run_one(v, a.upload, auto_ok) for v in ids]
     lines = ["| id | build | QC | upload |", "|---|---|---|---|"]
     lines += [f"| {r['id']} | {r['build']} | {r['qc']} | {r['upload']} |" for r in results]
     if not ids:
-        lines = ["Antrean kosong: tidak ada spec baru di scripts/approved."]
-    left = len(pending())
+        lines = ["Antrean kosong: tidak ada spec baru di scripts/approved." + (" (video panjang)" if a.long else "")]
+    left = len(queue())
     lines.append(f"\nSisa antrean: {left} video.")
     text = "\n".join(lines)
     print(text)

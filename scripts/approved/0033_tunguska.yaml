@@ -38,7 +38,7 @@ hashtags:
 - '#history'
 - '#tunguska'
 scenes:
-- narration: You're in Siberia, on a summer morning. A witness says the sky split apart.
+- narration: Siberia. A summer morning. A witness says the sky split apart.
   visual:
     type: footage
     media: {source: commons, file: 'File:Tunguska Ereignis-1.jpg', style: archival}
@@ -90,7 +90,7 @@ lang_id:
     pusat. Konsensus ilmiah: asteroid kecil meledak di udara, sekitar {alt_lo}-{alt_hi} km di atas tanah. Penjelasan lain antara lain komet
     kecil; gagasan bahwa Danau Cheko adalah kawahnya ditolak studi {cheko_year}. Fakta dari Wikipedia.'
   narration:
-  - Kamu ada di Siberia, pagi hari di musim panas. Seorang saksi bilang langit terbelah.
+  - Siberia. Pagi di musim panas. Seorang saksi bilang langit terbelah.
   - Lalu sebuah ledakan merebahkan {area_km2} kilometer persegi hutan.
   - Bertahun-tahun kemudian ilmuwan tiba. Mereka tidak menemukan kawah.
   - Hanya pohon, semua rebah menjauhi satu titik, seperti kupu-kupu raksasa.

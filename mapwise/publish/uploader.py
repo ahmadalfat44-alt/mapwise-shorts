@@ -20,7 +20,7 @@ import hashlib
 import json
 import logging
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from ..paths import LOGS, PUBLISH_META, QC_REPORTS, RENDERS_DRAFT, ROOT
@@ -80,6 +80,8 @@ def gates(vid: str) -> list[dict]:
     done = QUEUE / f"{vid}.uploaded.json"
     g("belum pernah diupload", not done.exists(),
       "belum" if not done.exists() else f"sudah: {json.loads(done.read_text(encoding='utf-8')).get('youtube_video_id')}")
+    g("tidak ada upload yang hasilnya belum pasti", done.exists() or not intent_path(vid).exists(),
+      f"cek YouTube Studio, lalu hapus {intent_path(vid).name} bila videonya memang tidak ada")
     appr = APPROVALS / f"{vid}.approved"
     g("persetujuan pemilik", appr.exists(), str(appr) if appr.exists() else f"belum ada: {appr}")
     g("client_secret.json tersedia", CLIENT_SECRET.exists(), "ada" if CLIENT_SECRET.exists() else "belum ada")
@@ -154,6 +156,30 @@ def upload_captions(yt, video_id: str, vid: str) -> dict:
     return out
 
 
+BREAKER = QUEUE / "_breaker.json"
+UPLOAD_LIMIT_HOURS = 24
+
+
+def breaker_open() -> str | None:
+    """Waktu (ISO UTC) sampai kapan upload dihentikan sementara karena batas upload channel; None bila boleh."""
+    if not BREAKER.exists():
+        return None
+    until = json.loads(BREAKER.read_text(encoding="utf-8")).get("youtube_upload", {}).get("open_until")
+    return until if until and datetime.fromisoformat(until) > datetime.now(timezone.utc) else None
+
+
+def _open_breaker(reason: str):
+    until = datetime.now(timezone.utc) + timedelta(hours=UPLOAD_LIMIT_HOURS)
+    QUEUE.mkdir(parents=True, exist_ok=True)
+    BREAKER.write_text(json.dumps({"youtube_upload": {"reason": reason, "open_until": until.isoformat(timespec="seconds")}},
+                                  indent=2), encoding="utf-8")
+
+
+def intent_path(vid: str) -> Path:
+    """Niat upload: ada tanpa <id>.uploaded.json = hasil upload tidak pasti, jangan diupload ulang sebelum dicek."""
+    return QUEUE / f"{vid}.intent.json"
+
+
 def _credentials():
     from ..google_auth import credentials
     return credentials()
@@ -170,11 +196,33 @@ def upload(vid: str, body: dict) -> dict:
     media = MediaFileUpload(str(mp4), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
     parts = "snippet,status" + (",localizations" if body.get("localizations") else "")
     req = yt.videos().insert(part=parts, body=body, media_body=media, notifySubscribers=False)
+    sha = hashlib.sha256(mp4.read_bytes()).hexdigest()
+    QUEUE.mkdir(parents=True, exist_ok=True)
+    intent_path(vid).write_text(json.dumps({"id": vid, "title": body["snippet"]["title"], "sha256": sha,
+                                            "started_at": datetime.now(timezone.utc).isoformat(timespec="seconds")},
+                                           indent=2), encoding="utf-8")
+    from googleapiclient.errors import HttpError
     resp = None
-    while resp is None:
-        status, resp = req.next_chunk()
-        if status:
-            log.info("upload %d%%", int(status.progress() * 100))
+    try:
+        while resp is None:
+            status, resp = req.next_chunk()
+            if status:
+                log.info("upload %d%%", int(status.progress() * 100))
+    except HttpError as e:
+        if 400 <= e.resp.status < 500:   # ditolak YouTube: video pasti tidak dibuat, aman dicoba lagi nanti
+            intent_path(vid).unlink(missing_ok=True)
+        if "uploadLimitExceeded" in str(e):
+            _open_breaker("uploadLimitExceeded")
+        raise
+    # Catat id YouTube SEBELUM thumbnail/subtitle: error di langkah itu tidak boleh membuat video diupload dua kali.
+    rec_p = QUEUE / f"{vid}.uploaded.json"
+    rec_p.write_text(json.dumps({"id": vid, "youtube_video_id": resp["id"], "sha256": sha,
+                                 "privacy": resp.get("status", {}).get("privacyStatus"),
+                                 "publish_at": resp.get("status", {}).get("publishAt"),
+                                 "studio": f"https://studio.youtube.com/video/{resp['id']}/edit",
+                                 "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                 "partial": True}, indent=2), encoding="utf-8")
+    intent_path(vid).unlink(missing_ok=True)
     if body["status"].get("publishAt") and not resp.get("status", {}).get("publishAt"):
         log.error("PERINGATAN: jadwal tayang tidak diterima API; video tetap private")
     if resp.get("status", {}).get("privacyStatus") != want:
@@ -182,7 +230,6 @@ def upload(vid: str, body: dict) -> dict:
     thumb = RENDERS_DRAFT / f"{vid}_thumb.jpg"
     thumb_res = None
     if thumb.exists():   # thumbnail kustom (video panjang); scope youtube.upload cukup untuk thumbnails.set
-        from googleapiclient.errors import HttpError
         try:
             yt.thumbnails().set(videoId=resp["id"], media_body=MediaFileUpload(str(thumb), mimetype="image/jpeg")).execute()
             thumb_res = "set"
@@ -202,9 +249,8 @@ def upload(vid: str, body: dict) -> dict:
               "localizations": sorted((resp.get("localizations") or body.get("localizations") or {}).keys()),
               "publish_at": st.get("publishAt"), "requested_publish_at": body["status"].get("publishAt"),
               "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-              "sha256": hashlib.sha256(mp4.read_bytes()).hexdigest()}
-    QUEUE.mkdir(parents=True, exist_ok=True)
-    (QUEUE / f"{vid}.uploaded.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
+              "sha256": sha}
+    rec_p.write_text(json.dumps(record, indent=2), encoding="utf-8")
     return record
 
 

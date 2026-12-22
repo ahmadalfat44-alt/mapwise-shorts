@@ -1,0 +1,56 @@
+{
+  "id": "0033_tunguska",
+  "title": "What exploded over Siberia in 1908? #mystery #history",
+  "description": "On the morning of 30 June 1908, an explosion near the Podkamennaya Tunguska River in Siberia flattened forest over about 2150 km². When Leonid Kulik's scientific expedition reached the site in 1927, there was no crater at ground zero; trees lay in a radial pattern pointing away from the centre. Scientific consensus: a small asteroid exploded in the air, about 5-10 km up. Alternative explanations include a small comet; the idea that Lake Cheko is the crater was rejected by a 2017 study. Facts from Wikipedia.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), Tunguska event - en.wikipedia.org/wiki/Tunguska_event, checked 2026-12-22.\n- Cross-checked: Chyba, Thomas & Zahnle, Nature 361 (1993); Boslough & Crawford, Int. J. Impact Engineering 35 (2008).\n- Map data: Natural Earth (public domain).\n- Video by Drone_Aventura on Pixabay\n- Photo: Leonid Kulik, the expedition to the Tunguska event, Public domain, via Wikimedia Commons (File:Tunguska Ereignis-1.jpg)\n- Photo: Не указан в первоисточнике, неизвестен., Public domain, via Wikimedia Commons (File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG)\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #tunguska",
+  "hashtags": [
+    "#Shorts",
+    "#mystery",
+    "#history",
+    "#tunguska"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Apa yang meledak di atas Siberia tahun 1908? #misteri #sejarah",
+      "description": "Pagi hari 30 Juni 1908, sebuah ledakan di dekat Sungai Podkamennaya Tunguska, Siberia, merebahkan hutan seluas sekitar 2150 km². Saat ekspedisi ilmiah Leonid Kulik tiba tahun 1927, tidak ada kawah di titik pusat; pohon-pohon rebah menjauhi pusat. Konsensus ilmiah: asteroid kecil meledak di udara, sekitar 5-10 km di atas tanah. Penjelasan lain antara lain komet kecil; gagasan bahwa Danau Cheko adalah kawahnya ditolak studi 2017. Fakta dari Wikipedia.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), Tunguska event - en.wikipedia.org/wiki/Tunguska_event, checked 2026-12-22.\n- Cross-checked: Chyba, Thomas & Zahnle, Nature 361 (1993); Boslough & Crawford, Int. J. Impact Engineering 35 (2008).\n- Map data: Natural Earth (public domain).\n- Video by Drone_Aventura on Pixabay\n- Photo: Leonid Kulik, the expedition to the Tunguska event, Public domain, via Wikimedia Commons (File:Tunguska Ereignis-1.jpg)\n- Photo: Не указан в первоисточнике, неизвестен., Public domain, via Wikimedia Commons (File:Тунгус метеорит Топи Тунгуски до14сент1930 ВС1931.JPG)\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #tunguska"
+    }
+  },
+  "pillar": "mystery",
+  "format": "short",
+  "sources_used": [
+    "wikipedia",
+    "wikimedia_commons",
+    "pixabay",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Siberia. A summer morning. A witness says the sky split apart.",
+    "A blast flattens 2150 square kilometers of forest. The trees all point away from one center.",
+    "Scientists arrive years later. They find no crater.",
+    "Most scientists say an asteroid exploded 5 to 10 kilometers up. Some say a comet.",
+    "No crater. No big fragment. So what split the sky?"
+  ],
+  "screen_texts": [
+    "Siberia, 30 June 1908",
+    "Forest flattened",
+    "2150 km²",
+    "No crater",
+    "Expedition, 1927",
+    "Tunguska",
+    "Leading explanation: asteroid",
+    "Alternative: a small comet",
+    "5–10 km",
+    "above the ground",
+    "What split the sky?",
+    "Tunguska bogs, archive photo"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": false,
+    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

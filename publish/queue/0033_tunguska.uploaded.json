@@ -1,0 +1,30 @@
+{
+  "id": "0033_tunguska",
+  "youtube_video_id": "6ONoZ3lWFn0",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-22T13:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/6ONoZ3lWFn0/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2026-12-22T13:00:00Z",
+  "requested_publish_at": "2026-12-22T13:00:00Z",
+  "uploaded_at": "2026-12-22T04:41:06+00:00",
+  "sha256": "da5f964ab986565ca7112a2c76f5de36778a3b8f0519182e640745f0abfc3ccc"
+}

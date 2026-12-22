@@ -1,0 +1,111 @@
+# Render ulang film dari sumbernya, cocokkan dengan versi yang disetujui pemilik, QC, lalu upload (tools/film_publish.py).
+# Jalan hanya bila ops/film_publish.json berubah di branch film. mode: qc = tanpa upload, upload = upload privat terjadwal.
+name: film
+on:
+  push:
+    branches: ["claude/project-thread-6k1xq5"]
+    paths: ["ops/film_publish.json"]
+permissions:
+  contents: write
+concurrency:
+  group: film
+  cancel-in-progress: false
+env:
+  B: prototype/u2_1960/film/build
+jobs:
+  maps:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        include:
+          - {dir: map_route, scene: map_scene, range: "0:200", n: 1}
+          - {dir: map_route, scene: map_scene, range: "200:400", n: 2}
+          - {dir: map_route, scene: map_scene, range: "400:600", n: 3}
+          - {dir: map_lie, scene: map_lie, range: "0:171", n: 4}
+          - {dir: map_lie, scene: map_lie, range: "171:342", n: 5}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: done
+        with: {path: "maps", key: "geo3d-${{ matrix.dir }}-${{ matrix.n }}-${{ hashFiles('geo3d/*.js', 'geo3d/*.mjs', 'geo3d/*.html', 'geo3d/*.py', 'prototype/u2_1960/map_*.json') }}"}
+      - name: Render frame peta
+        if: steps.done.outputs.cache-hit != 'true'
+        run: |
+          npm install --silent --prefix geo3d && npm install --silent --prefix geo3d --no-save playwright@1.56.1
+          (cd geo3d && npx playwright install --with-deps chromium-headless-shell chromium > /dev/null)
+          pip install -q numpy pillow shapely && python geo3d/prepare_tiles.py
+          node geo3d/record.mjs prototype/u2_1960/${{ matrix.scene }}.json maps/${{ matrix.dir }}.mp4 --range ${{ matrix.range }} --workers 4
+      - uses: actions/upload-artifact@v4
+        with: {name: "map-${{ matrix.n }}", path: maps, retention-days: 2, compression-level: 0}
+
+  film:
+    needs: maps
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock.txt}
+      - name: Pasang FFmpeg dan paket
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt
+      - uses: actions/cache/restore@v4
+        id: film
+        with: {path: renders/draft/film.mp4, key: "film-${{ hashFiles('geo3d/*.js', 'geo3d/*.mjs', 'geo3d/*.html', 'geo3d/*.py', 'prototype/u2_1960/map_*.json', 'prototype/u2_1960/film/build/**') }}"}
+      - uses: actions/download-artifact@v4
+        if: steps.film.outputs.cache-hit != 'true'
+        with: {pattern: "map-*", path: maps, merge-multiple: true}
+      - name: Render film dan cocokkan dengan versi yang disetujui
+        if: steps.film.outputs.cache-hit != 'true'
+        run: |
+          npm install --silent --prefix geo3d && npm install --silent --prefix geo3d --no-save playwright@1.56.1
+          (cd geo3d && npx playwright install --with-deps chromium-headless-shell chromium > /dev/null)
+          for m in map_route map_lie; do ln -sfn "$PWD/maps/$m.mp4.frames" "$B/src/$m"; ls "$B/src/$m/" | wc -l; done
+          mkdir -p renders/draft
+          node geo3d/record.mjs $B/film.json renders/film.mp4 --page film.html --files $B/src --range 0:9066 --workers 4 | awk 'NR%15==0'
+          python tools/film_ref.py check renders/film.mp4.frames $B/ref.npz
+          ffmpeg -y -v error -framerate 30 -i renders/film.mp4.frames/%05d.jpg -i $B/audio.m4a -frames:v 9056 -c:v libx264 -preset fast -crf 23 \
+            -maxrate 24M -bufsize 48M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+            -vf "scale=out_color_matrix=bt709:out_range=tv" -c:a copy -movflags +faststart renders/draft/film.mp4
+      - uses: actions/cache/save@v4
+        if: steps.film.outputs.cache-hit != 'true'
+        with: {path: renders/draft/film.mp4, key: "${{ steps.film.outputs.cache-primary-key }}"}
+      - name: Cache Whisper
+        id: models
+        uses: actions/cache/restore@v4
+        with: {path: models, key: models-kokoro-v1.0-whisper-base.en-v1}
+      - name: Unduh Whisper bila cache kosong
+        if: steps.models.outputs.cache-hit != 'true'
+        run: python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"
+      - name: QC dan upload
+        env:
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+        run: |
+          id=$(jq -r .id ops/film_publish.json); mode=$(jq -r .mode ops/film_publish.json); D=renders/draft
+          case "$mode" in qc|upload) ;; *) exit 1;; esac
+          git fetch -q origin main "$GITHUB_REF_NAME"
+          for r in origin/main "origin/$GITHUB_REF_NAME"; do
+            if git cat-file -e "$r:publish/queue/$id.uploaded.json" 2>/dev/null; then echo "sudah pernah diupload"; exit 1; fi
+          done
+          mv $D/film.mp4 $D/$id.mp4; cp $B/timeline.json $D/$id.timeline.json; cp $B/thumbnail.jpg $D/${id}_thumb.jpg
+          cp $B/u2_en.srt $D/$id.en.srt; cp $B/u2_id.srt $D/$id.id.srt
+          if [ "$mode" = upload ]; then
+            mkdir -p config && umask 077
+            printf '%s' "$TOKEN_JSON" > config/token.json; printf '%s' "$CLIENT_JSON" > config/client_secret.json
+          fi
+          python tools/film_publish.py "$id" "--$mode"
+      - name: Hapus kredensial
+        if: always()
+        run: rm -rf config
+      - name: Commit catatan
+        if: always()
+        run: |
+          git config user.name "mapwise-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qc/reports publish/queue 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "film: catatan run ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

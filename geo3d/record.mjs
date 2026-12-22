@@ -75,20 +75,21 @@ if (stills) {
 } else {
   const total = Math.round(scene.duration * scene.fps), dir = `${out}.frames`;
   fs.mkdirSync(dir, { recursive: true });
-  let next = 0, done = 0;
+  const [from, to] = opt('range', `0:${total}`).split(':').map(Number);     // --range a:b hanya merender frame a..b-1, tanpa MP4
+  let next = from, done = 0;
   const name = i => path.join(dir, `${String(i).padStart(5, '0')}.jpg`);
   await Promise.all(Array.from({ length: workers }, async () => {       // frame yang sudah ada dilewati: render bisa dilanjutkan
     const b = await open();
-    while (next < total) {
+    while (next < to) {
       const i = next++;
       if (!fs.existsSync(name(i))) { const d = await b.shot(i / scene.fps); fs.writeFileSync(name(i) + '.tmp', d); fs.renameSync(name(i) + '.tmp', name(i)); }
-      if (++done % 60 === 0) console.log(`${done}/${total} frame, ${((Date.now() - t0) / 1000).toFixed(0)} dtk`);
+      if (++done % 60 === 0) console.log(`${done}/${to - from} frame, ${((Date.now() - t0) / 1000).toFixed(0)} dtk`);
     }
     await b.browser.close();
   }));
-  await new Promise((ok, no) => spawn('ffmpeg', ['-y', '-v', 'error', '-framerate', scene.fps, '-i', path.join(dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', crf === '17' ? 'slow' : 'medium', '-crf', crf, '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], { stdio: 'inherit' })
+  if (!rest.includes('--range')) await new Promise((ok, no) => spawn('ffmpeg', ['-y', '-v', 'error', '-framerate', scene.fps, '-i', path.join(dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', crf === '17' ? 'slow' : 'medium', '-crf', crf, '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], { stdio: 'inherit' })
     .on('exit', c => c ? no(Error('ffmpeg gagal')) : ok()));
-  console.log(`${total} frame -> ${out}, ${((Date.now() - t0) / 1000).toFixed(0)} dtk`);
+  console.log(`${to - from} frame -> ${out}, ${((Date.now() - t0) / 1000).toFixed(0)} dtk`);
 }
 server.close();
 process.exit(0);

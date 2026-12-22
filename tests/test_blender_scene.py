@@ -90,3 +90,14 @@ def test_plan_limits_servers_and_covers_frames():
         assert got == list(range(sp.n_frames(sp.load(B / "scenes" / f"{x}.json"))))
     with pytest.raises(ValueError):
         plan.make({"scenes": ["B001_globe"], "film": "L003_u2_1960"})
+
+
+def test_noise_ignores_camera_motion_but_catches_flicker():
+    rng = np.random.default_rng(2)
+    big = np.asarray(Image.fromarray(rng.normal(120, 40, (60, 100)).astype(np.float32)).resize((1000, 600), Image.BICUBIC))
+    a, b = big[100:370, 100:580], big[103:373, 107:587]      # kamera bergeser 7, 3 piksel
+    assert np.abs(a - b).mean() > 5
+    assert bqc.noise_level(a, b) < 0.5
+    blot = np.asarray(Image.fromarray(rng.normal(0, 4, (34, 60)).astype(np.float32)).resize((480, 270), Image.BICUBIC))
+    assert bqc.noise_level(a + blot, b) > bqc.LIMITS["noise"] / 2
+    assert bqc.noise_level(a + rng.normal(0, 4, a.shape), b) > bqc.LIMITS["noise"]

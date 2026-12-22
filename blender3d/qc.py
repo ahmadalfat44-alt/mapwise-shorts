@@ -20,7 +20,9 @@ LIMITS = {
     "terang": 235.0,       # tertinggi
     "beku": 0.02,          # beda minimum antar-frame saat kamera bergerak
     "lonjakan": 3.0,       # beda antar-frame dibanding median tetangga: kedip atau lompatan kamera
-    "noise": 2.5,          # sisa frame tengah terhadap rata-rata dua tetangganya, dikurangi gerakan
+    # sisa antar-frame setelah gerakan dikompensasi. Dikalibrasi pada klip terrain dan globe: bersih 1,6-1,8;
+    # dengan noda atau bintik buatan (sigma 3 dari 255) 3,1-3,4
+    "noise": 2.4,
     "geo_globe": 0.05,     # derajat
     "geo_terrain": 0.005,
     "detik_per_frame": 90.0,
@@ -32,15 +34,56 @@ def small(p):
 
 
 def motion_checks(imgs):
-    """(beda antar-frame, lonjakan terbesar, sisa kedip) dari daftar gambar kecil."""
+    """(beda antar-frame, lonjakan terbesar) dari daftar gambar kecil."""
     d = np.array([np.abs(b - a).mean() for a, b in zip(imgs, imgs[1:])])
     spike = 0.0
     for i in range(len(d)):
         near = np.delete(d[max(0, i - 3):i + 4], min(i, 3))
         if len(near):
             spike = max(spike, d[i] / max(np.median(near), .15))
-    res = [np.abs(b - (a + c) / 2).mean() for a, b, c in zip(imgs, imgs[1:], imgs[2:])]
-    return d, spike, float(np.median(res)) if res else 0.0
+    return d, spike
+
+
+def _shift(a, dy, dx):
+    """Geser gambar (boleh pecahan piksel, bilinear); tepi disalin."""
+    iy, ix = int(np.floor(dy)), int(np.floor(dx))
+    fy, fx = dy - iy, dx - ix
+    h, w = a.shape
+
+    def g(oy, ox):
+        return a[np.clip(np.arange(h) - iy - oy, 0, h - 1)][:, np.clip(np.arange(w) - ix - ox, 0, w - 1)]
+
+    if not fy and not fx:
+        return g(0, 0)
+    return (1 - fy) * ((1 - fx) * g(0, 0) + fx * g(0, 1)) + fy * ((1 - fx) * g(1, 0) + fx * g(1, 1))
+
+
+def noise_level(a, b, block=30, reach=10):
+    """Beda a ke b setelah gerakan tiap blok dikompensasi (pencarian blok, lalu pecahan piksel).
+    Gerakan kamera di atas tekstur halus tidak dihitung sebagai noise. Hasil: median semua blok bertekstur."""
+    h, w = a.shape
+    nh, nw = h // block, w // block
+
+    def err(x):
+        return np.abs(x - b)[:nh * block, :nw * block].reshape(nh, block, nw, block).mean((1, 3))
+
+    def search(src, steps):
+        best = np.full((nh, nw), np.inf)
+        warp = src.copy()
+        for dy in steps:
+            for dx in steps:
+                x = _shift(src, dy, dx)
+                e = err(x)
+                m = np.kron(e < best, np.ones((block, block), bool))
+                sub = warp[:nh * block, :nw * block]
+                sub[m] = x[:nh * block, :nw * block][m]
+                best = np.minimum(best, e)
+        return warp, best
+
+    warp, _ = search(a, range(-reach, reach + 1))
+    _, best = search(warp, (-.75, -.5, -.25, 0, .25, .5, .75))
+    tex = b[:nh * block, :nw * block].reshape(nh, block, nw, block).std((1, 3)) > 1     # abaikan langit polos
+    return float(np.median(best[tex])) if tex.any() else 0.0
 
 
 def check(spec, frames_dir):
@@ -63,7 +106,9 @@ def check(spec, frames_dir):
     lum = [float(i.mean()) for i in imgs]
     add("tidak gelap total", min(lum) > LIMITS["gelap"], round(min(lum), 2), f"> {LIMITS['gelap']}")
     add("tidak putih total", max(lum) < LIMITS["terang"], round(max(lum), 2), f"< {LIMITS['terang']}")
-    diff, spike, res = motion_checks(imgs)
+    diff, spike = motion_checks(imgs)
+    pick = np.unique(np.linspace(0, n - 2, min(12, n - 1)).astype(int))
+    res = float(np.median([noise_level(imgs[i], imgs[i + 1]) for i in pick]))
     # kamera melambat halus di awal dan akhir, jadi gambar beku dinilai di 80% bagian tengah
     mid = diff[len(diff) // 10: len(diff) - len(diff) // 10]
     add("tidak beku", mid.min() > LIMITS["beku"], round(float(mid.min()), 3), f"> {LIMITS['beku']}")

@@ -1,0 +1,78 @@
+{
+ "fps": 30,
+ "duration": 26.866666666666667,
+ "shots": [
+  {
+   "id": "cruise",
+   "a": 0.0,
+   "b": 5.3333,
+   "chapter": null
+  },
+  {
+   "id": "hit",
+   "a": 5.3333,
+   "b": 7.6,
+   "chapter": null
+  },
+  {
+   "id": "spin",
+   "a": 7.6,
+   "b": 13.6667,
+   "chapter": null
+  },
+  {
+   "id": "release",
+   "a": 13.6667,
+   "b": 19.4333,
+   "chapter": null
+  },
+  {
+   "id": "senate",
+   "a": 19.4333,
+   "b": 26.8667,
+   "chapter": null
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "shot": "cruise",
+   "t": 0.15,
+   "d": 5.098,
+   "en": "High over the Soviet Union, an American pilot feels a push from behind.",
+   "id": "Jauh di atas Uni Soviet, seorang pilot Amerika merasakan dorongan dari belakang."
+  },
+  {
+   "n": 1,
+   "shot": "hit",
+   "t": 5.433,
+   "d": 1.671,
+   "en": "Then, an orange glare.",
+   "id": "Lalu, cahaya jingga."
+  },
+  {
+   "n": 2,
+   "shot": "spin",
+   "t": 7.65,
+   "d": 5.732,
+   "en": "The nose drops. He believes the wings are gone. And ejecting could badly injure him.",
+   "id": "Hidungnya menukik. Ia yakin sayapnya hilang. Dan kursi lontar bisa melukainya parah."
+  },
+  {
+   "n": 3,
+   "shot": "release",
+   "t": 13.767,
+   "d": 5.255,
+   "en": "Four days later, Washington says he was lost on a weather flight, over Turkey.",
+   "id": "Empat hari kemudian, Washington bilang ia hilang dalam penerbangan cuaca, di atas Turki."
+  },
+  {
+   "n": 4,
+   "shot": "senate",
+   "t": 19.533,
+   "d": 4.626,
+   "en": "So how did he end up standing here, holding a model of that same plane?",
+   "id": "Jadi bagaimana ia bisa berdiri di sini, memegang model pesawat yang sama?"
+  }
+ ]
+}

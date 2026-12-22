@@ -1,0 +1,61 @@
+{
+  "id": "L003_u2_1960",
+  "facts": {
+    "pesawat": {
+      "kind": "text",
+      "display": "U-2 lost on May 1, 1960",
+      "source": "cia_u2_history",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "memo": {
+      "kind": "text",
+      "display": "memo of April 25, 1960; one operation prior to May 1",
+      "source": "eisenhower_library",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "rilis": {
+      "kind": "text",
+      "display": "NASA release and Khrushchev's first announcement, May 5, 1960",
+      "source": "eisenhower_library",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "pilot_hidup": {
+      "kind": "text",
+      "display": "Khrushchev reveals the living pilot, May 7, 1960",
+      "source": "cia_u2_history",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "ike": {
+      "kind": "text",
+      "display": "Eisenhower statement, May 11, 1960",
+      "source": "eisenhower_library",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "tukar": {
+      "kind": "text",
+      "display": "sentenced to 10 years; exchanged February 10, 1962",
+      "source": "cia_u2_history",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "silver": {
+      "kind": "text",
+      "display": "Silver Star, 2012",
+      "source": "us_gov_photos",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    },
+    "dokumen": {
+      "kind": "text",
+      "display": "cover plan dated 2 May 1960",
+      "source": "eisenhower_library",
+      "method": "dibaca dari dokumen/halaman sumber; rincian di plans/L003_u2_1960.md",
+      "accessed": "2026-12-22"
+    }
+  }
+}

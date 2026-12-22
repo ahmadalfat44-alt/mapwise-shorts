@@ -1,0 +1,10 @@
+# Kontrak metrik -> aturan produksi. Hanya Alfath yang boleh mengubah angka di sini (lewat PR yang Alfath merge).
+# Dasar: 12 Short berdata di analisa/2026-12-21_views_raw.json, SEMUANYA format peta lama. Kalibrasi ulang setelah
+# 6 Short format misteri punya data cukup.
+version: 1
+min_views: 200            # views di YouTube Analytics; di bawah ini "BELUM CUKUP DATA", bukan gagal
+min_age_hours: 72         # data analytics terlambat 24-72 jam
+kill: {engaged_pct_below: 30, second9_below: 0.60}     # keduanya harus terpenuhi
+win: {engaged_pct_from: 45, second9_from: 0.60}        # keduanya harus terpenuhi
+repeat_to_retire: 2       # pola hook dipensiunkan setelah 2 video KILL dengan pola yang sama
+retire_days: 60           # topik/pola pensiun boleh diusulkan lagi setelah ini

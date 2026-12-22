@@ -44,6 +44,9 @@ def pending() -> list[str]:
             continue
         if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
             continue
+        if (QUEUE / f"{vid}.intent.json").exists():   # upload sebelumnya terputus: cek Studio dulu, jangan dobel
+            print(f"lewati {vid}: hasil upload sebelumnya belum pasti (publish/queue/{vid}.intent.json)")
+            continue
         if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22): tanpa rencana produksi lengkap, tidak dibuat
             print(f"lewati {vid}: plans/{vid}.md belum 'Status: SIAP PRODUKSI'")
             continue
@@ -289,6 +292,13 @@ def main():
     if a.id and a.upload and not plan_ready(a.id):   # alur 10 langkah: build boleh (uji), upload tidak
         print(f"{a.id}: rencana belum SIAP PRODUKSI, build saja tanpa upload")
         a.upload = False
+    if a.upload and ids:
+        sys.path.insert(0, str(ROOT))
+        from mapwise.publish.uploader import breaker_open
+        until = breaker_open()
+        if until:   # batas upload channel: jangan render ulang tiap slot hanya untuk ditolak lagi
+            print(f"Upload dijeda sampai {until} (batas upload YouTube). Antrean tetap: {', '.join(ids)}")
+            return 0
     results = [run_one(v, a.upload, auto_ok) for v in ids]
     lines = ["| id | build | QC | upload |", "|---|---|---|---|"]
     lines += [f"| {r['id']} | {r['build']} | {r['qc']} | {r['upload']} |" for r in results]

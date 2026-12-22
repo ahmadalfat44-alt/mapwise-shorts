@@ -44,6 +44,7 @@ def test_queue_needs_owner_release(tmp_path, monkeypatch, line, ok):
     for vid in ("0999_uji", "L999_uji"):
         (tmp_path / "plans" / f"{vid}.md").write_text(f"Status: SIAP PRODUKSI\n{line}\n{STEPS}\n", encoding="utf-8")
         (tmp_path / "SPECS" / f"{vid}.yaml").write_text("anim: true\n", encoding="utf-8")
+    monkeypatch.setattr(ci_run.blender_clips, "problems", lambda spec: [])   # aturan Blender diuji di test_blender_clips.py
     assert ci_run.pending() == (["0999_uji"] if ok else [])
     assert ci_run.pending_long() == (["L999_uji"] if ok else [])
     assert bool(ci_run.maybe_schedule("0999_uji", {"n_failed": 0, "n_warnings": 0})) is ok

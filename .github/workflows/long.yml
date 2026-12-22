@@ -19,13 +19,43 @@ on:
 
 permissions:
   contents: write
+  actions: read         # mengambil klip Blender dari artifact
 
 concurrency:
-  group: produce
+  group: long
   cancel-in-progress: false
 
 jobs:
+  # Video panjang wajib punya adegan Blender (keputusan pemilik 2026-12-22). Klip yang belum ada dirender dulu di sini;
+  # klip yang sudah ada dipakai lagi. Render tidak memegang antrean "produce", jadi Shorts tidak menunggu.
+  pick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      scenes: ${{ steps.p.outputs.scenes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VIDEO: ${{ inputs.id }}
+        run: pip install -q --break-system-packages pyyaml==6.0.4 && python3 tools/ci_run.py --next-long --id "$VIDEO"
+
+  blender:
+    needs: pick
+    if: needs.pick.outputs.scenes != ''
+    permissions:
+      contents: read
+    uses: ./.github/workflows/blender-render.yml
+    with:
+      scenes: ${{ needs.pick.outputs.scenes }}
+
   long:
+    needs: [pick, blender]
+    if: ${{ !cancelled() && needs.pick.result == 'success' && needs.blender.result != 'failure' }}
+    concurrency:
+      group: produce
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     env:
@@ -97,6 +127,7 @@ jobs:
 
       - name: Produksi video panjang
         env:
+          GH_TOKEN: ${{ github.token }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
@@ -140,11 +171,12 @@ jobs:
           git config user.name "mapwise-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # ke branch terpisah mapwise-samples (bukan branch PR, tidak pernah main)
-          git checkout -q -B mapwise-samples
+          # commit berisi folder samples saja: token Actions ditolak bila commit membawa berkas workflow baru dari branch
           git add -f samples
-          git commit -q -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
-          git push -q -f origin mapwise-samples
-          git checkout -q -
+          tree=$(printf '040000 tree %s\tsamples\n' "$(git write-tree --prefix=samples/)" | git mktree)
+          c=$(git commit-tree "$tree" -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})")
+          git push -q -f origin "$c:refs/heads/mapwise-samples"
+          git reset -q
 
       - name: Commit catatan (metadata, QC, status upload)
         if: always()

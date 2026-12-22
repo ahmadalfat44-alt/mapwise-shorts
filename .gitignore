@@ -32,3 +32,7 @@ geo3d/cache/
 geo3d/node_modules/
 geo3d/out/
 previews/
+
+# tekstur dan hasil render Blender
+blender3d/cache/
+blender3d/out/

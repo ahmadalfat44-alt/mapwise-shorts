@@ -1,0 +1,14 @@
+{
+  "id": "B003_nepal_globe",
+  "template": "globe",
+  "duration": 7,
+  "samples": 12,
+  "note": "3D globe. Clouds are illustrative.",
+  "sources": ["Natural Earth II (public domain)"],
+  "sun": {"lon": 42, "lat": 4},
+  "camera": [
+    {"t": 0, "lon": 62, "lat": 14, "dist": 4.4, "look_lon": 75, "look_lat": 20, "look": 0.05},
+    {"t": 7, "lon": 85.5, "lat": 20, "dist": 1.5, "look_lon": 86.925, "look_lat": 28.6, "look": 1.0}
+  ],
+  "markers": [[86.925, 27.988]]
+}

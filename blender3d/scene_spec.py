@@ -1,0 +1,128 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Baca, periksa, dan sampel adegan 3D (JSON). Tanpa bpy, supaya bisa dites dan dipakai penulis storyboard."""
+import json
+import math
+import re
+from pathlib import Path
+
+TEMPLATES = {
+    "globe": {"lon", "lat", "dist", "look_lon", "look_lat", "look"},
+    "terrain": {"bearing", "dist_km", "height_km"},
+    "climber": {"bearing", "dist", "height", "shift", "tilt"},
+}
+SIZES = {(1920, 1080), (1080, 1920)}
+MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
+
+
+class SpecError(ValueError):
+    pass
+
+
+def _lonlat(p, where, err):
+    if not (isinstance(p, (list, tuple)) and len(p) == 2 and -180 <= p[0] <= 180 and -90 <= p[1] <= 90):
+        err.append(f"{where}: harus [lon, lat], dapat {p!r}")
+
+
+def validate(s: dict) -> dict:
+    err = []
+    for k in ("id", "template", "duration", "camera", "sources"):
+        if not s.get(k):
+            err.append(f"'{k}' wajib diisi")
+    if err:
+        raise SpecError("; ".join(err))
+    s = {"fps": 30, "size": [1920, 1080], "samples": 12, "markers": [], **s}
+    tpl = s["template"]
+    if tpl not in TEMPLATES:
+        raise SpecError(f"template '{tpl}' tidak dikenal, pilihan: {sorted(TEMPLATES)}")
+    if not 0 < s["duration"] <= MAX_SECONDS:
+        err.append(f"duration harus 0-{MAX_SECONDS} detik")
+    if s["fps"] != 30:
+        err.append("fps harus 30, sama dengan pipeline")
+    if tuple(s["size"]) not in SIZES:
+        err.append(f"size harus salah satu dari {sorted(SIZES)}")
+    if not 1 <= s["samples"] <= 128:
+        err.append("samples harus 1-128")
+    cam = s["camera"]
+    if [c.get("t") for c in cam] != sorted({c.get("t", -1) for c in cam}) or cam[0].get("t") != 0:
+        err.append("camera: 't' harus mulai dari 0 dan naik")
+    for i, c in enumerate(cam):
+        miss = TEMPLATES[tpl] - set(c)
+        extra = set(c) - TEMPLATES[tpl] - {"t"}
+        if miss or extra:
+            err.append(f"camera[{i}]: kurang {sorted(miss)}, tidak dikenal {sorted(extra)}")
+        elif tpl == "globe" and c["dist"] < 1.15:
+            err.append(f"camera[{i}]: dist minimal 1.15 jari-jari bumi")
+    if tpl == "globe":
+        if not {"lon", "lat"} <= set(s.get("sun", {})):
+            err.append("sun: butuh lon dan lat (titik di bumi yang tepat di bawah matahari)")
+        if s.get("route"):
+            if len(s["route"].get("points", [])) < 2 or len(s["route"].get("draw", [])) != 2:
+                err.append("route: butuh minimal 2 points dan draw [mulai, selesai]")
+            for i, p in enumerate(s["route"].get("points", [])):
+                _lonlat(p, f"route.points[{i}]", err)
+    else:
+        _lonlat(s.get("center"), "center", err)
+        if tpl == "climber":
+            _lonlat(s.get("look_at"), "look_at", err)
+            if "reconstruction" not in s.get("note", "").lower():
+                err.append("climber: 'note' wajib menyebut reconstruction, orangnya buatan")
+        if not {"azimuth", "elevation"} <= set(s.get("sun", {})):
+            err.append("sun: butuh azimuth dan elevation")
+        s.setdefault("zoom", 11)
+        s.setdefault("tiles", 6)
+        s.setdefault("exaggeration", 1.0)
+        if s["exaggeration"] != 1 and "exaggerat" not in s.get("note", "").lower():
+            err.append("exaggeration bukan 1: 'note' wajib menyebut relief exaggerated untuk label di layar")
+        for m in s.get("imagery", []):
+            if not re.fullmatch(r"S2[A-D]_\d{2}[A-Z]{3}_\d{8}_\d_L2A", str(m)):
+                err.append(f"imagery: '{m}' bukan nama citra Sentinel-2 L2A")
+        if s.get("imagery") and not any("Copernicus Sentinel" in x for x in s["sources"]):
+            err.append("imagery: 'sources' wajib menyebut Copernicus Sentinel data")
+    for i, m in enumerate(s["markers"]):
+        _lonlat(m, f"markers[{i}]", err)
+    if err:
+        raise SpecError("; ".join(err))
+    return s
+
+
+def load(path) -> dict:
+    return validate(json.loads(Path(path).read_text(encoding="utf-8")))
+
+
+def n_frames(s) -> int:
+    return round(s["duration"] * s["fps"])
+
+
+def smooth(p):
+    p = min(1.0, max(0.0, p))
+    return p * p * p * (p * (6 * p - 15) + 10)
+
+
+def camera_at(s, t) -> dict:
+    ks = s["camera"]
+    if t <= ks[0]["t"]:
+        return dict(ks[0])
+    for a, b in zip(ks, ks[1:]):
+        if t <= b["t"]:
+            p = smooth((t - a["t"]) / (b["t"] - a["t"]))
+            return {k: a[k] + (b[k] - a[k]) * p for k in a}
+    return dict(ks[-1])
+
+
+def shards(n, k):
+    """Bagi n frame ke k pekerjaan: [(awal, akhir), ...] tanpa celah dan tanpa tumpang tindih."""
+    k = max(1, min(k, n))
+    cut = [round(i * n / k) for i in range(k + 1)]
+    return list(zip(cut, cut[1:]))
+
+
+def tile_xy(lon, lat, z):
+    """Posisi pecahan ubin Web Mercator."""
+    r = math.radians(lat)
+    n = 2 ** z
+    return (lon + 180) / 360 * n, (1 - math.asinh(math.tan(r)) / math.pi) / 2 * n
+
+
+def tile_lonlat(x, y, z):
+    n = 2 ** z
+    return x / n * 360 - 180, math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / n))))

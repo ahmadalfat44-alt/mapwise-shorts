@@ -121,4 +121,9 @@ jobs:
           if git diff --cached --quiet; then echo "tidak ada perubahan"; exit 0; fi
           git commit -m "crosspost: catatan run ${{ github.run_id }}"
           git stash -u -q || true
-          git pull --rebase -q && git push
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "::error::catatan run gagal di-push; jangan jalankan ulang sebelum catatannya masuk main"; exit 1

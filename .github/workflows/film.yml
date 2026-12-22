@@ -32,7 +32,7 @@ jobs:
       - name: Render frame peta
         if: steps.done.outputs.cache-hit != 'true'
         run: |
-          npm install --silent --prefix geo3d && npm install --silent --prefix geo3d --no-save playwright@1.56.1
+          npm install --silent --prefix geo3d && npm install --silent --prefix geo3d --no-save playwright@1.63.0
           (cd geo3d && npx playwright install --with-deps chromium-headless-shell chromium > /dev/null)
           pip install -q numpy pillow shapely && python geo3d/prepare_tiles.py
           node geo3d/record.mjs prototype/u2_1960/${{ matrix.scene }}.json maps/${{ matrix.dir }}.mp4 --range ${{ matrix.range }} --workers 4
@@ -61,7 +61,7 @@ jobs:
       - name: Render film dan cocokkan dengan versi yang disetujui
         if: steps.film.outputs.cache-hit != 'true'
         run: |
-          npm install --silent --prefix geo3d && npm install --silent --prefix geo3d --no-save playwright@1.56.1
+          npm install --silent --prefix geo3d && npm install --silent --prefix geo3d --no-save playwright@1.63.0
           (cd geo3d && npx playwright install --with-deps chromium-headless-shell chromium > /dev/null)
           for m in map_route map_lie; do ln -sfn "$PWD/maps/$m.mp4.frames" "$B/src/$m"; ls "$B/src/$m/" | wc -l; done
           mkdir -p renders/draft

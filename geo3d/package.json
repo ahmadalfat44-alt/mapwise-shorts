@@ -1,0 +1,8 @@
+{
+  "name": "mapwise-geo3d",
+  "private": true,
+  "type": "module",
+  "description": "Perekam adegan globe/terrain MapLibre, frame demi frame, tanpa GPU",
+  "dependencies": { "maplibre-gl": "6.23.1" },
+  "peerDependencies": { "playwright": "*" }
+}

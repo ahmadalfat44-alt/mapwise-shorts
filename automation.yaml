@@ -11,6 +11,13 @@ auto_approve_private: true
 auto_public_schedule: true
 public_slots_utc: ["00:00", "13:00"]   # 07:00 & 20:00 WIB. Keputusan pemilik 2026-12-21: Shorts 2x sehari (sebelumnya 3 slot)
 
+# Video panjang animasi (workflow .github/workflows/long.yml, keputusan pemilik 2026-12-21: "video panjang 1 hari 1x",
+# "langsung tayang aja"). Slot sendiri, tidak memakan slot Shorts. Gerbang QC sama (0 gagal, 0 peringatan).
+long_public_slots_utc: ["15:00"]   # 22:00 WIB / 10:00 New York
+# Video panjang sejarah boleh menyebut perang lama tanpa .sensitive_ok per video? Hanya istilah umum (war, invasion,
+# annexed, ...), tidak berlaku untuk nama konflik aktif, pemilu, atau wilayah sengketa. Diputuskan pemilik 2026-12-21: ya.
+long_history_ok: true   # keputusan pemilik 2026-12-21 (kartu pilihan): perang sejarah umum tayang otomatis; topik sensitif lain tetap butuh .sensitive_ok
+
 # Repost ke TikTok & Instagram Reels (persetujuan pemilik 2026-12-20, poin 5 "Repost ke TikTok dan Reels").
 # Hanya video yang SUDAH PUBLIK di YouTube. Workflow .github/workflows/crosspost.yml, skrip tools/crosspost.py.
 crosspost:

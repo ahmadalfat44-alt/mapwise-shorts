@@ -3,3 +3,7 @@
 winkel: [winkle, winkels]
 # Kokoro (en-us) mengucapkan "Kalimantan" sebagai /kˈælɪmˌæntən/ (dicek dari fonem tokenizer 2026-12-21); Whisper menulisnya "calamantan".
 kalimantan: [calamantan, kalamantan]
+# Kokoro (en-us) mengucapkan "Chile" /ˈtʃɪli/, sama dengan "chilly" (homofon); Whisper kadang menulis ejaan itu
+# (uji cloud L002 2026-12-21: "Chile's" -> "chillys").
+chile: [chilly, chili, chilli]
+chiles: [chillys, chilis, chillies, chilies]

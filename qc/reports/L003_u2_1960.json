@@ -1,0 +1,471 @@
+{
+  "id": "L003_u2_1960",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L003_u2_1960.mp4",
+  "checked_at": "2026-12-22T12:17:54+00:00",
+  "passed_automatic": true,
+  "n_checks": 30,
+  "n_failed": 0,
+  "n_warnings": 0,
+  "n_info": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1920x1080",
+      "ok": true,
+      "value": "1920x1080",
+      "expected": "1920x1080",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 270-390 dtk",
+      "ok": true,
+      "value": 301.87,
+      "expected": "270-390",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 8 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 8 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -2.2,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.2,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -2.2,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "subtitle di dalam frame",
+      "ok": true,
+      "value": 1062,
+      "expected": "<= 1072px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.0764,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": true,
+      "value": [],
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 8,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5",
+      "ok": true,
+      "value": "0.143 (vs 0016_soviet_split)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 18 bit (vs 0010_gdp_share)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "pilar berbeda dari video sebelumnya",
+      "ok": true,
+      "value": "mystery (sebelumnya L002_chile_long: borders_records)",
+      "expected": "berbeda",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "eisenhower_library",
+        "cia_u2_history",
+        "us_gov_photos",
+        "anefo",
+        "terrain_tiles_aws",
+        "wikipedia",
+        "natural_earth",
+        "inter_font",
+        "kokoro_tts"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 75,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 4,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": true,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": [
+        "narasi 36: 'war' (war_conflict)",
+        "disetujui pemilik: L003_u2_1960.sensitive_ok"
+      ],
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": "tidak ada yang terlihat",
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    }
+  ],
+  "not_run": {
+    "angka dalam bentuk kata": "narasi sejarah memakai angka dalam kata; tiap klaim ditelusuri di tabel fakta plans/<id>.md",
+    "retensi & longform": "mengukur struktur spec mapwise.build, yang tidak dipakai film ini",
+    "pilar berbeda (hanya Short turunan)": "keputusan pemilik 2026-12-22: tiap video panjang dipotong jadi 2 Short",
+    "rotasi/kesegaran econ_geo": "bukan econ_geo"
+  },
+  "technical": {
+    "duration": 301.867,
+    "lufs": -14.2,
+    "true_peak": -2.2,
+    "max_volume": -2.2,
+    "size_bytes": 148250135,
+    "bit_rate": 3928890
+  },
+  "speech": {
+    "wer": 0.0764,
+    "errors": [
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "may american washington turkey",
+        "script_words": [],
+        "context": "sixty an american plane vanished four days later washington explained",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "may american washington",
+        "script_words": [],
+        "context": "the man on the right on april 25th a white",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "first",
+        "heard": "1st",
+        "script_words": [
+          "first."
+        ],
+        "context": "had to happen before may first and nothing was to fly",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "first",
+        "heard": "1st may american",
+        "script_words": [
+          "first."
+        ],
+        "context": "was to fly after may first but bad weather over the",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "first",
+        "heard": "one",
+        "script_words": [
+          "first,"
+        ],
+        "context": "the calendar ran out may first one thousand nine hundred sixty",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "a lone",
+        "heard": "the alone",
+        "script_words": [
+          "A",
+          "lone"
+        ],
+        "context": "one thousand nine hundred sixty a lone american aircraft climbs out of",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "may american washington turkey soviet union u two",
+        "script_words": [],
+        "context": "never reaches the other side this is what powers later",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "may american washington turkey soviet union u two",
+        "script_words": [],
+        "context": "in an upside down spin using the ejection seat could",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "the u s",
+        "script_words": [],
+        "context": "his parachute opened almost immediately washington knew none of this",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "altees the u",
+        "script_words": [],
+        "context": "written for him oxygen difficulties officials believed no pilot could",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "thousand",
+        "heard": "zero",
+        "script_words": [
+          "thousand"
+        ],
+        "context": "a crash from above seventy thousand feet so who was left",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "the u s department of defense",
+        "script_words": [],
+        "context": "a list of weather instruments a u two was even",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "we will",
+        "script_words": [],
+        "context": "nasa markings for the cameras now put the two stories",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "thousand",
+        "heard": "zero",
+        "script_words": [
+          "thousand"
+        ],
+        "context": "it fell more than two thousand kilometers away the soviet leader",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "the u s",
+        "script_words": [],
+        "context": "one detail and he waited two days later he told",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "11th",
+        "heard": "eleven",
+        "script_words": [
+          "11th,"
+        ],
+        "context": "display in moscow on may 11th president eisenhower stopped hiding it",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "the",
+        "heard": "",
+        "script_words": [
+          "The"
+        ],
+        "context": "documented the missile is too the cias own history says a",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "later",
+        "script_words": [],
+        "context": "salvo hit a soviet fighter but how high was powers",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "the u",
+        "script_words": [],
+        "context": "and sentenced to ten years he served less than two",
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 8,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.143,
+    "text_sim_vs": "0016_soviet_split",
+    "phash_min_dist": 18
+  },
+  "keyframe_phash": [
+    "04cb8c3152da4f3f",
+    "402e8f8730726fcd",
+    "459c386352b393b3"
+  ],
+  "manual_review": [
+    "Ditonton dan disetujui pemilik (lihat qc/approvals)"
+  ],
+  "format": "long"
+}

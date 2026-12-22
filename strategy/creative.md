@@ -2,12 +2,13 @@
 
 Dasar: analisa views 2026-12-19. Video "tempat terkenal + kejutan" rata-rata ~4x views video peta statistik.
 
-## Hook (scene 1, maks ~2 detik)
-- Kalimat pertama = jawaban/kejutan, bukan pertanyaan pembuka. Contoh: "Kazakhstan is bigger than {n_six} big
-  European countries combined." bukan "How big is Kazakhstan, really?"
-- Visual scene 1 langsung menunjukkan tempatnya (highlight warna aksen), headline = versi pendek kejutannya.
-- Maks ~12 kata. Angka selalu lewat {fakta}, jangan angka dalam bentuk kata ("six") karena QC fakta gagal.
-- Boleh open loop: "...Can you name them?" lalu dijawab di scene berikutnya.
+## Hook (scene 1, maks 5 detik dan 14 kata, sama dengan mapwise/qc/retention.py)
+Diperbarui 2026-12-22 (disetujui pemilik), dari analisa retensi 2026-12-20. Menggantikan aturan "jawaban di kalimat pertama".
+- Kalimat pertama menjanjikan jawaban yang mengejutkan TANPA membocorkannya: pertanyaan atau taruhan yang konkret.
+  Contoh pola yang berhasil: "Which country has the most neighbors? The answer is a tie."
+- Visual scene 1 langsung menunjukkan tempatnya (highlight warna aksen); headline juga tidak membocorkan jawaban.
+- Jawaban/reveal datang di detik 4-9 lewat visual, bukan penjelasan. Penjelasan setelah reveal.
+- Angka selalu lewat {fakta}, jangan angka dalam bentuk kata ("six") karena QC fakta gagal.
 
 ## Tempo
 - Ganti visual minimal tiap 2-3 detik (scene baru, reveal, label, atau callout).
@@ -15,12 +16,12 @@ Dasar: analisa views 2026-12-19. Video "tempat terkenal + kejutan" rata-rata ~4x
 - Motion otomatis (mapwise/motion.py): zoom pelan + punch di awal scene, progress bar, whoosh di pergantian scene.
 
 ## Cerita
-- Pola: kejutan -> "kenapa?" -> 2-3 bukti di peta -> twist/payoff -> penutup.
+- Pola: janji/taruhan -> reveal (detik 4-9) -> "kenapa?" -> 2-3 bukti -> twist/payoff -> penutup loop.
 - Payoff terakhir sebaiknya menyambung ke kalimat pembuka (penonton cenderung menonton ulang).
 
 ## Penutup
-- Satu pertanyaan pendek untuk komentar. Ajakan subscribe ditambahkan otomatis oleh build (suara + teks
-  "SUBSCRIBE for more maps"); matikan per video dengan `cta: false` di spec.
+- Kalimat terakhir menyambung ke kalimat pertama (loop). Tanpa ajakan komentar atau subscribe di narasi.
+  Teks "SUBSCRIBE for more maps" ditambahkan otomatis oleh build (tanpa suara); matikan per video dengan `cta: false` di spec.
 
 ## Batasan tetap
 - Netral, tanpa opini politik; patuhi registry/sensitive_terms.yaml dan pilar di strategy/ideas.yaml.

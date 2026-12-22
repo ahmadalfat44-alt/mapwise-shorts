@@ -1,0 +1,30 @@
+{
+  "duration": 11.4, "fps": 30, "terrain": 3.2,
+  "colors": {"trail": "#8fc7ff", "core": "#eef7ff", "plan": "#ffab2e", "region": "#d8412f", "hit": "#ff5a36"},
+  "note": "Claimed route from the NASA release of 5 May 1960. Distance measured in a straight line. Relief exaggerated.",
+  "region": {"data": "/data/ussr.json", "show": [5.6, 99]},
+  "plane": {"px": 130, "hide": 4.7},
+  "route": {
+    "altitude": 60000, "fly": [0.3, 4.4],
+    "flown": [[35.43, 37.0], [38.4, 37.1], [41.38, 37.42], [42.9, 38.6]],
+    "planned": [[42.9, 38.6], [47.6, 43.4], [53.4, 50.2], [60.3, 56.6]]
+  },
+  "hit": {"t": 999}, "reveal": [6.0, 8.6],
+  "camera": [
+    {"t": 0, "lng": 37.0, "lat": 37.4, "zoom": 6.7, "pitch": 52, "bearing": 14},
+    {"t": 3.0, "lng": 40.4, "lat": 37.9, "zoom": 6.5, "pitch": 56, "bearing": 6},
+    {"t": 5.2, "lng": 42.7, "lat": 39.2, "zoom": 6.1, "pitch": 54, "bearing": 2},
+    {"t": 8.4, "lng": 50.5, "lat": 47.0, "zoom": 4.35, "pitch": 40, "bearing": -6},
+    {"t": 11.4, "lng": 51.5, "lat": 47.6, "zoom": 4.2, "pitch": 36, "bearing": -9}
+  ],
+  "captions": [
+    {"title": "THE STORY", "sub": "Lost over Lake Van, Turkey", "show": [0.6, 5.6]},
+    {"title": "THE TRUTH", "sub": "Shot down near Sverdlovsk, Soviet Union", "show": [6.4, 99]}
+  ],
+  "labels": [
+    {"text": "Adana", "sub": "Claimed takeoff", "lng": 35.43, "lat": 37.0, "color": "#8fc7ff", "offset": [40, -50], "show": [0.4, 3.4]},
+    {"text": "Lake Van", "sub": "Last call, said the release", "lng": 42.9, "lat": 38.6, "color": "#8fc7ff", "offset": [50, -60], "show": [3.4, 99]},
+    {"text": "Sverdlovsk", "sub": "Where it came down", "lng": 60.6, "lat": 56.84, "color": "#ff6a48", "offset": [-50, -60], "show": [8.0, 99]},
+    {"kind": "area", "text": "2,400 KM", "size": 54, "sub": "", "lng": 66.5, "lat": 48.2, "color": "#ffcf87", "show": [8.2, 99]}
+  ]
+}

@@ -50,6 +50,9 @@ def pending() -> list[str]:
         if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22): tanpa rencana produksi lengkap, tidak dibuat
             print(f"lewati {vid}: plans/{vid}.md belum 'Status: SIAP PRODUKSI'")
             continue
+        if not release_ok(vid):
+            print(f"lewati {vid}: plans/{vid}.md belum punya 'Izin tayang: YYYY-MM-DD'")
+            continue
         out.append(vid)
     return out
 
@@ -71,6 +74,9 @@ def pending_long() -> list[str]:
         except Exception:
             continue
         if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22) berlaku juga untuk video panjang
+            continue
+        if not release_ok(vid):
+            print(f"lewati {vid}: plans/{vid}.md belum punya 'Izin tayang: YYYY-MM-DD'")
             continue
         out.append(vid)
     return out
@@ -162,13 +168,21 @@ def next_slot(slots: list[str], taken: set[datetime], after: datetime) -> dateti
     raise RuntimeError("tidak ada slot kosong 60 hari ke depan")
 
 
+def release_ok(vid: str) -> bool:
+    """Keputusan pemilik 2026-12-22: tiap video tayang hanya setelah pemilik menonton dan setuju. Buktinya baris
+    "Izin tayang: YYYY-MM-DD" di plans/<id>.md milik video itu sendiri (izin rencana induk tidak menular ke Short)."""
+    p = ROOT / "plans" / f"{vid}.md"
+    return p.exists() and bool(re.search(r"^Izin tayang: \d{4}-\d{2}-\d{2}\b", p.read_text(encoding="utf-8"), re.M))
+
+
 def maybe_schedule(vid: str, qc: dict) -> str | None:
     """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC).
     Video panjang (L...) punya slot sendiri (long_public_slots_utc) dan tidak memakan slot Shorts."""
     from datetime import timedelta
     cfg = load_cfg()
     is_long = vid.startswith("L")
-    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings") or not plan_ready(vid):
+    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings") \
+            or not plan_ready(vid) or not release_ok(vid):
         return None
     if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
         return None
@@ -260,6 +274,9 @@ def schedule_existing() -> int:
         if st.get("privacyStatus") != "private" or (st.get("publishAt") and not moving):
             lines.append(f"| {r['id']} | {st.get('privacyStatus')} (dibiarkan) | {st.get('publishAt') or '-'} |")
             continue
+        if not moving and not release_ok(r["id"]):   # jadwal yang sudah ada tidak disentuh; jadwal baru butuh izin
+            lines.append(f"| {r['id']} | {st.get('privacyStatus')}, tidak dijadwalkan (belum ada izin tayang) | - |")
+            continue
         t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
         taken.add(t)
         iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -318,8 +335,8 @@ def main():
         # uji render ulang video yang sudah diupload: jangan upload dan jangan menimpa catatan aslinya
         (ROOT / ".no_commit").write_text("test render of an already-uploaded video\n", encoding="utf-8")
         a.upload = False
-    if a.id and a.upload and not plan_ready(a.id):   # alur 10 langkah: build boleh (uji), upload tidak
-        print(f"{a.id}: rencana belum SIAP PRODUKSI, build saja tanpa upload")
+    if a.id and a.upload and not (plan_ready(a.id) and release_ok(a.id)):   # build boleh (uji), upload tidak
+        print(f"{a.id}: rencana belum SIAP PRODUKSI atau belum ada Izin tayang, build saja tanpa upload")
         a.upload = False
     if a.upload and ids:
         sys.path.insert(0, str(ROOT))

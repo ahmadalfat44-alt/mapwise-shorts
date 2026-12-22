@@ -1,0 +1,417 @@
+{
+ "fps": 30,
+ "duration": 24.533333333333335,
+ "caps": [
+  {
+   "t0": 0.15,
+   "t1": 1.425,
+   "s": "THIS PAGE\nWAS TYPED",
+   "hot": false
+  },
+  {
+   "t0": 1.425,
+   "t1": 2.517,
+   "s": "ONE DAY\nAFTER AN",
+   "hot": false
+  },
+  {
+   "t0": 2.517,
+   "t1": 4.095,
+   "s": "AMERICAN PLANE\nVANISHED.",
+   "hot": true
+  },
+  {
+   "t0": 4.245,
+   "t1": 5.405,
+   "s": "IT SAYS\nTHE PLANE",
+   "hot": false
+  },
+  {
+   "t0": 5.405,
+   "t1": 6.504,
+   "s": "WAS ON A\nWEATHER",
+   "hot": true
+  },
+  {
+   "t0": 6.504,
+   "t1": 7.115,
+   "s": "MISSION",
+   "hot": false
+  },
+  {
+   "t0": 7.115,
+   "t1": 8.275,
+   "s": "IT EVEN\nGIVES THE",
+   "hot": false
+  },
+  {
+   "t0": 8.275,
+   "t1": 9.496,
+   "s": "PILOT'S\nLAST RADIO",
+   "hot": false
+  },
+  {
+   "t0": 9.496,
+   "t1": 9.923,
+   "s": "CALL",
+   "hot": false
+  },
+  {
+   "t0": 10.217,
+   "t1": 11.733,
+   "s": "NONE OF THAT\nHAPPENED.",
+   "hot": false
+  },
+  {
+   "t0": 11.733,
+   "t1": 12.618,
+   "s": "IT WAS A SPY",
+   "hot": true
+  },
+  {
+   "t0": 12.618,
+   "t1": 13.123,
+   "s": "PLANE",
+   "hot": false
+  },
+  {
+   "t0": 13.123,
+   "t1": 14.45,
+   "s": "HIT DEEP\nINSIDE THE",
+   "hot": false
+  },
+  {
+   "t0": 14.45,
+   "t1": 15.398,
+   "s": "SOVIET UNION",
+   "hot": false
+  },
+  {
+   "t0": 15.75,
+   "t1": 16.876,
+   "s": "BUT OFFICIALS\nWERE",
+   "hot": false
+  },
+  {
+   "t0": 16.876,
+   "t1": 18.002,
+   "s": "SURE OF\nONE THING.",
+   "hot": false
+  },
+  {
+   "t0": 18.002,
+   "t1": 19.185,
+   "s": "NO PILOT\nCOULD HAVE",
+   "hot": false
+  },
+  {
+   "t0": 19.185,
+   "t1": 19.804,
+   "s": "SURVIVED",
+   "hot": true
+  },
+  {
+   "t0": 20.7,
+   "t1": 21.648,
+   "s": "THEY WERE\nWRONG.",
+   "hot": true
+  }
+ ],
+ "shots": [
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "cover.jpg",
+     "w": 1.5,
+     "rot": -2
+    },
+    {
+     "tex": "memo.jpg",
+     "w": 1.4,
+     "x": -1.45,
+     "z": -0.3,
+     "rot": -13
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 0.0,
+     "z": -0.55,
+     "d": 1.15,
+     "tilt": 30,
+     "az": -14,
+     "roll": 0
+    },
+    {
+     "t": 3.4,
+     "x": 0.0,
+     "z": -0.5,
+     "d": 0.98,
+     "tilt": 26,
+     "az": -5,
+     "roll": 0
+    },
+    {
+     "t": 10.1667,
+     "x": -0.02,
+     "z": -0.42,
+     "d": 0.82,
+     "tilt": 24,
+     "az": 5,
+     "roll": 0
+    }
+   ],
+   "marks": [
+    {
+     "x0": 0.15,
+     "x1": 0.82,
+     "y": 0.19,
+     "h": 0.017,
+     "t": 4.745,
+     "dur": 2.0,
+     "sheet": 0
+    },
+    {
+     "x0": 0.15,
+     "x1": 0.37,
+     "y": 0.298,
+     "h": 0.017,
+     "t": 7.845000000000001,
+     "dur": 0.7,
+     "sheet": 0,
+     "color": "#ff9a5a"
+    }
+   ],
+   "stamps": [],
+   "src": "COVER PLAN, 2 MAY 1960 · EISENHOWER LIBRARY",
+   "xf": 0,
+   "tall": 2.5,
+   "id": "cover",
+   "a": 0.0,
+   "b": 10.1667
+  },
+  {
+   "type": "flight",
+   "cam": [
+    {
+     "t": 0,
+     "az": -98,
+     "el": 12,
+     "d": 34,
+     "tx": 0,
+     "ty": 0,
+     "tz": 0,
+     "alt": 15.5,
+     "fov": 36,
+     "roll": 3,
+     "shake": 0.5
+    },
+    {
+     "t": 4.0,
+     "az": -70,
+     "el": 34,
+     "d": 38,
+     "tx": 0,
+     "ty": 0,
+     "tz": 0,
+     "alt": 12.5,
+     "fov": 40,
+     "roll": -4,
+     "shake": 0.5
+    },
+    {
+     "t": 13.266599999999997,
+     "az": -20,
+     "el": 52,
+     "d": 40,
+     "tx": 0,
+     "ty": 0,
+     "tz": 0,
+     "alt": 8.5,
+     "fov": 42,
+     "roll": 6,
+     "shake": 0.35
+    }
+   ],
+   "plane": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": -6,
+     "yaw": 0,
+     "roll": -8
+    },
+    {
+     "t": 1.2,
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": -48,
+     "yaw": 10,
+     "roll": -40
+    },
+    {
+     "t": 2.6,
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": -70,
+     "yaw": 90,
+     "roll": -140
+    },
+    {
+     "t": 4.2,
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 24,
+     "yaw": 260,
+     "roll": -180
+    },
+    {
+     "t": 13.266599999999997,
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "pitch": 20,
+     "yaw": 1180,
+     "roll": -180
+    }
+   ],
+   "breakup": 1.5,
+   "smoke": 0.2,
+   "wind": [
+    0,
+    11,
+    5
+   ],
+   "badge": "3D RECONSTRUCTION",
+   "xf": 0.15,
+   "speed": 0.6,
+   "at": [
+    30,
+    10
+   ],
+   "texts": [],
+   "src": null,
+   "id": "spin",
+   "a": 10.1667,
+   "b": 15.7
+  },
+  {
+   "type": "photo",
+   "tex": "ike",
+   "cam": [
+    {
+     "t": 0,
+     "x": 0.5,
+     "y": 0.52,
+     "zoom": 1.02,
+     "push": 0,
+     "px": 0.01,
+     "py": 0
+    },
+    {
+     "t": 4.699999999999999,
+     "x": 0.5,
+     "y": 0.48,
+     "zoom": 1.2,
+     "push": 0.12,
+     "px": -0.02,
+     "py": 0
+    }
+   ],
+   "mono": 0.55,
+   "src": "PRESIDENT EISENHOWER, 1959 · WHITE HOUSE PHOTO",
+   "id": "ike",
+   "a": 15.7,
+   "b": 20.4
+  },
+  {
+   "type": "flight",
+   "cam": [
+    {
+     "t": 0,
+     "az": 30,
+     "el": -8,
+     "d": 26,
+     "tx": 0,
+     "ty": -3,
+     "tz": 0,
+     "alt": 7.5,
+     "fov": 34,
+     "roll": 0,
+     "shake": 0
+    },
+    {
+     "t": 4.133300000000002,
+     "az": 58,
+     "el": 6,
+     "d": 36,
+     "tx": 0,
+     "ty": -3,
+     "tz": 0,
+     "alt": 6.4,
+     "fov": 34,
+     "roll": 0,
+     "shake": 0
+    }
+   ],
+   "plane": [
+    {
+     "t": 0,
+     "x": 0,
+     "y": 1.0,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    },
+    {
+     "t": 4.133300000000002,
+     "x": 0,
+     "y": -1,
+     "z": 0,
+     "pitch": 0,
+     "yaw": 0,
+     "roll": 0
+    }
+   ],
+   "chute": true,
+   "badge": "3D RECONSTRUCTION",
+   "xf": 0.15,
+   "speed": 0.25,
+   "at": [
+    80,
+    40
+   ],
+   "cover": 0.45,
+   "fadeOut": 0.3,
+   "texts": [
+    {
+     "s": "FULL STORY",
+     "sub": "on Mapwise",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.16,
+     "ty": 0.16,
+     "align": "center",
+     "color": "#ffc24a",
+     "subsize": 46,
+     "tk": 0.85,
+     "t": [
+      1.633300000000002,
+      5.133300000000002
+     ]
+    }
+   ],
+   "id": "chute",
+   "a": 20.4,
+   "b": 24.5333
+  }
+ ]
+}

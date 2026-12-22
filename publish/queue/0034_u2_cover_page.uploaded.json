@@ -1,0 +1,30 @@
+{
+  "id": "0034_u2_cover_page",
+  "youtube_video_id": "TCC95XFzPkQ",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-24T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/TCC95XFzPkQ/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2026-12-24T00:00:00Z",
+  "requested_publish_at": "2026-12-24T00:00:00Z",
+  "uploaded_at": "2026-12-22T12:43:43+00:00",
+  "sha256": "1df97977d36045d3b533b868b75acc4082d5898b9762189a8e7b51bad158adf7"
+}

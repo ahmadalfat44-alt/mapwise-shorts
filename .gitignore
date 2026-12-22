@@ -26,6 +26,11 @@ qc/reports/T*
 research/facts/T*
 qc/approvals/T*
 publish/queue/T*
+
+# geo3d: hasil unduhan & render
+geo3d/cache/
+geo3d/node_modules/
+geo3d/out/
 previews/
 
 # tekstur dan hasil render Blender

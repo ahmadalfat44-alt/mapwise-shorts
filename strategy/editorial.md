@@ -33,6 +33,14 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
   di baris "Riwayat:" (baris Status tetap SIAP PRODUKSI, karena mesin memeriksanya lagi saat menjadwalkan tayang).
 - Naskah lama tidak ditimpa. Siklus gagal: catat di log tim, tidak ada naskah pengganti di siklus yang sama.
 
+## Izin tayang per video (keputusan pemilik 2026-12-22, menggantikan "tayang tanpa izin per video" 2026-12-20)
+- Dua persetujuan pemilik: (1) rencana -> "Status: SIAP PRODUKSI", (2) video jadi -> baris "Izin tayang: YYYY-MM-DD".
+- Urutan: rencana disetujui -> uji build test_only di branch (bukan main) -> pemilik menonton videonya -> pemilik setuju ->
+  isi "Izin tayang:" di plans/<id>.md. Tanpa baris itu mesin tidak membuat, mengunggah, atau menjadwalkan video dari antrean.
+- Tiap Short potongan butuh baris "Izin tayang:" sendiri di rencananya; izin video panjang tidak menular ke Short.
+- Hanya diisi setelah pemilik menonton dan menyetujui. Slot kosong karena belum disetujui itu normal.
+- Tidak berlaku mundur: Tunguska (0033) dan U-2 (L003 dan 2 Short-nya) sudah disetujui 2026-12-22.
+
 ## Short dari video panjang (keputusan pemilik 2026-12-22: potongan video panjang jadi Short)
 - Urutan wajib: video panjang dibuat DULU, lalu 2 Short potongannya yang memancing rasa penasaran ke video panjang.
   Kedua Short itu mengisi 2 slot harian (07:00 & 20:00 WIB). Tidak ada lagi Short mandiri; tugas harian Penulis Naskah
@@ -40,5 +48,6 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
 - Jalur video panjang membuat Short potongan sebagai spec biasa scripts/approved/<nnnn>_<slug>.yaml (id angka, bukan L)
   dengan `derived_from: <id video panjang>`, 20-27 dtk, lang_id, footage dari rencana induk.
 - Rencananya plans/<nnnn>_<slug>.md cukup berisi "Status: SIAP PRODUKSI" dan baris
-  "Rencana induk: plans/<id video panjang>.md" (rencana induk harus SIAP PRODUKSI), plus catatan potongan & paket YouTube Short.
+  "Rencana induk: plans/<id video panjang>.md" (rencana induk harus SIAP PRODUKSI), plus baris "Izin tayang:" sendiri,
+  catatan potongan & paket YouTube Short.
 - Antrean, jadwal 07:00/20:00 WIB, dan QC sama dengan Short lain.

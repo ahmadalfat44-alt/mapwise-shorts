@@ -1,0 +1,86 @@
+# Dua Short dari film U-2: render ulang, cocokkan, QC, upload terjadwal. Jalan bila ops/film_short.json berubah.
+name: film-short
+on:
+  push:
+    branches: ["claude/project-thread-6k1xq5"]
+    paths: ["ops/film_short.json"]
+permissions:
+  contents: write
+concurrency:
+  group: film
+  cancel-in-progress: false
+env:
+  F: prototype/u2_1960/film
+jobs:
+  film:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {id: 0034_u2_cover_page, k: s1, n: 736}
+          - {id: 0035_u2_push_from_behind, k: s2, n: 806}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock.txt}
+      - name: Pasang FFmpeg dan paket
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt
+      - uses: actions/cache/restore@v4
+        id: film
+        with: {path: renders/draft/film.mp4, key: "film-${{ matrix.k }}-${{ hashFiles('geo3d/*.js', 'geo3d/*.mjs', 'geo3d/*.html', 'prototype/u2_1960/film/build*/**') }}"}
+      - name: Render film dan cocokkan dengan versi yang disetujui
+        if: steps.film.outputs.cache-hit != 'true'
+        run: |
+          npm install --silent --prefix geo3d && npm install --silent -g playwright@1.63.0 && export NODE_PATH=$(npm root -g)
+          playwright install --with-deps chromium > /dev/null
+          mkdir -p renders/draft
+          node geo3d/record.mjs $F/build_${{ matrix.k }}/film.json renders/film.mp4 --page film.html --files $F/build/src --size 1080x1920 --range 0:${{ matrix.n }} --workers 4 | awk 'NR%15==0'
+          python tools/film_ref.py check renders/film.mp4.frames $F/build_${{ matrix.k }}/ref.npz
+          ffmpeg -y -v error -framerate 30 -i renders/film.mp4.frames/%05d.jpg -i $F/build_${{ matrix.k }}/audio.m4a -c:v libx264 -preset fast -crf 23 \
+            -maxrate 24M -bufsize 48M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+            -vf "scale=out_color_matrix=bt709:out_range=tv" -c:a copy -movflags +faststart renders/draft/film.mp4
+      - uses: actions/cache/save@v4
+        if: steps.film.outputs.cache-hit != 'true'
+        with: {path: renders/draft/film.mp4, key: "${{ steps.film.outputs.cache-primary-key }}"}
+      - name: Cache Whisper
+        id: models
+        uses: actions/cache/restore@v4
+        with: {path: models, key: models-kokoro-v1.0-whisper-base.en-v1}
+      - name: Unduh Whisper bila cache kosong
+        if: steps.models.outputs.cache-hit != 'true'
+        run: python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"
+      - name: QC dan upload
+        env:
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+        run: |
+          id=${{ matrix.id }}; mode=$(jq -r .mode ops/film_short.json); D=renders/draft
+          case "$mode" in qc|upload) ;; *) exit 1;; esac
+          git fetch -q origin main "$GITHUB_REF_NAME"
+          for r in origin/main "origin/$GITHUB_REF_NAME"; do
+            if git cat-file -e "$r:publish/queue/$id.uploaded.json" 2>/dev/null; then echo "sudah pernah diupload"; exit 1; fi
+          done
+          mv $D/film.mp4 $D/$id.mp4; cp $F/build_${{ matrix.k }}/timeline.json $D/$id.timeline.json
+          cp $F/build_${{ matrix.k }}/u2_en.srt $D/$id.en.srt; cp $F/build_${{ matrix.k }}/u2_id.srt $D/$id.id.srt
+          if [ "$mode" = upload ]; then
+            mkdir -p config && umask 077
+            printf '%s' "$TOKEN_JSON" > config/token.json; printf '%s' "$CLIENT_JSON" > config/client_secret.json
+          fi
+          python tools/film_publish.py "$id" "--$mode"
+      - name: Hapus kredensial
+        if: always()
+        run: rm -rf config
+      - name: Commit catatan
+        if: always()
+        run: |
+          git config user.name "mapwise-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qc/reports publish/queue 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "film-short: catatan run ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

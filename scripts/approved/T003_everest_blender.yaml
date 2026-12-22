@@ -23,7 +23,7 @@ description: >
   Mount Everest is {everest_m} meters high, and the border between Nepal and China runs across its summit.
 sources:
   - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m and Natural Earth II raster - naturalearthdata.com"
-  - "Elevation data: Terrain Tiles on AWS (Mapzen/Tilezen; SRTM and other public sources)."
+  - "Elevation: Terrain Tiles (Tilezen, AWS Open Data), from SRTM, GMTED2010, ETOPO1 (NOAA) and Copernicus data."
   - "Facts: Wikipedia (CC BY-SA 4.0), article Mount Everest."
   - "3D scenes made by Mapwise with Blender. Clouds and surface colours are illustrative."
 hashtags: ["#everest", "#nepal", "#geography"]

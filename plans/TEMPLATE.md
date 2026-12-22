@@ -1,5 +1,6 @@
 # Rencana produksi <id>
 Status: IDEA   <!-- alur di strategy/editorial.md; SIAP PRODUKSI (= APPROVED) hanya setelah pemilik setuju -->
+Izin tayang: BELUM   <!-- diganti tanggal YYYY-MM-DD hanya setelah pemilik menonton video jadi dan setuju -->
 Siklus: <YYYY-MM-DD>   <!-- tanggal WIB siklus penulis -->
 Riwayat: IDEA <YYYY-MM-DD HH:MM WIB>
 
@@ -15,7 +16,7 @@ Untuk tiap scene: durasi, apa yang terlihat, gerak kamera, teks di layar, transi
 ## STEP 4 — Prompt visual sinematik
 Per scene: deskripsi shot (lensa, cahaya, waktu, cuaca, suasana, subjek manusia), kata kunci pencarian footage
 (Pixabay/Commons) atau berkas yang dipilih, plus alasan kenapa shot itu terasa nyata. Tool yang tersedia & biaya
-(lihat strategy/tools.md). Tanpa tool berbayar tanpa izin pemilik.
+(cek langsung sebelum memilih). Tanpa tool berbayar tanpa izin pemilik.
 
 ## STEP 5 — Footage
 Berkas terpilih per scene + lisensi/kredit. Ditolak bila buram, watermark, tidak cocok cerita.

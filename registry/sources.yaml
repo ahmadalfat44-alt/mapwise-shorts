@@ -69,9 +69,31 @@ pixabay:
   url: https://pixabay.com/service/license-summary/
   license: Pixabay Content License (free for commercial use, no attribution required; credited anyway)
   attribution_required: false
-terrain_tiles_aws:
-  name: Terrain Tiles on AWS (Mapzen/Tilezen) - elevation for 3D terrain scenes
-  url: https://registry.opendata.aws/terrain-tiles/
-  license: Open data; attribution required (SRTM, GMTED2010, ETOPO1 and regional sources)
+eisenhower_library:
+  name: Dwight D. Eisenhower Presidential Library / U.S. National Archives (U-2 incident documents and photos)
+  url: https://www.eisenhowerlibrary.gov/research/online-documents/u-2-spy-plane-incident
+  license: Public domain (US government work)
   attribution_required: true
-  must_contain: ["Terrain Tiles"]
+  must_contain: ["Eisenhower Library"]
+cia_u2_history:
+  name: CIA history of the U-2 program (chapter 4) and 1962 statement concerning Francis Gary Powers
+  url: https://nsarchive2.gwu.edu/NSAEBB/NSAEBB434/docs/U2%20-%20Chapter%204.pdf
+  license: Public domain (US government work)
+  attribution_required: false
+us_gov_photos:
+  name: Photos by U.S. Air Force, NASA, White House, FBI, U.S. Army, Library of Congress (Warren K. Leffler)
+  url: https://www.loc.gov/
+  license: Public domain (US government work / no known restrictions)
+  attribution_required: true
+  must_contain: ["U.S. Air Force", "NASA", "FBI", "Library of Congress"]
+anefo:
+  name: Anefo / Nationaal Archief
+  url: https://www.nationaalarchief.nl/
+  license: CC0
+  attribution_required: false
+terrain_tiles_aws:
+  name: Terrain Tiles on AWS (Tilezen/Mapzen)
+  url: https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+  license: Per source, open licenses
+  attribution_required: true
+  must_contain: ["Tilezen", "SRTM", "ETOPO1", "Copernicus"]

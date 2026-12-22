@@ -90,7 +90,7 @@ V = {
     "abel": desk([{"tex": "abel_full.jpg", "w": 1.5, "rot": 3, "gloss": 1}, {"tex": "trial.jpg", "w": 1.3, "x": -1.5, "z": -.3, "rot": -9, "gloss": 1}],
                  [(0, -1.2, -.2, 2.0, 34, -12, 0), (5.4, -.3, -.05, 1.75, 30, -4, 0), (8.6, -.2, 0, 1.35, 24, 0, 0), (D["abel"], -.1, 0, 1.55, 28, 8, 0)], light={"power": 46}, src="RUDOLF ABEL, 1957 · FBI PHOTO",
                  texts=[text("10 FEBRUARY 1962", 3.6, 8.0, size=56, bar=GOLD, sub="Glienicke Bridge, between Potsdam and West Berlin")]),
-    "senate": photo("senate", [(0, .4, .5, 1.24, 0, .02, 0), (5.6, .5, .46, 1.12, .1, 0, 0), (D["senate"], .54, .36, 1.5, .14, -.02, 0)], tint="#f3ead9", src="POWERS AT THE U.S. SENATE, 6 MARCH 1962 · LIBRARY OF CONGRESS",
+    "senate": photo("senate", [(0, .4, .5, 1.24, 0, .006, 0), (5.6, .5, .46, 1.12, .02, 0, 0), (D["senate"], .54, .36, 1.5, .035, -.004, 0)], tint="#f3ead9", src="POWERS AT THE U.S. SENATE, 6 MARCH 1962 · LIBRARY OF CONGRESS",
                     texts=[text("SILVER STAR, 2012", L["senate"][1] + .6, D["senate"] + .1, size=56, bar=GOLD, sub="Awarded after his death")]),
     "end_doc": desk([{"tex": "release.jpg", "w": 1.4, "x": .95, "z": -.25, "rot": 12, "curl": .012}, {"tex": "statement.jpg", "w": 1.35, "x": -1.15, "z": -.2, "rot": -14, "curl": .012}, {"tex": "memo.jpg", "w": 1.35, "x": .5, "z": .45, "rot": 5, "curl": .012}, {"tex": "cover.jpg", "w": 1.5, "x": -.05, "z": 0, "rot": -3, "curl": .012}],
                     [(0, 0, -.1, 3.4, 34, -14, 0), (6.8, 0, -.45, 1.7, 30, -4, 0), (D["end_doc"], -.05, -.62, .85, 26, 4, 0)], [mark(.225, .8, .1555, L["end_doc"][1] + .4, 1.8, sheet=3)], src="DECLASSIFIED DOCUMENTS · EISENHOWER LIBRARY", fadeOut=.4),

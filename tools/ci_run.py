@@ -43,6 +43,9 @@ def pending() -> list[str]:
             continue
         if (QUEUE / f"{vid}.uploaded.json").exists() or (HOLD / f"{vid}.hold").exists():
             continue
+        if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22): tanpa rencana produksi lengkap, tidak dibuat
+            print(f"lewati {vid}: plans/{vid}.md belum 'Status: SIAP PRODUKSI'")
+            continue
         out.append(vid)
     return out
 
@@ -60,8 +63,23 @@ def pending_long() -> list[str]:
                 continue
         except Exception:
             continue
+        if not plan_ready(vid):   # alur 10 langkah pemilik (2026-12-22) berlaku juga untuk video panjang
+            continue
         out.append(vid)
     return out
+
+
+PLAN_STEPS = [f"## STEP {n} " for n in range(1, 11)]
+
+
+def plan_ready(vid: str) -> bool:
+    """Keputusan pemilik 2026-12-22: video dibuat hanya setelah perencanaan (riset, naskah, storyboard, prompt visual,
+    paket YouTube) tertulis di plans/<id>.md, semua 10 bagian ada, dan statusnya SIAP PRODUKSI."""
+    p = ROOT / "plans" / f"{vid}.md"
+    if not p.exists():
+        return False
+    t = p.read_text(encoding="utf-8")
+    return "Status: SIAP PRODUKSI" in t and all(h in t for h in PLAN_STEPS)
 
 
 def hold(vid: str, reason: str):

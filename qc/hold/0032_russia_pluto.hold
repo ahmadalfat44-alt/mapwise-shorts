@@ -1,0 +1,8 @@
+2026-12-21 ditahan Editor QC (bukan untuk review pemilik; cukup perbaikan Penulis Naskah).
+Alasan: luas Rusia dihitung dari poligon Natural Earth "Russia" TANPA minus_disputed, sehingga ikut menghitung Krimea (~27 ribu km²)
+dan Kepulauan Kuril sebagai wilayah Rusia. Itu memihak klaim wilayah sengketa (Crimea & Kuril ada di registry/sensitive_terms.yaml)
+dan tidak konsisten dengan praktik repo (0016_soviet_split memakai minus_disputed: true).
+Angka sekarang: ru_mkm2 17.0 (16,97 jt km²). Dengan minus_disputed: 16.9 (16,94 jt km²); pluto_more_pct tetap 5%.
+Perbaikan: items.ru = {name: Russia, minus_disputed: true}, tambah "disputed areas excluded" di description/sources, build ulang + QC.
+Fakta lain sudah dicek: Pluto 1.774443×10^7 km² "slightly bigger than Russia" (en.wikipedia.org/wiki/Pluto) cocok.
+Hold ini boleh dilepas Penulis Naskah setelah spec diperbaiki dan lolos QC.

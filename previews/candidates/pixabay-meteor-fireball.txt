@@ -1,0 +1,9 @@
+# pixabay video: meteor fireball
+pick 0: Video by flutie8211 on Pixabay | https://pixabay.com/videos/id-380036/
+pick 1: - (cannot identify image file <_io.BytesIO object at 0x7fdb5cfefb50>)
+pick 2: Video by doktorkleinmusic on Pixabay | https://pixabay.com/videos/id-291404/
+pick 3: - (cannot identify image file <_io.BytesIO object at 0x7fdb5cfefb50>)
+pick 4: Video by doktorkleinmusic on Pixabay | https://pixabay.com/videos/id-370040/
+pick 5: Video by doktorkleinmusic on Pixabay | https://pixabay.com/videos/id-356651/
+pick 6: - (cannot identify image file <_io.BytesIO object at 0x7fdb5cfefb50>)
+pick 7: - (cannot identify image file <_io.BytesIO object at 0x7fdb5cfefb50>)

@@ -171,11 +171,12 @@ jobs:
           git config user.name "mapwise-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # ke branch terpisah mapwise-samples (bukan branch PR, tidak pernah main)
-          git checkout -q -B mapwise-samples
+          # commit berisi folder samples saja: token Actions ditolak bila commit membawa berkas workflow baru dari branch
           git add -f samples
-          git commit -q -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
-          git push -q -f origin mapwise-samples
-          git checkout -q -
+          tree=$(printf '040000 tree %s\tsamples\n' "$(git write-tree --prefix=samples/)" | git mktree)
+          c=$(git commit-tree "$tree" -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})")
+          git push -q -f origin "$c:refs/heads/mapwise-samples"
+          git reset -q
 
       - name: Commit catatan (metadata, QC, status upload)
         if: always()

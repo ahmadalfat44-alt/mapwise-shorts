@@ -142,7 +142,7 @@ function geometry(t) {
 }
 // Siluet U-2 sederhana: badan ramping, sayap sangat panjang (kira-kira 80 kaki bentang, 50 kaki panjang)
 function plane(t) {
-  const u = progress(t), dead = t > S.hit.t + 0.08; if (t < S.route.fly[0] || dead) return [];
+  const u = progress(t), dead = t > (S.plane.hide ?? S.hit.t + 0.08); if (t < S.route.fly[0] || dead) return [];
   const p = flown.at(u), h = climb(u), a = vec(...p, h), up = norm(a), f0 = add(vec(...flown.at(Math.min(1, u + 0.004)), h), vec(...flown.at(Math.max(0, u - 0.004)), h), -1);
   const f = norm(add(f0, up, -dot(f0, up))), r = cross(f, up), appear = ease(t, S.route.fly[0], S.route.fly[0] + 0.6);
   const size = appear * S.plane.px * U * 2 * Math.PI / (512 * 2 ** cam.zoom) * Math.cos(cam.center[1] * RAD), v = [];

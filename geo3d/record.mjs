@@ -1,6 +1,7 @@
 // Rekam satu adegan geo3d menjadi MP4 (atau frame contoh).
 //   node geo3d/record.mjs prototype/u2_1960/map_scene.json out.mp4 [--size 1920x1080] [--workers 3]
 //   node geo3d/record.mjs scene.json folder/ --stills 0,5,12.5
+//   node geo3d/record.mjs film.json out.mp4 --page film.html --files renders/u2/src     (film dokumenter, film.js)
 import { spawn, execFile } from 'node:child_process';
 import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
@@ -13,7 +14,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const HERE = path.dirname(fileURLToPath(import.meta.url)), CACHE = path.join(HERE, 'cache');
 const [scenePath, out, ...rest] = process.argv.slice(2);
 const opt = (n, d) => { const i = rest.indexOf('--' + n); return i < 0 ? d : rest[i + 1]; };
-const [W, H] = opt('size', '1920x1080').split('x').map(Number), workers = +opt('workers', 3), stills = opt('stills');
+const [W, H] = opt('size', '1920x1080').split('x').map(Number), workers = +opt('workers', 3), stills = opt('stills'), page0 = opt('page', 'scene.html'), files = path.resolve(opt('files', '.'));
 const scene = JSON.parse(fs.readFileSync(scenePath, 'utf8'));
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.ttf': 'font/ttf' };
 const run = promisify(execFile), pending = new Map();
@@ -35,10 +36,11 @@ const server = createServer(async (req, res) => {
   try {
     const u = decodeURIComponent(req.url.split('?')[0]);
     let f;
-    if (u === '/') f = path.join(HERE, 'scene.html');
+    if (u === '/') f = path.join(HERE, page0);
     else if (u === '/scene.json') f = path.resolve(scenePath);
     else if (/^\/dem\/\d+\/\d+\/\d+\.png$/.test(u)) f = await dem(u.slice(5));
     else if (u.startsWith('/base/') || u.startsWith('/data/')) f = path.join(CACHE, u.replace('/data/', '/'));
+    else if (u.startsWith('/files/')) f = path.join(files, u.slice(6));
     else if (u.startsWith('/fonts/')) f = path.join(HERE, '../assets', u);
     else f = path.join(HERE, u);
     const body = await fs.promises.readFile(f);

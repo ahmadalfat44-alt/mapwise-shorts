@@ -3,6 +3,11 @@
   "private": true,
   "type": "module",
   "description": "Perekam adegan globe/terrain MapLibre, frame demi frame, tanpa GPU",
-  "dependencies": { "maplibre-gl": "6.23.1" },
-  "peerDependencies": { "playwright": "*" }
+  "dependencies": {
+    "maplibre-gl": "6.23.1",
+    "three": "0.188.0"
+  },
+  "peerDependencies": {
+    "playwright": "*"
+  }
 }

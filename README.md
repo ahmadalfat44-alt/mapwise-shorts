@@ -9,7 +9,9 @@ Pipeline yang sama dengan `D:\ShortsFactory\app`, dijalankan oleh GitHub Actions
 3. Upload hanya bila **semua** syarat terpenuhi: secret YouTube ada, `upload_enabled: true` di `automation.yaml`,
    QC 0 gagal, dan persetujuan pemilik (`qc/approvals/<id>.approved`, atau persetujuan tetap lewat
    `auto_approve_private: true` yang hanya berlaku untuk video dengan 0 peringatan).
-4. Status selalu **private**. Video dengan peringatan/gagal ditahan di `qc/hold/` untuk dicek pemilik.
+4. Video diunggah **private** dengan jadwal tayang; YouTube membuatnya **publik** pada slot itu
+   (`auto_public_schedule: true`: Short 07:00 & 20:00 WIB, video panjang 22:00 WIB). Syaratnya QC 0 gagal dan 0 peringatan,
+   rencana `Status: SIAP PRODUKSI`, dan baris `Izin tayang:` dari pemilik (strategy/editorial.md). Video dengan peringatan/gagal ditahan di `qc/hold/` untuk dicek pemilik.
 5. Catatan (metadata, laporan QC, status upload) di-commit balik ke repo; MP4 disimpan 14 hari sebagai artifact run.
 
 ## Secret (Settings > Secrets and variables > Actions)

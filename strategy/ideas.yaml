@@ -7,7 +7,7 @@
 #          asal nama tempat, peristiwa yang membentuk peta. Netral; tiap klaim sejarah = fakta kutipan (URL + frasa +
 #          tanggal cek) di facts.json; hindari konflik aktif, pemilu berjalan, dan klaim wilayah sengketa sebagai fakta.
 #        geopolitics (Geopolitik lewat peta, diminta pemilik 2026-12-20): format "tempat terkenal + kejutan", hook
-#          dijawab dalam 2 detik pertama. Tidak berurutan; maks 1 per 3 video berurutan. Netral, tanpa opini; hanya
+#          tanpa jawaban, reveal di detik 4-9 (strategy/creative.md). Tidak berurutan; maks 1 per 3 video berurutan. Netral, tanpa opini; hanya
 #          fakta perjanjian/kontrol/status resmi dengan kutipan di facts.json. Hindari konflik aktif, pemilu, dan semua
 #          istilah di registry/sensitive_terms.yaml (QC akan gagal).
 # Nama pilar di spec video lama: map_distortion & size_comparison = size, borders_records = borders,
@@ -88,7 +88,7 @@ ideas:
   - {id: 54, pillar: borders, question: "Which two countries share the longest border?", sources: [natural_earth, wikipedia], status: used, video: 0022_longest_border, note: "panjang NE 1:10m lebih pendek dari survei resmi; tampilkan keduanya"}
   - {id: 55, pillar: population, question: "Where is the population oldest?", sources: [world_bank_wdi], status: used, video: 0023_oldest_population, note: "pengganti #11 (data 'menyusut' didominasi efek migrasi/konflik)"}
   - {id: 56, pillar: economy, question: "Where do people still live without electricity?", sources: [world_bank_wdi], status: used, video: 0026_electricity_access}
-  # --- geopolitics (pilar baru 2026-12-20): tempat terkenal + kejutan, hook terjawab <= 2 detik ---
+  # --- geopolitics (pilar baru 2026-12-20): tempat terkenal + kejutan, reveal di detik 4-9 ---
   - {id: 57, pillar: geopolitics, question: "Why does Russia own a piece of land inside the EU?", sources: [natural_earth, wikipedia], status: available, note: "Kaliningrad; hook: 'Russia has land between Poland and Lithuania.' Potsdam 1945; tanpa bahas konflik/militer"}
   - {id: 58, pillar: geopolitics, question: "Why does France share a border with Brazil?", sources: [natural_earth, wikipedia], status: available, note: "Guyana Prancis = wilayah UE; kejutan: perbatasan darat terpanjang Prancis"}
   - {id: 59, pillar: geopolitics, question: "Who owns Antarctica?", sources: [natural_earth, wikipedia], status: available, note: "7 negara klaim, Traktat Antarktika 1959 membekukan klaim; tampilkan klaim sebagai klaim, bukan fakta kepemilikan"}

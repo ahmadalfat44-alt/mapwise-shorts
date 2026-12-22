@@ -155,7 +155,7 @@ def maybe_schedule(vid: str, qc: dict) -> str | None:
     from datetime import timedelta
     cfg = load_cfg()
     is_long = vid.startswith("L")
-    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings"):
+    if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings") or not plan_ready(vid):
         return None
     if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
         return None
@@ -229,6 +229,21 @@ def schedule_existing() -> int:
             lines.append(f"| {r['id']} | dihapus dari YouTube (dicatat, slot dikosongkan) | - |")
             continue
         moving = yid in resl
+        if not plan_ready(r["id"]):   # alur 10 langkah (2026-12-22): tanpa rencana lengkap tidak ditayangkan; tetap privat
+            if st.get("publishAt"):
+                body = {"id": yid, "status": {k: v for k, v in st.items()
+                                              if k in ("embeddable", "license", "publicStatsViewable",
+                                                       "selfDeclaredMadeForKids", "containsSyntheticMedia")}}
+                body["status"].update(privacyStatus="private")
+                yt.videos().update(part="status", body=body).execute()
+                r.setdefault("publish_at_history", []).append(r.get("publish_at"))
+                r["publish_at"] = None
+                r["unscheduled_no_plan_at"] = now()
+                p.write_text(json.dumps(r, indent=2), encoding="utf-8")
+                lines.append(f"| {r['id']} | jadwal dibatalkan, tetap privat (belum ada rencana 10 langkah) | - |")
+            else:
+                lines.append(f"| {r['id']} | {st.get('privacyStatus')}, tidak dijadwalkan (belum ada rencana 10 langkah) | - |")
+            continue
         if st.get("privacyStatus") != "private" or (st.get("publishAt") and not moving):
             lines.append(f"| {r['id']} | {st.get('privacyStatus')} (dibiarkan) | {st.get('publishAt') or '-'} |")
             continue

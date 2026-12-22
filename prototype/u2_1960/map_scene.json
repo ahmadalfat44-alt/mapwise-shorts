@@ -27,7 +27,7 @@
     {"text": "Peshawar", "sub": "Takeoff 01:59 GMT", "lng": 71.58, "lat": 33.99, "color": "#ffab2e", "show": [3.6, 7.0]},
     {"kind": "area", "text": "SOVIET UNION", "sub": "BORDER IN 1960", "lng": 73, "lat": 48.5, "color": "#ff8a75", "show": [7.0, 10.4]},
     {"text": "Tyuratam", "sub": "Soviet launch site", "lng": 63.6, "lat": 45.9, "color": "#ffab2e", "offset": [-50, -60], "show": [7.6, 11.0]},
-    {"text": "Sverdlovsk", "sub": "Hit by a surface-to-air missile", "lng": 60.6, "lat": 56.84, "color": "#ff6a48", "offset": [70, -90], "show": [13.0, 99]},
+    {"text": "Sverdlovsk", "sub": "Disabled by a missile blast nearby", "lng": 60.6, "lat": 56.84, "color": "#ff6a48", "offset": [70, -90], "show": [13.0, 99]},
     {"text": "Bodø", "sub": "Never reached", "lng": 14.4, "lat": 67.28, "color": "#8fc7ff", "offset": [-40, -50], "show": [18.0, 99]}
   ]
 }

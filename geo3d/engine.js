@@ -127,7 +127,7 @@ function geometry(t) {
   const P = S.route.flown.at(-1);
   for (let k = 0; k < 3; k++) {                                                  // jejak roket SA-2 (salvo tiga rudal)
     const a = clamp((t - hit + 1.0 - k * 0.12) / 0.9); if (a <= 0 || t > hit + 1.4) continue;
-    const from = [P[0] + 1.6 - k * 0.9, P[1] - 0.9 + k * 0.35], pts = [];
+    const from = [P[0] + 5.2 + k * 0.7, P[1] - 0.6 + k * 0.8], pts = [];
     for (let i = 0; i <= 24; i++) { const s = a * i / 24; pts.push(vec(lerp(from[0], P[0], s), lerp(from[1], P[1], s), ALT * Math.sin(s * Math.PI / 2))); }
     const dim = 1 - ease(t, hit + 0.2, hit + 1.4);
     out.push([ribbon(pts, 3, s => hex('#ffffff', s * s * dim)), 0.8], [ribbon(pts, 18, s => hex(C.hit, 0.6 * s ** 3 * dim)), 2]);

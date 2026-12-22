@@ -305,6 +305,9 @@ def main():
         # uji render ulang video yang sudah diupload: jangan upload dan jangan menimpa catatan aslinya
         (ROOT / ".no_commit").write_text("test render of an already-uploaded video\n", encoding="utf-8")
         a.upload = False
+    if a.id and a.upload and not plan_ready(a.id):   # alur 10 langkah: build boleh (uji), upload tidak
+        print(f"{a.id}: rencana belum SIAP PRODUKSI, build saja tanpa upload")
+        a.upload = False
     results = [run_one(v, a.upload, auto_ok) for v in ids]
     lines = ["| id | build | QC | upload |", "|---|---|---|---|"]
     lines += [f"| {r['id']} | {r['build']} | {r['qc']} | {r['upload']} |" for r in results]

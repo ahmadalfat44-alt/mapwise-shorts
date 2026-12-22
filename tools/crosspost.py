@@ -83,6 +83,7 @@ def load_cfg() -> dict:
         "instagram": _mode(c.get("instagram"), "on"),
         "max_per_run": int(c.get("max_per_run", 2)),
         "since": str(c.get("since") or ""),
+        "require_footage": bool(c.get("require_footage", False)),
     }
 
 
@@ -120,6 +121,15 @@ def youtube_public(ids: dict[str, str]) -> dict[str, str]:
     return out
 
 
+def uses_footage(vid: str) -> bool:
+    """Format baru (2026-12-21): video realistis dengan footage orang/tempat sungguhan."""
+    spec = SPECS / f"{vid}.yaml"
+    if not spec.exists():
+        return False
+    scenes = (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("scenes") or []
+    return any(isinstance(sc, dict) and (sc.get("visual") or {}).get("type") == "footage" for sc in scenes)
+
+
 def candidates(cfg: dict, only_id: str, platforms: list[str], check_youtube: bool = True) -> list[str]:
     ups = {}
     for p in sorted(QUEUE.glob("*.uploaded.json")):
@@ -132,6 +142,8 @@ def candidates(cfg: dict, only_id: str, platforms: list[str], check_youtube: boo
         if cfg["since"] and not only_id and (u.get("publish_at") or u.get("uploaded_at", "")) < cfg["since"]:
             continue
         if all(done(record(vid), pl) for pl in platforms):
+            continue
+        if cfg["require_footage"] and not only_id and not uses_footage(vid):
             continue
         ups[vid] = u["youtube_video_id"]
     if not ups:

@@ -24,6 +24,9 @@ on:
         description: "jadwalkan tayang publik video lama yang masih privat (tanpa build/upload)"
         type: boolean
         default: false
+      candidates:
+        description: "kurasi footage (branch uji saja): kueri 'sumber|kind|kata kunci' dipisah ';'"
+        required: false
       test_only:
         description: "uji build saja: tanpa upload dan tanpa commit"
         type: boolean
@@ -166,6 +169,37 @@ jobs:
           git add -f samples
           git commit -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
           git pull --rebase -q && git push
+
+      - name: Lembar kandidat footage ke branch uji
+        if: ${{ inputs.candidates && github.ref_name != 'main' }}
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CANDS: ${{ inputs.candidates }}
+        run: |
+          IFS=';' read -ra Q <<< "$CANDS"
+          python tools/media_candidates.py previews/candidates "${Q[@]}"
+          git config user.name "mapwise-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f previews/candidates
+          git commit -m "kandidat footage (run ${{ github.run_id }})" && git pull --rebase -q && git push || true
+
+      - name: Pratinjau frame uji ke branch uji (untuk cek visual, bukan main)
+        if: ${{ always() && inputs.test_only && inputs.id && github.ref_name != 'main' }}
+        run: |
+          f="renders/draft/${{ inputs.id }}.mp4"
+          [ -f "$f" ] || { echo "tidak ada render"; exit 0; }
+          mkdir -p previews/${{ inputs.id }}
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
+          for i in 1 2 3 4 5 6 7 8; do
+            t=$(python -c "print(round($d*($i-0.5)/8,2))")
+            ffmpeg -v error -y -ss "$t" -i "$f" -frames:v 1 -vf scale=360:-1 -q:v 4 "previews/${{ inputs.id }}/f$i.jpg"
+          done
+          ffmpeg -v error -y -i "previews/${{ inputs.id }}/f%d.jpg" -vf tile=4x2 -q:v 4 "previews/${{ inputs.id }}/sheet.jpg"
+          rm -f previews/${{ inputs.id }}/f*.jpg
+          git config user.name "mapwise-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f previews/${{ inputs.id }}
+          git commit -m "pratinjau uji ${{ inputs.id }} (run ${{ github.run_id }})" && git pull --rebase -q && git push || true
 
       - name: Commit catatan (metadata, QC, status upload)
         if: always()

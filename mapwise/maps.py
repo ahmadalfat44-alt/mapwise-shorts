@@ -88,7 +88,7 @@ VIEWS = {
     "salish": (-123.32, 48.86, -122.80, 49.13), "salish_wide": (-123.35, 48.70, -122.25, 49.25), "alaska": (-172, 51, -129, 72), "singapore": (102.9, 0.85, 104.65, 2.15),
     "central_europe": (8, 45.3, 26, 52.8), "soviet": (18, 34, 100, 72), "equator_band": (-85, -22, 180, 22),
     "point_roberts_area": (-126, 47.5, -120, 50.5), "malaysia": (98.5, -1.5, 120.5, 8.5),
-    "borneo": (107.5, -4.8, 120, 8), "sea_wide": (90, -12, 142, 29),
+    "borneo": (107.5, -4.8, 120, 8), "sea_wide": (90, -12, 142, 29), "siberia": (60, 45, 140, 75),
     # video panjang animasi (mapwise.anim)
     "chile": (-80, -56.5, -60, -17), "chile_north": (-76, -27, -64, -16.5), "chile_central": (-77, -38, -66, -28),
     "andes_mid": (-78, -42, -60, -24), "bolivia_region": (-80, -28, -56, -8), "usa_wide": (-130, 18, -62, 55),
@@ -408,6 +408,11 @@ def _marks(canvas, v, vals=None, fill_default=None):
     """Penanda wilayah: wilayah besar diberi garis tepi putih; wilayah mikro (< TINY_KM2) titik berlabel."""
     layers, labels, dots = [], [], []
     for m in v.get("marks", []):
+        if "lonlat" in m:   # titik lokasi (mis. lokasi peristiwa), bukan wilayah negara
+            lon, lat = float(m["lonlat"][0]), float(m["lonlat"][1])
+            dots.append((len(labels), None, color(m.get("dot", fill_default or "accent"))))
+            labels.append((canvas.to_xy(lon, lat), (m["text"], m.get("color", "text"), m.get("dy", -50))))
+            continue
         try:
             g = facts.select({"iso3": m["iso3"]})
         except ValueError:

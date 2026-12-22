@@ -26,5 +26,6 @@ crosspost:
   tiktok_privacy: PUBLIC_TO_EVERYONE   # hanya untuk mode direct
   tiktok_ai_label: true       # label konten AI di TikTok (suara narasi AI), hanya mode direct
   instagram: off              # true | off  (nyalakan setelah secret INSTAGRAM_ACCESS_TOKEN diisi)
-  max_per_run: 2              # 2 putaran/hari -> maks 4 draf TikTok/hari (batas TikTok: 5 draf tertunda per 24 jam)
+  max_per_run: 1              # ikut jadwal Shorts: 2 putaran/hari x 1 video (permintaan pemilik 2026-12-21)
+  require_footage: true       # hanya format baru (footage realistis + subtitle Indonesia); video lama tidak di-repost
   since: ""                   # kosong = termasuk video lama yang sudah publik; isi "2026-12-20" untuk mulai dari video baru saja

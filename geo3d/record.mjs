@@ -1,5 +1,5 @@
 // Rekam satu adegan geo3d menjadi MP4 (atau frame contoh).
-//   node geo3d/record.mjs prototype/u2_1960/map_scene.json out.mp4 [--size 1920x1080] [--workers 3]
+//   node geo3d/record.mjs prototype/u2_1960/map_scene.json out.mp4 [--size 1920x1080] [--workers 3] [--crf 17]
 //   node geo3d/record.mjs scene.json folder/ --stills 0,5,12.5
 //   node geo3d/record.mjs film.json out.mp4 --page film.html --files renders/u2/src     (film dokumenter, film.js)
 import { spawn, execFile } from 'node:child_process';
@@ -14,7 +14,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const HERE = path.dirname(fileURLToPath(import.meta.url)), CACHE = path.join(HERE, 'cache');
 const [scenePath, out, ...rest] = process.argv.slice(2);
 const opt = (n, d) => { const i = rest.indexOf('--' + n); return i < 0 ? d : rest[i + 1]; };
-const [W, H] = opt('size', '1920x1080').split('x').map(Number), workers = +opt('workers', 3), stills = opt('stills'), page0 = opt('page', 'scene.html'), files = path.resolve(opt('files', '.'));
+const [W, H] = opt('size', '1920x1080').split('x').map(Number), workers = +opt('workers', 3), stills = opt('stills'), page0 = opt('page', 'scene.html'), crf = opt('crf', '17'), files = path.resolve(opt('files', '.'));
 const scene = JSON.parse(fs.readFileSync(scenePath, 'utf8'));
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.jpg': 'image/jpeg', '.png': 'image/png', '.ttf': 'font/ttf' };
 const run = promisify(execFile), pending = new Map();
@@ -86,7 +86,7 @@ if (stills) {
     }
     await b.browser.close();
   }));
-  await new Promise((ok, no) => spawn('ffmpeg', ['-y', '-v', 'error', '-framerate', scene.fps, '-i', path.join(dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], { stdio: 'inherit' })
+  await new Promise((ok, no) => spawn('ffmpeg', ['-y', '-v', 'error', '-framerate', scene.fps, '-i', path.join(dir, '%05d.jpg'), '-c:v', 'libx264', '-preset', crf === '17' ? 'slow' : 'medium', '-crf', crf, '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out], { stdio: 'inherit' })
     .on('exit', c => c ? no(Error('ffmpeg gagal')) : ok()));
   console.log(`${total} frame -> ${out}, ${((Date.now() - t0) / 1000).toFixed(0)} dtk`);
 }

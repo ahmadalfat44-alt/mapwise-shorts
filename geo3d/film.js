@@ -257,6 +257,10 @@ async function compose(t) {
   g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
   const len = S.b - S.a, dark = Math.max(S.fadeIn ? 1 - ease(u, 0, S.fadeIn) : 0, S.fadeOut ? ease(u, len - S.fadeOut, len) : 0); if (dark) { g.fillStyle = `rgba(0,0,0,${dark})`; g.fillRect(0, 0, W, H); }
   overlay(S, u, len, 1);
+  const c = (F.caps || []).find(k => t >= k.t0 && t < k.t1); if (c) {              // teks narasi untuk versi vertikal
+    const y = H * (F.capY || .69), z = 74 * U, k = 1 + .10 * (1 - ease(t, c.t0, c.t0 + .16)); g.save(); g.translate(W / 2, y); g.scale(k, k); g.font = `900 ${z}px Inter`; g.letterSpacing = '0px'; g.wordSpacing = `${14 * U}px`; g.textAlign = 'center'; g.lineJoin = 'round';
+    const rows = c.s.split('\n'); rows.forEach((r, n) => { const yy = (n - (rows.length - 1) / 2) * z * 1.14; g.strokeStyle = 'rgba(0,0,0,.92)'; g.lineWidth = 15 * U; g.strokeText(r, 0, yy); g.fillStyle = c.hot ? '#ffc24a' : '#ffffff'; g.fillText(r, 0, yy); }); g.wordSpacing = '0px'; g.restore();
+  }
 }
 function overlay(S, u, len) {
   const mX = (TALL ? 60 : 72) * U; g.shadowColor = 'rgba(0,0,0,.85)'; g.shadowBlur = 12 * U;

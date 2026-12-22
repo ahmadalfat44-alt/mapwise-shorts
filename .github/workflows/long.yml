@@ -144,6 +144,7 @@ jobs:
           git add -f samples
           git commit -q -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
           git push -q -f origin mapwise-samples
+          git checkout -q -
 
       - name: Commit catatan (metadata, QC, status upload)
         if: always()

@@ -171,6 +171,7 @@ jobs:
           git add -f samples
           git commit -q -m "contoh uji ${{ inputs.id }} (run ${{ github.run_id }})" || exit 0
           git push -q -f origin mapwise-samples
+          git checkout -q -
 
       - name: Lembar kandidat footage ke branch uji
         if: ${{ inputs.candidates && github.ref_name != 'main' }}

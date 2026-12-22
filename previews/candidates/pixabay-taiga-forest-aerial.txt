@@ -1,9 +1,0 @@
-# pixabay video: taiga forest aerial
-pick 0: Video by Alexdupin on Pixabay | https://pixabay.com/videos/id-111367/
-pick 1: Video by Alexdupin on Pixabay | https://pixabay.com/videos/id-111368/
-pick 2: Video by gorokhov_yura on Pixabay | https://pixabay.com/videos/id-43348/
-pick 3: Video by Alexdupin on Pixabay | https://pixabay.com/videos/id-111366/
-pick 4: - (cannot identify image file <_io.BytesIO object at 0x7fdb5cfefb50>)
-pick 5: Video by gorokhov_yura on Pixabay | https://pixabay.com/videos/id-43347/
-pick 6: Video by Drone_Aventura on Pixabay | https://pixabay.com/videos/id-216058/
-pick 7: Video by invisiblepower on Pixabay | https://pixabay.com/videos/id-7328/

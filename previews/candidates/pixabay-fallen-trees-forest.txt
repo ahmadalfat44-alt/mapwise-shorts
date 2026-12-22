@@ -1,9 +1,0 @@
-# pixabay image: fallen trees forest
-pick 0: Photo by uniquedesign52 on Pixabay | https://pixabay.com/photos/avenue-trees-road-tree-lined-656969/
-pick 1: Photo by ioa8320 on Pixabay | https://pixabay.com/photos/forest-moss-nature-lush-green-483207/
-pick 2: Photo by 1290go on Pixabay | https://pixabay.com/photos/forest-path-autumn-trees-moss-10399020/
-pick 3: Photo by TheOtherKev on Pixabay | https://pixabay.com/photos/woodland-forest-moss-sunset-8479979/
-pick 4: Photo by fietzfotos on Pixabay | https://pixabay.com/photos/lake-boats-sunset-bank-dusk-5756911/
-pick 5: Photo by Tyna_Janoch on Pixabay | https://pixabay.com/photos/forest-nature-autumn-trees-fall-6818683/
-pick 6: Photo by minka2507 on Pixabay | https://pixabay.com/photos/road-forest-autumn-path-trail-5724397/
-pick 7: Photo by Camera-man on Pixabay | https://pixabay.com/photos/trail-forest-path-autumn-8395089/

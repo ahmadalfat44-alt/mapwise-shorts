@@ -17,6 +17,11 @@ on:
       film:
         description: "id spec uji (T...) yang memakai klip ini; kosong = klip saja"
         default: ""
+  workflow_call:        # dipakai long.yml: render klip yang belum ada sebelum video panjang dibuat
+    inputs:
+      scenes: {type: string, required: true}
+      shards: {type: string, default: "8"}
+      film: {type: string, default: ""}
 
 permissions:
   contents: read
@@ -45,7 +50,7 @@ jobs:
   render:
     needs: plan
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 170
     strategy:
       fail-fast: true
       matrix:
@@ -84,9 +89,14 @@ jobs:
         with: {pattern: "frames-${{ matrix.scene }}-*", path: frames, merge-multiple: true}
       - name: QC dan gabungkan jadi MP4
         run: python blender3d/qc.py "blender3d/scenes/${{ matrix.scene }}.json" frames hasil
-      - uses: actions/upload-artifact@v4
+      - id: nama
         if: always()
-        with: {name: "klip-${{ matrix.scene }}", path: hasil, retention-days: 14}
+        run: pip install -q pyyaml==6.0.4 && python -c "import sys; sys.path.insert(0, 'tools'); import blender_clips as b; print('n=' + b.artifact_name('${{ matrix.scene }}'))" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4      # nama klip-... hanya untuk yang lolos QC: produksi mengambil klip dari nama ini
+        with: {name: "${{ steps.nama.outputs.n }}", path: hasil, retention-days: 60}
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with: {name: "qc-gagal-${{ matrix.scene }}", path: hasil, retention-days: 14, if-no-files-found: ignore}
 
   # Video uji: klip Blender masuk sebagai scene footage biasa di mesin Mapwise. Hanya spec T..., tidak pernah diupload.
   film:

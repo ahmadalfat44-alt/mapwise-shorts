@@ -8,13 +8,14 @@ from pathlib import Path
 import scene_spec as sp
 
 ROOT = Path(__file__).resolve().parents[1]
+MAX_SCENES = 6
 MAX_SHARDS = 8        # sisakan server untuk produksi harian (batas akun gratis: 20 bersamaan)
 
 
 def make(cfg: dict) -> dict:
     scenes, film = cfg["scenes"], cfg.get("film") or ""
-    if not scenes or len(scenes) > 4 or not all(re.fullmatch(r"[\w-]+", x) for x in scenes):
-        raise ValueError("scenes: 1-4 id adegan")
+    if not scenes or len(scenes) > MAX_SCENES or not all(re.fullmatch(r"[\w-]+", x) for x in scenes):
+        raise ValueError(f"scenes: 1-{MAX_SCENES} id adegan")
     if film and not re.fullmatch(r"T[\w-]+", film):
         raise ValueError("film: hanya spec uji berawalan T")
     n = {x: sp.n_frames(sp.load(ROOT / "blender3d/scenes" / f"{x}.json")) for x in scenes}

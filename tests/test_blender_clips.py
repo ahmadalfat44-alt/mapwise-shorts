@@ -1,0 +1,81 @@
+"""python -m pytest tests/test_blender_clips.py  (aturan adegan Blender di video panjang dan pengambilan klip; tanpa jaringan)."""
+import io
+import json
+import sys
+import zipfile
+from pathlib import Path
+
+import pytest
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import blender_clips as bc  # noqa: E402
+import ci_run  # noqa: E402
+
+
+def _spec(*names, words=5):
+    return {"anim": True, "scenes": [
+        {"narration": "word " * words,
+         "visual": {"type": "footage", "media": {"source": "local", "path": f"blender3d/out/{n}.mp4"}} if n else {"type": "anim"}}
+        for n in names]}
+
+
+GOOD = ("B001_globe", None, "B002_everest", None, None, "B004_climber")
+
+
+def test_good_long_video_passes():
+    assert bc.problems(_spec(*GOOD)) == []
+
+
+@pytest.mark.parametrize("spec, word", [
+    (_spec(None, None, None, None), "minimal 3"),
+    (_spec("B001_globe", None, "B001_globe", "B002_everest"), "minimal 3"),
+    (_spec(None, None, "B001_globe", "B002_everest", "B004_climber"), "pembuka"),
+    (_spec("B001_globe", "B002_everest", "B004_climber", None, None, None, None), "paruh kedua"),
+    (_spec("B001_globe", None, "B999_tidak_ada", None, "B004_climber"), "B999_tidak_ada"),
+    (_spec(*GOOD, words=40), "mengulang"),
+])
+def test_rule_violations(spec, word):
+    assert any(word in p for p in bc.problems(spec))
+
+
+def test_queued_long_specs_follow_the_rule():
+    for p in (ROOT / "scripts" / "approved").glob("L*.yaml"):
+        if not (ROOT / "publish" / "queue" / f"{p.stem}.uploaded.json").exists():
+            assert bc.problems(yaml.safe_load(p.read_text(encoding="utf-8"))) == [], p.stem
+
+
+def _art(i, expired=False, head=1, at="2026-12-22"):
+    return {"id": i, "expired": expired, "created_at": at, "workflow_run": {"repository_id": 1, "head_repository_id": head}}
+
+
+def test_find_ignores_forks_and_expired(monkeypatch):
+    rows = [_art(1), _art(2, head=9, at="2026-12-30"), _art(3, expired=True, at="2026-12-29"), _art(4, at="2026-12-23")]
+    monkeypatch.setattr(bc, "_api", lambda path: json.dumps({"artifacts": rows}).encode())
+    assert bc.find("B001_globe") == 4
+
+
+def test_missing_clip_waits_without_hold(tmp_path, monkeypatch):
+    for name in ("SPECS", "HOLD"):
+        monkeypatch.setattr(ci_run, name, tmp_path / name)
+    (tmp_path / "SPECS").mkdir()
+    (tmp_path / "SPECS" / "L999_uji.yaml").write_text(yaml.safe_dump(_spec(*GOOD)), encoding="utf-8")
+    monkeypatch.setattr(bc, "find", lambda s: None)
+    monkeypatch.setattr(ci_run.subprocess, "run", lambda *a, **k: pytest.fail("tidak boleh build"))
+    assert ci_run.run_one("L999_uji", True, True)["build"].startswith("menunggu klip Blender")
+    assert not (tmp_path / "HOLD").exists()
+
+
+def test_fetch_writes_clip(tmp_path, monkeypatch):
+    z = io.BytesIO()
+    with zipfile.ZipFile(z, "w") as f:
+        f.writestr("B001_globe.mp4", b"video")
+    spec = tmp_path / "s.yaml"
+    spec.write_text(yaml.safe_dump(_spec("B001_globe")), encoding="utf-8")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "a/b")
+    monkeypatch.setattr(bc, "ROOT", tmp_path)
+    monkeypatch.setattr(bc, "find", lambda s: 7)
+    monkeypatch.setattr(bc, "_api", lambda path: z.getvalue())
+    assert bc.fetch(spec) == []
+    assert (tmp_path / "blender3d/out/B001_globe.mp4").read_bytes() == b"video"

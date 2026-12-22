@@ -25,7 +25,8 @@ sources:
   - "Map data: Natural Earth (public domain), Admin 0 Countries 1:50m and Natural Earth II raster - naturalearthdata.com"
   - "Elevation: Terrain Tiles (Tilezen, AWS Open Data), from SRTM, GMTED2010, ETOPO1 (NOAA) and Copernicus data."
   - "Facts: Wikipedia (CC BY-SA 4.0), article Mount Everest."
-  - "3D scenes made by Mapwise with Blender. Clouds are illustrative."
+  - "3D scenes made by Mapwise with Blender. Clouds, the climber and the snow ridge are illustrative."
+  - "Human body: MakeHuman."
   - "Satellite imagery: contains modified Copernicus Sentinel data 2023 (Sentinel-2, 13 November 2023)."
 hashtags: ["#everest", "#nepal", "#geography"]
 
@@ -45,6 +46,12 @@ scenes:
       pip: happy
       steps:
         - {at: 3.4, do: count, value: "{everest_m}", suffix: " m", sub: "above sea level", pos: right, y: 300, size: 110}
+  - narration: "This climber is a digital illustration, looking at Everest from the west."
+    visual:
+      type: footage
+      media: {source: local, path: blender3d/out/B004_climber.mp4, credit: "3D reconstruction: Mapwise. Contains modified Copernicus Sentinel data 2023", license: own}
+      headline: "The view from the west"
+      pip: wow
   - narration: "The border runs right across the summit. So Nepal and China share the top of the world."
     visual:
       type: anim
@@ -64,4 +71,5 @@ lang_id:
   narration:
     - "Ikuti kamera turun ke perbatasan Nepal dan China. Di sinilah gunung tertinggi di atas permukaan laut."
     - "Gunung Everest, dibuat dari citra satelit dan data elevasi asli. Diukur tahun {survey_year} setinggi {everest_m} meter."
+    - "Pendaki ini ilustrasi digital, memandang Everest dari arah barat."
     - "Perbatasannya tepat melintasi puncak. Jadi Nepal dan China berbagi puncak dunia."

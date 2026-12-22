@@ -38,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  actions: read         # Short potongan video panjang mengambil klip Blender dari artifact
 
 concurrency:
   group: produce
@@ -124,6 +125,7 @@ jobs:
       - name: Produksi
         if: ${{ !inputs.check_auth && !inputs.schedule_existing }}
         env:
+          GH_TOKEN: ${{ github.token }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |

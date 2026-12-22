@@ -137,6 +137,7 @@ def test_antrean_video_panjang_melewati_upload_tak_pasti(tmp_path, monkeypatch):
         monkeypatch.setattr(ci_run, name, tmp_path / name)
     monkeypatch.setattr(ci_run, "plan_ready", lambda vid: True)
     monkeypatch.setattr(ci_run, "release_ok", lambda vid: True)
+    monkeypatch.setattr(ci_run.blender_clips, "problems", lambda spec: [])   # aturan Blender diuji di test_blender_clips.py
     (tmp_path / "SPECS" / "L099_uji.yaml").write_text("anim: true\n")
     assert ci_run.pending_long() == ["L099_uji"]
     (tmp_path / "QUEUE" / "L099_uji.intent.json").write_text("{}")

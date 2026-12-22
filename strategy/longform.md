@@ -14,6 +14,21 @@ Frekuensi diubah pemilik 22 Des 2026: 1 naskah video panjang per 48 jam (strateg
 - 4-6 bab (`chapter:`), tiap bab 40-75 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
 - Penutup: rangkuman per poin, lalu ajakan subscribe singkat ("a new map story every day").
 
+## Adegan Blender wajib (keputusan Alfath, 22 Des 2026: "Ya, pasang di produksi")
+Tiap video panjang baru punya minimal 3 adegan Blender berbeda: pembuka (scene 1 atau 2), lokasi kejadian, dan klimaks (paruh
+kedua). Tanpa itu video dilewati antrean. Sisanya tetap peta animasi dan arsip asli. L001-L003 tidak terkena aturan ini.
+1. Tulis tiap adegan sebagai `blender3d/scenes/<id>.json` (format dan template `globe`, `terrain`, `climber`: `blender3d/README.md`).
+   Maksimal 15 dtk per adegan, 6 adegan, 45 dtk per video. Id memakai nomor video, misalnya `L004_opening`.
+2. Pakai di spec: `visual: {type: footage, headline, media: {source: local, path: blender3d/out/<id>.mp4, credit: "3D scene: Mapwise. ...", license: own}}`.
+   Narasi scene harus lebih pendek dari klipnya, kalau tidak klipnya mengulang.
+3. Label jujur di `credit`: "Clouds illustrative" untuk globe, "3D reconstruction" untuk orang, objek, atau kejadian rekaan. Arsip
+   asli tetap dipakai sebagai bukti; adegan Blender tidak pernah disebut rekaman asli.
+4. Terrain memakai citra Sentinel-2 (`imagery`, awan mendekati 0%), `sources_used: [..., terrain_tiles_aws, copernicus_sentinel2]`,
+   dan kredit wajibnya di `sources` (contoh: `scripts/approved/T003_everest_blender.yaml`).
+5. Taruh subjek utama di sepertiga tengah layar, supaya potongan Short 9:16 tidak memotongnya.
+6. Cek: `python tools/blender_clips.py check scripts/approved/<id>.yaml`. Klip yang belum ada dirender otomatis oleh workflow `long`.
+Short potongannya memakai klip yang sama dengan `path` yang sama; klip tersimpan 60 hari.
+
 ## Bahasa (umur 10+)
 - Kalimat pendek (maks ~20 kata), kata sehari-hari. Istilah baru langsung dijelaskan ("the 24th parallel, an imaginary line").
 - Perbandingan yang bisa dibayangkan: taruh negara di atas Eropa/AS dengan ukuran asli, "if Chile were a pencil".

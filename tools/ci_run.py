@@ -30,6 +30,8 @@ APPROVALS = ROOT / "qc" / "approvals"
 HOLD = ROOT / "qc" / "hold"
 QC_REPORTS = ROOT / "qc" / "reports"
 PY = sys.executable
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import blender_clips  # noqa: E402
 
 
 def now():
@@ -69,7 +71,8 @@ def pending_long() -> list[str]:
             print(f"lewati {vid}: hasil upload sebelumnya belum pasti (publish/queue/{vid}.intent.json)")
             continue
         try:
-            if not (yaml.safe_load(p.read_text(encoding="utf-8")) or {}).get("anim"):
+            spec = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+            if not spec.get("anim"):
                 continue
         except Exception:
             continue
@@ -77,6 +80,10 @@ def pending_long() -> list[str]:
             continue
         if not release_ok(vid):
             print(f"lewati {vid}: plans/{vid}.md belum punya 'Izin tayang: YYYY-MM-DD'")
+            continue
+        bad = blender_clips.problems(spec)   # keputusan pemilik 2026-12-22: video panjang wajib punya adegan Blender
+        if bad:
+            print(f"lewati {vid}: aturan Blender belum terpenuhi: " + "; ".join(bad))
             continue
         out.append(vid)
     return out
@@ -108,6 +115,10 @@ def hold(vid: str, reason: str):
 
 def run_one(vid: str, do_upload: bool, auto_ok: bool) -> dict:
     res = {"id": vid, "build": None, "qc": None, "upload": None}
+    left = blender_clips.fetch(SPECS / f"{vid}.yaml")
+    if left:   # bukan kesalahan video: tidak ditahan, dicoba lagi setelah klipnya dirender
+        res["build"] = "menunggu klip Blender: " + ", ".join(left)
+        return res
     b = subprocess.run([PY, "-m", "mapwise.build", str(SPECS / f"{vid}.yaml"), "--encoder", "x264"], cwd=ROOT)
     qc_p = QC_REPORTS / f"{vid}.json"
     if not qc_p.exists() or b.returncode not in (0, 2):   # exit 2 = build selesai tapi QC gagal
@@ -302,6 +313,16 @@ def schedule_existing() -> int:
     return 0
 
 
+def next_long(vid: str) -> int:
+    """Untuk workflow long: klip Blender mana yang harus dirender sebelum video panjang berikutnya dibuat."""
+    vid = vid or next(iter(pending_long()), "")
+    scenes = blender_clips.missing(SPECS / f"{vid}.yaml") if vid else []
+    with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a", encoding="utf-8") as f:
+        f.write(f"scenes={' '.join(scenes)}\n")
+    print(f"video: {vid or '-'}; klip Blender yang perlu dirender: {', '.join(scenes) or 'tidak ada'}")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=1)
@@ -311,7 +332,10 @@ def main():
     ap.add_argument("--check-auth", action="store_true", help="hanya cek token YouTube (baca channel), tanpa build/upload")
     ap.add_argument("--schedule-existing", action="store_true",
                     help="jadwalkan tayang publik video yang sudah diupload dan masih privat (butuh scope youtube.force-ssl)")
+    ap.add_argument("--next-long", action="store_true", help="tulis klip Blender yang belum ada ke GITHUB_OUTPUT, tanpa build")
     a = ap.parse_args()
+    if a.next_long:
+        return next_long(a.id)
     if a.schedule_existing:
         return schedule_existing()
     if a.check_auth:
@@ -330,7 +354,7 @@ def main():
         return 0
     auto_ok = os.environ.get("AUTO_APPROVE_PRIVATE", "").lower() == "true"
     queue = pending_long if a.long else pending
-    ids = [a.id] if a.id else queue()[: a.max]
+    ids = [a.id] if a.id else queue()
     if a.id and (QUEUE / f"{a.id}.uploaded.json").exists():
         # uji render ulang video yang sudah diupload: jangan upload dan jangan menimpa catatan aslinya
         (ROOT / ".no_commit").write_text("test render of an already-uploaded video\n", encoding="utf-8")
@@ -345,7 +369,11 @@ def main():
         if until:   # batas upload channel: jangan render ulang tiap slot hanya untuk ditolak lagi
             print(f"Upload dijeda sampai {until} (batas upload YouTube). Antrean tetap: {', '.join(ids)}")
             return 0
-    results = [run_one(v, a.upload, auto_ok) for v in ids]
+    results = []
+    for v in ids:   # video yang masih menunggu klip Blender tidak menghabiskan jatah putaran ini
+        if sum(not (r["build"] or "").startswith("menunggu") for r in results) >= a.max:
+            break
+        results.append(run_one(v, a.upload, auto_ok))
     lines = ["| id | build | QC | upload |", "|---|---|---|---|"]
     lines += [f"| {r['id']} | {r['build']} | {r['qc']} | {r['upload']} |" for r in results]
     if not ids:

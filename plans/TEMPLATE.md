@@ -13,6 +13,8 @@ Narasi per scene (EN + ID), 20-27 dtk untuk Short. Hook tanpa jawaban, reveal de
 ## STEP 3 — Storyboard per scene
 Untuk tiap scene: durasi, apa yang terlihat, gerak kamera, teks di layar, transisi.
 
+Video panjang: tandai minimal 3 adegan Blender (pembuka, lokasi, klimaks) dan id JSON-nya, aturan di strategy/longform.md.
+
 ## STEP 4 — Prompt visual sinematik
 Per scene: deskripsi shot (lensa, cahaya, waktu, cuaca, suasana, subjek manusia), kata kunci pencarian footage
 (Pixabay/Commons) atau berkas yang dipilih, plus alasan kenapa shot itu terasa nyata. Tool yang tersedia & biaya

@@ -40,3 +40,19 @@ Why are there 2 Irelands? · Why does Russia have a piece of land inside Europe 
 so straight? · How the Panama Canal changed world trade routes · Why is Indonesia so spread out? · The Silk Road on a map ·
 Why does Alaska belong to the USA? · Why is Turkey in 2 continents? · How the Suez Canal shortcut works ·
 Why do countries have enclaves (Baarle, Lesotho, San Marino) · Why the Strait of Malacca matters.
+
+## Alur produksi wajib (Alfath, 22 Des 2026)
+Jangan langsung membuat video tanpa perencanaan. Urutan:
+1. Riset topik dan verifikasi fakta (sumber yang bisa dicek, tiap angka punya kutipan).
+2. Naskah dokumenter.
+3. Storyboard per adegan.
+4. Prompt video sinematik yang detail per adegan.
+5. Buat atau ambil footage dengan tools yang benar-benar tersedia (cek dulu ketersediaan, biaya, batas, kualitas; kredit dipakai hanya setelah Alfath setuju harganya).
+6. Narasi dan subtitle (Inggris + Indonesia).
+7. Edit, susun, sinkronkan audio.
+8. Render versi panjang (sekitar 5 menit) dan versi Shorts.
+9. QC.
+10. Judul, deskripsi, konsep thumbnail, tag YouTube.
+
+Tujuan tiap keputusan: setiap adegan terasa nyata, hidup, dan sinematik. Kualitas visual di atas jumlah adegan.
+Jangan klaim selesai sebelum video benar-benar terender dan lolos QC.

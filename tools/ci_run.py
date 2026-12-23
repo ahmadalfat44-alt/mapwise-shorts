@@ -32,6 +32,7 @@ QC_REPORTS = ROOT / "qc" / "reports"
 PY = sys.executable
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import blender_clips  # noqa: E402
+import jadwal  # noqa: E402
 
 
 def now():
@@ -167,18 +168,6 @@ def load_cfg() -> dict:
     return (yaml.safe_load(p.read_text(encoding="utf-8")) or {}) if p.exists() else {}
 
 
-def next_slot(slots: list[str], taken: set[datetime], after: datetime) -> datetime:
-    from datetime import timedelta
-    day = after.replace(hour=0, minute=0, second=0, microsecond=0)
-    for d in range(60):
-        for hm in sorted(slots):
-            h, m = map(int, hm.split(":"))
-            t = day + timedelta(days=d, hours=h, minutes=m)
-            if t > after and t not in taken:
-                return t
-    raise RuntimeError("tidak ada slot kosong 60 hari ke depan")
-
-
 def release_ok(vid: str) -> bool:
     """Keputusan pemilik 2026-12-22: tiap video tayang hanya setelah pemilik menonton dan setuju. Buktinya baris
     "Izin tayang: YYYY-MM-DD" di plans/<id>.md milik video itu sendiri (izin rencana induk tidak menular ke Short)."""
@@ -188,8 +177,7 @@ def release_ok(vid: str) -> bool:
 
 def maybe_schedule(vid: str, qc: dict) -> str | None:
     """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC).
-    Video panjang (L...) punya slot sendiri (long_public_slots_utc) dan tidak memakan slot Shorts."""
-    from datetime import timedelta
+    Video panjang (L...) punya jam sendiri (long_public_slots_utc). Harinya dibagi bersama Shorts lewat jadwal.pick_slot."""
     cfg = load_cfg()
     is_long = vid.startswith("L")
     if not cfg.get("auto_public_schedule") or qc.get("n_failed") or qc.get("n_warnings") \
@@ -197,19 +185,10 @@ def maybe_schedule(vid: str, qc: dict) -> str | None:
         return None
     if (APPROVALS / f"{vid}.sensitive_ok").exists() or (APPROVALS / f"{vid}.public_ok").exists():
         return None
-    taken, last = set(), datetime.now(timezone.utc)
-    for r in QUEUE.glob("*.uploaded.json"):
-        if r.name.startswith("L") != is_long:
-            continue
-        rec = json.loads(r.read_text(encoding="utf-8"))
-        pa = None if rec.get("removed_on_youtube") else rec.get("publish_at")   # video dihapus pemilik: slotnya kosong
-        if pa:
-            t = datetime.fromisoformat(pa.replace("Z", "+00:00"))
-            taken.add(t)
-            last = max(last, t)
-    after = max(datetime.now(timezone.utc) + timedelta(hours=1), last)
     slots = (cfg.get("long_public_slots_utc") or ["15:00"]) if is_long else (cfg.get("public_slots_utc") or ["13:00"])
-    t = next_slot(slots, taken, after)
+    # Tiap hari minimal satu video tayang (keputusan pemilik 2026-12-23): isi dulu hari yang masih kosong.
+    t = jadwal.pick_slot(vid, jadwal.times(jadwal.records(QUEUE)), slots, datetime.now(timezone.utc),
+                         jadwal.parent(vid, ROOT / "publish" / "metadata"))
     iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
     APPROVALS.mkdir(parents=True, exist_ok=True)
     (APPROVALS / f"{vid}.schedule").write_text(iso + "\n", encoding="utf-8")
@@ -242,8 +221,8 @@ def schedule_existing() -> int:
         if (APPROVALS / f"{vid}.sensitive_ok").exists() or (HOLD / f"{vid}.hold").exists():
             continue
         recs[r["youtube_video_id"]] = (p, r)
-    # Susun ulang jadwal masa depan ke slot public_slots_utc sekarang (urutan tayang dipertahankan), lalu video
-    # privat tanpa jadwal di slot berikutnya. Keputusan pemilik 2026-12-21: Shorts 2x sehari.
+    # Jadwal masa depan yang sudah ada dibiarkan di harinya (2026-12-23: disebar supaya tiap hari ada tayangan);
+    # hanya dicek apakah videonya masih ada dan rencananya lengkap. Yang belum terjadwal mengisi hari kosong.
     resl = dict(sorted(resl.items(), key=lambda kv: kv[1][1]["publish_at"]))
     recs = {**resl, **recs}
     live = {}
@@ -251,13 +230,7 @@ def schedule_existing() -> int:
     for i in range(0, len(ids), 50):
         for it in yt.videos().list(part="status", id=",".join(ids[i:i + 50])).execute().get("items", []):
             live[it["id"]] = it["status"]
-    taken = set()
-    for p in QUEUE.glob("*.uploaded.json"):
-        r0 = json.loads(p.read_text(encoding="utf-8"))
-        pa = r0.get("publish_at")
-        if pa and r0.get("youtube_video_id") not in resl and not r0.get("removed_on_youtube"):
-            taken.add(datetime.fromisoformat(pa.replace("Z", "+00:00")))
-    after = datetime.now(timezone.utc) + timedelta(hours=1)
+    taken = jadwal.times(jadwal.records(QUEUE))
     lines = ["| id | status | jadwal tayang (UTC) |", "|---|---|---|"]
     for yid, (p, r) in recs.items():
         st = live.get(yid)
@@ -285,23 +258,22 @@ def schedule_existing() -> int:
         if st.get("privacyStatus") != "private" or (st.get("publishAt") and not moving):
             lines.append(f"| {r['id']} | {st.get('privacyStatus')} (dibiarkan) | {st.get('publishAt') or '-'} |")
             continue
-        if not moving and not release_ok(r["id"]):   # jadwal yang sudah ada tidak disentuh; jadwal baru butuh izin
+        if not moving and not release_ok(r["id"]):   # jadwal baru butuh izin
             lines.append(f"| {r['id']} | {st.get('privacyStatus')}, tidak dijadwalkan (belum ada izin tayang) | - |")
             continue
-        t = next_slot(cfg.get("public_slots_utc") or ["13:00"], taken, after)
-        taken.add(t)
-        iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
-        if moving and datetime.fromisoformat(r["publish_at"].replace("Z", "+00:00")) == t:
-            lines.append(f"| {r['id']} | tetap | {iso} |")
+        if moving:
+            lines.append(f"| {r['id']} | tetap | {r['publish_at']} |")
             continue
+        t = jadwal.pick_slot(r["id"], taken, cfg.get("public_slots_utc") or ["13:00"], datetime.now(timezone.utc),
+                             jadwal.parent(r["id"], ROOT / "publish" / "metadata"))
+        taken[r["id"]] = t
+        iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
         body = {"id": yid, "status": {k: v for k, v in st.items()
                                       if k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids",
                                                "containsSyntheticMedia")}}
         body["status"].update(privacyStatus="private", publishAt=iso)
         resp = yt.videos().update(part="status", body=body).execute()
         got = resp.get("status", {}).get("publishAt")
-        if moving:
-            r.setdefault("publish_at_history", []).append(r.get("publish_at"))
         r["publish_at"] = got
         r["scheduled_existing_at"] = now()
         p.write_text(json.dumps(r, indent=2), encoding="utf-8")

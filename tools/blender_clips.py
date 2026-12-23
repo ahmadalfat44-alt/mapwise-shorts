@@ -24,7 +24,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "blender3d"))
 import scene_spec  # noqa: E402
 
 CLIP = re.compile(r"blender3d/out/([\w-]+)\.mp4")
-MIN_SCENES, MAX_SECONDS = 3, 45
+# (minimal adegan, maksimal adegan, maksimal detik). Pemilik 2026-12-23: "Gunakan blender lebih banyak lagi", "Ubah sekarang";
+# batas kedua untuk video 10-12 menit, dipakai bila narasinya diperkirakan 8 menit atau lebih.
+LIMITS, LONG_LIMITS, LONG_SECONDS = (6, 10, 90), (10, 20, 180), 480
 SEC_PER_WORD = .4        # suara Kokoro sekitar 150 kata per menit
 
 
@@ -51,9 +53,13 @@ def problems(spec: dict) -> list[str]:
     """Alasan video panjang belum memenuhi aturan Blender. Kosong = boleh diproduksi."""
     sc = spec.get("scenes") or []
     at = [i for i, s in enumerate(sc) if _clip(s)]
-    names, out, total = scenes_of(spec), [], 0.0
-    if len(names) < MIN_SCENES:
-        out.append(f"butuh minimal {MIN_SCENES} adegan Blender berbeda, baru ada {len(names)}")
+    names, out = scenes_of(spec), []
+    talk = sum(len(str(s.get("narration", "")).split()) for s in sc) * SEC_PER_WORD
+    low, high, most = LONG_LIMITS if talk >= LONG_SECONDS else LIMITS
+    if len(names) < low:
+        out.append(f"butuh minimal {low} adegan Blender berbeda, baru ada {len(names)}")
+    if len(names) > high:
+        out.append(f"maksimal {high} adegan Blender, ada {len(names)}")
     if not at or at[0] > 1:
         out.append("adegan Blender pertama harus di pembuka (scene 1 atau 2)")
     if not at or at[-1] < len(sc) / 2:
@@ -65,8 +71,8 @@ def problems(spec: dict) -> list[str]:
         except (OSError, ValueError) as e:
             out.append(f"{n}: {e}")
     total = sum(secs.values())
-    if total > MAX_SECONDS:
-        out.append(f"total klip Blender {total:g} detik, maksimal {MAX_SECONDS}")
+    if total > most:
+        out.append(f"total klip Blender {total:g} detik, maksimal {most}")
     for i in at:
         n, need = _clip(sc[i]), len(str(sc[i].get("narration", "")).split()) * SEC_PER_WORD
         if n in secs and need > secs[n]:

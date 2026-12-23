@@ -1,0 +1,23 @@
+{
+ "id": "L004_whiteout",
+ "duration": 13.5,
+ "template": "polar",
+ "samples": 16,
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "scene": "flight",
+ "note": "3D reconstruction. The aircraft and the ice are illustrative.",
+ "speed": 55,
+ "alt": 70,
+ "haze": [0.8, 0.82, 0.85],
+ "sun": {
+  "azimuth": -62,
+  "elevation": 14
+ },
+ "camera": [
+  {"t": 0, "x": 27, "y": 31, "z": 9.5, "tx": 0, "ty": 0, "tz": 1},
+  {"t": 13.5, "x": 16, "y": 24, "z": 3.5, "tx": 0, "ty": 1, "tz": 1.5}
+ ],
+ "whiteout": [9.3, 12.8]
+}

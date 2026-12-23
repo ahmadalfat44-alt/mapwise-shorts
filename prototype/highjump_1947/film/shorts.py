@@ -8,9 +8,9 @@ import soundfile as sf
 from scipy.signal import resample_poly
 
 import storyboard as B
-import dual_subs
 import sound
 import voice as V
+from mapwise import dual_subs
 
 M, FPS, BASE = sound.S, 30, V.OUT
 END = dict(s="FULL STORY", sub="on Mapwise", size=120, x=.5, y=.12, ty=.12, align="center", color="#ffc24a", subsize=46, tk=.85)

@@ -14,7 +14,7 @@ import time
 import numpy as np
 import soundfile as sf
 
-from . import align, captions, facts as facts_mod, maps, media, metadata, monitor, motion, qc, render, tts
+from . import align, captions, dual_subs, facts as facts_mod, maps, media, metadata, monitor, motion, qc, render, tts
 from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT
 from .spec import fill, load_spec
 
@@ -96,18 +96,32 @@ def _srt_ts(t: float) -> str:
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
 
 
-def write_srt_id(spec, scenes, fx, starts, speech, out_path):
-    """Subtitle Indonesia (file .srt terpisah, tidak dibakar ke video) dari spec lang_id.narration per scene."""
+def narration_id(spec, scenes, fx) -> list[str] | None:
+    """Terjemahan per scene dari spec lang_id.narration: dipakai di gambar (dua bahasa) dan di file .srt."""
     tr = (spec.get("lang_id") or {}).get("narration")
     if not tr:
-        if out_path.exists():
-            out_path.unlink()
         return None
     if len(tr) != len(scenes):
         raise ValueError(f"lang_id.narration punya {len(tr)} baris, scene ada {len(scenes)}")
     tr = [fill(x, fx) for x in tr]
     if "subscribe" in scenes[-1]["narration"].lower() and "subscribe" not in tr[-1].lower():
         tr[-1] = tr[-1].rstrip() + " Dan subscribe untuk kejutan peta lainnya."
+    return tr
+
+
+def scene_captions(sc, tr, i, word_times, dur, long_form):
+    if tr:
+        return dual_subs.timed(sc["narration"], tr[i], word_times, dur, long_form)
+    return (captions.timed_aligned if long_form else captions.timed_words)(sc["narration"], word_times, dur)
+
+
+def write_srt_id(spec, scenes, fx, starts, speech, out_path):
+    """Subtitle Indonesia sebagai file .srt terpisah."""
+    tr = narration_id(spec, scenes, fx)
+    if not tr:
+        if out_path.exists():
+            out_path.unlink()
+        return None
     cues = []
     for text, f0, sp in zip(tr, starts, speech):
         chunks = []
@@ -240,6 +254,7 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     # 3. visual + subtitle (sinkron kata) -> frame unik + daftar concat
     mon.mark("visuals")
     t = time.perf_counter()
+    tr = narration_id(spec, scenes, fx)
     entries, cache, cap_bottom_max, cap_log, disp_log, holds, plan = [], {}, 0, [], [], [], []
     for i, (sc, dur, f0) in enumerate(zip(scenes, durs, starts), 1):
         segs = maps.scene_segments(sc["visual"], dur, fs)
@@ -247,9 +262,9 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
         holds.append({"scene": i, "max_hold_sec": round(max(min(b, dur) - a for a, b, _ in segs), 2)})
         disp_log.append({"visible": list(maps.LAST_DISPUTED), "styled": bool(maps.LAST_DISPUTED)})
         wt = align.align(sc["narration"], whisper[i - 1], speech[i - 1])
-        caps = (captions.timed_aligned if long_form else captions.timed_words)(sc["narration"], wt, dur)
+        caps = scene_captions(sc, tr, i - 1, wt, dur, long_form)
         cap_log.append([(round(a, 2), round(b, 2), c if isinstance(c, str) else c[0]) for a, b, c in caps
-                        if isinstance(c, str) or c[1] == 0])
+                        if isinstance(c, str) or not c[1]])
         cuts = sorted({0.0, dur, *[s[0] for s in segs], *[s[1] for s in segs],
                        *[c[0] for c in caps], *[c[1] for c in caps]})
         cuts = [c for c in cuts if 0 <= c <= dur]
@@ -335,11 +350,12 @@ def _build_anim(spec, vid, voice, scenes, fs, fx, whisper, speech, starts, durs,
     t = time.perf_counter()
     maps.L.update(cap_w=1360)   # subtitle lebih sempit: ruang untuk maskot di kiri bawah
     caps, cap_log, cap_bottom_max = [], [], 0
+    tr = narration_id(spec, scenes, fx)
     for i, sc in enumerate(scenes):
         wt = align.align(sc["narration"], whisper[i], speech[i])
-        c = captions.timed_aligned(sc["narration"], wt, durs[i])
+        c = scene_captions(sc, tr, i, wt, durs[i], True)
         caps.append([(a, b, x) for a, b, x in c])
-        cap_log.append([(round(a, 2), round(b, 2), x) for a, b, x in c])
+        cap_log.append([(round(a, 2), round(b, 2), x if isinstance(x, str) else x[0]) for a, b, x in c])
         for _, _, x in c:
             from PIL import Image
             _, bottom = maps.caption_layer(Image.new("RGBA", (maps.W, maps.H)), x)

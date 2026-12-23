@@ -3,6 +3,7 @@
 name: film-highjump
 on:
   push:
+    branches: ["claude/project-thread-2exbc2"]
     paths: ["ops/film_highjump.json"]
 permissions:
   contents: read

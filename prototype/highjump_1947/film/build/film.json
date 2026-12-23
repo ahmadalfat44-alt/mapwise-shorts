@@ -1,6 +1,608 @@
 {
  "fps": 30,
  "duration": 277.23333333333335,
+ "subs": [
+  {
+   "t0": 1.0,
+   "t1": 4.372,
+   "en": "December 30th, 1946.",
+   "id": "30 Desember 1946."
+  },
+  {
+   "t0": 4.372,
+   "t1": 7.268,
+   "en": "Ralph LeBlanc's flying boat is carrying",
+   "id": "Pesawat amfibi Ralph LeBlanc membawa"
+  },
+  {
+   "t0": 7.268,
+   "t1": 10.483,
+   "en": "nine men along the coast of Antarctica.",
+   "id": "sembilan orang menyusuri pantai Antarktika."
+  },
+  {
+   "t0": 10.483,
+   "t1": 13.198,
+   "en": "Then everything outside turns white.",
+   "id": "Lalu semua di luar jendela menjadi putih."
+  },
+  {
+   "t0": 13.55,
+   "t1": 16.315,
+   "en": "The plane clips the ice and breaks apart.",
+   "id": "Pesawat menyentuh es dan hancur."
+  },
+  {
+   "t0": 16.315,
+   "t1": 18.122,
+   "en": "Some of the men survive.",
+   "id": "Beberapa orang selamat."
+  },
+  {
+   "t0": 18.122,
+   "t1": 20.534,
+   "en": "But nobody knows where they are.",
+   "id": "Tapi tidak ada yang tahu di mana mereka."
+  },
+  {
+   "t0": 21.183,
+   "t1": 22.816,
+   "en": "Years later, a darker story",
+   "id": "Bertahun-tahun kemudian, muncul cerita"
+  },
+  {
+   "t0": 22.816,
+   "t1": 24.709,
+   "en": "grew around their mission.",
+   "id": "yang lebih gelap tentang misi mereka."
+  },
+  {
+   "t0": 24.709,
+   "t1": 28.239,
+   "en": "It said they had come to attack a secret Nazi base.",
+   "id": "Katanya, mereka datang untuk menyerang pangkalan rahasia Nazi."
+  },
+  {
+   "t0": 28.833,
+   "t1": 31.364,
+   "en": "So what was their mission really hiding?",
+   "id": "Jadi, apa yang sebenarnya disembunyikan misi itu?"
+  },
+  {
+   "t0": 31.364,
+   "t1": 33.499,
+   "en": "And who made it off the ice?",
+   "id": "Dan siapa yang berhasil keluar dari es?"
+  },
+  {
+   "t0": 36.6,
+   "t1": 39.884,
+   "en": "They were part of a huge American expedition.",
+   "id": "Mereka bagian dari ekspedisi besar Amerika."
+  },
+  {
+   "t0": 39.884,
+   "t1": 41.328,
+   "en": "Thirteen ships.",
+   "id": "Tiga belas kapal."
+  },
+  {
+   "t0": 41.328,
+   "t1": 43.055,
+   "en": "Thirty-three aircraft.",
+   "id": "Tiga puluh tiga pesawat."
+  },
+  {
+   "t0": 43.055,
+   "t1": 45.732,
+   "en": "Four thousand seven hundred men.",
+   "id": "Empat ribu tujuh ratus orang."
+  },
+  {
+   "t0": 46.083,
+   "t1": 50.639,
+   "en": "The officer in charge was the famous explorer Richard Byrd.",
+   "id": "Perwira penanggung jawabnya penjelajah terkenal, Richard Byrd."
+  },
+  {
+   "t0": 50.639,
+   "t1": 54.792,
+   "en": "His crews took about seventy thousand photographs from the air.",
+   "id": "Awaknya mengambil sekitar tujuh puluh ribu foto dari udara."
+  },
+  {
+   "t0": 55.15,
+   "t1": 57.485,
+   "en": "But the orders held one more goal.",
+   "id": "Tapi perintahnya memuat satu tujuan lagi."
+  },
+  {
+   "t0": 57.485,
+   "t1": 59.892,
+   "en": "Extend American sovereignty over",
+   "id": "Memperluas kedaulatan Amerika"
+  },
+  {
+   "t0": 59.892,
+   "t1": 62.771,
+   "en": "as much of Antarctica as possible.",
+   "id": "di Antarktika seluas mungkin."
+  },
+  {
+   "t0": 62.771,
+   "t1": 65.428,
+   "en": "In public, that goal was denied.",
+   "id": "Di depan publik, tujuan itu dibantah."
+  },
+  {
+   "t0": 65.783,
+   "t1": 68.508,
+   "en": "So the mission really was hiding something.",
+   "id": "Jadi misi itu memang menyembunyikan sesuatu."
+  },
+  {
+   "t0": 68.508,
+   "t1": 70.722,
+   "en": "The question is how much.",
+   "id": "Pertanyaannya, seberapa banyak?"
+  },
+  {
+   "t0": 71.333,
+   "t1": 74.084,
+   "en": "LeBlanc was trapped in the burning cockpit.",
+   "id": "LeBlanc terjebak di kokpit yang terbakar."
+  },
+  {
+   "t0": 74.084,
+   "t1": 77.469,
+   "en": "Three of his crew pulled him out, badly burned.",
+   "id": "Tiga awaknya menariknya keluar dengan luka bakar parah."
+  },
+  {
+   "t0": 77.817,
+   "t1": 79.319,
+   "en": "Two men were dead.",
+   "id": "Dua orang tewas."
+  },
+  {
+   "t0": 79.319,
+   "t1": 81.442,
+   "en": "A third died hours later.",
+   "id": "Yang ketiga meninggal beberapa jam kemudian."
+  },
+  {
+   "t0": 81.442,
+   "t1": 84.415,
+   "en": "On the wing, the others painted three names.",
+   "id": "Di sayap, yang lain menulis tiga nama."
+  },
+  {
+   "t0": 84.415,
+   "t1": 85.606,
+   "en": "Lopez.",
+   "id": "Lopez."
+  },
+  {
+   "t0": 85.606,
+   "t1": 86.872,
+   "en": "Hendersin.",
+   "id": "Hendersin."
+  },
+  {
+   "t0": 86.872,
+   "t1": 88.207,
+   "en": "Williams.",
+   "id": "Williams."
+  },
+  {
+   "t0": 89.05,
+   "t1": 90.697,
+   "en": "Six men were left.",
+   "id": "Tersisa enam orang."
+  },
+  {
+   "t0": 90.697,
+   "t1": 92.631,
+   "en": "They searched the wreck for food,",
+   "id": "Mereka mencari makanan di bangkai pesawat,"
+  },
+  {
+   "t0": 92.631,
+   "t1": 95.358,
+   "en": "and waited for the sound of an engine.",
+   "id": "dan menunggu suara mesin."
+  },
+  {
+   "t0": 95.717,
+   "t1": 97.503,
+   "en": "On the seventh day, they buried",
+   "id": "Di hari ketujuh, mereka menguburkan"
+  },
+  {
+   "t0": 97.503,
+   "t1": 99.897,
+   "en": "their three friends beside the wing.",
+   "id": "tiga teman mereka di dekat sayap."
+  },
+  {
+   "t0": 99.897,
+   "t1": 103.644,
+   "en": "Owen McCarty wrote a goodbye letter to his wife.",
+   "id": "Owen McCarty menulis surat perpisahan untuk istrinya."
+  },
+  {
+   "t0": 103.644,
+   "t1": 105.435,
+   "en": "Still, no engine.",
+   "id": "Masih belum ada suara mesin."
+  },
+  {
+   "t0": 106.433,
+   "t1": 108.909,
+   "en": "The legend starts with something true.",
+   "id": "Legendanya berawal dari hal yang benar."
+  },
+  {
+   "t0": 108.909,
+   "t1": 112.036,
+   "en": "In 1939, a German ship really did",
+   "id": "Tahun 1939, sebuah kapal Jerman memang"
+  },
+  {
+   "t0": 112.036,
+   "t1": 115.379,
+   "en": "come to Antarctica, in secret.",
+   "id": "datang ke Antarktika, diam-diam."
+  },
+  {
+   "t0": 115.717,
+   "t1": 120.693,
+   "en": "Then, in July 1945, two months after Germany surrendered,",
+   "id": "Lalu, Juli 1945, dua bulan setelah Jerman menyerah,"
+  },
+  {
+   "t0": 120.693,
+   "t1": 124.592,
+   "en": "a German submarine appeared in Argentina.",
+   "id": "sebuah kapal selam Jerman muncul di Argentina."
+  },
+  {
+   "t0": 124.592,
+   "t1": 126.672,
+   "en": "In August, another one.",
+   "id": "Agustus, muncul satu lagi."
+  },
+  {
+   "t0": 127.017,
+   "t1": 129.773,
+   "en": "Within days, a newspaper in Buenos Aires",
+   "id": "Dalam hitungan hari, sebuah koran"
+  },
+  {
+   "t0": 129.773,
+   "t1": 132.711,
+   "en": "claimed Hitler had escaped to the ice.",
+   "id": "di Buenos Aires mengklaim Hitler kabur ke es."
+  },
+  {
+   "t0": 132.711,
+   "t1": 135.353,
+   "en": "Then a paper in Toronto ran it too.",
+   "id": "Lalu koran di Toronto ikut memuatnya."
+  },
+  {
+   "t0": 135.353,
+   "t1": 137.919,
+   "en": "Hitler's on Ice in Antarctic.",
+   "id": "\"Hitler's on Ice in Antarctic.\""
+  },
+  {
+   "t0": 138.283,
+   "t1": 140.072,
+   "en": "Later books went further.",
+   "id": "Buku-buku berikutnya melangkah lebih jauh."
+  },
+  {
+   "t0": 140.072,
+   "t1": 141.818,
+   "en": "Byrd attacked the base.",
+   "id": "Byrd menyerang pangkalan itu."
+  },
+  {
+   "t0": 141.818,
+   "t1": 144.804,
+   "en": "German secret weapons shot down his men.",
+   "id": "Senjata rahasia Jerman menembak jatuh anak buahnya."
+  },
+  {
+   "t0": 144.804,
+   "t1": 149.748,
+   "en": "And in 1958, three atomic bombs finished the job.",
+   "id": "Dan tahun 1958, tiga bom atom menuntaskannya."
+  },
+  {
+   "t0": 150.083,
+   "t1": 151.859,
+   "en": "It sounds impossible.",
+   "id": "Kedengarannya mustahil."
+  },
+  {
+   "t0": 151.859,
+   "t1": 153.541,
+   "en": "But the ship was real.",
+   "id": "Tapi kapalnya nyata."
+  },
+  {
+   "t0": 153.541,
+   "t1": 155.356,
+   "en": "The submarines were real.",
+   "id": "Kapal selamnya nyata."
+  },
+  {
+   "t0": 155.356,
+   "t1": 157.347,
+   "en": "And so were the bombs.",
+   "id": "Dan bomnya juga nyata."
+  },
+  {
+   "t0": 158.433,
+   "t1": 162.464,
+   "en": "In 1958, America secretly exploded three nuclear",
+   "id": "Tahun 1958, Amerika diam-diam meledakkan"
+  },
+  {
+   "t0": 162.464,
+   "t1": 165.975,
+   "en": "weapons high above the South Atlantic.",
+   "id": "tiga senjata nuklir tinggi di atas Atlantik Selatan."
+  },
+  {
+   "t0": 165.975,
+   "t1": 169.186,
+   "en": "The public was not told until the next year.",
+   "id": "Publik baru diberi tahu tahun berikutnya."
+  },
+  {
+   "t0": 169.55,
+   "t1": 171.058,
+   "en": "But look at the map.",
+   "id": "Tapi lihat petanya."
+  },
+  {
+   "t0": 171.058,
+   "t1": 174.475,
+   "en": "The closest blast was more than two thousand kilometers",
+   "id": "Ledakan terdekat berjarak lebih dari dua ribu kilometer"
+  },
+  {
+   "t0": 174.475,
+   "t1": 176.404,
+   "en": "from the supposed base.",
+   "id": "dari pangkalan yang dituduhkan."
+  },
+  {
+   "t0": 176.75,
+   "t1": 180.513,
+   "en": "The German ship worked along this coast for less than a month.",
+   "id": "Kapal Jerman itu bekerja di pantai ini kurang dari sebulan."
+  },
+  {
+   "t0": 180.513,
+   "t1": 182.826,
+   "en": "Two researchers searched the records.",
+   "id": "Dua peneliti menelusuri catatannya."
+  },
+  {
+   "t0": 182.826,
+   "t1": 185.197,
+   "en": "They found no plan for a base.",
+   "id": "Mereka tidak menemukan rencana pangkalan."
+  },
+  {
+   "t0": 185.55,
+   "t1": 188.221,
+   "en": "And the submarines came in the southern winter.",
+   "id": "Dan kapal selam itu datang saat musim dingin di selatan."
+  },
+  {
+   "t0": 188.221,
+   "t1": 190.715,
+   "en": "Reaching the coast and returning meant",
+   "id": "Mencapai pantai lalu kembali berarti"
+  },
+  {
+   "t0": 190.715,
+   "t1": 193.792,
+   "en": "about a thousand kilometers under sea ice.",
+   "id": "sekitar seribu kilometer di bawah es laut."
+  },
+  {
+   "t0": 193.792,
+   "t1": 196.673,
+   "en": "Physically impossible, they concluded.",
+   "id": "Mustahil secara fisik, simpul mereka."
+  },
+  {
+   "t0": 197.017,
+   "t1": 199.13,
+   "en": "What about the planes shot down?",
+   "id": "Bagaimana dengan pesawat yang ditembak jatuh?"
+  },
+  {
+   "t0": 199.13,
+   "t1": 201.663,
+   "en": "The study found one aircraft lost.",
+   "id": "Studi itu menemukan satu pesawat hilang."
+  },
+  {
+   "t0": 201.663,
+   "t1": 202.939,
+   "en": "LeBlanc's.",
+   "id": "Pesawat LeBlanc."
+  },
+  {
+   "t0": 202.939,
+   "t1": 204.178,
+   "en": "It fell here.",
+   "id": "Jatuhnya di sini."
+  },
+  {
+   "t0": 204.178,
+   "t1": 206.136,
+   "en": "The supposed base was here.",
+   "id": "Pangkalan yang dituduhkan di sini."
+  },
+  {
+   "t0": 206.136,
+   "t1": 208.629,
+   "en": "Three thousand kilometers away.",
+   "id": "Jaraknya tiga ribu kilometer."
+  },
+  {
+   "t0": 209.633,
+   "t1": 212.302,
+   "en": "Even Byrd's famous warning changed.",
+   "id": "Bahkan peringatan Byrd yang terkenal pun berubah."
+  },
+  {
+   "t0": 212.302,
+   "t1": 215.075,
+   "en": "He spoke of planes flying over the poles.",
+   "id": "Ia bicara soal pesawat yang terbang melintasi kutub."
+  },
+  {
+   "t0": 215.075,
+   "t1": 218.6,
+   "en": "Later versions turned them into flying objects.",
+   "id": "Versi berikutnya mengubahnya jadi benda terbang."
+  },
+  {
+   "t0": 218.95,
+   "t1": 222.072,
+   "en": "And the expedition did find something strange.",
+   "id": "Dan ekspedisi itu memang menemukan sesuatu yang aneh."
+  },
+  {
+   "t0": 222.072,
+   "t1": 224.39,
+   "en": "A pilot named David Bunger saw blue",
+   "id": "Pilot bernama David Bunger melihat"
+  },
+  {
+   "t0": 224.39,
+   "t1": 227.427,
+   "en": "and green lakes in the middle of the ice.",
+   "id": "danau biru dan hijau di tengah es."
+  },
+  {
+   "t0": 227.427,
+   "t1": 230.531,
+   "en": "Later tests showed one was an arm of the sea.",
+   "id": "Pengujian kemudian menunjukkan salah satunya adalah lengan laut."
+  },
+  {
+   "t0": 230.883,
+   "t1": 232.504,
+   "en": "One gap is real.",
+   "id": "Ada satu celah yang nyata."
+  },
+  {
+   "t0": 232.504,
+   "t1": 235.447,
+   "en": "The first submarine arrived without its logbook,",
+   "id": "Kapal selam pertama tiba tanpa buku log, dan kaptennya"
+  },
+  {
+   "t0": 235.447,
+   "t1": 239.81,
+   "en": "and its captain could not explain why the trip took two months.",
+   "id": "tidak bisa menjelaskan kenapa perjalanannya dua bulan."
+  },
+  {
+   "t0": 240.15,
+   "t1": 242.037,
+   "en": "But a gap is not a base.",
+   "id": "Tapi celah bukan pangkalan."
+  },
+  {
+   "t0": 242.037,
+   "t1": 244.021,
+   "en": "The hidden goal was real.",
+   "id": "Tujuan tersembunyinya nyata."
+  },
+  {
+   "t0": 244.021,
+   "t1": 245.958,
+   "en": "The hidden bombs were real.",
+   "id": "Bom rahasianya nyata."
+  },
+  {
+   "t0": 245.958,
+   "t1": 248.532,
+   "en": "For the base, there is no evidence.",
+   "id": "Untuk pangkalannya, tidak ada bukti."
+  },
+  {
+   "t0": 249.733,
+   "t1": 251.684,
+   "en": "And the six men on the ice?",
+   "id": "Lalu enam orang di atas es itu?"
+  },
+  {
+   "t0": 251.684,
+   "t1": 254.253,
+   "en": "On the thirteenth day, a plane appeared.",
+   "id": "Di hari ketiga belas, sebuah pesawat muncul."
+  },
+  {
+   "t0": 254.253,
+   "t1": 257.209,
+   "en": "They set a raft on fire so it would see them.",
+   "id": "Mereka membakar rakit supaya terlihat."
+  },
+  {
+   "t0": 257.55,
+   "t1": 259.538,
+   "en": "Then they crossed about ten miles",
+   "id": "Lalu mereka menempuh sekitar enam belas kilometer"
+  },
+  {
+   "t0": 259.538,
+   "t1": 261.123,
+   "en": "of ice to open water.",
+   "id": "es sampai ke air terbuka."
+  },
+  {
+   "t0": 261.123,
+   "t1": 262.782,
+   "en": "All six got out.",
+   "id": "Keenamnya selamat."
+  },
+  {
+   "t0": 262.782,
+   "t1": 265.887,
+   "en": "LeBlanc lost both legs, but he lived.",
+   "id": "LeBlanc kehilangan kedua kakinya, tapi ia hidup."
+  },
+  {
+   "t0": 266.55,
+   "t1": 269.792,
+   "en": "People still search for a base with no evidence.",
+   "id": "Orang masih mencari pangkalan yang tak ada buktinya."
+  },
+  {
+   "t0": 269.792,
+   "t1": 273.082,
+   "en": "Lopez, Hendersin, and Williams are really there.",
+   "id": "Lopez, Hendersin, dan Williams benar-benar ada di sana."
+  },
+  {
+   "t0": 273.082,
+   "t1": 275.318,
+   "en": "They have never been brought home.",
+   "id": "Mereka belum pernah dibawa pulang."
+  }
+ ],
  "shots": [
   {
    "type": "frames",
@@ -1166,7 +1768,7 @@
      "sub": "Claim",
      "color": "#ff5a43",
      "dx": 60,
-     "dy": 70
+     "dy": -70
     },
     {
      "lon": -1,
@@ -1390,7 +1992,7 @@
      "color": "#ffcf87",
      "bare": true,
      "dx": 0,
-     "dy": -26,
+     "dy": 70,
      "size": 64
     }
    ],
@@ -1592,7 +2194,7 @@
     {
      "t": 9.266700000000014,
      "lon": -45,
-     "lat": -20,
+     "lat": -32,
      "d": 1.8,
      "tilt": 20,
      "az": 0

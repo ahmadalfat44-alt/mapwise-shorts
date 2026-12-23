@@ -24,7 +24,8 @@ Per scene: deskripsi shot (lensa, cahaya, waktu, cuaca, suasana, subjek manusia)
 Berkas terpilih per scene + lisensi/kredit. Ditolak bila buram, watermark, tidak cocok cerita.
 
 ## STEP 6 — Narasi & subtitle
-Suara, kecepatan, subtitle karaoke EN + SRT Indonesia.
+Suara, kecepatan, subtitle dua bahasa menempel di gambar (Inggris di atas, Indonesia tepat di bawahnya, permintaan pemilik 2026-12-23)
++ file SRT EN dan ID. Tulis terjemahan per scene di `lang_id.narration`, jumlah kalimatnya sama dengan bahasa Inggris.
 
 ## STEP 7 — Edit & sinkron audio
 Catatan potongan, whoosh, musik (jika ada).

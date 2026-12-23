@@ -3,8 +3,8 @@ from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-import dual_subs  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from mapwise import dual_subs  # noqa: E402
 
 
 def test_kedua_bahasa_selalu_berpasangan_dan_muat():
@@ -21,3 +21,31 @@ def test_kedua_bahasa_selalu_berpasangan_dan_muat():
 def test_tanpa_terjemahan_ditolak():
     with pytest.raises(ValueError):
         dual_subs.pairs([{"t": 0, "d": 1, "en": "Hello.", "id": ""}])
+
+
+EN = "Some countries hide a piece of another country. Did you know that Italy has two of them inside?"
+ID = "Beberapa negara menyimpan potongan negara lain. Tahukah kamu, Italia punya dua di dalamnya?"
+
+
+@pytest.mark.parametrize("long_form", [True, False])
+def test_mesin_utama_menampilkan_semua_terjemahan(long_form):
+    n = len(EN.split())
+    caps = dual_subs.timed(EN, ID, [(i * .35, i * .35 + .3) for i in range(n)], n * .35 + .5, long_form)
+    shown = list(dict.fromkeys(c[2] for _, _, c in caps))
+    assert " ".join(shown) == ID
+    assert all(b > a for a, b, _ in caps) and caps[0][0] == 0
+    if not long_form:
+        assert len(caps) == n      # tiap kata Inggris tetap menyala bergantian
+
+
+@pytest.mark.parametrize("layout", ["portrait", "landscape"])
+def test_dua_baris_muat_di_area_aman(layout):
+    maps = pytest.importorskip("mapwise.maps")
+    from PIL import Image
+    maps.set_layout(layout)
+    try:
+        en, idn = ("INTERNATIONAL BORDERS", "Kapal selam pertama tiba tanpa buku log, dan kaptennya tidak bisa") if layout == "portrait" else ("a German submarine appeared in Argentina, far from home", ID[:54])
+        _, bottom = maps.caption_layer(Image.new("RGBA", (maps.W, maps.H)), (en, None, idn))
+        assert maps.CAPTION_TOP < bottom <= maps.SAFE_BOTTOM - 20
+    finally:
+        maps.set_layout("portrait")

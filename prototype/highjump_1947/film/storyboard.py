@@ -5,9 +5,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path[:0] = [str(ROOT / "blender3d"), str(ROOT / "tools")]
-import dual_subs  # noqa: E402
+sys.path[:0] = [str(ROOT / "blender3d"), str(ROOT)]
 import scene_spec  # noqa: E402
+from mapwise import dual_subs  # noqa: E402
 
 B = ROOT / "renders/hj"
 T = json.loads((B / "timeline.json").read_text())

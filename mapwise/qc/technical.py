@@ -11,8 +11,16 @@ SILENCE_MAX = 1.5    # dtk
 # Profil video: Shorts (default lama) dan video panjang 16:9.
 PROFILES = {
     "short": dict(res=(1080, 1920), dur=(20, 27), freeze=FREEZE_MAX),
-    "long": dict(res=(1920, 1080), dur=(270, 390), freeze=8.0),
+    "long": dict(res=(1920, 1080), dur=(480, 600), freeze=8.0),   # 8-10 menit, keputusan pemilik 2026-12-23
 }
+# Video panjang yang disetujui saat aturannya masih sekitar 5 menit.
+LONG_5_MIN = ("L003_", "L004_")
+
+
+def duration_range(kind: str, vid: str = "") -> tuple:
+    if kind == "long" and vid.startswith(LONG_5_MIN):
+        return 270, 390
+    return PROFILES[kind]["dur"]
 
 
 def _ff(args):
@@ -30,7 +38,7 @@ def probe(mp4):
 def run(mp4: str, build: dict, add):
     prof = PROFILES[build.get("format", "short")]
     rw, rh = prof["res"]
-    d0, d1 = prof["dur"]
+    d0, d1 = duration_range(build.get("format", "short"), build.get("id", ""))
     freeze_max = prof["freeze"]
     pr = probe(mp4)
     v = next((s for s in pr["streams"] if s["codec_type"] == "video"), {})

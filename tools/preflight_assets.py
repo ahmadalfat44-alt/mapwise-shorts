@@ -22,7 +22,6 @@ from ci_run import plan_ready  # noqa: E402
 from mapwise.publish import uploader  # noqa: E402
 from mapwise.qc import technical  # noqa: E402
 
-DUR = {"short": (20, 27), "long": (270, 390)}   # editorial.md (Short) dan keputusan pemilik 21 Des (panjang ~5 menit)
 AV_GAP_MAX = 0.15                               # dtk selisih panjang jalur gambar dan suara
 
 
@@ -38,9 +37,8 @@ def run(mp4: Path, vid: str, kind: str, srts: list[Path], thumb: Path | None) ->
         out.append({"group": group, "check": check, "status": "OK" if ok else ("GAGAL" if severity == "error" else "CEK"),
                     "value": value, "expected": expected})
 
-    technical.PROFILES[kind]["dur"] = DUR[kind]
     # posisi subtitle hanya diketahui saat build, jadi baris itu dibuang di bawah dan diganti cek manual
-    stats = technical.run(str(mp4), {"format": kind, "caption_bottom_max": 0}, add)
+    stats = technical.run(str(mp4), {"id": vid, "format": kind, "caption_bottom_max": 0}, add)
     out[:] = [c for c in out if "subtitle di dalam" not in c["check"] and "area aman" not in c["check"]]
     add("teknis", "posisi teks di area aman", False, "tidak bisa dibaca dari MP4 jadi", "lihat frame", "warn")
     s = {x["codec_type"]: float(x.get("duration", 0)) for x in technical.probe(str(mp4))["streams"]}
@@ -73,7 +71,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("mp4", type=Path)
     ap.add_argument("--id", required=True)
-    ap.add_argument("--kind", choices=list(DUR), required=True)
+    ap.add_argument("--kind", choices=list(technical.PROFILES), required=True)
     ap.add_argument("--srt", type=Path, nargs="*", default=[])
     ap.add_argument("--thumb", type=Path)
     ap.add_argument("--out", type=Path)

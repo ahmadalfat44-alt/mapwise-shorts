@@ -21,7 +21,15 @@ def _spec(*names, words=5):
         for n in names]}
 
 
-GOOD = ("B001_globe", None, "B002_everest", None, None, "B004_climber")
+NAMES = [f"L999_{i}" for i in range(24)]
+GOOD = (*NAMES[:4], None, None, *NAMES[4:6])
+
+
+@pytest.fixture(autouse=True)
+def _scenes(monkeypatch):
+    """Adegan L999_* dianggap ada, 9 detik; yang lain dibaca dari disk."""
+    load = bc.scene_spec.load
+    monkeypatch.setattr(bc.scene_spec, "load", lambda p: {"duration": 9} if p.stem.startswith("L999_") else load(p))
 
 
 def test_good_long_video_passes():
@@ -29,15 +37,30 @@ def test_good_long_video_passes():
 
 
 @pytest.mark.parametrize("spec, word", [
-    (_spec(None, None, None, None), "minimal 3"),
-    (_spec("B001_globe", None, "B001_globe", "B002_everest"), "minimal 3"),
-    (_spec(None, None, "B001_globe", "B002_everest", "B004_climber"), "pembuka"),
-    (_spec("B001_globe", "B002_everest", "B004_climber", None, None, None, None), "paruh kedua"),
+    (_spec(None, None, None, None), "minimal 6"),
+    (_spec(*NAMES[:5], NAMES[0]), "minimal 6"),          # adegan yang diulang tidak dihitung dua kali
+    (_spec(*NAMES[:11]), "maksimal 10"),
+    (_spec(*NAMES[:11]), "maksimal 90"),
+    (_spec(None, None, *NAMES[:6]), "pembuka"),
+    (_spec(*NAMES[:6], *[None] * 7), "paruh kedua"),
     (_spec("B001_globe", None, "B999_tidak_ada", None, "B004_climber"), "B999_tidak_ada"),
     (_spec(*GOOD, words=40), "mengulang"),
 ])
 def test_rule_violations(spec, word):
     assert any(word in p for p in bc.problems(spec))
+
+
+def test_longer_video_needs_more_blender():
+    talk = lambda *names: {"anim": True, "scenes": [{**s, "narration": "word " * 20} for s in _spec(*names)["scenes"]] +
+                           [{"narration": "word " * 1300, "visual": {"type": "anim"}}] * 1 + _spec(names[0])["scenes"]}
+    assert any("minimal 10" in p for p in bc.problems(talk(*NAMES[:6])))
+    assert bc.problems(talk(*NAMES[:18])) == []
+    assert any("maksimal 180" in p for p in bc.problems(talk(*NAMES[:21])))
+
+
+def test_limits_match_the_render_workflow():
+    import plan
+    assert bc.LONG_LIMITS[1] == plan.MAX_SCENES
 
 
 def test_queued_long_specs_follow_the_rule():

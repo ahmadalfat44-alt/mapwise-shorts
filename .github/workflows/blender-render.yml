@@ -1,6 +1,6 @@
 # Render adegan 3D dengan Blender (CPU, gratis di repo publik). Terpisah dari produksi: tanpa secret, tanpa upload,
 # tanpa jadwal, dan tidak memakai grup antrean "produce". Hasil: artifact klip MP4 + laporan QC + lembar contoh.
-# Jalan manual, atau saat ops/blender_render.json berubah: {"scenes": ["<id>", ...], "shards": 8, "film": "<id spec uji T..., opsional>"}
+# Jalan manual, atau saat ops/blender_render.json berubah: {"scenes": ["<id>", ...], "shards": 14, "film": "<id spec uji T..., opsional>"}
 name: blender-render
 
 on:
@@ -12,15 +12,15 @@ on:
         description: "id adegan dipisah spasi, misalnya B001_globe"
         required: true
       shards:
-        description: "jumlah server paralel (maksimal 8)"
-        default: "8"
+        description: "jumlah server paralel (maksimal 14)"
+        default: "14"
       film:
         description: "id spec uji (T...) yang memakai klip ini; kosong = klip saja"
         default: ""
   workflow_call:        # dipakai long.yml: render klip yang belum ada sebelum video panjang dibuat
     inputs:
       scenes: {type: string, required: true}
-      shards: {type: string, default: "8"}
+      shards: {type: string, default: "14"}
       film: {type: string, default: ""}
 
 permissions:
@@ -37,6 +37,7 @@ jobs:
     outputs:
       scenes: ${{ steps.p.outputs.scenes }}
       matrix: ${{ steps.p.outputs.matrix }}
+      parallel: ${{ steps.p.outputs.parallel }}
       film: ${{ steps.p.outputs.film }}
     steps:
       - uses: actions/checkout@v4
@@ -52,7 +53,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 240
     strategy:
-      fail-fast: true
+      fail-fast: false      # satu potongan gagal tidak membuang adegan lain yang sudah jadi
+      max-parallel: ${{ fromJSON(needs.plan.outputs.parallel) }}
       matrix:
         include: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
@@ -72,8 +74,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: {name: "frames-${{ matrix.scene }}-${{ matrix.from }}", path: frames, retention-days: 1, compression-level: 0}
 
-  qc:
+  qc:                       # tetap jalan bila ada potongan gagal: adegan yang lengkap disimpan, yang kurang frame ditolak QC
     needs: [plan, render]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:

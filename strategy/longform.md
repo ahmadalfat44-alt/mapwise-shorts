@@ -7,19 +7,21 @@ Frekuensi diubah pemilik 22 Des 2026: 1 naskah video panjang per 48 jam (strateg
 "Langsung tayang" tidak berlaku lagi sejak 22 Des 2026: tiap video butuh izin tayang pemilik (strategy/editorial.md, "Izin tayang per video").
 
 ## Format
-- 16:9, 8-10 menit (QC: 480-600 dtk; keputusan Alfath 23 Des 2026: "8-10 menit aja", menggantikan 5 menit; berlaku mulai naskah 24 Des,
-  L003 dan L004 tetap 270-390 dtk). Sekitar 1.250-1.450 kata narasi (Kokoro af_heart, ~150 kata/menit).
+- 16:9, 10-12 menit (QC: 600-720 dtk; keputusan Alfath 23 Des 2026 lewat kartu, menggantikan 5 dan 8-10 menit; berlaku mulai naskah 24 Des,
+  L003 dan L004 tetap 270-390 dtk). Sekitar 1.550-1.750 kata narasi (Kokoro af_heart, ~150 kata/menit).
 - Spec di `scripts/approved/L<NNN>_<slug>.yaml` dengan `format: long` dan `anim: true`. Contoh lengkap: `L002_chile_long.yaml`.
 - Workflow `long` (tiap hari 15:00 WIB) membangun 1 video dari antrean, QC, upload; tayang publik di slot
   `long_public_slots_utc` (07:00 WIB). Tanpa spec baru di antrean, hari itu tidak ada video panjang.
-- 6-8 bab (`chapter:`), tiap bab 60-90 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
+- 7-9 bab (`chapter:`), tiap bab 70-95 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
 - Penutup: rangkuman per poin, lalu satu ajakan subscribe yang menyebut alasan konkret (cerita berikutnya). Jangan menjanjikan video tiap hari.
 
 ## Adegan Blender wajib (keputusan Alfath, 22 Des 2026: "Ya, pasang di produksi")
-Tiap video panjang baru punya minimal 3 adegan Blender berbeda: pembuka (scene 1 atau 2), lokasi kejadian, dan klimaks (paruh
-kedua). Tanpa itu video dilewati antrean. Sisanya tetap peta animasi dan arsip asli. L001-L003 tidak terkena aturan ini.
-1. Tulis tiap adegan sebagai `blender3d/scenes/<id>.json` (format dan template `globe`, `terrain`, `climber`: `blender3d/README.md`).
-   Maksimal 15 dtk per adegan, 6 adegan, 45 dtk per video. Id memakai nomor video, misalnya `L004_opening`.
+Diperbanyak 23 Des 2026 (Alfath: "Gunakan blender lebih banyak lagi", "Ubah sekarang").
+Video sekitar 5 menit: 6 sampai 10 adegan Blender berbeda, total maksimal 90 dtk. Video 10-12 menit: 10 sampai 20 adegan,
+maksimal 180 dtk (dicek dari panjang narasi, batasnya 8 menit). Wajib ada di pembuka (scene 1 atau 2),
+lokasi kejadian, dan klimaks (paruh kedua). Tanpa itu video dilewati antrean. Sisanya tetap peta animasi dan arsip asli. L001-L003 tidak terkena aturan ini.
+1. Tulis tiap adegan sebagai `blender3d/scenes/<id>.json` (format dan template `globe`, `terrain`, `climber`, `sea`, `polar`: `blender3d/README.md`).
+   Maksimal 15 dtk per adegan. Id memakai nomor video, misalnya `L004_opening`.
 2. Pakai di spec: `visual: {type: footage, headline, media: {source: local, path: blender3d/out/<id>.mp4, credit: "3D scene: Mapwise. ...", license: own}}`.
    Narasi scene harus lebih pendek dari klipnya, kalau tidak klipnya mengulang.
 3. Label jujur di `credit`: "Clouds illustrative" untuk globe, "3D reconstruction" untuk orang, objek, atau kejadian rekaan. Arsip
@@ -27,7 +29,8 @@ kedua). Tanpa itu video dilewati antrean. Sisanya tetap peta animasi dan arsip a
 4. Terrain memakai citra Sentinel-2 (`imagery`, awan mendekati 0%), `sources_used: [..., terrain_tiles_aws, copernicus_sentinel2]`,
    dan kredit wajibnya di `sources` (contoh: `scripts/approved/T003_everest_blender.yaml`).
 5. Taruh subjek utama di sepertiga tengah layar, supaya potongan Short 9:16 tidak memotongnya.
-6. Cek: `python tools/blender_clips.py check scripts/approved/<id>.yaml`. Klip yang belum ada dirender otomatis oleh workflow `long`.
+6. Cek: `python tools/blender_clips.py check scripts/approved/<id>.yaml`. Klip yang belum ada dirender otomatis oleh workflow `long`,
+   tetapi 90 dtk klip butuh sekitar 2,5 sampai 4 jam dan 180 dtk sekitar 5 sampai 7 jam (perkiraan). Begitu storyboard disetujui, render lebih dulu lewat workflow `blender-render`.
 Short potongannya memakai klip yang sama dengan `path` yang sama; klip tersimpan 60 hari.
 
 ## Bahasa (umur 10+)
@@ -69,7 +72,7 @@ Jangan langsung membuat video tanpa perencanaan. Urutan:
 5. Buat atau ambil footage dengan tools yang benar-benar tersedia (cek dulu ketersediaan, biaya, batas, kualitas; kredit dipakai hanya setelah Alfath setuju harganya).
 6. Narasi dan subtitle (Inggris + Indonesia).
 7. Edit, susun, sinkronkan audio.
-8. Render versi panjang (8-10 menit) dan versi Shorts.
+8. Render versi panjang (10-12 menit) dan versi Shorts.
 9. QC.
 10. Judul, deskripsi, konsep thumbnail, tag YouTube.
 

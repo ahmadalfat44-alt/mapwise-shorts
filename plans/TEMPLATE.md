@@ -37,4 +37,4 @@ Versi Short (9:16). Versi panjang bila ada (dikerjakan jalur video panjang).
 Hasil QC otomatis (harus 0 gagal, 0 peringatan) + cek visual manual per scene (frame diambil dari render).
 
 ## STEP 10 — Paket YouTube
-Judul, deskripsi, konsep thumbnail, tag.
+Judul, deskripsi, konsep thumbnail, tag. Thumbnail wajib ikut strategy/creative.md bagian "Gambar awal" (panjang dan Short).

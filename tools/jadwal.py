@@ -20,7 +20,7 @@ QUEUE = ROOT / "publish" / "queue"
 META = ROOT / "publish" / "metadata"
 WIB = timezone(timedelta(hours=7))
 SPREAD_DAYS = 7     # hari kosong diisi dulu sampai sejauh ini; bila semuanya terisi, baru dua video sehari
-KEEP = ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia")
+KEEP = ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids")
 
 
 def parse(iso: str) -> datetime:
@@ -46,7 +46,7 @@ def parent(vid: str, meta: Path | None = None) -> str | None:
 
 
 def pick_slot(vid: str, taken: dict[str, datetime], slots: list[str], now: datetime, parent_id: str | None = None) -> datetime:
-    """Slot tayang berikutnya: hari WIB pertama yang belum punya video apa pun (slot paling malam hari itu).
+    """Slot tayang berikutnya: hari WIB pertama yang belum punya video apa pun (slot paling pagi).
     Bila SPREAD_DAYS ke depan sudah terisi semua: slot kosong pertama. Short tidak tayang sebelum video panjang induknya."""
     after = now + timedelta(hours=1)
     if parent_id in taken:
@@ -63,8 +63,7 @@ def pick_slot(vid: str, taken: dict[str, datetime], slots: list[str], now: datet
     free.sort()
     empty = [t for t in free if t.astimezone(WIB).date() not in days and t <= now + timedelta(days=SPREAD_DAYS)]
     if empty:
-        first = empty[0].astimezone(WIB).date()
-        return max(t for t in empty if t.astimezone(WIB).date() == first)
+        return empty[0]
     if not free:
         raise RuntimeError("tidak ada slot kosong 60 hari ke depan")
     return free[0]
@@ -96,6 +95,24 @@ def live_status(yt, ids: list[str]) -> dict:
     return out
 
 
+def status_body(vid: str, yid: str, st: dict, **change) -> dict:
+    """Isi videos.update(part=status). Bagian yang tidak dikirim akan dikosongkan YouTube, dan containsSyntheticMedia
+    tidak pernah dikembalikan videos.list, jadi label konten AI selalu diambil dari metadata/catatan upload."""
+    p, q = META / f"{vid}.json", QUEUE / f"{vid}.uploaded.json"
+    ai = p.exists() and (json.loads(p.read_text(encoding="utf-8")).get("ai_disclosure") or {}).get("altered_or_synthetic_realistic")
+    rec = json.loads(q.read_text(encoding="utf-8")).get("response_status") or {} if q.exists() else {}
+    status = {k: v for k, v in st.items() if k in KEEP}
+    return {"id": yid, "status": status | {"containsSyntheticMedia": bool(ai or rec.get("containsSyntheticMedia"))} | change}
+
+
+def send(yt, body: dict) -> str:
+    got = (yt.videos().update(part="status", body=body).execute().get("status") or {}).get("containsSyntheticMedia")
+    want = body["status"]["containsSyntheticMedia"]
+    if bool(got) != want:
+        raise SystemExit(f"{body['id']}: label konten AI di balasan YouTube {got}, seharusnya {want}")
+    return f"label konten AI: {want}, dikonfirmasi balasan YouTube"
+
+
 def move(yt, vid: str, t: datetime, now: datetime | None = None) -> str:
     now = now or datetime.now(timezone.utc)
     p = QUEUE / f"{vid}.uploaded.json"
@@ -112,10 +129,7 @@ def move(yt, vid: str, t: datetime, now: datetime | None = None) -> str:
     st = live_status(yt, [r["youtube_video_id"]]).get(r["youtube_video_id"])
     if not st or st.get("privacyStatus") != "private" or not st.get("publishAt"):
         raise SystemExit(f"{vid}: di YouTube bukan video privat terjadwal, tidak diubah ({st})")
-    body = {"id": r["youtube_video_id"], "status": {k: v for k, v in st.items() if k in KEEP}}
-    body["status"].update(privacyStatus="private", publishAt=fmt(t))
-    if parse(st["publishAt"]) != t:       # sudah pindah di percobaan sebelumnya: tinggal catat
-        yt.videos().update(part="status", body=body).execute()
+    label = send(yt, status_body(vid, r["youtube_video_id"], st, privacyStatus="private", publishAt=fmt(t)))
     for wait in (0, 5, 15, 30, 60):       # baca ulang, bukan percaya balasan; bacaan YouTube bisa telat beberapa saat
         time.sleep(wait)
         got = live_status(yt, [r["youtube_video_id"]])[r["youtube_video_id"]].get("publishAt")
@@ -123,10 +137,11 @@ def move(yt, vid: str, t: datetime, now: datetime | None = None) -> str:
             break
     if not got or parse(got) != t:
         raise SystemExit(f"{vid}: YouTube mencatat {got}, bukan {fmt(t)}")
-    r.setdefault("publish_at_history", []).append(r.get("publish_at"))
+    if r.get("publish_at") != fmt(t):
+        r.setdefault("publish_at_history", []).append(r.get("publish_at"))
     r.update(publish_at=fmt(t), rescheduled_at=now.isoformat(timespec="seconds"))
     p.write_text(json.dumps(r, indent=2), encoding="utf-8")
-    return f"{vid}: {fmt(parse(st['publishAt']))} -> {fmt(t)} (dibaca ulang dari YouTube)"
+    return f"{vid}: {fmt(parse(st['publishAt']))} -> {fmt(t)} (dibaca ulang dari YouTube); {label}"
 
 
 def publish_now(yt, vid: str, now: datetime | None = None) -> str:
@@ -136,12 +151,9 @@ def publish_now(yt, vid: str, now: datetime | None = None) -> str:
     r = json.loads(p.read_text(encoding="utf-8"))
     yid = r["youtube_video_id"]
     st = live_status(yt, [yid]).get(yid) or {}
-    if st.get("privacyStatus") != "public":
-        if st.get("privacyStatus") != "private" or not st.get("publishAt"):
-            raise SystemExit(f"{vid}: di YouTube bukan video privat terjadwal, tidak diubah ({st})")
-        body = {"id": yid, "status": {k: v for k, v in st.items() if k in KEEP}}
-        body["status"]["privacyStatus"] = "public"
-        yt.videos().update(part="status", body=body).execute()
+    if st.get("privacyStatus") != "public" and (st.get("privacyStatus") != "private" or not st.get("publishAt")):
+        raise SystemExit(f"{vid}: di YouTube bukan video privat terjadwal, tidak diubah ({st})")
+    label = send(yt, status_body(vid, yid, st, privacyStatus="public"))
     for wait in (0, 5, 15, 30, 60):
         time.sleep(wait)
         got = live_status(yt, [yid]).get(yid) or {}
@@ -149,10 +161,11 @@ def publish_now(yt, vid: str, now: datetime | None = None) -> str:
             break
     else:
         raise SystemExit(f"{vid}: YouTube belum mencatat publik ({got})")
-    r.setdefault("publish_at_history", []).append(r.get("publish_at"))
-    r.update(privacy="public", publish_at=fmt(now), published_now_at=now.isoformat(timespec="seconds"))
-    p.write_text(json.dumps(r, indent=2), encoding="utf-8")
-    return f"{vid}: PUBLIK, dibaca ulang dari YouTube: {json.dumps(got)}"
+    if r.get("privacy") != "public":
+        r.setdefault("publish_at_history", []).append(r.get("publish_at"))
+        r.update(privacy="public", publish_at=fmt(now), published_now_at=now.isoformat(timespec="seconds"))
+        p.write_text(json.dumps(r, indent=2), encoding="utf-8")
+    return f"{vid}: PUBLIK, dibaca ulang dari YouTube; {label}"
 
 
 def main() -> int:

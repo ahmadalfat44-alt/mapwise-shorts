@@ -9,7 +9,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import jadwal  # noqa: E402
 
-SHORT, LONG = ["00:00", "13:00"], ["15:00"]
+SHORT, LONG = ["00:00", "02:00"], ["00:00"]
 NOW = datetime(2026, 12, 25, 2, tzinfo=timezone.utc)      # 25 Des 09:00 WIB
 
 
@@ -17,27 +17,25 @@ def t(s):
     return jadwal.parse(s + ":00Z")
 
 
-def test_pack_is_spread_one_per_day():
-    taken = {"L003": t("2026-12-23T15:00"), "0034": t("2026-12-24T00:00"), "0035": t("2026-12-25T13:00")}
-    for vid, slots, mum, want in (("L004", LONG, None, "2026-12-26T15:00"), ("0036", SHORT, "L004", "2026-12-27T13:00"),
-                                  ("0037", SHORT, "L004", "2026-12-28T13:00"), ("L005", LONG, None, "2026-12-29T15:00")):
+def test_pack_is_spread_one_per_morning():
+    taken = {"L003": t("2026-12-23T02:00"), "0034": t("2026-12-24T00:00"), "0035": t("2026-12-25T00:00")}
+    for vid, slots, mum, want in (("L004", LONG, None, "2026-12-26T00:00"), ("0036", SHORT, "L004", "2026-12-27T00:00"),
+                                  ("0037", SHORT, "L004", "2026-12-28T00:00"), ("L005", LONG, None, "2026-12-29T00:00")):
         taken[vid] = jadwal.pick_slot(vid, taken, slots, NOW, mum)
         assert taken[vid] == t(want)
 
 
-def test_morning_slot_belongs_to_wib_day():
-    # 26 Des 00:00Z = 26 Des 07:00 WIB; 25 Des 17:30Z sudah 26 Des di WIB
-    taken = {"a": t("2026-12-25T17:30")}
-    assert jadwal.pick_slot("b", taken, SHORT, NOW) == t("2026-12-25T13:00")
-    taken["b"] = t("2026-12-25T13:00")
-    assert jadwal.pick_slot("c", taken, SHORT, NOW) == t("2026-12-27T13:00")
+def test_day_is_counted_in_wib():
+    # 25 Des 17:30Z sudah 26 Des di WIB
+    taken = {"x": t("2026-12-25T01:00"), "a": t("2026-12-25T17:30")}
+    assert jadwal.pick_slot("c", taken, SHORT, NOW) == t("2026-12-27T00:00")
 
 
 def test_short_waits_for_parent_and_full_week_doubles_up():
-    taken = {"L9": t("2026-12-28T15:00")}
-    assert jadwal.pick_slot("s", taken, SHORT, NOW, "L9") == t("2026-12-29T13:00")
-    full = {str(d): t(f"2026-12-{d}T15:00") for d in range(25, 32)} | {"j1": t("2027-01-01T15:00")}
-    assert jadwal.pick_slot("s", full, SHORT, NOW) == t("2026-12-25T13:00")
+    taken = {"L9": t("2026-12-28T00:00")}
+    assert jadwal.pick_slot("s", taken, SHORT, NOW, "L9") == t("2026-12-29T00:00")
+    full = {str(d): t(f"2026-12-{d}T00:00") for d in range(25, 32)} | {"j1": t("2027-01-01T00:00")}
+    assert jadwal.pick_slot("s", full, SHORT, NOW) == t("2026-12-26T02:00")
 
 
 def test_calendar_lists_gaps():
@@ -55,13 +53,14 @@ class FakeYT:
     def list(self, **k):
         late = self.updates and self.stale > 0      # YouTube masih membalas status lama
         self.stale -= bool(late)
-        self.res = {"items": [{"id": "yt1", "status": dict(self.old if late else self.status)}]}
+        self.res = {"items": [{"id": "yt1", "status": {
+            k: v for k, v in (self.old if late else self.status).items() if k != "containsSyntheticMedia"}}]}
         return self
 
     def update(self, part, body):
         self.updates += 1
-        self.status.update(body["status"])
-        self.res = {}
+        self.status = dict(body["status"])      # yang tidak dikirim hilang, seperti di YouTube
+        self.res = {"status": dict(self.status)}
         return self
 
     def execute(self):
@@ -72,7 +71,7 @@ def setup(tmp_path, monkeypatch):
     monkeypatch.setattr(jadwal, "QUEUE", tmp_path)
     monkeypatch.setattr(jadwal, "META", tmp_path / "meta")
     (tmp_path / "s.uploaded.json").write_text(json.dumps(
-        {"id": "s", "youtube_video_id": "yt1", "publish_at": "2026-12-26T00:00:00Z"}), encoding="utf-8")
+        {"id": "s", "youtube_video_id": "yt1", "response_status": {"containsSyntheticMedia": True}, "publish_at": "2026-12-26T00:00:00Z"}), encoding="utf-8")
     (tmp_path / "o.uploaded.json").write_text(json.dumps(
         {"id": "o", "youtube_video_id": "yt2", "publish_at": "2026-12-26T13:00:00Z"}), encoding="utf-8")
 
@@ -85,6 +84,7 @@ def test_move_updates_youtube_and_record(tmp_path, monkeypatch):
     r = json.loads((tmp_path / "s.uploaded.json").read_text(encoding="utf-8"))
     assert yt.status["publishAt"] == r["publish_at"] == "2026-12-27T13:00:00Z"
     assert yt.status["privacyStatus"] == "private" and r["publish_at_history"] == ["2026-12-26T00:00:00Z"]
+    assert yt.status["containsSyntheticMedia"] is True
 
 
 @pytest.mark.parametrize("status, when", [

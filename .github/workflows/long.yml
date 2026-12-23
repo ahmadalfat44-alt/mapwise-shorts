@@ -5,7 +5,7 @@ name: long
 
 on:
   schedule:
-    - cron: "0 8 * * *"     # 15:00 WIB: build, tayang di slot video panjang (default 15:00 UTC = 22:00 WIB)
+    - cron: "0 8 * * *"     # 15:00 WIB: build, tayang di slot video panjang pagi berikutnya (00:00 UTC = 07:00 WIB)
   workflow_dispatch:
     inputs:
       id:

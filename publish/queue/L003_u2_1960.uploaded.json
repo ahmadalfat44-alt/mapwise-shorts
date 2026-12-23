@@ -1,7 +1,7 @@
 {
   "id": "L003_u2_1960",
   "youtube_video_id": "oRTuu9iF1Rg",
-  "privacy": "private",
+  "privacy": "public",
   "response_status": {
     "uploadStatus": "uploaded",
     "privacyStatus": "private",
@@ -21,8 +21,12 @@
     "id": "ok"
   },
   "localizations": [],
-  "publish_at": "2026-12-23T15:00:00Z",
+  "publish_at": "2026-12-23T01:42:24Z",
   "requested_publish_at": "2026-12-23T15:00:00Z",
   "uploaded_at": "2026-12-22T12:18:08+00:00",
-  "sha256": "0270ae75ec8e085f59e6f1c25c14c7f32ff107d04d60292bee1ff9035e0b9a6a"
+  "sha256": "0270ae75ec8e085f59e6f1c25c14c7f32ff107d04d60292bee1ff9035e0b9a6a",
+  "publish_at_history": [
+    "2026-12-23T15:00:00Z"
+  ],
+  "published_now_at": "2026-12-23T01:42:24+00:00"
 }

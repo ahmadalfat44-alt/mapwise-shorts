@@ -1,0 +1,40 @@
+{
+ "id": "L004_descent",
+ "template": "globe",
+ "duration": 9,
+ "samples": 12,
+ "note": "3D globe. Clouds are illustrative.",
+ "sources": [
+  "Natural Earth II (public domain)"
+ ],
+ "sun": {
+  "lon": -60,
+  "lat": -23
+ },
+ "camera": [
+  {
+   "t": 0,
+   "lon": -50,
+   "lat": -12,
+   "dist": 4.6,
+   "look_lon": -50,
+   "look_lat": -20,
+   "look": 0.05
+  },
+  {
+   "t": 9,
+   "lon": -75,
+   "lat": -58,
+   "dist": 2.1,
+   "look_lon": -99.3,
+   "look_lat": -72,
+   "look": 0.8
+  }
+ ],
+ "markers": [
+  [
+   -99.33,
+   -71.37
+  ]
+ ]
+}

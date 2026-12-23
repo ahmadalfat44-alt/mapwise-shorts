@@ -19,6 +19,7 @@ CACHE = Path(__file__).resolve().parent / "cache"
 NE2 = "https://naturalearth.s3.amazonaws.com/10m_raster/NE2_LR_LC_SR_W.zip"
 DEM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"
 S2 = "/vsicurl/https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs"
+COP_DEM = "/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com"
 Image.MAX_IMAGE_PIXELS = None
 
 
@@ -83,6 +84,8 @@ def terrain(s):
     z, k = s["zoom"], s["tiles"]
     cx, cy = sp.tile_xy(*s["center"], z)
     x0, y0 = round(cx - k / 2), round(cy - k / 2)
+    if s.get("dem") == "copernicus30":
+        return copernicus_dem(s, x0, y0), x0, y0
     d = CACHE / "dem"
     d.mkdir(parents=True, exist_ok=True)
 
@@ -97,6 +100,28 @@ def terrain(s):
     with ThreadPoolExecutor(8) as ex:
         t = list(ex.map(one, xy))
     return np.vstack([np.hstack(t[j * k:j * k + k]) for j in range(k)]), x0, y0
+
+
+def copernicus_dem(s, x0, y0):
+    """Elevasi Copernicus GLO-30 (30 m) di kotak ubin yang sama. Untuk kutub: Terrain Tiles terlalu kasar di Antarktika."""
+    import rasterio
+    from rasterio.transform import from_bounds
+    from rasterio.warp import Resampling, reproject
+
+    n = s["tiles"] * 256
+    half, w = 20037508.342789244, 2 * 20037508.342789244 / 2 ** s["zoom"]
+    box = (x0 * w - half, half - (y0 + s["tiles"]) * w, (x0 + s["tiles"]) * w - half, half - y0 * w)
+    (west, north), (east, south) = sp.tile_lonlat(x0, y0, s["zoom"]), sp.tile_lonlat(x0 + s["tiles"], y0 + s["tiles"], s["zoom"])
+    out = np.zeros((n, n), np.float32)
+    for lat in range(int(np.floor(south)), int(np.floor(north)) + 1):
+        for lon in range(int(np.floor(west)), int(np.floor(east)) + 1):
+            name = f"Copernicus_DSM_COG_10_{'NS'[lat < 0]}{abs(lat):02d}_00_{'EW'[lon < 0]}{abs(lon):03d}_00_DEM"
+            part = np.full((n, n), np.nan, np.float32)
+            with rasterio.open(f"{COP_DEM}/{name}/{name}.tif") as src:
+                reproject(rasterio.band(src, 1), part, dst_transform=from_bounds(*box, n, n), dst_crs="EPSG:3857",
+                          dst_nodata=np.nan, resampling=Resampling.cubic)
+            out = np.where(np.isnan(part), out, part)
+    return out
 
 
 def terrain_albedo(h, m_px, snowline, path, up=3):

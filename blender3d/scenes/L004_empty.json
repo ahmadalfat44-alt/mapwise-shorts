@@ -1,0 +1,44 @@
+{
+ "id": "L004_empty",
+ "duration": 9,
+ "template": "terrain",
+ "samples": 12,
+ "note": "Real elevation data and real satellite imagery from 28 January 2024.",
+ "sources": [
+  "Copernicus DEM GLO-30 (DLR/Airbus, ESA)",
+  "Contains modified Copernicus Sentinel data 2024"
+ ],
+ "imagery": [
+  "S2B_32DMF_20240128_0_L2A"
+ ],
+ "center": [
+  8.33,
+  -71.85
+ ],
+ "zoom": 11,
+ "sun": {
+  "azimuth": 57,
+  "elevation": 29
+ },
+ "haze_start": 0.75,
+ "camera": [
+  {
+   "t": 0,
+   "bearing": 60,
+   "dist_km": 9,
+   "height_km": 1.2
+  },
+  {
+   "t": 9,
+   "bearing": 85,
+   "dist_km": 17,
+   "height_km": 4.5
+  }
+ ],
+ "dem": "copernicus30",
+ "sky_top": [
+  0.03,
+  0.1,
+  0.3
+ ]
+}

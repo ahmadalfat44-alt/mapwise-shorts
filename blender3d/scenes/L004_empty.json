@@ -1,6 +1,6 @@
 {
  "id": "L004_empty",
- "duration": 9,
+ "duration": 9.5,
  "template": "terrain",
  "samples": 12,
  "note": "Real elevation data and real satellite imagery from 28 January 2024.",
@@ -29,7 +29,7 @@
    "height_km": 1.2
   },
   {
-   "t": 9,
+   "t": 9.5,
    "bearing": 85,
    "dist_km": 17,
    "height_km": 4.5

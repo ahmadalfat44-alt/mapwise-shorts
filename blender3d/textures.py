@@ -84,10 +84,10 @@ def terrain(s):
     z, k = s["zoom"], s["tiles"]
     cx, cy = sp.tile_xy(*s["center"], z)
     x0, y0 = round(cx - k / 2), round(cy - k / 2)
-    if s.get("dem") == "copernicus30":
-        return copernicus_dem(s, x0, y0), x0, y0
     d = CACHE / "dem"
     d.mkdir(parents=True, exist_ok=True)
+    if s.get("dem") == "copernicus30":
+        return copernicus_dem(s, x0, y0), x0, y0
 
     def one(xy):
         p = d / f"{z}-{xy[0]}-{xy[1]}.png"

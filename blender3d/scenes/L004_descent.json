@@ -1,7 +1,7 @@
 {
  "id": "L004_descent",
  "template": "globe",
- "duration": 9,
+ "duration": 7,
  "samples": 12,
  "note": "3D globe. Clouds are illustrative.",
  "sources": [
@@ -22,7 +22,7 @@
    "look": 0.05
   },
   {
-   "t": 9,
+   "t": 7,
    "lon": -75,
    "lat": -58,
    "dist": 2.1,

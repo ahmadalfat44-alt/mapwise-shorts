@@ -13,16 +13,16 @@ orang di dalamnya akan pulang.
 30 Desember 1946.
 
 4
-00:00:11,204 --> 00:00:16,169
+00:00:11,204 --> 00:00:16,175
 Pesawat amfibi Ralph LeBlanc membawa
 sembilan orang menyusuri pantai
 
 5
-00:00:16,189 --> 00:00:17,295
+00:00:16,195 --> 00:00:17,302
 Antarktika.
 
 6
-00:00:17,315 --> 00:00:19,880
+00:00:17,322 --> 00:00:19,887
 Lalu semua di luar jendela menjadi putih.
 
 7
@@ -30,79 +30,79 @@ Lalu semua di luar jendela menjadi putih.
 Pesawat menyentuh es dan hancur.
 
 8
-00:00:23,156 --> 00:00:24,944
+00:00:23,156 --> 00:00:24,943
 Beberapa orang selamat.
 
 9
-00:00:24,964 --> 00:00:27,226
+00:00:24,963 --> 00:00:27,225
 Tapi tidak ada yang tahu di mana mereka.
 
 10
-00:00:28,017 --> 00:00:31,517
+00:00:28,017 --> 00:00:31,518
 Bertahun-tahun kemudian, muncul cerita
 yang lebih gelap tentang misi mereka.
 
 11
-00:00:31,537 --> 00:00:34,915
+00:00:31,538 --> 00:00:34,916
 Katanya, mereka datang untuk
 menyerang pangkalan rahasia Nazi.
 
 12
-00:00:35,667 --> 00:00:38,177
+00:00:35,667 --> 00:00:38,188
 Jadi, apa yang sebenarnya
 disembunyikan misi itu?
 
 13
-00:00:38,197 --> 00:00:40,182
+00:00:38,208 --> 00:00:40,193
 Dan siapa yang berhasil keluar dari es?
 
 14
-00:00:43,433 --> 00:00:46,694
+00:00:43,433 --> 00:00:46,696
 Mereka bagian dari
 ekspedisi besar Amerika.
 
 15
-00:00:46,714 --> 00:00:48,142
+00:00:46,716 --> 00:00:48,140
 Tiga belas kapal.
 
 16
-00:00:48,162 --> 00:00:49,864
+00:00:48,160 --> 00:00:49,860
 Tiga puluh tiga pesawat.
 
 17
-00:00:49,884 --> 00:00:52,412
+00:00:49,880 --> 00:00:52,408
 Empat ribu tujuh ratus orang.
 
 18
-00:00:52,917 --> 00:00:57,402
+00:00:52,917 --> 00:00:57,403
 Perwira penanggung jawabnya
 penjelajah terkenal, Richard Byrd.
 
 19
-00:00:57,422 --> 00:01:01,425
+00:00:57,423 --> 00:01:01,439
 Awaknya mengambil sekitar tujuh
 puluh ribu foto dari udara.
 
 20
-00:01:01,917 --> 00:01:04,232
+00:01:01,950 --> 00:01:04,266
 Tapi perintahnya memuat satu tujuan lagi.
 
 21
-00:01:04,252 --> 00:01:09,517
+00:01:04,286 --> 00:01:09,549
 Memperluas kedaulatan Amerika
 di Antarktika seluas mungkin.
 
 22
-00:01:09,537 --> 00:01:12,043
+00:01:09,569 --> 00:01:12,076
 Di depan publik, tujuan itu dibantah.
 
 23
-00:01:12,550 --> 00:01:15,253
+00:01:12,583 --> 00:01:15,275
 Jadi misi itu memang
 menyembunyikan sesuatu.
 
 24
-00:01:15,273 --> 00:01:17,337
+00:01:15,295 --> 00:01:17,359
 Pertanyaannya, seberapa banyak?
 
 25
@@ -110,7 +110,7 @@ Pertanyaannya, seberapa banyak?
 LeBlanc terjebak di kokpit yang terbakar.
 
 26
-00:01:20,851 --> 00:01:24,083
+00:01:20,851 --> 00:01:24,086
 Tiga awaknya menariknya keluar
 dengan luka bakar parah.
 
@@ -119,301 +119,306 @@ dengan luka bakar parah.
 Dua orang tewas.
 
 28
-00:01:26,084 --> 00:01:28,187
+00:01:26,084 --> 00:01:28,183
 Yang ketiga meninggal
 beberapa jam kemudian.
 
 29
-00:01:28,207 --> 00:01:31,096
+00:01:28,203 --> 00:01:31,155
 Di sayap, yang lain menulis tiga nama.
 
 30
-00:01:31,116 --> 00:01:32,287
+00:01:31,175 --> 00:01:32,350
 Lopez.
 
 31
-00:01:32,307 --> 00:01:33,553
+00:01:32,370 --> 00:01:33,616
 Hendersin.
 
 32
-00:01:33,573 --> 00:01:34,759
+00:01:33,636 --> 00:01:34,821
 Williams.
 
 33
-00:01:35,750 --> 00:01:37,385
+00:01:35,817 --> 00:01:37,452
 Tersisa enam orang.
 
 34
-00:01:37,405 --> 00:01:41,916
+00:01:37,472 --> 00:01:41,983
 Mereka mencari makanan di bangkai
 pesawat, dan menunggu suara mesin.
 
 35
-00:01:42,417 --> 00:01:46,642
+00:01:42,483 --> 00:01:46,708
 Di hari ketujuh, mereka menguburkan
 tiga teman mereka di dekat sayap.
 
 36
-00:01:46,662 --> 00:01:50,389
+00:01:46,728 --> 00:01:50,453
 Owen McCarty menulis surat
 perpisahan untuk istrinya.
 
 37
-00:01:50,409 --> 00:01:52,048
+00:01:50,473 --> 00:01:52,112
 Masih belum ada suara mesin.
 
 38
-00:01:53,200 --> 00:01:55,656
+00:01:53,267 --> 00:01:55,720
 Legendanya berawal dari hal yang benar.
 
 39
-00:01:55,676 --> 00:02:01,998
+00:01:55,740 --> 00:02:02,061
 Tahun 1939, sebuah kapal Jerman memang
 datang ke Antarktika, diam-diam.
 
 40
-00:02:02,483 --> 00:02:06,961
+00:02:02,550 --> 00:02:07,028
 Lalu, Juli 1945, dua bulan
 setelah Jerman menyerah,
 
 41
-00:02:06,981 --> 00:02:11,339
+00:02:07,048 --> 00:02:11,405
 sebuah kapal selam Jerman
 muncul di Argentina.
 
 42
-00:02:11,359 --> 00:02:13,289
+00:02:11,425 --> 00:02:13,355
 Agustus, muncul satu lagi.
 
 43
-00:02:13,783 --> 00:02:18,930
-Dalam hitungan hari, sebuah koran di
-Buenos Aires mengklaim Hitler kabur ke
+00:02:13,850 --> 00:02:16,828
+Hanya beberapa hari setelah
+kapal selam pertama itu,
 
 44
-00:02:18,950 --> 00:02:19,458
-es.
+00:02:16,848 --> 00:02:20,491
+sebuah koran di Buenos Aires
+mengklaim Hitler kabur ke es.
 
 45
-00:02:19,478 --> 00:02:22,104
+00:02:20,511 --> 00:02:23,138
 Lalu koran di Toronto ikut memuatnya.
 
 46
-00:02:22,124 --> 00:02:24,536
+00:02:23,158 --> 00:02:25,570
 "Hitler's on Ice in Antarctic."
 
 47
-00:02:25,050 --> 00:02:26,819
+00:02:26,083 --> 00:02:27,852
 Buku-buku berikutnya melangkah lebih jauh.
 
 48
-00:02:26,839 --> 00:02:28,555
+00:02:27,872 --> 00:02:29,589
 Byrd menyerang pangkalan itu.
 
 49
-00:02:28,575 --> 00:02:31,541
+00:02:29,609 --> 00:02:32,575
 Senjata rahasia Jerman
 menembak jatuh anak buahnya.
 
 50
-00:02:31,561 --> 00:02:36,364
+00:02:32,595 --> 00:02:37,390
 Dan tahun 1958, tiga
 bom atom menuntaskannya.
 
 51
-00:02:36,850 --> 00:02:38,605
+00:02:37,883 --> 00:02:39,639
 Kedengarannya mustahil.
 
 52
-00:02:38,625 --> 00:02:40,288
+00:02:39,659 --> 00:02:41,321
 Tapi kapalnya nyata.
 
 53
-00:02:40,308 --> 00:02:42,103
+00:02:41,341 --> 00:02:43,137
 Kapal selamnya nyata.
 
 54
-00:02:42,123 --> 00:02:43,962
+00:02:43,157 --> 00:02:44,994
 Dan bomnya juga nyata.
 
 55
-00:02:45,200 --> 00:02:51,067
+00:02:46,233 --> 00:02:52,100
 Tahun 1958, Amerika diam-diam meledakkan
 tiga senjata nuklir tinggi di atas
 
 56
-00:02:51,087 --> 00:02:52,722
+00:02:52,120 --> 00:02:53,755
 Atlantik Selatan.
 
 57
-00:02:52,742 --> 00:02:55,807
+00:02:53,775 --> 00:02:56,836
 Publik baru diberi tahu tahun berikutnya.
 
 58
-00:02:56,317 --> 00:02:57,802
+00:02:57,350 --> 00:02:58,838
 Tapi lihat petanya.
 
 59
-00:02:57,822 --> 00:03:02,029
+00:02:58,858 --> 00:03:03,065
 Ledakan terdekat berjarak lebih dari
 dua ribu kilometer dari pangkalan yang
 
 60
-00:03:02,049 --> 00:03:03,019
+00:03:03,085 --> 00:03:04,055
 dituduhkan.
 
 61
-00:03:03,517 --> 00:03:07,256
+00:03:04,550 --> 00:03:08,290
 Kapal Jerman itu bekerja di
 pantai ini kurang dari sebulan.
 
 62
-00:03:07,276 --> 00:03:09,566
+00:03:08,310 --> 00:03:10,601
 Dua peneliti menelusuri catatannya.
 
 63
-00:03:09,586 --> 00:03:11,808
+00:03:10,621 --> 00:03:12,843
 Mereka tidak menemukan rencana pangkalan.
 
 64
-00:03:12,317 --> 00:03:14,968
+00:03:13,350 --> 00:03:16,001
 Dan kapal selam itu datang
 saat musim dingin di selatan.
 
 65
-00:03:14,988 --> 00:03:19,883
+00:03:16,021 --> 00:03:20,916
 Mencapai pantai lalu kembali berarti
 sekitar seribu kilometer di bawah es
 
 66
-00:03:19,903 --> 00:03:20,539
+00:03:20,936 --> 00:03:21,573
 laut.
 
 67
-00:03:20,559 --> 00:03:23,284
+00:03:21,593 --> 00:03:24,324
 Mustahil secara fisik, simpul mereka.
 
 68
-00:03:23,783 --> 00:03:25,877
+00:03:24,817 --> 00:03:26,911
 Bagaimana dengan pesawat
 yang ditembak jatuh?
 
 69
-00:03:25,897 --> 00:03:28,409
+00:03:26,931 --> 00:03:29,442
 Studi itu menemukan satu pesawat hilang.
 
 70
-00:03:28,429 --> 00:03:29,685
+00:03:29,462 --> 00:03:30,718
 Pesawat LeBlanc.
 
 71
-00:03:29,705 --> 00:03:30,929
+00:03:30,738 --> 00:03:31,959
 Jatuhnya di sini.
 
 72
-00:03:30,949 --> 00:03:32,887
+00:03:31,979 --> 00:03:33,917
 Pangkalan yang dituduhkan di sini.
 
 73
-00:03:32,907 --> 00:03:35,246
+00:03:33,937 --> 00:03:36,276
 Jaraknya tiga ribu kilometer.
 
 74
-00:03:36,400 --> 00:03:38,926
+00:03:37,433 --> 00:03:39,960
 Bahkan peringatan Byrd
 yang terkenal pun berubah.
 
 75
-00:03:38,946 --> 00:03:41,699
+00:03:39,980 --> 00:03:42,732
 Ia bicara soal pesawat yang
 terbang melintasi kutub.
 
 76
-00:03:41,719 --> 00:03:45,094
+00:03:42,752 --> 00:03:46,059
 Versi berikutnya mengubahnya
 jadi benda terbang.
 
 77
-00:03:45,583 --> 00:03:48,739
+00:03:46,550 --> 00:03:49,702
 Dan ekspedisi itu memang
 menemukan sesuatu yang aneh.
 
 78
-00:03:48,759 --> 00:03:54,093
+00:03:49,722 --> 00:03:55,082
 Pilot bernama David Bunger melihat
-danau biru dan hijau di tengah es.
+danau biru dan hijau di tengah daratan
 
 79
-00:03:54,113 --> 00:03:57,068
+00:03:55,102 --> 00:03:55,771
+beku.
+
+80
+00:03:55,791 --> 00:03:58,755
 Pengujian kemudian menunjukkan
 salah satunya adalah lengan laut.
 
-80
-00:03:57,583 --> 00:03:59,184
+81
+00:03:59,250 --> 00:04:00,851
 Ada satu celah yang nyata.
 
-81
-00:03:59,204 --> 00:04:01,706
+82
+00:04:00,871 --> 00:04:03,369
 Kapal selam pertama tiba tanpa buku log,
 
-82
-00:04:01,726 --> 00:04:06,364
+83
+00:04:03,389 --> 00:04:08,019
 dan kaptennya tidak bisa menjelaskan
 kenapa perjalanannya dua bulan.
 
-83
-00:04:06,850 --> 00:04:08,720
+84
+00:04:08,517 --> 00:04:10,387
 Tapi celah bukan pangkalan.
 
-84
-00:04:08,740 --> 00:04:10,704
+85
+00:04:10,407 --> 00:04:12,361
 Tujuan tersembunyinya nyata.
 
-85
-00:04:10,724 --> 00:04:12,633
+86
+00:04:12,381 --> 00:04:14,299
 Bom rahasianya nyata.
 
-86
-00:04:12,653 --> 00:04:15,077
+87
+00:04:14,319 --> 00:04:16,743
 Untuk pangkalannya, tidak ada bukti.
 
-87
-00:04:16,433 --> 00:04:18,364
+88
+00:04:18,100 --> 00:04:20,029
 Lalu enam orang di atas es itu?
 
-88
-00:04:18,384 --> 00:04:20,932
+89
+00:04:20,049 --> 00:04:22,597
 Di hari ketiga belas,
 sebuah pesawat muncul.
 
-89
-00:04:20,952 --> 00:04:23,758
+90
+00:04:22,617 --> 00:04:25,423
 Mereka membakar rakit supaya terlihat.
 
-90
-00:04:24,250 --> 00:04:27,800
+91
+00:04:25,917 --> 00:04:29,467
 Lalu mereka menempuh sekitar enam belas
 kilometer es sampai ke air terbuka.
 
-91
-00:04:27,820 --> 00:04:29,458
+92
+00:04:29,487 --> 00:04:31,125
 Keenamnya selamat.
 
-92
-00:04:29,478 --> 00:04:32,433
+93
+00:04:31,145 --> 00:04:34,099
 LeBlanc kehilangan kedua
 kakinya, tapi ia hidup.
 
-93
-00:04:33,217 --> 00:04:36,439
+94
+00:04:34,883 --> 00:04:38,105
 Orang masih mencari pangkalan
 yang tak ada buktinya.
 
-94
-00:04:36,459 --> 00:04:39,730
+95
+00:04:38,125 --> 00:04:41,396
 Lopez, Hendersin, dan Williams
 benar-benar ada di sana.
 
-95
-00:04:39,750 --> 00:04:41,485
+96
+00:04:41,416 --> 00:04:43,152
 Mereka belum pernah dibawa pulang.

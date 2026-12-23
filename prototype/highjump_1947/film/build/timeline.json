@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 283.9,
+ "duration": 285.56666666666666,
  "shots": [
   {
    "id": "cold",
@@ -41,18 +41,18 @@
   {
    "id": "byrd",
    "a": 52.5667,
-   "b": 61.5667,
+   "b": 61.6,
    "chapter": null
   },
   {
    "id": "orders",
-   "a": 61.5667,
-   "b": 72.2,
+   "a": 61.6,
+   "b": 72.2333,
    "chapter": null
   },
   {
    "id": "little",
-   "a": 72.2,
+   "a": 72.2333,
    "b": 77.5,
    "chapter": null
   },
@@ -65,121 +65,121 @@
   {
    "id": "names",
    "a": 84.2333,
-   "b": 95.4,
+   "b": 95.4667,
    "chapter": null
   },
   {
    "id": "descent",
-   "a": 95.4,
-   "b": 102.0667,
+   "a": 95.4667,
+   "b": 102.1333,
    "chapter": null
   },
   {
    "id": "burial",
-   "a": 102.0667,
-   "b": 112.6,
+   "a": 102.1333,
+   "b": 112.6667,
    "chapter": null
   },
   {
    "id": "schwab",
-   "a": 112.6,
-   "b": 122.1333,
+   "a": 112.6667,
+   "b": 122.2,
    "chapter": "The legend"
   },
   {
    "id": "uboats",
-   "a": 122.1333,
-   "b": 133.4333,
+   "a": 122.2,
+   "b": 133.5,
    "chapter": null
   },
   {
    "id": "papers",
-   "a": 133.4333,
-   "b": 144.7,
+   "a": 133.5,
+   "b": 145.7333,
    "chapter": null
   },
   {
    "id": "claims",
-   "a": 144.7,
-   "b": 156.5,
+   "a": 145.7333,
+   "b": 157.5333,
    "chapter": null
   },
   {
    "id": "pieces",
-   "a": 156.5,
-   "b": 164.4,
+   "a": 157.5333,
+   "b": 165.4333,
    "chapter": null
   },
   {
    "id": "argus",
-   "a": 164.4,
-   "b": 175.9667,
+   "a": 165.4333,
+   "b": 177.0,
    "chapter": "The evidence"
   },
   {
    "id": "argus_map",
-   "a": 175.9667,
-   "b": 183.1667,
+   "a": 177.0,
+   "b": 184.2,
    "chapter": null
   },
   {
    "id": "coast",
-   "a": 183.1667,
-   "b": 191.9667,
+   "a": 184.2,
+   "b": 193.0,
    "chapter": null
   },
   {
    "id": "under_ice",
-   "a": 191.9667,
-   "b": 203.4333,
+   "a": 193.0,
+   "b": 204.4667,
    "chapter": null
   },
   {
    "id": "twosides",
-   "a": 203.4333,
-   "b": 215.8,
+   "a": 204.4667,
+   "b": 216.8333,
    "chapter": null
   },
   {
    "id": "quote",
-   "a": 215.8,
-   "b": 225.2333,
+   "a": 216.8333,
+   "b": 226.2,
    "chapter": "What remains"
   },
   {
    "id": "bunger",
-   "a": 225.2333,
-   "b": 237.2333,
+   "a": 226.2,
+   "b": 238.9,
    "chapter": null
   },
   {
    "id": "u530",
-   "a": 237.2333,
-   "b": 246.5,
+   "a": 238.9,
+   "b": 248.1667,
    "chapter": null
   },
   {
    "id": "empty",
-   "a": 246.5,
-   "b": 255.6333,
+   "a": 248.1667,
+   "b": 257.3,
    "chapter": null
   },
   {
    "id": "rescue",
-   "a": 255.6333,
-   "b": 263.9,
+   "a": 257.3,
+   "b": 265.5667,
    "chapter": "Thirteen days"
   },
   {
    "id": "walk",
-   "a": 263.9,
-   "b": 272.8667,
+   "a": 265.5667,
+   "b": 274.5333,
    "chapter": null
   },
   {
    "id": "farewell",
-   "a": 272.8667,
-   "b": 283.9,
+   "a": 274.5333,
+   "b": 285.5667,
    "chapter": null
   }
  ],
@@ -212,14 +212,14 @@
    "n": 3,
    "shot": "whiteout",
    "t": 11.204,
-   "d": 5.791,
+   "d": 5.798,
    "en": "Ralph LeBlanc's flying boat is carrying nine men along the coast of Antarctica.",
    "id": "Pesawat amfibi Ralph LeBlanc membawa sembilan orang menyusuri pantai Antarktika."
   },
   {
    "n": 4,
    "shot": "whiteout",
-   "t": 17.315,
+   "t": 17.322,
    "d": 2.215,
    "en": "Then everything outside turns white.",
    "id": "Lalu semua di luar jendela menjadi putih."
@@ -228,7 +228,7 @@
    "n": 5,
    "shot": "wreck",
    "t": 20.383,
-   "d": 2.452,
+   "d": 2.453,
    "en": "The plane clips the ice and breaks apart.",
    "id": "Pesawat menyentuh es dan hancur."
   },
@@ -236,14 +236,14 @@
    "n": 6,
    "shot": "wreck",
    "t": 23.156,
-   "d": 1.489,
+   "d": 1.487,
    "en": "Some of the men survive.",
    "id": "Beberapa orang selamat."
   },
   {
    "n": 7,
    "shot": "wreck",
-   "t": 24.964,
+   "t": 24.963,
    "d": 1.912,
    "en": "But nobody knows where they are.",
    "id": "Tapi tidak ada yang tahu di mana mereka."
@@ -259,7 +259,7 @@
   {
    "n": 9,
    "shot": "peaks",
-   "t": 31.537,
+   "t": 31.538,
    "d": 3.028,
    "en": "It said they had come to attack a secret Nazi base.",
    "id": "Katanya, mereka datang untuk menyerang pangkalan rahasia Nazi."
@@ -268,14 +268,14 @@
    "n": 10,
    "shot": "title",
    "t": 35.667,
-   "d": 2.21,
+   "d": 2.221,
    "en": "So what was their mission really hiding?",
    "id": "Jadi, apa yang sebenarnya disembunyikan misi itu?"
   },
   {
    "n": 11,
    "shot": "title",
-   "t": 38.197,
+   "t": 38.208,
    "d": 1.635,
    "en": "And who made it off the ice?",
    "id": "Dan siapa yang berhasil keluar dari es?"
@@ -284,30 +284,30 @@
    "n": 12,
    "shot": "ships",
    "t": 43.433,
-   "d": 2.961,
+   "d": 2.963,
    "en": "They were part of a huge American expedition.",
    "id": "Mereka bagian dari ekspedisi besar Amerika."
   },
   {
    "n": 13,
    "shot": "ships",
-   "t": 46.714,
-   "d": 1.128,
+   "t": 46.716,
+   "d": 1.124,
    "en": "Thirteen ships.",
    "id": "Tiga belas kapal."
   },
   {
    "n": 14,
    "shot": "ships",
-   "t": 48.162,
-   "d": 1.403,
+   "t": 48.16,
+   "d": 1.4,
    "en": "Thirty-three aircraft.",
    "id": "Tiga puluh tiga pesawat."
   },
   {
    "n": 15,
    "shot": "ships",
-   "t": 49.884,
+   "t": 49.88,
    "d": 2.178,
    "en": "Four thousand seven hundred men.",
    "id": "Empat ribu tujuh ratus orang."
@@ -323,47 +323,47 @@
   {
    "n": 17,
    "shot": "byrd",
-   "t": 57.422,
-   "d": 3.653,
+   "t": 57.423,
+   "d": 3.666,
    "en": "His crews took about seventy thousand photographs from the air.",
    "id": "Awaknya mengambil sekitar tujuh puluh ribu foto dari udara."
   },
   {
    "n": 18,
    "shot": "orders",
-   "t": 61.917,
-   "d": 2.015,
+   "t": 61.95,
+   "d": 2.016,
    "en": "But the orders held one more goal.",
    "id": "Tapi perintahnya memuat satu tujuan lagi."
   },
   {
    "n": 19,
    "shot": "orders",
-   "t": 64.252,
-   "d": 4.965,
+   "t": 64.286,
+   "d": 4.963,
    "en": "Extend American sovereignty over as much of Antarctica as possible.",
    "id": "Memperluas kedaulatan Amerika di Antarktika seluas mungkin."
   },
   {
    "n": 20,
    "shot": "orders",
-   "t": 69.537,
-   "d": 2.156,
+   "t": 69.569,
+   "d": 2.157,
    "en": "In public, that goal was denied.",
    "id": "Di depan publik, tujuan itu dibantah."
   },
   {
    "n": 21,
    "shot": "little",
-   "t": 72.55,
-   "d": 2.403,
+   "t": 72.583,
+   "d": 2.392,
    "en": "So the mission really was hiding something.",
    "id": "Jadi misi itu memang menyembunyikan sesuatu."
   },
   {
    "n": 22,
    "shot": "little",
-   "t": 75.273,
+   "t": 75.295,
    "d": 1.714,
    "en": "The question is how much.",
    "id": "Pertanyaannya, seberapa banyak?"
@@ -380,7 +380,7 @@
    "n": 24,
    "shot": "cockpit",
    "t": 80.851,
-   "d": 2.882,
+   "d": 2.885,
    "en": "Three of his crew pulled him out, badly burned.",
    "id": "Tiga awaknya menariknya keluar dengan luka bakar parah."
   },
@@ -396,30 +396,30 @@
    "n": 26,
    "shot": "names",
    "t": 86.084,
-   "d": 1.803,
+   "d": 1.8,
    "en": "A third died hours later.",
    "id": "Yang ketiga meninggal beberapa jam kemudian."
   },
   {
    "n": 27,
    "shot": "names",
-   "t": 88.207,
-   "d": 2.589,
+   "t": 88.203,
+   "d": 2.652,
    "en": "On the wing, the others painted three names.",
    "id": "Di sayap, yang lain menulis tiga nama."
   },
   {
    "n": 28,
    "shot": "names",
-   "t": 91.116,
-   "d": 0.871,
+   "t": 91.175,
+   "d": 0.875,
    "en": "Lopez.",
    "id": "Lopez."
   },
   {
    "n": 29,
    "shot": "names",
-   "t": 92.307,
+   "t": 92.37,
    "d": 0.947,
    "en": "Hendersin.",
    "id": "Hendersin."
@@ -427,15 +427,15 @@
   {
    "n": 30,
    "shot": "names",
-   "t": 93.573,
-   "d": 0.836,
+   "t": 93.636,
+   "d": 0.835,
    "en": "Williams.",
    "id": "Williams."
   },
   {
    "n": 31,
    "shot": "descent",
-   "t": 95.75,
+   "t": 95.817,
    "d": 1.335,
    "en": "Six men were left.",
    "id": "Tersisa enam orang."
@@ -443,7 +443,7 @@
   {
    "n": 32,
    "shot": "descent",
-   "t": 97.405,
+   "t": 97.472,
    "d": 4.161,
    "en": "They searched the wreck for food, and waited for the sound of an engine.",
    "id": "Mereka mencari makanan di bangkai pesawat, dan menunggu suara mesin."
@@ -451,7 +451,7 @@
   {
    "n": 33,
    "shot": "burial",
-   "t": 102.417,
+   "t": 102.483,
    "d": 3.925,
    "en": "On the seventh day, they buried their three friends beside the wing.",
    "id": "Di hari ketujuh, mereka menguburkan tiga teman mereka di dekat sayap."
@@ -459,15 +459,15 @@
   {
    "n": 34,
    "shot": "burial",
-   "t": 106.662,
-   "d": 3.428,
+   "t": 106.728,
+   "d": 3.425,
    "en": "Owen McCarty wrote a goodbye letter to his wife.",
    "id": "Owen McCarty menulis surat perpisahan untuk istrinya."
   },
   {
    "n": 35,
    "shot": "burial",
-   "t": 110.409,
+   "t": 110.473,
    "d": 1.289,
    "en": "Still, no engine.",
    "id": "Masih belum ada suara mesin."
@@ -475,23 +475,23 @@
   {
    "n": 36,
    "shot": "schwab",
-   "t": 113.2,
-   "d": 2.156,
+   "t": 113.267,
+   "d": 2.154,
    "en": "The legend starts with something true.",
    "id": "Legendanya berawal dari hal yang benar."
   },
   {
    "n": 37,
    "shot": "schwab",
-   "t": 115.676,
-   "d": 5.972,
+   "t": 115.74,
+   "d": 5.971,
    "en": "In 1939, a German ship really did come to Antarctica, in secret.",
    "id": "Tahun 1939, sebuah kapal Jerman memang datang ke Antarktika, diam-diam."
   },
   {
    "n": 38,
    "shot": "uboats",
-   "t": 122.483,
+   "t": 122.55,
    "d": 8.555,
    "en": "Then, in July 1945, two months after Germany surrendered, a German submarine appeared in Argentina.",
    "id": "Lalu, Juli 1945, dua bulan setelah Jerman menyerah, sebuah kapal selam Jerman muncul di Argentina."
@@ -499,7 +499,7 @@
   {
    "n": 39,
    "shot": "uboats",
-   "t": 131.359,
+   "t": 131.425,
    "d": 1.58,
    "en": "In August, another one.",
    "id": "Agustus, muncul satu lagi."
@@ -507,15 +507,15 @@
   {
    "n": 40,
    "shot": "papers",
-   "t": 133.783,
-   "d": 5.374,
-   "en": "Within days, a newspaper in Buenos Aires claimed Hitler had escaped to the ice.",
-   "id": "Dalam hitungan hari, sebuah koran di Buenos Aires mengklaim Hitler kabur ke es."
+   "t": 133.85,
+   "d": 6.341,
+   "en": "Within days of that first one, a newspaper in Buenos Aires claimed Hitler had escaped to the ice.",
+   "id": "Hanya beberapa hari setelah kapal selam pertama itu, sebuah koran di Buenos Aires mengklaim Hitler kabur ke es."
   },
   {
    "n": 41,
    "shot": "papers",
-   "t": 139.478,
+   "t": 140.511,
    "d": 2.327,
    "en": "Then a paper in Toronto ran it too.",
    "id": "Lalu koran di Toronto ikut memuatnya."
@@ -523,7 +523,7 @@
   {
    "n": 42,
    "shot": "papers",
-   "t": 142.124,
+   "t": 143.158,
    "d": 2.062,
    "en": "Hitler's on Ice in Antarctic.",
    "id": "\"Hitler's on Ice in Antarctic.\""
@@ -531,7 +531,7 @@
   {
    "n": 43,
    "shot": "claims",
-   "t": 145.05,
+   "t": 146.083,
    "d": 1.469,
    "en": "Later books went further.",
    "id": "Buku-buku berikutnya melangkah lebih jauh."
@@ -539,15 +539,15 @@
   {
    "n": 44,
    "shot": "claims",
-   "t": 146.839,
-   "d": 1.416,
+   "t": 147.872,
+   "d": 1.417,
    "en": "Byrd attacked the base.",
    "id": "Byrd menyerang pangkalan itu."
   },
   {
    "n": 45,
    "shot": "claims",
-   "t": 148.575,
+   "t": 149.609,
    "d": 2.666,
    "en": "German secret weapons shot down his men.",
    "id": "Senjata rahasia Jerman menembak jatuh anak buahnya."
@@ -555,15 +555,15 @@
   {
    "n": 46,
    "shot": "claims",
-   "t": 151.561,
-   "d": 4.453,
+   "t": 152.595,
+   "d": 4.445,
    "en": "And in 1958, three atomic bombs finished the job.",
    "id": "Dan tahun 1958, tiga bom atom menuntaskannya."
   },
   {
    "n": 47,
    "shot": "pieces",
-   "t": 156.85,
+   "t": 157.883,
    "d": 1.455,
    "en": "It sounds impossible.",
    "id": "Kedengarannya mustahil."
@@ -571,15 +571,15 @@
   {
    "n": 48,
    "shot": "pieces",
-   "t": 158.625,
-   "d": 1.362,
+   "t": 159.659,
+   "d": 1.363,
    "en": "But the ship was real.",
    "id": "Tapi kapalnya nyata."
   },
   {
    "n": 49,
    "shot": "pieces",
-   "t": 160.308,
+   "t": 161.341,
    "d": 1.495,
    "en": "The submarines were real.",
    "id": "Kapal selamnya nyata."
@@ -587,15 +587,15 @@
   {
    "n": 50,
    "shot": "pieces",
-   "t": 162.123,
-   "d": 1.489,
+   "t": 163.157,
+   "d": 1.487,
    "en": "And so were the bombs.",
    "id": "Dan bomnya juga nyata."
   },
   {
    "n": 51,
    "shot": "argus",
-   "t": 165.2,
+   "t": 166.233,
    "d": 7.222,
    "en": "In 1958, America secretly exploded three nuclear weapons high above the South Atlantic.",
    "id": "Tahun 1958, Amerika diam-diam meledakkan tiga senjata nuklir tinggi di atas Atlantik Selatan."
@@ -603,23 +603,23 @@
   {
    "n": 52,
    "shot": "argus",
-   "t": 172.742,
-   "d": 2.715,
+   "t": 173.775,
+   "d": 2.711,
    "en": "The public was not told until the next year.",
    "id": "Publik baru diberi tahu tahun berikutnya."
   },
   {
    "n": 53,
    "shot": "argus_map",
-   "t": 176.317,
-   "d": 1.186,
+   "t": 177.35,
+   "d": 1.188,
    "en": "But look at the map.",
    "id": "Tapi lihat petanya."
   },
   {
    "n": 54,
    "shot": "argus_map",
-   "t": 177.822,
+   "t": 178.858,
    "d": 4.847,
    "en": "The closest blast was more than two thousand kilometers from the supposed base.",
    "id": "Ledakan terdekat berjarak lebih dari dua ribu kilometer dari pangkalan yang dituduhkan."
@@ -627,7 +627,7 @@
   {
    "n": 55,
    "shot": "coast",
-   "t": 183.517,
+   "t": 184.55,
    "d": 3.44,
    "en": "The German ship worked along this coast for less than a month.",
    "id": "Kapal Jerman itu bekerja di pantai ini kurang dari sebulan."
@@ -635,15 +635,15 @@
   {
    "n": 56,
    "shot": "coast",
-   "t": 187.276,
-   "d": 1.99,
+   "t": 188.31,
+   "d": 1.991,
    "en": "Two researchers searched the records.",
    "id": "Dua peneliti menelusuri catatannya."
   },
   {
    "n": 57,
    "shot": "coast",
-   "t": 189.586,
+   "t": 190.621,
    "d": 1.872,
    "en": "They found no plan for a base.",
    "id": "Mereka tidak menemukan rencana pangkalan."
@@ -651,7 +651,7 @@
   {
    "n": 58,
    "shot": "under_ice",
-   "t": 192.317,
+   "t": 193.35,
    "d": 2.351,
    "en": "And the submarines came in the southern winter.",
    "id": "Dan kapal selam itu datang saat musim dingin di selatan."
@@ -659,7 +659,7 @@
   {
    "n": 59,
    "shot": "under_ice",
-   "t": 194.988,
+   "t": 196.021,
    "d": 5.252,
    "en": "Reaching the coast and returning meant about a thousand kilometers under sea ice.",
    "id": "Mencapai pantai lalu kembali berarti sekitar seribu kilometer di bawah es laut."
@@ -667,15 +667,15 @@
   {
    "n": 60,
    "shot": "under_ice",
-   "t": 200.559,
-   "d": 2.375,
+   "t": 201.593,
+   "d": 2.381,
    "en": "Physically impossible, they concluded.",
    "id": "Mustahil secara fisik, simpul mereka."
   },
   {
    "n": 61,
    "shot": "twosides",
-   "t": 203.783,
+   "t": 204.817,
    "d": 1.794,
    "en": "What about the planes shot down?",
    "id": "Bagaimana dengan pesawat yang ditembak jatuh?"
@@ -683,7 +683,7 @@
   {
    "n": 62,
    "shot": "twosides",
-   "t": 205.897,
+   "t": 206.931,
    "d": 2.212,
    "en": "The study found one aircraft lost.",
    "id": "Studi itu menemukan satu pesawat hilang."
@@ -691,7 +691,7 @@
   {
    "n": 63,
    "shot": "twosides",
-   "t": 208.429,
+   "t": 209.462,
    "d": 0.956,
    "en": "LeBlanc's.",
    "id": "Pesawat LeBlanc."
@@ -699,15 +699,15 @@
   {
    "n": 64,
    "shot": "twosides",
-   "t": 209.705,
-   "d": 0.924,
+   "t": 210.738,
+   "d": 0.921,
    "en": "It fell here.",
    "id": "Jatuhnya di sini."
   },
   {
    "n": 65,
    "shot": "twosides",
-   "t": 210.949,
+   "t": 211.979,
    "d": 1.638,
    "en": "The supposed base was here.",
    "id": "Pangkalan yang dituduhkan di sini."
@@ -715,7 +715,7 @@
   {
    "n": 66,
    "shot": "twosides",
-   "t": 212.907,
+   "t": 213.937,
    "d": 1.989,
    "en": "Three thousand kilometers away.",
    "id": "Jaraknya tiga ribu kilometer."
@@ -723,7 +723,7 @@
   {
    "n": 67,
    "shot": "quote",
-   "t": 216.4,
+   "t": 217.433,
    "d": 2.226,
    "en": "Even Byrd's famous warning changed.",
    "id": "Bahkan peringatan Byrd yang terkenal pun berubah."
@@ -731,47 +731,47 @@
   {
    "n": 68,
    "shot": "quote",
-   "t": 218.946,
-   "d": 2.453,
+   "t": 219.98,
+   "d": 2.452,
    "en": "He spoke of planes flying over the poles.",
    "id": "Ia bicara soal pesawat yang terbang melintasi kutub."
   },
   {
    "n": 69,
    "shot": "quote",
-   "t": 221.719,
-   "d": 3.025,
+   "t": 222.752,
+   "d": 2.957,
    "en": "Later versions turned them into flying objects.",
    "id": "Versi berikutnya mengubahnya jadi benda terbang."
   },
   {
    "n": 70,
    "shot": "bunger",
-   "t": 225.583,
-   "d": 2.856,
+   "t": 226.55,
+   "d": 2.852,
    "en": "And the expedition did find something strange.",
    "id": "Dan ekspedisi itu memang menemukan sesuatu yang aneh."
   },
   {
    "n": 71,
    "shot": "bunger",
-   "t": 228.759,
-   "d": 5.034,
-   "en": "A pilot named David Bunger saw blue and green lakes in the middle of the ice.",
-   "id": "Pilot bernama David Bunger melihat danau biru dan hijau di tengah es."
+   "t": 229.722,
+   "d": 5.748,
+   "en": "A pilot named David Bunger saw blue and green lakes in the middle of the frozen land.",
+   "id": "Pilot bernama David Bunger melihat danau biru dan hijau di tengah daratan beku."
   },
   {
    "n": 72,
    "shot": "bunger",
-   "t": 234.113,
-   "d": 2.605,
+   "t": 235.791,
+   "d": 2.614,
    "en": "Later tests showed one was an arm of the sea.",
    "id": "Pengujian kemudian menunjukkan salah satunya adalah lengan laut."
   },
   {
    "n": 73,
    "shot": "u530",
-   "t": 237.583,
+   "t": 239.25,
    "d": 1.301,
    "en": "One gap is real.",
    "id": "Ada satu celah yang nyata."
@@ -779,15 +779,15 @@
   {
    "n": 74,
    "shot": "u530",
-   "t": 239.204,
-   "d": 6.81,
+   "t": 240.871,
+   "d": 6.798,
    "en": "The first submarine arrived without its logbook, and its captain could not explain why the trip took two months.",
    "id": "Kapal selam pertama tiba tanpa buku log, dan kaptennya tidak bisa menjelaskan kenapa perjalanannya dua bulan."
   },
   {
    "n": 75,
    "shot": "empty",
-   "t": 246.85,
+   "t": 248.517,
    "d": 1.57,
    "en": "But a gap is not a base.",
    "id": "Tapi celah bukan pangkalan."
@@ -795,23 +795,23 @@
   {
    "n": 76,
    "shot": "empty",
-   "t": 248.74,
-   "d": 1.664,
+   "t": 250.407,
+   "d": 1.655,
    "en": "The hidden goal was real.",
    "id": "Tujuan tersembunyinya nyata."
   },
   {
    "n": 77,
    "shot": "empty",
-   "t": 250.724,
-   "d": 1.609,
+   "t": 252.381,
+   "d": 1.617,
    "en": "The hidden bombs were real.",
    "id": "Bom rahasianya nyata."
   },
   {
    "n": 78,
    "shot": "empty",
-   "t": 252.653,
+   "t": 254.319,
    "d": 2.074,
    "en": "For the base, there is no evidence.",
    "id": "Untuk pangkalannya, tidak ada bukti."
@@ -819,15 +819,15 @@
   {
    "n": 79,
    "shot": "rescue",
-   "t": 256.433,
-   "d": 1.63,
+   "t": 258.1,
+   "d": 1.629,
    "en": "And the six men on the ice?",
    "id": "Lalu enam orang di atas es itu?"
   },
   {
    "n": 80,
    "shot": "rescue",
-   "t": 258.384,
+   "t": 260.049,
    "d": 2.248,
    "en": "On the thirteenth day, a plane appeared.",
    "id": "Di hari ketiga belas, sebuah pesawat muncul."
@@ -835,7 +835,7 @@
   {
    "n": 81,
    "shot": "rescue",
-   "t": 260.952,
+   "t": 262.617,
    "d": 2.456,
    "en": "They set a raft on fire so it would see them.",
    "id": "Mereka membakar rakit supaya terlihat."
@@ -843,7 +843,7 @@
   {
    "n": 82,
    "shot": "walk",
-   "t": 264.25,
+   "t": 265.917,
    "d": 3.25,
    "en": "Then they crossed about ten miles of ice to open water.",
    "id": "Lalu mereka menempuh sekitar enam belas kilometer es sampai ke air terbuka."
@@ -851,7 +851,7 @@
   {
    "n": 83,
    "shot": "walk",
-   "t": 267.82,
+   "t": 269.487,
    "d": 1.339,
    "en": "All six got out.",
    "id": "Keenamnya selamat."
@@ -859,23 +859,23 @@
   {
    "n": 84,
    "shot": "walk",
-   "t": 269.478,
-   "d": 2.605,
+   "t": 271.145,
+   "d": 2.604,
    "en": "LeBlanc lost both legs, but he lived.",
    "id": "LeBlanc kehilangan kedua kakinya, tapi ia hidup."
   },
   {
    "n": 85,
    "shot": "farewell",
-   "t": 273.217,
-   "d": 2.923,
+   "t": 274.883,
+   "d": 2.922,
    "en": "People still search for a base with no evidence.",
    "id": "Orang masih mencari pangkalan yang tak ada buktinya."
   },
   {
    "n": 86,
    "shot": "farewell",
-   "t": 276.459,
+   "t": 278.125,
    "d": 2.97,
    "en": "Lopez, Hendersin, and Williams are really there.",
    "id": "Lopez, Hendersin, dan Williams benar-benar ada di sana."
@@ -883,8 +883,8 @@
   {
    "n": 87,
    "shot": "farewell",
-   "t": 279.75,
-   "d": 1.735,
+   "t": 281.416,
+   "d": 1.736,
    "en": "They have never been brought home.",
    "id": "Mereka belum pernah dibawa pulang."
   }

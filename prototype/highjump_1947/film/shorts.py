@@ -26,7 +26,7 @@ S1 = [
                    ("So how did they get out?", "Jadi bagaimana mereka bisa keluar?", .2)], 2.3),
 ]
 S2 = [
-    ("argus", .15, [("In 1958, America secretly exploded three nuclear weapons high above the South Atlantic.", "Tahun 1958, Amerika diam-diam meledakkan tiga senjata nuklir tinggi di atas Atlantik Selatan.", .3)], .1),
+    ("argus", .15, [("In 1958, America secretly set off three nuclear bombs in space.", "Tahun 1958, Amerika diam-diam meledakkan tiga bom nuklir di luar angkasa.", .3)], .1),
     ("claims", .2, [("Later, a story said those bombs destroyed a secret Nazi base in Antarctica.", "Belakangan, muncul cerita bahwa bom itu menghancurkan pangkalan rahasia Nazi di Antarktika.", .2)], .4),
     ("pieces", .15, [("The bombs were real.", "Bomnya nyata.", .3), ("And the public was not told until the next year.", "Dan publik baru diberi tahu tahun berikutnya.", .2)], .1),
     ("map", .3, [("But how far away was that base supposed to be?", "Tapi seberapa jauh pangkalan itu seharusnya berada?", .3)], 2.4),

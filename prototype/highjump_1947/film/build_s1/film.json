@@ -23,25 +23,25 @@
   },
   {
    "t0": 3.517,
-   "t1": 4.851,
+   "t1": 4.849,
    "s": "THEY ARE\nFLYING ALONG",
    "hot": false
   },
   {
-   "t0": 4.851,
-   "t1": 6.358,
+   "t0": 4.849,
+   "t1": 6.354,
    "s": "THE COAST OF\nANTARCTICA.",
    "hot": false
   },
   {
-   "t0": 6.608,
-   "t1": 7.574,
+   "t0": 6.604,
+   "t1": 7.57,
    "s": "THEN EVERYTHING",
    "hot": false
   },
   {
-   "t0": 7.574,
-   "t1": 8.823,
+   "t0": 7.57,
+   "t1": 8.819,
    "s": "OUTSIDE\nTURNS WHITE.",
    "hot": true
   },
@@ -64,62 +64,62 @@
    "hot": false
   },
   {
-   "t0": 12.412,
-   "t1": 13.294,
+   "t0": 12.411,
+   "t1": 13.293,
    "s": "ON THE WING",
    "hot": false
   },
   {
-   "t0": 13.294,
-   "t1": 14.428,
+   "t0": 13.293,
+   "t1": 14.427,
    "s": "THE OTHERS\nPAINT",
    "hot": false
   },
   {
-   "t0": 14.428,
-   "t1": 15.309,
+   "t0": 14.427,
+   "t1": 15.308,
    "s": "THREE NAMES",
    "hot": true
   },
   {
-   "t0": 15.309,
-   "t1": 15.813,
+   "t0": 15.308,
+   "t1": 15.812,
    "s": "LOPEZ",
    "hot": false
   },
   {
-   "t0": 15.813,
-   "t1": 16.569,
+   "t0": 15.812,
+   "t1": 16.568,
    "s": "HENDERSIN",
    "hot": false
   },
   {
-   "t0": 16.569,
-   "t1": 17.262,
+   "t0": 16.568,
+   "t1": 17.261,
    "s": "WILLIAMS",
    "hot": false
   },
   {
    "t0": 17.967,
-   "t1": 19.126,
+   "t1": 19.124,
    "s": "NOBODY\nKNOWS WHERE",
    "hot": false
   },
   {
-   "t0": 19.126,
-   "t1": 20.517,
+   "t0": 19.124,
+   "t1": 20.513,
    "s": "THE SIX\nSURVIVORS ARE.",
    "hot": false
   },
   {
-   "t0": 20.816,
-   "t1": 21.753,
+   "t0": 20.813,
+   "t1": 21.75,
    "s": "SO HOW DID THEY",
    "hot": false
   },
   {
-   "t0": 21.753,
-   "t1": 22.304,
+   "t0": 21.75,
+   "t1": 22.301,
    "s": "GET OUT?",
    "hot": true
   }
@@ -133,13 +133,13 @@
   },
   {
    "t0": 3.517,
-   "t1": 6.458,
+   "t1": 6.454,
    "en": "They are flying along the coast of Antarctica.",
    "id": "Mereka sedang terbang menyusuri pantai Antarktika."
   },
   {
-   "t0": 6.608,
-   "t1": 8.923,
+   "t0": 6.604,
+   "t1": 8.919,
    "en": "Then everything outside turns white.",
    "id": "Lalu semua di luar jendela menjadi putih."
   },
@@ -150,20 +150,20 @@
    "id": "Pesawat menghantam es dan hancur."
   },
   {
-   "t0": 12.412,
-   "t1": 17.362,
+   "t0": 12.411,
+   "t1": 17.361,
    "en": "On the wing, the others paint three names. Lopez. Hendersin. Williams.",
    "id": "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams."
   },
   {
    "t0": 17.967,
-   "t1": 20.617,
+   "t1": 20.613,
    "en": "Nobody knows where the six survivors are.",
    "id": "Tidak ada yang tahu di mana enam orang yang selamat itu."
   },
   {
-   "t0": 20.816,
-   "t1": 22.404,
+   "t0": 20.813,
+   "t1": 22.401,
    "en": "So how did they get out?",
    "id": "Jadi bagaimana mereka bisa keluar?"
   }

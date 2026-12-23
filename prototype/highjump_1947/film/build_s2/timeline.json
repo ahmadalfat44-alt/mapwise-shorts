@@ -1,29 +1,29 @@
 {
  "fps": 30,
- "duration": 24.833333333333332,
+ "duration": 23.266666666666666,
  "shots": [
   {
    "id": "argus",
    "a": 0.0,
-   "b": 7.7667,
+   "b": 6.2,
    "chapter": null
   },
   {
    "id": "claims",
-   "a": 7.7667,
-   "b": 14.0,
+   "a": 6.2,
+   "b": 12.4333,
    "chapter": null
   },
   {
    "id": "pieces",
-   "a": 14.0,
-   "b": 18.9667,
+   "a": 12.4333,
+   "b": 17.4,
    "chapter": null
   },
   {
    "id": "map",
-   "a": 18.9667,
-   "b": 24.8333,
+   "a": 17.4,
+   "b": 23.2667,
    "chapter": null
   }
  ],
@@ -32,14 +32,14 @@
    "n": 0,
    "shot": "argus",
    "t": 0.15,
-   "d": 7.222,
-   "en": "In 1958, America secretly exploded three nuclear weapons high above the South Atlantic.",
-   "id": "Tahun 1958, Amerika diam-diam meledakkan tiga senjata nuklir tinggi di atas Atlantik Selatan."
+   "d": 5.665,
+   "en": "In 1958, America secretly set off three nuclear bombs in space.",
+   "id": "Tahun 1958, Amerika diam-diam meledakkan tiga bom nuklir di luar angkasa."
   },
   {
    "n": 1,
    "shot": "claims",
-   "t": 7.967,
+   "t": 6.4,
    "d": 5.43,
    "en": "Later, a story said those bombs destroyed a secret Nazi base in Antarctica.",
    "id": "Belakangan, muncul cerita bahwa bom itu menghancurkan pangkalan rahasia Nazi di Antarktika."
@@ -47,15 +47,15 @@
   {
    "n": 2,
    "shot": "pieces",
-   "t": 14.15,
-   "d": 1.32,
+   "t": 12.583,
+   "d": 1.323,
    "en": "The bombs were real.",
    "id": "Bomnya nyata."
   },
   {
    "n": 3,
    "shot": "pieces",
-   "t": 15.77,
+   "t": 14.206,
    "d": 2.896,
    "en": "And the public was not told until the next year.",
    "id": "Dan publik baru diberi tahu tahun berikutnya."
@@ -63,7 +63,7 @@
   {
    "n": 4,
    "shot": "map",
-   "t": 19.267,
+   "t": 17.7,
    "d": 2.862,
    "en": "But how far away was that base supposed to be?",
    "id": "Tapi seberapa jauh pangkalan itu seharusnya berada?"

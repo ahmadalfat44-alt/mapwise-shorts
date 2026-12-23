@@ -17,27 +17,27 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 
 **1.** 3D* beruang dan anaknya di kejauhan, dilihat dari pintu tenda
 
-> EN: June 1923. Ada Blackjack hears a strange noise outside her tent. She looks out and sees a polar bear with a cub.
+> EN: Ada Blackjack is alone on an Arctic island, and a polar bear is outside her tent.
 >
-> ID: Juni 1923. Ada Blackjack mendengar suara aneh di luar tendanya. Ia mengintip dan melihat beruang kutub bersama anaknya.
+> ID: Ada Blackjack sendirian di sebuah pulau Arktik, dan ada beruang kutub di luar tendanya.
 
 **2.** 3D globe: turun dari angkasa ke Pulau Wrangel di utara Siberia
 
-> EN: She is on a frozen island north of Siberia. There is no town, no radio, and no other person. Her only company is a cat.
+> EN: She has a rifle, a cat, and no way to leave. The men who came here with her are gone.
 >
-> ID: Ia berada di pulau beku di utara Siberia. Tidak ada kota, tidak ada radio, dan tidak ada orang lain. Temannya hanya seekor kucing.
+> ID: Ia punya senapan, seekor kucing, dan tidak ada jalan untuk pergi. Para pria yang datang bersamanya sudah tiada.
 
 **3.** Halaman koran bergaya, label CLAIM
 
-> EN: Months later, a man will tell the world that she let her last companion die. He will say she tore pages from a diary to hide it.
+> EN: And months from now, the man who rescues her will say she let one of them die.
 >
-> ID: Beberapa bulan kemudian, seorang pria akan berkata kepada dunia bahwa ia membiarkan rekan terakhirnya meninggal. Pria itu akan bilang ia merobek halaman buku harian untuk menutupinya.
+> ID: Dan beberapa bulan lagi, orang yang menyelamatkannya akan berkata bahwa ia membiarkan salah satu dari mereka meninggal.
 
-**4.** Judul di atas pulau 3D
+**4.** Judul di atas pulau 3D, buku harian terbuka
 
-> EN: So what really happened on Wrangel Island? The evidence is in a diary she wrote herself.
+> EN: Did she? We will test his claim against the diary she wrote on that island.
 >
-> ID: Jadi, apa yang sebenarnya terjadi di Pulau Wrangel? Buktinya ada di buku harian yang ia tulis sendiri.
+> ID: Benarkah begitu? Kita akan menguji tuduhannya dengan buku harian yang ia tulis di pulau itu.
 
 
 ### 1. Seorang ibu yang butuh uang
@@ -461,4 +461,5 @@ Tag: Ada Blackjack, Wrangel Island, Arctic survival, true story, history mystery
 
 ## Cek sebelum REVIEW
 YA: judul paham tanpa penjelasan; tokoh bernama di kalimat kedua; kalimat pertama di tengah kejadian; bab ditutup celah; klaim disajikan lalu diuji.
-SEBAGIAN: kalimat pertama belum membayar kata "blamed" (dibayar di adegan 3); angka dan kutipan masih perlu cek ulang (STEP 1).
+YA: hook di kalimat pertama (tokoh, tempat, bahaya), tuduhan di adegan 3 (dalam 15 detik), pertanyaan dan janji bukti di adegan 4.
+SEBAGIAN: angka dan kutipan masih perlu cek ulang (STEP 1).

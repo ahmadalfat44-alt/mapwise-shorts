@@ -22,7 +22,6 @@ from mapwise.paths import FACTS_DIR, FFMPEG, PUBLISH_META, QC_REPORTS, RENDERS_D
 from mapwise.publish import uploader  # noqa: E402
 from mapwise.qc import checks, policy, technical, to_markdown  # noqa: E402
 
-LONG_DUR = (270, 390)   # permintaan pemilik 2026-12-22: video panjang sekitar 5 menit (rentang sama dengan PR 11)
 NOT_RUN = {
     "angka dalam bentuk kata": "narasi sejarah memakai angka dalam kata; tiap klaim ditelusuri di tabel fakta plans/<id>.md",
     "retensi & longform": "mengukur struktur spec mapwise.build, yang tidak dipakai film ini",
@@ -59,8 +58,7 @@ def qc(vid: str) -> dict:
         results.append({"group": group, "check": check, "ok": bool(ok), "value": value, "expected": expected,
                         "severity": severity})
 
-    technical.PROFILES["long"]["dur"] = LONG_DUR
-    build = {"format": meta["format"], "caption_bottom_max": meta["caption_bottom_max"],
+    build = {"id": vid, "format": meta["format"], "caption_bottom_max": meta["caption_bottom_max"],
              "scenes": whisper_scenes(mp4, tl["lines"]),
              # peta film tidak menggambar garis batas negara, jadi tidak ada area sengketa yang ditampilkan
              "disputed_style_version": 1, "disputed": []}

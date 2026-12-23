@@ -13,7 +13,7 @@ Frekuensi diubah pemilik 22 Des 2026: 1 naskah video panjang per 48 jam (strateg
 - Workflow `long` (tiap hari 15:00 WIB) membangun 1 video dari antrean, QC, upload; tayang publik di slot
   `long_public_slots_utc` (22:00 WIB). Tanpa spec baru di antrean, hari itu tidak ada video panjang.
 - 6-8 bab (`chapter:`), tiap bab 60-90 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
-- Penutup: rangkuman per poin, lalu ajakan subscribe singkat ("a new map story every day").
+- Penutup: rangkuman per poin, lalu satu ajakan subscribe yang menyebut alasan konkret (cerita berikutnya). Jangan menjanjikan video tiap hari.
 
 ## Adegan Blender wajib (keputusan Alfath, 22 Des 2026: "Ya, pasang di produksi")
 Tiap video panjang baru punya minimal 3 adegan Blender berbeda: pembuka (scene 1 atau 2), lokasi kejadian, dan klimaks (paruh

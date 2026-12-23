@@ -1,26 +1,30 @@
 1
-00:00:00,150 --> 00:00:04,760
-Nine men are on this plane, flying
-along the coast of Antarctica.
+00:00:00,150 --> 00:00:03,371
+Three of the nine men on
+this plane will die here.
 
 2
-00:00:04,780 --> 00:00:07,345
-Then everything outside turns white.
+00:00:03,517 --> 00:00:06,584
+They are flying along
+the coast of Antarctica.
 
 3
-00:00:07,850 --> 00:00:11,766
-The plane hits the ice and
-breaks apart. Three men die.
+00:00:06,604 --> 00:00:09,169
+Then everything outside turns white.
 
 4
-00:00:11,786 --> 00:00:16,987
+00:00:09,683 --> 00:00:12,391
+The plane hits the ice and breaks apart.
+
+5
+00:00:12,411 --> 00:00:17,611
 On the wing, the others paint three
 names. Lopez. Hendersin. Williams.
 
-5
-00:00:17,333 --> 00:00:20,163
+6
+00:00:17,967 --> 00:00:20,793
 Nobody knows where the six survivors are.
 
-6
-00:00:20,183 --> 00:00:21,671
+7
+00:00:20,813 --> 00:00:22,301
 So how did they get out?

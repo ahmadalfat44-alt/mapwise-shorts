@@ -12,6 +12,14 @@ Permintaan Alfath 23 Des: "Buat naskah dan narasi baru soal sejarah dunia", "Gun
 
 ## STEP 2 dan 3 — Naskah dan storyboard (29 adegan, 612 kata Inggris)
 
+### 0. Hook (klimaks dulu, lalu mundur)
+
+**Blender** `L004_wreck`, mulai detik 4. Bangkai pesawat di es
+
+> EN: This plane has just broken apart on the Antarctic ice. Not all of its nine men will go home.
+>
+> ID: Pesawat ini baru saja hancur di es Antarktika. Tidak semua dari sembilan orang di dalamnya akan pulang.
+
 ### 1. Putih
 
 **1.** **Blender** `L004_whiteout`, 10 dtk. Pesawat amfibi rendah di atas es, lalu semuanya putih
@@ -110,9 +118,9 @@ Permintaan Alfath 23 Des: "Buat naskah dan narasi baru soal sejarah dunia", "Gun
 
 **15.** Kartu teks 3D dengan judul koran dan tanggalnya (bukan tiruan halaman koran). Label CLAIM
 
-> EN: Within days, a newspaper in Buenos Aires claimed Hitler had escaped to the ice. Then a paper in Toronto ran it too. Hitler's on Ice in Antarctic.
+> EN: Within days of that first one, a newspaper in Buenos Aires claimed Hitler had escaped to the ice. Then a paper in Toronto ran it too. Hitler's on Ice in Antarctic.
 >
-> ID: Dalam hitungan hari, sebuah koran di Buenos Aires mengklaim Hitler kabur ke es. Lalu koran di Toronto ikut memuatnya. "Hitler's on Ice in Antarctic."
+> ID: Hanya beberapa hari setelah kapal selam pertama itu, sebuah koran di Buenos Aires mengklaim Hitler kabur ke es. Lalu koran di Toronto ikut memuatnya. "Hitler's on Ice in Antarctic."
 
 **16.** Peta 3D: tiga klaim muncul satu per satu. Label CLAIM
 
@@ -170,9 +178,9 @@ Permintaan Alfath 23 Des: "Buat naskah dan narasi baru soal sejarah dunia", "Gun
 
 **24.** Peta 3D ke danau Bunger, lalu foto arsip udara. Label VERIFIED
 
-> EN: And the expedition did find something strange. A pilot named David Bunger saw blue and green lakes in the middle of the ice. Later tests showed one was an arm of the sea.
+> EN: And the expedition did find something strange. A pilot named David Bunger saw blue and green lakes in the middle of the frozen land. Later tests showed one was an arm of the sea.
 >
-> ID: Dan ekspedisi itu memang menemukan sesuatu yang aneh. Pilot bernama David Bunger melihat danau biru dan hijau di tengah es. Pengujian kemudian menunjukkan salah satunya adalah lengan laut.
+> ID: Dan ekspedisi itu memang menemukan sesuatu yang aneh. Pilot bernama David Bunger melihat danau biru dan hijau di tengah daratan beku. Pengujian kemudian menunjukkan salah satunya adalah lengan laut.
 
 **25.** Peta 3D: perjalanan U-530. Label UNEXPLAINED
 

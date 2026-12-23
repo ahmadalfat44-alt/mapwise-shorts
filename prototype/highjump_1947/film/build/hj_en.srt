@@ -1,409 +1,418 @@
 1
-00:00:01,000 --> 00:00:04,352
-December 30th, 1946.
+00:00:00,150 --> 00:00:03,993
+This plane has just broken
+apart on the Antarctic ice.
 
 2
-00:00:04,372 --> 00:00:09,326
+00:00:04,013 --> 00:00:06,581
+Not all of its nine men will go home.
+
+3
+00:00:07,833 --> 00:00:11,184
+December 30th, 1946.
+
+4
+00:00:11,204 --> 00:00:16,164
 Ralph LeBlanc's flying boat is
 carrying nine men along the coast of
 
-3
-00:00:09,346 --> 00:00:10,463
+5
+00:00:16,184 --> 00:00:17,302
 Antarctica.
 
-4
-00:00:10,483 --> 00:00:13,048
+6
+00:00:17,322 --> 00:00:19,887
 Then everything outside turns white.
 
-5
-00:00:13,550 --> 00:00:16,295
+7
+00:00:20,383 --> 00:00:23,136
 The plane clips the ice and breaks apart.
 
-6
-00:00:16,315 --> 00:00:18,102
+8
+00:00:23,156 --> 00:00:24,943
 Some of the men survive.
 
-7
-00:00:18,122 --> 00:00:20,384
+9
+00:00:24,963 --> 00:00:27,225
 But nobody knows where they are.
 
-8
-00:00:21,183 --> 00:00:24,689
+10
+00:00:28,017 --> 00:00:31,518
 Years later, a darker story
 grew around their mission.
 
-9
-00:00:24,709 --> 00:00:28,089
+11
+00:00:31,538 --> 00:00:34,916
 It said they had come to
 attack a secret Nazi base.
 
-10
-00:00:28,833 --> 00:00:31,344
+12
+00:00:35,667 --> 00:00:38,188
 So what was their mission really hiding?
 
-11
-00:00:31,364 --> 00:00:33,349
+13
+00:00:38,208 --> 00:00:40,193
 And who made it off the ice?
 
-12
-00:00:36,600 --> 00:00:39,864
+14
+00:00:43,433 --> 00:00:46,696
 They were part of a huge
 American expedition.
 
-13
-00:00:39,884 --> 00:00:41,308
+15
+00:00:46,716 --> 00:00:48,140
 Thirteen ships.
 
-14
-00:00:41,328 --> 00:00:43,035
+16
+00:00:48,160 --> 00:00:49,860
 Thirty-three aircraft.
 
-15
-00:00:43,055 --> 00:00:45,582
+17
+00:00:49,880 --> 00:00:52,408
 Four thousand seven hundred men.
 
-16
-00:00:46,083 --> 00:00:50,569
+18
+00:00:52,917 --> 00:00:57,403
 The officer in charge was the
 famous explorer Richard Byrd.
 
-17
-00:00:50,589 --> 00:00:54,592
+19
+00:00:57,423 --> 00:01:01,439
 His crews took about seventy
 thousand photographs from the air.
 
-18
-00:00:55,083 --> 00:00:57,399
+20
+00:01:01,950 --> 00:01:04,266
 But the orders held one more goal.
 
-19
-00:00:57,419 --> 00:01:02,684
+21
+00:01:04,286 --> 00:01:09,549
 Extend American sovereignty over
 as much of Antarctica as possible.
 
-20
-00:01:02,704 --> 00:01:05,211
+22
+00:01:09,569 --> 00:01:12,076
 In public, that goal was denied.
 
-21
-00:01:05,717 --> 00:01:08,421
+23
+00:01:12,583 --> 00:01:15,275
 So the mission really
 was hiding something.
 
-22
-00:01:08,441 --> 00:01:10,505
+24
+00:01:15,295 --> 00:01:17,359
 The question is how much.
 
-23
-00:01:11,267 --> 00:01:13,997
+25
+00:01:18,100 --> 00:01:20,831
 LeBlanc was trapped in
 the burning cockpit.
 
-24
-00:01:14,017 --> 00:01:17,252
+26
+00:01:20,851 --> 00:01:24,086
 Three of his crew pulled
 him out, badly burned.
 
-25
-00:01:17,750 --> 00:01:19,232
+27
+00:01:24,583 --> 00:01:26,064
 Two men were dead.
 
-26
-00:01:19,252 --> 00:01:21,356
+28
+00:01:26,084 --> 00:01:28,183
 A third died hours later.
 
-27
-00:01:21,376 --> 00:01:24,328
+29
+00:01:28,203 --> 00:01:31,155
 On the wing, the others
 painted three names.
 
-28
-00:01:24,348 --> 00:01:25,519
+30
+00:01:31,175 --> 00:01:32,350
 Lopez.
 
-29
-00:01:25,539 --> 00:01:26,785
+31
+00:01:32,370 --> 00:01:33,616
 Hendersin.
 
-30
-00:01:26,805 --> 00:01:27,990
+32
+00:01:33,636 --> 00:01:34,821
 Williams.
 
-31
-00:01:28,983 --> 00:01:30,610
+33
+00:01:35,817 --> 00:01:37,452
 Six men were left.
 
-32
-00:01:30,630 --> 00:01:35,141
+34
+00:01:37,472 --> 00:01:41,983
 They searched the wreck for food, and
 waited for the sound of an engine.
 
-33
-00:01:35,650 --> 00:01:39,810
+35
+00:01:42,483 --> 00:01:46,708
 On the seventh day, they buried
 their three friends beside the wing.
 
-34
-00:01:39,830 --> 00:01:43,558
+36
+00:01:46,728 --> 00:01:50,453
 Owen McCarty wrote a
 goodbye letter to his wife.
 
-35
-00:01:43,578 --> 00:01:45,219
+37
+00:01:50,473 --> 00:01:52,112
 Still, no engine.
 
-36
-00:01:46,367 --> 00:01:48,822
+38
+00:01:53,267 --> 00:01:55,720
 The legend starts with something true.
 
-37
-00:01:48,842 --> 00:01:55,162
+39
+00:01:55,740 --> 00:02:02,061
 In 1939, a German ship really did
 come to Antarctica, in secret.
 
-38
-00:01:55,650 --> 00:02:00,606
+40
+00:02:02,550 --> 00:02:07,506
 Then, in July 1945, two months
 after Germany surrendered,
 
-39
-00:02:00,626 --> 00:02:04,505
+41
+00:02:07,526 --> 00:02:11,405
 a German submarine appeared in Argentina.
 
-40
-00:02:04,525 --> 00:02:06,455
+42
+00:02:11,425 --> 00:02:13,355
 In August, another one.
 
-41
-00:02:06,950 --> 00:02:12,028
-Within days, a newspaper in Buenos
-Aires claimed Hitler had escaped to the
-
-42
-00:02:12,048 --> 00:02:12,624
-ice.
-
 43
-00:02:12,644 --> 00:02:15,266
-Then a paper in Toronto ran it too.
+00:02:13,850 --> 00:02:18,652
+Within days of that first one, a
+newspaper in Buenos Aires claimed Hitler
 
 44
-00:02:15,286 --> 00:02:17,702
-Hitler's on Ice in Antarctic.
+00:02:18,672 --> 00:02:20,491
+had escaped to the ice.
 
 45
-00:02:18,217 --> 00:02:19,986
-Later books went further.
+00:02:20,511 --> 00:02:23,138
+Then a paper in Toronto ran it too.
 
 46
-00:02:20,006 --> 00:02:21,722
-Byrd attacked the base.
+00:02:23,158 --> 00:02:25,570
+Hitler's on Ice in Antarctic.
 
 47
-00:02:21,742 --> 00:02:24,708
-German secret weapons shot down his men.
+00:02:26,083 --> 00:02:27,852
+Later books went further.
 
 48
-00:02:24,728 --> 00:02:29,522
+00:02:27,872 --> 00:02:29,589
+Byrd attacked the base.
+
+49
+00:02:29,609 --> 00:02:32,575
+German secret weapons shot down his men.
+
+50
+00:02:32,595 --> 00:02:37,390
 And in 1958, three atomic
 bombs finished the job.
 
-49
-00:02:30,017 --> 00:02:31,772
+51
+00:02:37,883 --> 00:02:39,639
 It sounds impossible.
 
-50
-00:02:31,792 --> 00:02:33,454
+52
+00:02:39,659 --> 00:02:41,321
 But the ship was real.
 
-51
-00:02:33,474 --> 00:02:35,270
+53
+00:02:41,341 --> 00:02:43,137
 The submarines were real.
 
-52
-00:02:35,290 --> 00:02:37,131
+54
+00:02:43,157 --> 00:02:44,994
 And so were the bombs.
 
-53
-00:02:38,367 --> 00:02:44,309
+55
+00:02:46,233 --> 00:02:52,175
 In 1958, America secretly exploded
 three nuclear weapons high above the
 
-54
-00:02:44,329 --> 00:02:45,888
+56
+00:02:52,195 --> 00:02:53,755
 South Atlantic.
 
-55
-00:02:45,908 --> 00:02:48,969
+57
+00:02:53,775 --> 00:02:56,836
 The public was not told
 until the next year.
 
-56
-00:02:49,483 --> 00:02:50,971
+58
+00:02:57,350 --> 00:02:58,838
 But look at the map.
 
-57
-00:02:50,991 --> 00:02:55,506
+59
+00:02:58,858 --> 00:03:03,374
 The closest blast was more than two
 thousand kilometers from the supposed
 
-58
-00:02:55,526 --> 00:02:56,187
+60
+00:03:03,394 --> 00:03:04,055
 base.
 
-59
-00:02:56,683 --> 00:03:00,426
+61
+00:03:04,550 --> 00:03:08,290
 The German ship worked along
 this coast for less than a month.
 
-60
-00:03:00,446 --> 00:03:02,739
+62
+00:03:08,310 --> 00:03:10,601
 Two researchers searched the records.
 
-61
-00:03:02,759 --> 00:03:04,980
+63
+00:03:10,621 --> 00:03:12,843
 They found no plan for a base.
 
-62
-00:03:05,483 --> 00:03:08,134
+64
+00:03:13,350 --> 00:03:16,001
 And the submarines came
 in the southern winter.
 
-63
-00:03:08,154 --> 00:03:13,122
+65
+00:03:16,021 --> 00:03:20,990
 Reaching the coast and returning meant
 about a thousand kilometers under sea
 
-64
-00:03:13,142 --> 00:03:13,706
+66
+00:03:21,010 --> 00:03:21,573
 ice.
 
-65
-00:03:13,726 --> 00:03:16,457
+67
+00:03:21,593 --> 00:03:24,324
 Physically impossible, they concluded.
 
-66
-00:03:16,950 --> 00:03:19,044
+68
+00:03:24,817 --> 00:03:26,911
 What about the planes shot down?
 
-67
-00:03:19,064 --> 00:03:21,576
+69
+00:03:26,931 --> 00:03:29,442
 The study found one aircraft lost.
 
-68
-00:03:21,596 --> 00:03:22,852
+70
+00:03:29,462 --> 00:03:30,718
 LeBlanc's.
 
-69
-00:03:22,872 --> 00:03:24,092
+71
+00:03:30,738 --> 00:03:31,959
 It fell here.
 
-70
-00:03:24,112 --> 00:03:26,049
+72
+00:03:31,979 --> 00:03:33,917
 The supposed base was here.
 
-71
-00:03:26,069 --> 00:03:28,412
+73
+00:03:33,937 --> 00:03:36,276
 Three thousand kilometers away.
 
-72
-00:03:29,567 --> 00:03:32,093
+74
+00:03:37,433 --> 00:03:39,960
 Even Byrd's famous warning changed.
 
-73
-00:03:32,113 --> 00:03:34,866
+75
+00:03:39,980 --> 00:03:42,732
 He spoke of planes flying over the poles.
 
-74
-00:03:34,886 --> 00:03:38,261
+76
+00:03:42,752 --> 00:03:46,059
 Later versions turned
 them into flying objects.
 
-75
-00:03:38,750 --> 00:03:41,852
+77
+00:03:46,550 --> 00:03:49,702
 And the expedition did
 find something strange.
 
-76
-00:03:41,872 --> 00:03:46,621
+78
+00:03:49,722 --> 00:03:54,629
 A pilot named David Bunger saw blue
 and green lakes in the middle of the
 
-77
-00:03:46,641 --> 00:03:47,207
-ice.
+79
+00:03:54,649 --> 00:03:55,771
+frozen land.
 
-78
-00:03:47,227 --> 00:03:50,181
+80
+00:03:55,791 --> 00:03:58,755
 Later tests showed one
 was an arm of the sea.
 
-79
-00:03:50,683 --> 00:03:52,284
+81
+00:03:59,250 --> 00:04:00,851
 One gap is real.
 
-80
-00:03:52,304 --> 00:03:55,227
+82
+00:04:00,871 --> 00:04:03,791
 The first submarine arrived
 without its logbook,
 
-81
-00:03:55,247 --> 00:03:59,460
+83
+00:04:03,811 --> 00:04:08,019
 and its captain could not explain
 why the trip took two months.
 
-82
-00:03:59,950 --> 00:04:01,817
+84
+00:04:08,517 --> 00:04:10,387
 But a gap is not a base.
 
-83
-00:04:01,837 --> 00:04:03,801
+85
+00:04:10,407 --> 00:04:12,361
 The hidden goal was real.
 
-84
-00:04:03,821 --> 00:04:05,738
+86
+00:04:12,381 --> 00:04:14,299
 The hidden bombs were real.
 
-85
-00:04:05,758 --> 00:04:08,182
+87
+00:04:14,319 --> 00:04:16,743
 For the base, there is no evidence.
 
-86
-00:04:09,533 --> 00:04:11,464
+88
+00:04:18,100 --> 00:04:20,029
 And the six men on the ice?
 
-87
-00:04:11,484 --> 00:04:14,033
+89
+00:04:20,049 --> 00:04:22,597
 On the thirteenth day, a plane appeared.
 
-88
-00:04:14,053 --> 00:04:16,859
+90
+00:04:22,617 --> 00:04:25,423
 They set a raft on fire
 so it would see them.
 
-89
-00:04:17,350 --> 00:04:20,903
+91
+00:04:25,917 --> 00:04:29,467
 Then they crossed about ten
 miles of ice to open water.
 
-90
-00:04:20,923 --> 00:04:22,562
+92
+00:04:29,487 --> 00:04:31,125
 All six got out.
 
-91
-00:04:22,582 --> 00:04:25,537
+93
+00:04:31,145 --> 00:04:34,099
 LeBlanc lost both legs, but he lived.
 
-92
-00:04:26,350 --> 00:04:29,572
+94
+00:04:34,883 --> 00:04:38,105
 People still search for
 a base with no evidence.
 
-93
-00:04:29,592 --> 00:04:32,862
+95
+00:04:38,125 --> 00:04:41,396
 Lopez, Hendersin, and
 Williams are really there.
 
-94
-00:04:32,882 --> 00:04:34,618
+96
+00:04:41,416 --> 00:04:43,152
 They have never been brought home.

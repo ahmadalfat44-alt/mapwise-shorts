@@ -1,609 +1,633 @@
 {
  "fps": 30,
- "duration": 277.03333333333336,
+ "duration": 285.56666666666666,
  "subs": [
   {
-   "t0": 1.0,
-   "t1": 4.372,
+   "t0": 0.15,
+   "t1": 4.013,
+   "en": "This plane has just broken apart on the Antarctic ice.",
+   "id": "Pesawat ini baru saja hancur di es Antarktika."
+  },
+  {
+   "t0": 4.013,
+   "t1": 6.731,
+   "en": "Not all of its nine men will go home.",
+   "id": "Tidak semua dari sembilan orang di dalamnya akan pulang."
+  },
+  {
+   "t0": 7.833,
+   "t1": 11.204,
    "en": "December 30th, 1946.",
    "id": "30 Desember 1946."
   },
   {
-   "t0": 4.372,
-   "t1": 7.268,
+   "t0": 11.204,
+   "t1": 14.103,
    "en": "Ralph LeBlanc's flying boat is carrying",
    "id": "Pesawat amfibi Ralph LeBlanc membawa"
   },
   {
-   "t0": 7.268,
-   "t1": 10.483,
+   "t0": 14.103,
+   "t1": 17.322,
    "en": "nine men along the coast of Antarctica.",
    "id": "sembilan orang menyusuri pantai Antarktika."
   },
   {
-   "t0": 10.483,
-   "t1": 13.198,
+   "t0": 17.322,
+   "t1": 20.037,
    "en": "Then everything outside turns white.",
    "id": "Lalu semua di luar jendela menjadi putih."
   },
   {
-   "t0": 13.55,
-   "t1": 16.315,
+   "t0": 20.383,
+   "t1": 23.156,
    "en": "The plane clips the ice and breaks apart.",
    "id": "Pesawat menyentuh es dan hancur."
   },
   {
-   "t0": 16.315,
-   "t1": 18.122,
+   "t0": 23.156,
+   "t1": 24.963,
    "en": "Some of the men survive.",
    "id": "Beberapa orang selamat."
   },
   {
-   "t0": 18.122,
-   "t1": 20.534,
+   "t0": 24.963,
+   "t1": 27.375,
    "en": "But nobody knows where they are.",
    "id": "Tapi tidak ada yang tahu di mana mereka."
   },
   {
-   "t0": 21.183,
-   "t1": 22.816,
+   "t0": 28.017,
+   "t1": 29.648,
    "en": "Years later, a darker story",
    "id": "Bertahun-tahun kemudian, muncul cerita"
   },
   {
-   "t0": 22.816,
-   "t1": 24.709,
+   "t0": 29.648,
+   "t1": 31.538,
    "en": "grew around their mission.",
    "id": "yang lebih gelap tentang misi mereka."
   },
   {
-   "t0": 24.709,
-   "t1": 28.239,
+   "t0": 31.538,
+   "t1": 35.066,
    "en": "It said they had come to attack a secret Nazi base.",
    "id": "Katanya, mereka datang untuk menyerang pangkalan rahasia Nazi."
   },
   {
-   "t0": 28.833,
-   "t1": 31.364,
+   "t0": 35.667,
+   "t1": 38.208,
    "en": "So what was their mission really hiding?",
    "id": "Jadi, apa yang sebenarnya disembunyikan misi itu?"
   },
   {
-   "t0": 31.364,
-   "t1": 33.499,
+   "t0": 38.208,
+   "t1": 40.343,
    "en": "And who made it off the ice?",
    "id": "Dan siapa yang berhasil keluar dari es?"
   },
   {
-   "t0": 36.6,
-   "t1": 39.884,
+   "t0": 43.433,
+   "t1": 46.716,
    "en": "They were part of a huge American expedition.",
    "id": "Mereka bagian dari ekspedisi besar Amerika."
   },
   {
-   "t0": 39.884,
-   "t1": 41.328,
+   "t0": 46.716,
+   "t1": 48.16,
    "en": "Thirteen ships.",
    "id": "Tiga belas kapal."
   },
   {
-   "t0": 41.328,
-   "t1": 43.055,
+   "t0": 48.16,
+   "t1": 49.88,
    "en": "Thirty-three aircraft.",
    "id": "Tiga puluh tiga pesawat."
   },
   {
-   "t0": 43.055,
-   "t1": 45.732,
+   "t0": 49.88,
+   "t1": 52.558,
    "en": "Four thousand seven hundred men.",
    "id": "Empat ribu tujuh ratus orang."
   },
   {
-   "t0": 46.083,
-   "t1": 50.589,
+   "t0": 52.917,
+   "t1": 57.423,
    "en": "The officer in charge was the famous explorer Richard Byrd.",
    "id": "Perwira penanggung jawabnya penjelajah terkenal, Richard Byrd."
   },
   {
-   "t0": 50.589,
-   "t1": 54.742,
+   "t0": 57.423,
+   "t1": 61.589,
    "en": "His crews took about seventy thousand photographs from the air.",
    "id": "Awaknya mengambil sekitar tujuh puluh ribu foto dari udara."
   },
   {
-   "t0": 55.083,
-   "t1": 57.419,
+   "t0": 61.95,
+   "t1": 64.286,
    "en": "But the orders held one more goal.",
    "id": "Tapi perintahnya memuat satu tujuan lagi."
   },
   {
-   "t0": 57.419,
-   "t1": 59.826,
+   "t0": 64.286,
+   "t1": 66.692,
    "en": "Extend American sovereignty over",
    "id": "Memperluas kedaulatan Amerika"
   },
   {
-   "t0": 59.826,
-   "t1": 62.704,
+   "t0": 66.692,
+   "t1": 69.569,
    "en": "as much of Antarctica as possible.",
    "id": "di Antarktika seluas mungkin."
   },
   {
-   "t0": 62.704,
-   "t1": 65.361,
+   "t0": 69.569,
+   "t1": 72.226,
    "en": "In public, that goal was denied.",
    "id": "Di depan publik, tujuan itu dibantah."
   },
   {
-   "t0": 65.717,
-   "t1": 68.441,
+   "t0": 72.583,
+   "t1": 75.295,
    "en": "So the mission really was hiding something.",
    "id": "Jadi misi itu memang menyembunyikan sesuatu."
   },
   {
-   "t0": 68.441,
-   "t1": 70.655,
+   "t0": 75.295,
+   "t1": 77.509,
    "en": "The question is how much.",
    "id": "Pertanyaannya, seberapa banyak?"
   },
   {
-   "t0": 71.267,
-   "t1": 74.017,
+   "t0": 78.1,
+   "t1": 80.851,
    "en": "LeBlanc was trapped in the burning cockpit.",
    "id": "LeBlanc terjebak di kokpit yang terbakar."
   },
   {
-   "t0": 74.017,
-   "t1": 77.402,
+   "t0": 80.851,
+   "t1": 84.236,
    "en": "Three of his crew pulled him out, badly burned.",
    "id": "Tiga awaknya menariknya keluar dengan luka bakar parah."
   },
   {
-   "t0": 77.75,
-   "t1": 79.252,
+   "t0": 84.583,
+   "t1": 86.084,
    "en": "Two men were dead.",
    "id": "Dua orang tewas."
   },
   {
-   "t0": 79.252,
-   "t1": 81.376,
+   "t0": 86.084,
+   "t1": 88.203,
    "en": "A third died hours later.",
    "id": "Yang ketiga meninggal beberapa jam kemudian."
   },
   {
-   "t0": 81.376,
-   "t1": 84.348,
+   "t0": 88.203,
+   "t1": 91.175,
    "en": "On the wing, the others painted three names.",
    "id": "Di sayap, yang lain menulis tiga nama."
   },
   {
-   "t0": 84.348,
-   "t1": 85.539,
+   "t0": 91.175,
+   "t1": 92.37,
    "en": "Lopez.",
    "id": "Lopez."
   },
   {
-   "t0": 85.539,
-   "t1": 86.805,
+   "t0": 92.37,
+   "t1": 93.636,
    "en": "Hendersin.",
    "id": "Hendersin."
   },
   {
-   "t0": 86.805,
-   "t1": 88.14,
+   "t0": 93.636,
+   "t1": 94.971,
    "en": "Williams.",
    "id": "Williams."
   },
   {
-   "t0": 88.983,
-   "t1": 90.63,
+   "t0": 95.817,
+   "t1": 97.472,
    "en": "Six men were left.",
    "id": "Tersisa enam orang."
   },
   {
-   "t0": 90.63,
-   "t1": 92.564,
+   "t0": 97.472,
+   "t1": 99.406,
    "en": "They searched the wreck for food,",
    "id": "Mereka mencari makanan di bangkai pesawat,"
   },
   {
-   "t0": 92.564,
-   "t1": 95.291,
+   "t0": 99.406,
+   "t1": 102.133,
    "en": "and waited for the sound of an engine.",
    "id": "dan menunggu suara mesin."
   },
   {
-   "t0": 95.65,
-   "t1": 97.436,
+   "t0": 102.483,
+   "t1": 104.299,
    "en": "On the seventh day, they buried",
    "id": "Di hari ketujuh, mereka menguburkan"
   },
   {
-   "t0": 97.436,
-   "t1": 99.83,
+   "t0": 104.299,
+   "t1": 106.728,
    "en": "their three friends beside the wing.",
    "id": "tiga teman mereka di dekat sayap."
   },
   {
-   "t0": 99.83,
-   "t1": 103.578,
+   "t0": 106.728,
+   "t1": 110.473,
    "en": "Owen McCarty wrote a goodbye letter to his wife.",
    "id": "Owen McCarty menulis surat perpisahan untuk istrinya."
   },
   {
-   "t0": 103.578,
-   "t1": 105.369,
+   "t0": 110.473,
+   "t1": 112.262,
    "en": "Still, no engine.",
    "id": "Masih belum ada suara mesin."
   },
   {
-   "t0": 106.367,
-   "t1": 108.842,
+   "t0": 113.267,
+   "t1": 115.74,
    "en": "The legend starts with something true.",
    "id": "Legendanya berawal dari hal yang benar."
   },
   {
-   "t0": 108.842,
-   "t1": 111.969,
+   "t0": 115.74,
+   "t1": 118.868,
    "en": "In 1939, a German ship really did",
    "id": "Tahun 1939, sebuah kapal Jerman memang"
   },
   {
-   "t0": 111.969,
-   "t1": 115.312,
+   "t0": 118.868,
+   "t1": 122.211,
    "en": "come to Antarctica, in secret.",
    "id": "datang ke Antarktika, diam-diam."
   },
   {
-   "t0": 115.65,
-   "t1": 120.626,
+   "t0": 122.55,
+   "t1": 127.526,
    "en": "Then, in July 1945, two months after Germany surrendered,",
    "id": "Lalu, Juli 1945, dua bulan setelah Jerman menyerah,"
   },
   {
-   "t0": 120.626,
-   "t1": 124.525,
+   "t0": 127.526,
+   "t1": 131.425,
    "en": "a German submarine appeared in Argentina.",
    "id": "sebuah kapal selam Jerman muncul di Argentina."
   },
   {
-   "t0": 124.525,
-   "t1": 126.605,
+   "t0": 131.425,
+   "t1": 133.505,
    "en": "In August, another one.",
    "id": "Agustus, muncul satu lagi."
   },
   {
-   "t0": 126.95,
-   "t1": 129.706,
-   "en": "Within days, a newspaper in Buenos Aires",
-   "id": "Dalam hitungan hari, sebuah koran"
+   "t0": 133.85,
+   "t1": 136.624,
+   "en": "Within days of that first one, a newspaper",
+   "id": "Hanya beberapa hari setelah kapal selam pertama itu,"
   },
   {
-   "t0": 129.706,
-   "t1": 132.644,
-   "en": "claimed Hitler had escaped to the ice.",
-   "id": "di Buenos Aires mengklaim Hitler kabur ke es."
+   "t0": 136.624,
+   "t1": 140.511,
+   "en": "in Buenos Aires claimed Hitler had escaped to the ice.",
+   "id": "sebuah koran di Buenos Aires mengklaim Hitler kabur ke es."
   },
   {
-   "t0": 132.644,
-   "t1": 135.286,
+   "t0": 140.511,
+   "t1": 143.158,
    "en": "Then a paper in Toronto ran it too.",
    "id": "Lalu koran di Toronto ikut memuatnya."
   },
   {
-   "t0": 135.286,
-   "t1": 137.852,
+   "t0": 143.158,
+   "t1": 145.72,
    "en": "Hitler's on Ice in Antarctic.",
    "id": "\"Hitler's on Ice in Antarctic.\""
   },
   {
-   "t0": 138.217,
-   "t1": 140.006,
+   "t0": 146.083,
+   "t1": 147.872,
    "en": "Later books went further.",
    "id": "Buku-buku berikutnya melangkah lebih jauh."
   },
   {
-   "t0": 140.006,
-   "t1": 141.742,
+   "t0": 147.872,
+   "t1": 149.609,
    "en": "Byrd attacked the base.",
    "id": "Byrd menyerang pangkalan itu."
   },
   {
-   "t0": 141.742,
-   "t1": 144.728,
+   "t0": 149.609,
+   "t1": 152.595,
    "en": "German secret weapons shot down his men.",
    "id": "Senjata rahasia Jerman menembak jatuh anak buahnya."
   },
   {
-   "t0": 144.728,
-   "t1": 149.672,
+   "t0": 152.595,
+   "t1": 157.54,
    "en": "And in 1958, three atomic bombs finished the job.",
    "id": "Dan tahun 1958, tiga bom atom menuntaskannya."
   },
   {
-   "t0": 150.017,
-   "t1": 151.792,
+   "t0": 157.883,
+   "t1": 159.659,
    "en": "It sounds impossible.",
    "id": "Kedengarannya mustahil."
   },
   {
-   "t0": 151.792,
-   "t1": 153.474,
+   "t0": 159.659,
+   "t1": 161.341,
    "en": "But the ship was real.",
    "id": "Tapi kapalnya nyata."
   },
   {
-   "t0": 153.474,
-   "t1": 155.29,
+   "t0": 161.341,
+   "t1": 163.157,
    "en": "The submarines were real.",
    "id": "Kapal selamnya nyata."
   },
   {
-   "t0": 155.29,
-   "t1": 157.281,
+   "t0": 163.157,
+   "t1": 165.144,
    "en": "And so were the bombs.",
    "id": "Dan bomnya juga nyata."
   },
   {
-   "t0": 158.367,
-   "t1": 162.398,
+   "t0": 166.233,
+   "t1": 170.264,
    "en": "In 1958, America secretly exploded three nuclear",
    "id": "Tahun 1958, Amerika diam-diam meledakkan"
   },
   {
-   "t0": 162.398,
-   "t1": 165.908,
+   "t0": 170.264,
+   "t1": 173.775,
    "en": "weapons high above the South Atlantic.",
    "id": "tiga senjata nuklir tinggi di atas Atlantik Selatan."
   },
   {
-   "t0": 165.908,
-   "t1": 169.119,
+   "t0": 173.775,
+   "t1": 176.986,
    "en": "The public was not told until the next year.",
    "id": "Publik baru diberi tahu tahun berikutnya."
   },
   {
-   "t0": 169.483,
-   "t1": 170.991,
+   "t0": 177.35,
+   "t1": 178.858,
    "en": "But look at the map.",
    "id": "Tapi lihat petanya."
   },
   {
-   "t0": 170.991,
-   "t1": 174.408,
+   "t0": 178.858,
+   "t1": 182.276,
    "en": "The closest blast was more than two thousand kilometers",
    "id": "Ledakan terdekat berjarak lebih dari dua ribu kilometer"
   },
   {
-   "t0": 174.408,
-   "t1": 176.337,
+   "t0": 182.276,
+   "t1": 184.205,
    "en": "from the supposed base.",
    "id": "dari pangkalan yang dituduhkan."
   },
   {
-   "t0": 176.683,
-   "t1": 180.446,
+   "t0": 184.55,
+   "t1": 188.31,
    "en": "The German ship worked along this coast for less than a month.",
    "id": "Kapal Jerman itu bekerja di pantai ini kurang dari sebulan."
   },
   {
-   "t0": 180.446,
-   "t1": 182.759,
+   "t0": 188.31,
+   "t1": 190.621,
    "en": "Two researchers searched the records.",
    "id": "Dua peneliti menelusuri catatannya."
   },
   {
-   "t0": 182.759,
-   "t1": 185.13,
+   "t0": 190.621,
+   "t1": 192.993,
    "en": "They found no plan for a base.",
    "id": "Mereka tidak menemukan rencana pangkalan."
   },
   {
-   "t0": 185.483,
-   "t1": 188.154,
+   "t0": 193.35,
+   "t1": 196.021,
    "en": "And the submarines came in the southern winter.",
    "id": "Dan kapal selam itu datang saat musim dingin di selatan."
   },
   {
-   "t0": 188.154,
-   "t1": 190.648,
+   "t0": 196.021,
+   "t1": 198.516,
    "en": "Reaching the coast and returning meant",
    "id": "Mencapai pantai lalu kembali berarti"
   },
   {
-   "t0": 190.648,
-   "t1": 193.726,
+   "t0": 198.516,
+   "t1": 201.593,
    "en": "about a thousand kilometers under sea ice.",
    "id": "sekitar seribu kilometer di bawah es laut."
   },
   {
-   "t0": 193.726,
-   "t1": 196.607,
+   "t0": 201.593,
+   "t1": 204.474,
    "en": "Physically impossible, they concluded.",
    "id": "Mustahil secara fisik, simpul mereka."
   },
   {
-   "t0": 196.95,
-   "t1": 199.064,
+   "t0": 204.817,
+   "t1": 206.931,
    "en": "What about the planes shot down?",
    "id": "Bagaimana dengan pesawat yang ditembak jatuh?"
   },
   {
-   "t0": 199.064,
-   "t1": 201.596,
+   "t0": 206.931,
+   "t1": 209.462,
    "en": "The study found one aircraft lost.",
    "id": "Studi itu menemukan satu pesawat hilang."
   },
   {
-   "t0": 201.596,
-   "t1": 202.872,
+   "t0": 209.462,
+   "t1": 210.738,
    "en": "LeBlanc's.",
    "id": "Pesawat LeBlanc."
   },
   {
-   "t0": 202.872,
-   "t1": 204.112,
+   "t0": 210.738,
+   "t1": 211.979,
    "en": "It fell here.",
    "id": "Jatuhnya di sini."
   },
   {
-   "t0": 204.112,
-   "t1": 206.069,
+   "t0": 211.979,
+   "t1": 213.937,
    "en": "The supposed base was here.",
    "id": "Pangkalan yang dituduhkan di sini."
   },
   {
-   "t0": 206.069,
-   "t1": 208.562,
+   "t0": 213.937,
+   "t1": 216.426,
    "en": "Three thousand kilometers away.",
    "id": "Jaraknya tiga ribu kilometer."
   },
   {
-   "t0": 209.567,
-   "t1": 212.113,
+   "t0": 217.433,
+   "t1": 219.98,
    "en": "Even Byrd's famous warning changed.",
    "id": "Bahkan peringatan Byrd yang terkenal pun berubah."
   },
   {
-   "t0": 212.113,
-   "t1": 214.886,
+   "t0": 219.98,
+   "t1": 222.752,
    "en": "He spoke of planes flying over the poles.",
    "id": "Ia bicara soal pesawat yang terbang melintasi kutub."
   },
   {
-   "t0": 214.886,
-   "t1": 218.411,
+   "t0": 222.752,
+   "t1": 226.209,
    "en": "Later versions turned them into flying objects.",
    "id": "Versi berikutnya mengubahnya jadi benda terbang."
   },
   {
-   "t0": 218.75,
-   "t1": 221.872,
+   "t0": 226.55,
+   "t1": 229.722,
    "en": "And the expedition did find something strange.",
    "id": "Dan ekspedisi itu memang menemukan sesuatu yang aneh."
   },
   {
-   "t0": 221.872,
-   "t1": 224.19,
-   "en": "A pilot named David Bunger saw blue",
-   "id": "Pilot bernama David Bunger melihat"
+   "t0": 229.722,
+   "t1": 232.801,
+   "en": "A pilot named David Bunger saw blue and green",
+   "id": "Pilot bernama David Bunger melihat danau"
   },
   {
-   "t0": 224.19,
-   "t1": 227.227,
-   "en": "and green lakes in the middle of the ice.",
-   "id": "danau biru dan hijau di tengah es."
+   "t0": 232.801,
+   "t1": 235.791,
+   "en": "lakes in the middle of the frozen land.",
+   "id": "biru dan hijau di tengah daratan beku."
   },
   {
-   "t0": 227.227,
-   "t1": 230.331,
+   "t0": 235.791,
+   "t1": 238.905,
    "en": "Later tests showed one was an arm of the sea.",
    "id": "Pengujian kemudian menunjukkan salah satunya adalah lengan laut."
   },
   {
-   "t0": 230.683,
-   "t1": 232.304,
+   "t0": 239.25,
+   "t1": 240.871,
    "en": "One gap is real.",
    "id": "Ada satu celah yang nyata."
   },
   {
-   "t0": 232.304,
-   "t1": 235.247,
+   "t0": 240.871,
+   "t1": 243.811,
    "en": "The first submarine arrived without its logbook,",
    "id": "Kapal selam pertama tiba tanpa buku log, dan kaptennya"
   },
   {
-   "t0": 235.247,
-   "t1": 239.61,
+   "t0": 243.811,
+   "t1": 248.169,
    "en": "and its captain could not explain why the trip took two months.",
    "id": "tidak bisa menjelaskan kenapa perjalanannya dua bulan."
   },
   {
-   "t0": 239.95,
-   "t1": 241.837,
+   "t0": 248.517,
+   "t1": 250.407,
    "en": "But a gap is not a base.",
    "id": "Tapi celah bukan pangkalan."
   },
   {
-   "t0": 241.837,
-   "t1": 243.821,
+   "t0": 250.407,
+   "t1": 252.381,
    "en": "The hidden goal was real.",
    "id": "Tujuan tersembunyinya nyata."
   },
   {
-   "t0": 243.821,
-   "t1": 245.758,
+   "t0": 252.381,
+   "t1": 254.319,
    "en": "The hidden bombs were real.",
    "id": "Bom rahasianya nyata."
   },
   {
-   "t0": 245.758,
-   "t1": 248.332,
+   "t0": 254.319,
+   "t1": 256.893,
    "en": "For the base, there is no evidence.",
    "id": "Untuk pangkalannya, tidak ada bukti."
   },
   {
-   "t0": 249.533,
-   "t1": 251.484,
+   "t0": 258.1,
+   "t1": 260.049,
    "en": "And the six men on the ice?",
    "id": "Lalu enam orang di atas es itu?"
   },
   {
-   "t0": 251.484,
-   "t1": 254.053,
+   "t0": 260.049,
+   "t1": 262.617,
    "en": "On the thirteenth day, a plane appeared.",
    "id": "Di hari ketiga belas, sebuah pesawat muncul."
   },
   {
-   "t0": 254.053,
-   "t1": 257.009,
+   "t0": 262.617,
+   "t1": 265.573,
    "en": "They set a raft on fire so it would see them.",
    "id": "Mereka membakar rakit supaya terlihat."
   },
   {
-   "t0": 257.35,
-   "t1": 259.338,
+   "t0": 265.917,
+   "t1": 267.903,
    "en": "Then they crossed about ten miles",
    "id": "Lalu mereka menempuh sekitar enam belas kilometer"
   },
   {
-   "t0": 259.338,
-   "t1": 260.923,
+   "t0": 267.903,
+   "t1": 269.487,
    "en": "of ice to open water.",
    "id": "es sampai ke air terbuka."
   },
   {
-   "t0": 260.923,
-   "t1": 262.582,
+   "t0": 269.487,
+   "t1": 271.145,
    "en": "All six got out.",
    "id": "Keenamnya selamat."
   },
   {
-   "t0": 262.582,
-   "t1": 265.687,
+   "t0": 271.145,
+   "t1": 274.249,
    "en": "LeBlanc lost both legs, but he lived.",
    "id": "LeBlanc kehilangan kedua kakinya, tapi ia hidup."
   },
   {
-   "t0": 266.35,
-   "t1": 269.592,
+   "t0": 274.883,
+   "t1": 278.125,
    "en": "People still search for a base with no evidence.",
    "id": "Orang masih mencari pangkalan yang tak ada buktinya."
   },
   {
-   "t0": 269.592,
-   "t1": 272.882,
+   "t0": 278.125,
+   "t1": 281.416,
    "en": "Lopez, Hendersin, and Williams are really there.",
    "id": "Lopez, Hendersin, dan Williams benar-benar ada di sana."
   },
   {
-   "t0": 272.882,
-   "t1": 275.118,
+   "t0": 281.416,
+   "t1": 283.652,
    "en": "They have never been brought home.",
    "id": "Mereka belum pernah dibawa pulang."
   }
  ],
  "shots": [
+  {
+   "type": "frames",
+   "dir": "L004_wreck",
+   "count": 435,
+   "fps": 30,
+   "from": 4.0,
+   "badge": "3D RECONSTRUCTION",
+   "xf": 0,
+   "id": "cold",
+   "a": 0.0,
+   "b": 6.8333
+  },
   {
    "type": "frames",
    "dir": "L004_whiteout",
@@ -627,7 +651,7 @@
     {
      "s": "RALPH LeBLANC",
      "t": [
-      4.672,
+      4.6707,
       9.2
      ],
      "size": 50,
@@ -636,8 +660,8 @@
     }
    ],
    "id": "whiteout",
-   "a": 0.0,
-   "b": 13.2
+   "a": 6.8333,
+   "b": 20.0333
   },
   {
    "type": "frames",
@@ -647,8 +671,8 @@
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",
    "id": "wreck",
-   "a": 13.2,
-   "b": 20.8333
+   "a": 20.0333,
+   "b": 27.6667
   },
   {
    "type": "frames",
@@ -662,7 +686,7 @@
     {
      "s": "CLAIM",
      "t": [
-      3.8756999999999984,
+      3.8713000000000015,
       7.399999999999999
      ],
      "size": 92,
@@ -672,8 +696,8 @@
     }
    ],
    "id": "peaks",
-   "a": 20.8333,
-   "b": 28.2333
+   "a": 27.6667,
+   "b": 35.0667
   },
   {
    "type": "photo",
@@ -690,7 +714,7 @@
      "py": 0
     },
     {
-     "t": 7.7667,
+     "t": 7.766600000000004,
      "x": 0.5,
      "y": 0.42,
      "zoom": 1.08,
@@ -705,8 +729,8 @@
     {
      "s": "13 DAYS ON THE ICE",
      "t": [
-      4.830700000000001,
-      7.6667000000000005
+      4.841300000000001,
+      7.666600000000004
      ],
      "size": 118,
      "y": 0.5,
@@ -719,8 +743,8 @@
     }
    ],
    "id": "title",
-   "a": 28.2333,
-   "b": 36.0
+   "a": 35.0667,
+   "b": 42.8333
   },
   {
    "type": "photo",
@@ -737,7 +761,7 @@
      "py": 0
     },
     {
-     "t": 9.7333,
+     "t": 9.733399999999996,
      "x": 0.5,
      "y": 0.46,
      "zoom": 1.08,
@@ -751,8 +775,8 @@
     {
      "s": "13 SHIPS",
      "t": [
-      3.8840000000000003,
-      5.328000000000003
+      3.8827,
+      5.326699999999995
      ],
      "size": 84,
      "bar": "#ffab2e"
@@ -760,8 +784,8 @@
     {
      "s": "33 AIRCRAFT",
      "t": [
-      5.328000000000003,
-      7.055
+      5.326699999999995,
+      7.046700000000001
      ],
      "size": 84,
      "bar": "#ffab2e"
@@ -769,16 +793,16 @@
     {
      "s": "4,700 MEN",
      "t": [
-      7.055,
-      9.7333
+      7.046700000000001,
+      9.733399999999996
      ],
      "size": 84,
      "bar": "#ffab2e"
     }
    ],
    "id": "ships",
-   "a": 36.0,
-   "b": 45.7333,
+   "a": 42.8333,
+   "b": 52.5667,
    "chapter": [
     1,
     "The mission"
@@ -808,7 +832,7 @@
      "py": 0
     },
     {
-     "t": 9.0,
+     "t": 9.033300000000004,
      "x": 0.5,
      "y": 0.36,
      "zoom": 1.42,
@@ -832,16 +856,16 @@
     {
      "s": "70,000 PHOTOGRAPHS",
      "t": [
-      6.055699999999999,
-      9.0
+      6.056300000000005,
+      9.033300000000004
      ],
      "size": 60,
      "bar": "#ffab2e"
     }
    ],
    "id": "byrd",
-   "a": 45.7333,
-   "b": 54.7333
+   "a": 52.5667,
+   "b": 61.6
   },
   {
    "type": "desk",
@@ -866,7 +890,7 @@
      "roll": 0
     },
     {
-     "t": 2.685699999999997,
+     "t": 2.686,
      "x": 0,
      "z": -0.1,
      "d": 1.75,
@@ -875,7 +899,7 @@
      "roll": 0
     },
     {
-     "t": 7.970700000000001,
+     "t": 7.969000000000001,
      "x": 0.0,
      "z": 0.05,
      "d": 1.6,
@@ -884,7 +908,7 @@
      "roll": 0
     },
     {
-     "t": 10.633399999999995,
+     "t": 10.633299999999998,
      "x": 0.0,
      "z": 0.2,
      "d": 1.65,
@@ -899,7 +923,7 @@
      "x1": 0.9,
      "y": 0.346,
      "h": 0.06,
-     "t": 3.185699999999997,
+     "t": 3.186,
      "dur": 1.0
     },
     {
@@ -907,7 +931,7 @@
      "x1": 0.95,
      "y": 0.43,
      "h": 0.06,
-     "t": 4.385699999999997,
+     "t": 4.386,
      "dur": 1.0
     },
     {
@@ -915,7 +939,7 @@
      "x1": 0.93,
      "y": 0.767,
      "h": 0.06,
-     "t": 8.270700000000001,
+     "t": 8.269000000000002,
      "dur": 0.9,
      "color": "#ff9a5a"
     }
@@ -927,7 +951,7 @@
      "u": 0.76,
      "v": 0.9,
      "w": 0.42,
-     "t": 9.270700000000001
+     "t": 9.269000000000002
     }
    ],
    "light": {
@@ -937,8 +961,8 @@
    },
    "src": "QUOTED IN SUMMERHAYES & BEECHING, POLAR RECORD, 2007",
    "id": "orders",
-   "a": 54.7333,
-   "b": 65.3667
+   "a": 61.6,
+   "b": 72.2333
   },
   {
    "type": "photo",
@@ -955,7 +979,7 @@
      "py": 0
     },
     {
-     "t": 5.300000000000011,
+     "t": 5.2667,
      "x": 0.5,
      "y": 0.5,
      "zoom": 1.1,
@@ -966,8 +990,8 @@
    ],
    "src": "LITTLE AMERICA IV, 1947 · U.S. NAVY PHOTO",
    "id": "little",
-   "a": 65.3667,
-   "b": 70.6667
+   "a": 72.2333,
+   "b": 77.5
   },
   {
    "type": "frames",
@@ -977,8 +1001,8 @@
    "from": 7.7,
    "badge": "3D RECONSTRUCTION",
    "id": "cockpit",
-   "a": 70.6667,
-   "b": 77.4,
+   "a": 77.5,
+   "b": 84.2333,
    "chapter": [
     2,
     "On the ice"
@@ -999,7 +1023,7 @@
      "py": 0
     },
     {
-     "t": 11.2333,
+     "t": 11.233400000000003,
      "x": 0.7,
      "y": 0.5,
      "zoom": 1.62,
@@ -1014,8 +1038,8 @@
     {
      "s": "LOPEZ",
      "t": [
-      6.947999999999993,
-      11.2333
+      6.941699999999997,
+      11.233400000000003
      ],
      "size": 84,
      "y": 0.52,
@@ -1024,8 +1048,8 @@
     {
      "s": "HENDERSIN",
      "t": [
-      8.138999999999996,
-      11.2333
+      8.136700000000005,
+      11.233400000000003
      ],
      "size": 84,
      "y": 0.62,
@@ -1034,8 +1058,8 @@
     {
      "s": "WILLIAMS",
      "t": [
-      9.405000000000001,
-      11.2333
+      9.402699999999996,
+      11.233400000000003
      ],
      "size": 84,
      "y": 0.72,
@@ -1043,8 +1067,8 @@
     }
    ],
    "id": "names",
-   "a": 77.4,
-   "b": 88.6333
+   "a": 84.2333,
+   "b": 95.4667
   },
   {
    "type": "frames",
@@ -1058,7 +1082,7 @@
      "s": "THURSTON ISLAND",
      "t": [
       2.4,
-      6.666699999999992
+      6.6666000000000025
      ],
      "size": 58,
      "bar": "#ffab2e",
@@ -1066,8 +1090,8 @@
     }
    ],
    "id": "descent",
-   "a": 88.6333,
-   "b": 95.3
+   "a": 95.4667,
+   "b": 102.1333
   },
   {
    "type": "desk",
@@ -1108,7 +1132,7 @@
      "roll": 0
     },
     {
-     "t": 4.530000000000001,
+     "t": 4.594699999999989,
      "x": 1.0,
      "z": 0.0,
      "d": 1.7,
@@ -1117,7 +1141,7 @@
      "roll": 0
     },
     {
-     "t": 10.466700000000003,
+     "t": 10.5334,
      "x": 0.0,
      "z": 0.0,
      "d": 3.3,
@@ -1146,8 +1170,8 @@
     }
    ],
    "id": "burial",
-   "a": 95.3,
-   "b": 105.7667
+   "a": 102.1333,
+   "b": 112.6667
   },
   {
    "type": "planet",
@@ -1234,7 +1258,7 @@
     {
      "s": "VERIFIED",
      "t": [
-      3.3752999999999984,
+      3.373299999999989,
       9.533299999999997
      ],
      "size": 70,
@@ -1244,8 +1268,8 @@
     }
    ],
    "id": "schwab",
-   "a": 105.7667,
-   "b": 115.3,
+   "a": 112.6667,
+   "b": 122.2,
    "chapter": [
     3,
     "The legend"
@@ -1339,8 +1363,8 @@
    "note": "",
    "src": "APPROXIMATE ROUTE",
    "id": "uboats",
-   "a": 115.3,
-   "b": 126.6
+   "a": 122.2,
+   "b": 133.5
   },
   {
    "type": "desk",
@@ -1361,7 +1385,7 @@
      "rot": 3,
      "curl": 0.02,
      "slide": [
-      5.844000000000011,
+      6.8109999999999955,
       0.5,
       -1.7,
       18
@@ -1379,7 +1403,7 @@
      "roll": 0
     },
     {
-     "t": 5.644000000000011,
+     "t": 6.610999999999995,
      "x": -0.75,
      "z": 0.0,
      "d": 1.45,
@@ -1388,7 +1412,7 @@
      "roll": 0
     },
     {
-     "t": 7.244000000000011,
+     "t": 8.210999999999995,
      "x": 0.75,
      "z": 0.02,
      "d": 1.45,
@@ -1397,7 +1421,7 @@
      "roll": 0
     },
     {
-     "t": 11.266700000000014,
+     "t": 12.233300000000014,
      "x": 0.75,
      "z": 0.1,
      "d": 1.3,
@@ -1412,7 +1436,7 @@
      "x1": 0.93,
      "y": 0.618,
      "h": 0.07,
-     "t": 8.786000000000007,
+     "t": 9.757999999999987,
      "dur": 1.4,
      "sheet": 1
     }
@@ -1432,7 +1456,7 @@
      "u": 0.68,
      "v": 0.87,
      "w": 0.5,
-     "t": 10.186000000000007
+     "t": 11.157999999999987
     }
    ],
    "light": {
@@ -1442,8 +1466,8 @@
    },
    "src": "SUMMARY CARDS, NOT ORIGINAL PAGES · POLAR RECORD, 2007",
    "id": "papers",
-   "a": 126.6,
-   "b": 137.8667
+   "a": 133.5,
+   "b": 145.7333
   },
   {
    "type": "desk",
@@ -1464,7 +1488,7 @@
      "rot": 2,
      "curl": 0.02,
      "slide": [
-      3.5752999999999817,
+      3.575699999999995,
       0.5,
       -1.7,
       18
@@ -1478,7 +1502,7 @@
      "rot": -2,
      "curl": 0.02,
      "slide": [
-      6.5613,
+      6.561699999999985,
       0.5,
       -1.7,
       18
@@ -1496,7 +1520,7 @@
      "roll": 0
     },
     {
-     "t": 3.8752999999999815,
+     "t": 3.875699999999995,
      "x": -0.9,
      "z": 0,
      "d": 1.9,
@@ -1505,7 +1529,7 @@
      "roll": 0
     },
     {
-     "t": 6.8613,
+     "t": 6.861699999999985,
      "x": 0.4,
      "z": 0,
      "d": 1.9,
@@ -1514,7 +1538,7 @@
      "roll": 0
     },
     {
-     "t": 9.0613,
+     "t": 9.061699999999984,
      "x": 1.4,
      "z": 0.02,
      "d": 1.6,
@@ -1540,7 +1564,7 @@
      "u": 0.68,
      "v": 0.72,
      "w": 0.5,
-     "t": 3.3392999999999917
+     "t": 3.3387000000000002
     },
     {
      "tex": "claim.png",
@@ -1548,7 +1572,7 @@
      "u": 0.68,
      "v": 0.72,
      "w": 0.5,
-     "t": 5.675299999999981
+     "t": 5.675699999999995
     },
     {
      "tex": "claim.png",
@@ -1556,7 +1580,7 @@
      "u": 0.68,
      "v": 0.72,
      "w": 0.5,
-     "t": 9.4613
+     "t": 9.461699999999984
     }
    ],
    "light": {
@@ -1566,8 +1590,8 @@
    },
    "src": "NO EVIDENCE OFFERED FOR THESE CLAIMS · POLAR RECORD, 2007",
    "id": "claims",
-   "a": 137.8667,
-   "b": 149.6667
+   "a": 145.7333,
+   "b": 157.5333
   },
   {
    "type": "desk",
@@ -1608,7 +1632,7 @@
      "roll": 0
     },
     {
-     "t": 2.42530000000001,
+     "t": 2.4256999999999946,
      "x": -1.4,
      "z": 0,
      "d": 1.75,
@@ -1617,7 +1641,7 @@
      "roll": 0
     },
     {
-     "t": 4.107299999999998,
+     "t": 4.107700000000011,
      "x": 0,
      "z": 0.02,
      "d": 1.75,
@@ -1626,7 +1650,7 @@
      "roll": 0
     },
     {
-     "t": 5.9233,
+     "t": 5.9237000000000135,
      "x": 1.45,
      "z": 0,
      "d": 1.7,
@@ -1652,7 +1676,7 @@
      "u": 0.68,
      "v": 0.82,
      "w": 0.4,
-     "t": 3.02530000000001
+     "t": 3.0256999999999947
     },
     {
      "tex": "real.png",
@@ -1660,7 +1684,7 @@
      "u": 0.68,
      "v": 0.82,
      "w": 0.4,
-     "t": 4.807299999999998
+     "t": 4.807700000000011
     },
     {
      "tex": "real.png",
@@ -1668,7 +1692,7 @@
      "u": 0.68,
      "v": 0.82,
      "w": 0.4,
-     "t": 6.323300000000001
+     "t": 6.323700000000014
     }
    ],
    "light": {
@@ -1677,8 +1701,8 @@
     "angle": 0.8
    },
    "id": "pieces",
-   "a": 149.6667,
-   "b": 157.5667
+   "a": 157.5333,
+   "b": 165.4333
   },
   {
    "type": "frames",
@@ -1692,7 +1716,7 @@
      "s": "OPERATION ARGUS, 1958",
      "t": [
       4.6,
-      11.566599999999994
+      11.566699999999997
      ],
      "size": 62,
      "bar": "#ffab2e",
@@ -1701,8 +1725,8 @@
    ],
    "src": "U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F",
    "id": "argus",
-   "a": 157.5667,
-   "b": 169.1333,
+   "a": 165.4333,
+   "b": 177.0,
    "chapter": [
     4,
     "The evidence"
@@ -1720,7 +1744,7 @@
      "az": 0
     },
     {
-     "t": 7.200000000000017,
+     "t": 7.199999999999989,
      "lon": -4,
      "lat": -58,
      "d": 1.45,
@@ -1805,8 +1829,8 @@
    "note": "",
    "src": "DISTANCE: POLAR RECORD, 2007",
    "id": "argus_map",
-   "a": 169.1333,
-   "b": 176.3333
+   "a": 177.0,
+   "b": 184.2
   },
   {
    "type": "planet",
@@ -1820,7 +1844,7 @@
      "az": 0
     },
     {
-     "t": 8.799999999999983,
+     "t": 8.800000000000011,
      "lon": 4,
      "lat": -70,
      "d": 0.62,
@@ -1850,7 +1874,7 @@
     {
      "lon": 4,
      "lat": -74,
-     "t": 6.425699999999978,
+     "t": 6.421000000000021,
      "label": "NO BASE PLAN FOUND",
      "sub": "",
      "color": "#7fe0a0",
@@ -1887,8 +1911,8 @@
    "note": "",
    "src": "SCHEMATIC · POLAR RECORD, 2007",
    "id": "coast",
-   "a": 176.3333,
-   "b": 185.1333
+   "a": 184.2,
+   "b": 193.0
   },
   {
    "type": "frames",
@@ -1901,8 +1925,8 @@
     {
      "s": "ABOUT 1,000 KM UNDER ICE",
      "t": [
-      5.420700000000005,
-      8.592700000000008
+      5.420999999999987,
+      8.59299999999999
      ],
      "size": 58,
      "bar": "#ffab2e",
@@ -1911,7 +1935,7 @@
     {
      "s": "\"physically impossible\"",
      "t": [
-      8.792700000000007,
+      8.792999999999989,
       11.466700000000003
      ],
      "size": 70,
@@ -1923,8 +1947,8 @@
    ],
    "src": "SUMMERHAYES & BEECHING, POLAR RECORD, 2007",
    "id": "under_ice",
-   "a": 185.1333,
-   "b": 196.6
+   "a": 193.0,
+   "b": 204.4667
   },
   {
    "type": "planet",
@@ -1938,7 +1962,7 @@
      "az": 0
     },
     {
-     "t": 6.27200000000002,
+     "t": 6.2712999999999965,
      "lon": -99,
      "lat": -73,
      "d": 0.8,
@@ -1946,7 +1970,7 @@
      "az": 0
     },
     {
-     "t": 8.912,
+     "t": 8.91230000000001,
      "lon": -45,
      "lat": -84,
      "d": 1.55,
@@ -1954,7 +1978,7 @@
      "az": 0
     },
     {
-     "t": 12.366700000000009,
+     "t": 12.366600000000005,
      "lon": -45,
      "lat": -85,
      "d": 1.5,
@@ -1966,7 +1990,7 @@
     {
      "lon": -99.33,
      "lat": -71.37,
-     "t": 2.663999999999999,
+     "t": 2.6643000000000088,
      "label": "LeBlanc's plane",
      "sub": "Thurston Island",
      "dx": 60,
@@ -1975,7 +1999,7 @@
     {
      "lon": 8.3,
      "lat": -71.85,
-     "t": 7.612,
+     "t": 7.61230000000001,
      "label": "Supposed base",
      "sub": "Claim",
      "color": "#ff5a43",
@@ -1985,7 +2009,7 @@
     {
      "lon": -45,
      "lat": -84,
-     "t": 9.668999999999993,
+     "t": 9.670300000000008,
      "label": "3,200 KM",
      "sub": "",
      "color": "#ffcf87",
@@ -2008,8 +2032,8 @@
       ]
      ],
      "t": [
-      7.5120000000000005,
-      10.268999999999995
+      7.51230000000001,
+      10.27030000000001
      ],
      "color": "#ffab2e",
      "w": 0.005,
@@ -2019,8 +2043,8 @@
    "note": "",
    "src": "STRAIGHT-LINE DISTANCE, CALCULATED BY MAPWISE",
    "id": "twosides",
-   "a": 196.6,
-   "b": 208.9667
+   "a": 204.4667,
+   "b": 216.8333
   },
   {
    "type": "desk",
@@ -2041,7 +2065,7 @@
      "rot": 3,
      "curl": 0.02,
      "slide": [
-      5.619299999999993,
+      5.618700000000001,
       0.5,
       -1.7,
       18
@@ -2059,7 +2083,7 @@
      "roll": 0
     },
     {
-     "t": 3.1462999999999965,
+     "t": 3.1466999999999814,
      "x": -0.78,
      "z": 0.02,
      "d": 1.45,
@@ -2068,7 +2092,7 @@
      "roll": 0
     },
     {
-     "t": 6.7192999999999925,
+     "t": 6.718700000000001,
      "x": 0.7,
      "z": 0.02,
      "d": 1.5,
@@ -2077,7 +2101,7 @@
      "roll": 0
     },
     {
-     "t": 9.433300000000003,
+     "t": 9.36669999999998,
      "x": 0.1,
      "z": 0.0,
      "d": 2.7,
@@ -2092,7 +2116,7 @@
      "x1": 0.62,
      "y": 0.415,
      "h": 0.07,
-     "t": 3.5462999999999965,
+     "t": 3.5466999999999813,
      "dur": 1.0
     },
     {
@@ -2100,7 +2124,7 @@
      "x1": 0.36,
      "y": 0.517,
      "h": 0.07,
-     "t": 4.546299999999997,
+     "t": 4.546699999999982,
      "dur": 0.6
     },
     {
@@ -2108,7 +2132,7 @@
      "x1": 0.56,
      "y": 0.314,
      "h": 0.07,
-     "t": 7.119299999999993,
+     "t": 7.118700000000001,
      "dur": 0.8,
      "sheet": 1,
      "color": "#ff9a5a"
@@ -2122,8 +2146,8 @@
    },
    "src": "EL MERCURIO INTERVIEW, TRANSLATED IN POLAR RECORD, 2007",
    "id": "quote",
-   "a": 208.9667,
-   "b": 218.4,
+   "a": 216.8333,
+   "b": 226.2,
    "chapter": [
     5,
     "What remains"
@@ -2141,7 +2165,7 @@
      "az": 0
     },
     {
-     "t": 11.933300000000003,
+     "t": 12.700000000000017,
      "lon": 100,
      "lat": -66.5,
      "d": 0.5,
@@ -2167,7 +2191,7 @@
      "s": "VERIFIED",
      "t": [
       4.6,
-      11.933300000000003
+      12.700000000000017
      ],
      "size": 70,
      "bar": "#7fe0a0",
@@ -2176,8 +2200,8 @@
     }
    ],
    "id": "bunger",
-   "a": 218.4,
-   "b": 230.3333
+   "a": 226.2,
+   "b": 238.9
   },
   {
    "type": "planet",
@@ -2272,8 +2296,8 @@
     }
    ],
    "id": "u530",
-   "a": 230.3333,
-   "b": 239.6
+   "a": 238.9,
+   "b": 248.1667
   },
   {
    "type": "frames",
@@ -2287,7 +2311,7 @@
     {
      "s": "THE BASE: NO EVIDENCE",
      "t": [
-      6.358000000000016,
+      6.352299999999997,
       9.13330000000002
      ],
      "size": 76,
@@ -2295,8 +2319,8 @@
     }
    ],
    "id": "empty",
-   "a": 239.6,
-   "b": 248.7333
+   "a": 248.1667,
+   "b": 257.3
   },
   {
    "type": "photo",
@@ -2313,7 +2337,7 @@
      "py": 0
     },
     {
-     "t": 8.266699999999986,
+     "t": 8.266700000000014,
      "x": 0.32,
      "y": 0.5,
      "zoom": 1.5,
@@ -2327,16 +2351,16 @@
     {
      "s": "DAY 13",
      "t": [
-      2.750699999999995,
-      8.266699999999986
+      2.748999999999967,
+      8.266700000000014
      ],
      "size": 96,
      "bar": "#ffab2e"
     }
    ],
    "id": "rescue",
-   "a": 248.7333,
-   "b": 257.0,
+   "a": 257.3,
+   "b": 265.5667,
    "chapter": [
     6,
     "Thirteen days"
@@ -2357,7 +2381,7 @@
      "py": 0.01
     },
     {
-     "t": 9.0,
+     "t": 8.966599999999971,
      "x": 0.5,
      "y": 0.42,
      "zoom": 1.12,
@@ -2372,7 +2396,7 @@
      "s": "10 MILES",
      "t": [
       0.8,
-      3.923000000000002
+      3.9202999999999975
      ],
      "size": 84,
      "bar": "#ffab2e",
@@ -2381,16 +2405,16 @@
     {
      "s": "SIX RESCUED",
      "t": [
-      4.0230000000000015,
-      9.0
+      4.020299999999997,
+      8.966599999999971
      ],
      "size": 84,
      "bar": "#7fe0a0"
     }
    ],
    "id": "walk",
-   "a": 257.0,
-   "b": 266.0
+   "a": 265.5667,
+   "b": 274.5333
   },
   {
    "type": "frames",
@@ -2403,8 +2427,8 @@
     {
      "s": "LOPEZ  ·  HENDERSIN  ·  WILLIAMS",
      "t": [
-      3.5919999999999845,
-      10.533299999999997
+      3.591700000000003,
+      10.533400000000029
      ],
      "size": 54,
      "x": 0.5,
@@ -2415,8 +2439,8 @@
     }
    ],
    "id": "farewell",
-   "a": 266.0,
-   "b": 277.0333
+   "a": 274.5333,
+   "b": 285.5667
   }
  ]
 }

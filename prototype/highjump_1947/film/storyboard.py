@@ -53,6 +53,7 @@ def sheet(tex, x=0.0, z=0.0, rot=0.0, w=1.3, slide=None, **kw):
 
 
 V = {
+    "cold": clip("L004_wreck", 4.0, xf=0),
     "whiteout": clip("L004_whiteout", xf=0, texts=[text("30 DECEMBER 1946", .8, 4.2, size=66, sub="Coast of Antarctica", bar=GOLD, ty=.74), text("RALPH LeBLANC", L["whiteout"][1] + .3, 9.2, size=50, sub="Pilot", bar=GOLD)]),
     "wreck": clip("L004_wreck"),
     "peaks": clip("L004_peaks", badge="REAL TERRAIN, 3D", src="QUEEN MAUD LAND · CONTAINS MODIFIED COPERNICUS SENTINEL DATA 2024 · COPERNICUS DEM",

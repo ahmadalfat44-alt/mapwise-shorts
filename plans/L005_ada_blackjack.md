@@ -330,17 +330,17 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 >
 > ID: Buku harian Knight sendiri tidak selalu memujinya. Di awal, ia mengeluh Ada tidak bekerja. Lalu ia menulis bahwa Ada "sekarang menjahit dengan rajin".
 
-**50.** Halaman dengan coretan. Label UNPROVEN
+**50.** Halaman dengan coretan. Label CLAIM / UNPROVEN
 
-> EN: His diary also has passages that were crossed out or erased. Researchers disagree about who did it. Some name Noice. A student study at Dartmouth thinks Knight himself is most likely.
+> EN: His diary also has crossed out passages and missing pages. Some accounts say Noice himself removed pages, then blamed Ada. A student study at Dartmouth thinks Knight most likely crossed out some lines himself.
 >
-> ID: Buku hariannya juga punya bagian yang dicoret atau dihapus. Peneliti berbeda pendapat soal pelakunya. Ada yang menyebut Noice. Sebuah kajian mahasiswa di Dartmouth menduga Knight sendiri yang paling mungkin.
+> ID: Buku hariannya juga punya bagian yang dicoret dan halaman yang hilang. Sebagian catatan menyebut Noice sendiri yang membuang halaman, lalu menyalahkan Ada. Sebuah kajian mahasiswa di Dartmouth menduga Knight sendiri yang paling mungkin mencoret sebagian baris.
 
-**51.** Kutipan: ralat Noice
+**51.** Kartu: ralat Noice, label VERIFIED
 
-> EN: Then came the twist. Later that year, Noice took the accusation back. He admitted he had lied, and said she was a hero. His wife had pressed him to tell the truth.
+> EN: Then came the twist. Noice took his accusation back in writing. One account says his wife pushed him to tell the truth. Another says Stefansson forced him.
 >
-> ID: Lalu datang kejutannya. Di tahun yang sama, Noice menarik tuduhannya. Ia mengaku telah berbohong, dan berkata Ada adalah pahlawan. Istrinyalah yang mendesaknya untuk jujur.
+> ID: Lalu datang kejutannya. Noice menarik tuduhannya secara tertulis. Satu catatan menyebut istrinya mendesak ia untuk jujur. Catatan lain menyebut Stefansson memaksanya.
 
 **52.** Kartu: apa yang diketahui, apa yang tidak
 
@@ -383,15 +383,15 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 
 **58.** Meja bukti: harian, laporan, ralat
 
-> EN: Think back to the three questions. Her report and her diary show a woman hunting, nursing and writing. The torn pages remain a claim that her accuser gave up.
+> EN: Think back to the three questions. Her report and her diary show a woman hunting, nursing and writing. Her accuser withdrew his words, and the missing pages are still argued about.
 >
-> ID: Ingat tiga pertanyaan tadi. Laporan dan buku hariannya menunjukkan seorang perempuan yang berburu, merawat, dan menulis. Soal halaman yang dirobek tetaplah tuduhan yang sudah dicabut oleh penuduhnya.
+> ID: Ingat tiga pertanyaan tadi. Laporan dan buku hariannya menunjukkan seorang perempuan yang berburu, merawat, dan menulis. Penuduhnya sudah menarik ucapannya, dan soal halaman yang hilang masih diperdebatkan.
 
 **59.** Tiga stempel: VERIFIED, CLAIM, UNPROVEN
 
-> EN: So here is what we can reasonably say. She survived, and her accuser withdrew his words. We cannot say what happened to the three men, or who marked that diary.
+> EN: So here is what we can reasonably say. She survived, and her accuser withdrew his words. We cannot say what happened to the three men, or settle every mark in that diary.
 >
-> ID: Jadi inilah yang bisa disimpulkan secara wajar. Ia bertahan hidup, dan penuduhnya menarik ucapannya. Kita tidak bisa memastikan apa yang menimpa tiga pria itu, atau siapa yang mencoret buku harian tersebut.
+> ID: Jadi inilah yang bisa disimpulkan secara wajar. Ia bertahan hidup, dan penuduhnya menarik ucapannya. Kita tidak bisa memastikan apa yang menimpa tiga pria itu, atau menjelaskan setiap coretan di buku harian itu.
 
 
 ### Penutup
@@ -423,14 +423,14 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 | Dibesarkan misionaris, takut beruang, belajar menembak, "Robinson Crusoe", royalti tak dibayar | https://daily.jstor.org/ada-blackjacks-secret-weapon/ |
 | Catatan 2 April, 23 Juni, beruang 28 Juni (ejaan asli) | https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html |
 | 14 hari, 5 anjing, angsa dan telur camar | https://collections.dartmouth.edu/teitexts/harold-noice/diplomatic/harold-noice-01-04-01-diplomatic.html |
-| Tuduhan Noice 11 Feb 1924, 10 halaman, ralat, Alkitab keluarga Knight, rusa kutub | https://alaskawomenshalloffame.org/alumnae/ada-blackjack-johnson/ |
+| Tuduhan Noice 11 Feb 1924, 10 halaman, ralat, Alkitab keluarga Knight, rusa kutub | https://alaskawomenshalloffame.org/alumnae/ada-blackjack-johnson/ ; https://www.infinite-women.com/women/ada-blackjack/ ; https://nunatsiaq.com/stories/article/65674taissumani_march_24/ |
 | Kutipan harian Knight, bagian dicoret, perbedaan pendapat | https://course-exhibits.library.dartmouth.edu/s/ENVS15_24W/page/6-4 |
 | Luas, 140 km, sarang beruang, Karluk 1914, pengangkutan Soviet 1924 | https://en.wikipedia.org/wiki/Wrangel_Island |
 | Stefansson merencanakan, pemerintah Kanada menolak membantu, kritik publik | https://en.wikipedia.org/wiki/Vilhjalmur_Stefansson |
 
 Perlu dicek lagi sebelum produksi (halaman dibaca lewat ringkasan alat, sebagian salinan tersimpan):
 - Frasa persis untuk `facts.cited`, dan kutipan harian dicocokkan dengan pindaian asli.
-- Ralat Noice dan jumlah halaman hanya dari satu sumber (Alaska Women's Hall of Fame): cari sumber kedua.
+- Ralat Noice: sudah ada sumber kedua (https://www.infinite-women.com/women/ada-blackjack/, ralat dimuat di buku Stefansson 1925). Alasannya berbeda antar sumber, keduanya disebut. Buku aslinya belum dibaca.
 - Keberangkatan pertama: laporan Ada menulis "January 8"; keberangkatan tiga pria 28 Januari 1923. Tanggal selamat: 19 atau 20 Agustus, naskah menulis "August".
 - History.com menyebut klaim untuk Kanada atau Inggris; naskah menulis "Britain and Canada".
 

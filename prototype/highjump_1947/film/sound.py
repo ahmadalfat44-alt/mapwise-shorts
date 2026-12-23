@@ -117,7 +117,7 @@ def main():
         a = int(ln["t"] * SR)
         voice[a:a + len(x)] += x
         i, j = max(0, a - SR // 3), min(len(duck), a + len(x) + int(.6 * SR))
-        duck[i:j] = np.minimum(duck[i:j], np.interp(grid[i:j], [ln["t"] - .28, ln["t"], ln["t"] + len(x) / SR, ln["t"] + len(x) / SR + .55], [1, .5, .5, 1]))
+        duck[i:j] = np.minimum(duck[i:j], np.interp(grid[i:j], [ln["t"] - .28, ln["t"], ln["t"] + len(x) / SR, ln["t"] + len(x) / SR + .55], [1, .36, .36, 1]))
     bed *= .7 * duck * np.interp(grid, [0, .6, dur - 1.8, dur], [0, 1, 1, 0]).astype(np.float32)
     v2 = np.stack([voice, voice])
     mix = np.tanh((bed + v2 + .045 * S.reverb(v2, 1.1)) * 1.1) / 1.1

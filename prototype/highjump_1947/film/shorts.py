@@ -62,7 +62,7 @@ def visuals(name, d, ln):
         return {"white": B.clip("L004_whiteout_v", xf=0),
                 "wreck": B.clip("L004_wreck_v", xf=.25),
                 "globe": B.planet([(0, -96, -66, 1.5, -8, 0), (d["globe"], B.THURSTON[0], B.THURSTON[1] - 1, .72, -20, 0)], [B.pin(B.THURSTON, .6, "Thurston Island", "Six survivors", dx=-40, dy=-110, size=52, subsize=36)], fadeOut=.3, texts=[end(d["globe"])])}
-    return {"argus": B.clip("L004_argus_v", badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", .3, 3.0, size=130, x=.5, y=.17, align="center")]),
+    return {"argus": B.clip("L004_argus_v", .1, badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", 1.0, 3.6, size=130, x=.5, y=.17, align="center")]),
             "claims": B.desk([B.sheet("k3", 0, 0, -2, 1.0)], [(0, .05, .1, 2.2, 26, -8, 0), (d["claims"], 0, .2, 1.75, 20, 3, 0)], stamps=[B.st("claim", 0, ln["claims"][0] + 2.4, v=.72)], src="NO EVIDENCE OFFERED · POLAR RECORD, 2007"),
             "pieces": B.desk([B.sheet("r3", 0, 0, 2, 1.0)], [(0, -.05, .12, 2.1, 25, 6, 0), (d["pieces"], .02, .2, 1.72, 20, -3, 0)], stamps=[B.st("real", 0, ln["pieces"][0] + .7, v=.82, w=.4)], xf=.25),
             "map": B.planet([(0, -8, -63, 1.15, -6, 0), (d["map"], -4, -66, 1.3, -14, 0)], [B.pin((-8, -50), .3, "Closest blast", "30 August 1958", dx=50, dy=-80, size=50, subsize=36), B.pin((2, -70.5), 1.5, "Supposed base", "Claim", color=B.RED, dx=-50, dy=-90, size=50, subsize=36)], fadeOut=.3, texts=[end(d["map"])])}
@@ -114,7 +114,7 @@ def mix(name, out, F, L):
             amb.put(A[k]["a"], M.air(A[k]["b"] - A[k]["a"] + .3, 250, 2000, jet=.9 if k == "white" else 0, gust=.6), g)
         fx.put(A["wreck"]["a"] - .1, M.boom(4), .55)
     else:
-        for at in (1.0, 2.8, 4.6):
+        for at in (0, 2.4, 4.9):
             fx.put(A["argus"]["a"] + at, M.boom(4), .36)
     bed = mus.x + amb.x + fx.x + .3 * M.reverb(fx.x + .5 * mus.x, 2.2)
     v, duck, grid = np.zeros(bed.shape[1], np.float32), np.ones(bed.shape[1], np.float32), np.arange(bed.shape[1]) / M.SR

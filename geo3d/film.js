@@ -326,7 +326,7 @@ function overlay(S, u, len) {
   for (const T of S.texts || []) {
     const a = show(u, T.t[0], T.t[1]); if (a <= 0) continue; g.globalAlpha = a; const al = T.align || 'left', x = (T.x ?? .0375) * W, y = (TALL && T.ty != null ? T.ty : T.y ?? (F.subs ? .77 : .86)) * H, z = T.size || 60, k = 1 - ease(u, T.t[0], T.t[0] + .7);
     const sz = TALL ? z * (T.tk || .8) : z; if (T.bar) { g.fillStyle = T.bar; g.fillRect(x - 24 * U, y - sz * .82 * U, 5 * U, (sz + (T.sub ? 40 : 0)) * U * (1 - k)); }
-    type(T.s, x, y + k * 14 * U, sz, T.w || 900, T.color || '#ffffff', (T.sp ?? 1) + k * 5, al); if (T.sub) type(T.sub, x, y + (sz * .32 + 26) * U + k * 14 * U, T.subsize || 25, 500, T.subcolor || '#cfd8e4', 1, al);
+    type(T.s, x, y + k * 14 * U, sz, T.w || 900, T.color || '#ffffff', (T.sp ?? 1) + k * 5, al); if (T.sub) { const sy = y + (sz * .32 + 26) * U + k * 14 * U, ss = T.subsize || 25; g.save(); g.font = `700 ${ss * U}px Inter`; g.letterSpacing = `${U}px`; g.textAlign = al; g.lineJoin = 'round'; g.lineWidth = 6 * U; g.strokeStyle = 'rgba(5,8,14,.85)'; g.strokeText(T.sub, x, sy); g.restore(); type(T.sub, x, sy, ss, 700, T.subcolor || '#ffffff', 1, al); }
   }
   g.globalAlpha = 1; g.shadowBlur = 0;
 }

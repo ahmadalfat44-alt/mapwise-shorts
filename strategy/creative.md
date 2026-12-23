@@ -46,3 +46,12 @@ Diambil gayanya, bukan isinya:
 - Potongan gambar cepat di 12 detik pertama (tiap 1-3 dtk), setelah itu boleh lebih panjang.
 - Tokoh manusia muncul di momen "orang" (pakai footage Pixabay orang sungguhan, bukan figur AI).
 Pembeda Mapwise: sudut Indonesia/Asia Tenggara, narasi "kamu ada di sana", footage asli, subtitle karaoke oranye dengan terjemahan Indonesia di bawahnya.
+
+## Gambar awal / thumbnail (Alfath, 23 Des 2026) — wajib untuk SEMUA video, panjang dan Short
+- Satu subjek besar di depan (tokoh dari foto arsip berlisensi, atau objek 3D buatan sendiri), peta/globe 3D dengan daerah penting menyala merah,
+  petunjuk misteri (garis titik / cincin sasaran kuning), dan 2 sampai 4 kata besar kuning/putih bergaris tepi gelap.
+- Kata harus sesuai isi video; klaim ditulis sebagai pertanyaan. Tiap gambar berbeda (jangan template yang sama persis).
+- Tokoh nyata tidak boleh diubah atau ditempatkan pada kejadian yang tidak terjadi; hasil 3D diberi label "3D RECONSTRUCTION" bila bisa disangka foto.
+- Cek terbaca pada lebar 160 px. Ambil gayanya saja, jangan menyalin desain kanal lain.
+- Panjang: 1280x720. Short: 1080x1920, diunggah sebagai thumbnail YouTube dan dipasang di 3 frame pertama (sampul TikTok).
+- Contoh: prototype/highjump_1947/film/thumb.py.

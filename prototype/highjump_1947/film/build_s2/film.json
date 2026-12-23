@@ -156,7 +156,7 @@
    "dir": "L004_argus_v",
    "count": 240,
    "fps": 30,
-   "from": 0.0,
+   "from": 0.1,
    "badge": "3D RECONSTRUCTION",
    "xf": 0,
    "src": "U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F",
@@ -164,8 +164,8 @@
     {
      "s": "1958",
      "t": [
-      0.3,
-      3.0
+      1.0,
+      3.6
      ],
      "size": 130,
      "x": 0.5,

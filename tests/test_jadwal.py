@@ -53,13 +53,14 @@ class FakeYT:
     def list(self, **k):
         late = self.updates and self.stale > 0      # YouTube masih membalas status lama
         self.stale -= bool(late)
-        self.res = {"items": [{"id": "yt1", "status": dict(self.old if late else self.status)}]}
+        self.res = {"items": [{"id": "yt1", "status": {
+            k: v for k, v in (self.old if late else self.status).items() if k != "containsSyntheticMedia"}}]}
         return self
 
     def update(self, part, body):
         self.updates += 1
-        self.status.update(body["status"])
-        self.res = {}
+        self.status = dict(body["status"])      # yang tidak dikirim hilang, seperti di YouTube
+        self.res = {"status": dict(self.status)}
         return self
 
     def execute(self):
@@ -70,7 +71,7 @@ def setup(tmp_path, monkeypatch):
     monkeypatch.setattr(jadwal, "QUEUE", tmp_path)
     monkeypatch.setattr(jadwal, "META", tmp_path / "meta")
     (tmp_path / "s.uploaded.json").write_text(json.dumps(
-        {"id": "s", "youtube_video_id": "yt1", "publish_at": "2026-12-26T00:00:00Z"}), encoding="utf-8")
+        {"id": "s", "youtube_video_id": "yt1", "response_status": {"containsSyntheticMedia": True}, "publish_at": "2026-12-26T00:00:00Z"}), encoding="utf-8")
     (tmp_path / "o.uploaded.json").write_text(json.dumps(
         {"id": "o", "youtube_video_id": "yt2", "publish_at": "2026-12-26T13:00:00Z"}), encoding="utf-8")
 
@@ -83,6 +84,7 @@ def test_move_updates_youtube_and_record(tmp_path, monkeypatch):
     r = json.loads((tmp_path / "s.uploaded.json").read_text(encoding="utf-8"))
     assert yt.status["publishAt"] == r["publish_at"] == "2026-12-27T13:00:00Z"
     assert yt.status["privacyStatus"] == "private" and r["publish_at_history"] == ["2026-12-26T00:00:00Z"]
+    assert yt.status["containsSyntheticMedia"] is True
 
 
 @pytest.mark.parametrize("status, when", [

@@ -41,4 +41,4 @@ jobs:
         run: python tools/film_publish.py ${{ matrix.id }} --qc
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: "qc-${{ matrix.id }}", path: "qc/reports/${{ matrix.id }}.*", retention-days: 30, if-no-files-found: ignore}
+        with: {name: "qc-${{ matrix.id }}", path: "qc/reports/${{ matrix.id }}.*\nrenders/draft/00*.mp4", retention-days: 30, if-no-files-found: ignore}

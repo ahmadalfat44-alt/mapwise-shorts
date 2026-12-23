@@ -12,6 +12,10 @@ on:
         type: choice
         options: [short, long]
         default: short
+      topics:
+        description: "cek pesaing: daftar calon topik dipisah titik koma"
+        required: false
+        default: ""
   schedule:
     - cron: "30 2 * * 1"   # tiap Senin 09:30 WIB
 
@@ -39,9 +43,13 @@ jobs:
         env:
           TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
         run: mkdir -p config && umask 077 && printf '%s' "$TOKEN_JSON" > config/token.json
-      - if: inputs.format != 'long'
+      - if: inputs.topics
+        env:
+          TOPICS: ${{ inputs.topics }}
+        run: python tools/cek_pesaing.py "$TOPICS"
+      - if: inputs.format != 'long' && !inputs.topics
         run: python tools/research_viral.py --days "${{ inputs.days || '365' }}"
-      - if: inputs.format == 'long'
+      - if: inputs.format == 'long' && !inputs.topics
         run: python tools/research_long.py --days "${{ inputs.days || '365' }}"
       - run: rm -rf config
       - name: Commit hasil

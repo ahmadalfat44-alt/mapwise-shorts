@@ -1,0 +1,54 @@
+{
+ "id": "L004_wreck_v",
+ "duration": 10,
+ "template": "polar",
+ "samples": 16,
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "scene": "wreck",
+ "note": "3D reconstruction. The aircraft and the ice are illustrative.",
+ "sun": {
+  "azimuth": -50,
+  "elevation": 10
+ },
+ "clear": [
+  60,
+  7000
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "x": 21,
+   "y": -34,
+   "z": 15,
+   "tx": 1,
+   "ty": 2,
+   "tz": 2
+  },
+  {
+   "t": 5,
+   "x": 19,
+   "y": -23,
+   "z": 8,
+   "tx": 2,
+   "ty": 4,
+   "tz": 2
+  },
+  {
+   "t": 10,
+   "x": 15,
+   "y": -6,
+   "z": 2.6,
+   "tx": 4,
+   "ty": 7,
+   "tz": 3
+  }
+ ],
+ "lens": 26,
+ "exposure": 0.3,
+ "size": [
+  1080,
+  1920
+ ]
+}

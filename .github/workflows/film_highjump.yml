@@ -1,0 +1,89 @@
+# Rakit film L004 (prototype/highjump_1947) dari sumbernya: klip Blender + foto, peta, kartu + suara. Tanpa secret, tanpa upload.
+# Jalan saat ops/film_highjump.json berubah. Hasil: artifact film-L004.
+name: film-highjump
+on:
+  push:
+    branches: ["claude/project-thread-2exbc2"]
+    paths: ["ops/film_highjump.json"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: film-highjump-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  B: prototype/highjump_1947/film/build
+jobs:
+  frames:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        k: [0, 1, 2, 3, 4, 5]
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Klip Blender dan alat
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q pyyaml==6.0.4
+          python3 prototype/highjump_1947/film/clips.py $B/film.json $B/src
+          npm install --silent --prefix geo3d --legacy-peer-deps && npm install --silent -g playwright@1.63.0
+          playwright install --with-deps chromium > /dev/null
+      - name: Render bagian ${{ matrix.k }}
+        run: |
+          export NODE_PATH=$(npm root -g)
+          n=$(python3 -c "import json; f=json.load(open('$B/film.json')); print(round(f['duration']*f['fps']))")
+          node geo3d/record.mjs $B/film.json out/film.mp4 --page film.html --files $B/src --range $((n*${{ matrix.k }}/6)):$((n*(${{ matrix.k }}+1)/6)) --workers 4
+      - uses: actions/upload-artifact@v4
+        with: {name: "film-frames-${{ matrix.k }}", path: out/film.mp4.frames, retention-days: 1, compression-level: 0}
+  film:
+    needs: frames
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "film-frames-*", path: frames, merge-multiple: true}
+      - name: Gabungkan
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          n=$(python3 -c "import json; f=json.load(open('$B/film.json')); print(round(f['duration']*f['fps']))")
+          test "$(ls frames | wc -l)" = "$n"
+          mkdir -p hasil
+          ffmpeg -y -v error -framerate 30 -i frames/%05d.jpg -i $B/audio.m4a -c:v libx264 -preset medium -crf 19 -maxrate 24M -bufsize 48M \
+            -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -vf "scale=out_color_matrix=bt709:out_range=tv" -c:a copy -movflags +faststart hasil/L004_highjump_1947.mp4
+          cp $B/hj_en.srt $B/hj_id.srt $B/timeline.json hasil/
+      - uses: actions/upload-artifact@v4
+        with: {name: film-L004, path: hasil, retention-days: 30, compression-level: 0}
+  short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {id: 0036_highjump_13_days, k: s1}
+          - {id: 0037_highjump_bombs, k: s2}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      S: prototype/highjump_1947/film/build_${{ matrix.k }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Klip Blender dan alat
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q pyyaml==6.0.4
+          python3 prototype/highjump_1947/film/clips.py $S/film.json $B/src
+          npm install --silent --prefix geo3d --legacy-peer-deps && npm install --silent -g playwright@1.63.0
+          playwright install --with-deps chromium > /dev/null
+      - name: Render dan gabungkan
+        run: |
+          export NODE_PATH=$(npm root -g); mkdir -p hasil
+          n=$(python3 -c "import json; f=json.load(open('$S/film.json')); print(round(f['duration']*f['fps']))")
+          node geo3d/record.mjs $S/film.json out/film.mp4 --page film.html --files $B/src --size 1080x1920 --range 0:$n --workers 4 | awk 'NR%15==0'
+          test "$(ls out/film.mp4.frames | wc -l)" = "$n"
+          ffmpeg -y -v error -framerate 30 -i out/film.mp4.frames/%05d.jpg -i $S/audio.m4a -c:v libx264 -preset medium -crf 19 -maxrate 24M -bufsize 48M \
+            -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -vf "scale=out_color_matrix=bt709:out_range=tv" -c:a copy -movflags +faststart hasil/${{ matrix.id }}.mp4
+          cp $S/hj_en.srt $S/hj_id.srt $S/timeline.json hasil/
+      - uses: actions/upload-artifact@v4
+        with: {name: "film-${{ matrix.id }}", path: hasil, retention-days: 30, compression-level: 0}

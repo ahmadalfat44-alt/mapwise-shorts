@@ -36,6 +36,8 @@ def run(spec_path) -> dict:
         results.append({"group": group, "check": check, "ok": bool(ok), "value": value, "expected": expected,
                         "severity": severity})
 
+    tr = (spec.get("lang_id") or {}).get("narration") or []
+    add("subtitle", "terjemahan Indonesia per scene (lang_id.narration) untuk subtitle dua bahasa", len(tr) == len(scenes), len(tr), len(scenes))
     checks.factcheck(meta, facts_doc, add)
     checks.licensing(meta, add)
     checks.metadata(meta, add)

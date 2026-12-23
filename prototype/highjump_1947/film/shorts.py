@@ -1,0 +1,134 @@
+"""Dua Short 9:16 dari film L004. Masing-masing berhenti pada pertanyaan yang dijawab di video panjang.
+SHORTS_ROOT=$PWD python prototype/highjump_1947/film/shorts.py -> renders/hj/s1, s2 (voice, timeline.json, film.json, mix.wav)"""
+import json
+import re
+
+import numpy as np
+import soundfile as sf
+from scipy.signal import resample_poly
+
+import storyboard as B
+import sound
+import voice as V
+from mapwise import dual_subs
+
+M, FPS, BASE = sound.S, 30, V.OUT
+END = dict(s="FULL STORY", sub="on Mapwise", size=120, x=.5, y=.12, ty=.12, align="center", color="#ffc24a", subsize=46, tk=.85)
+HOT = r"nine men|white|three names|nuclear|secret|bombs|real|Nazi|get out|how far"
+# (adegan, jeda awal, [(Inggris, Indonesia, jeda)], jeda akhir)
+S1 = [
+    ("white", .15, [("Nine men are on this plane, flying along the coast of Antarctica.", "Sembilan orang ada di pesawat ini, menyusuri pantai Antarktika.", .25),
+                    ("Then everything outside turns white.", "Lalu semua di luar jendela menjadi putih.", .1)], .5),
+    ("wreck", .25, [("The plane hits the ice and breaks apart. Three men die.", "Pesawat menghantam es dan hancur. Tiga orang tewas.", .3),
+                    ("On the wing, the others paint three names. Lopez. Hendersin. Williams.", "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams.", .2)], .2),
+    ("globe", .3, [("Nobody knows where the six survivors are.", "Tidak ada yang tahu di mana enam orang yang selamat itu.", .3),
+                   ("So how did they get out?", "Jadi bagaimana mereka bisa keluar?", .2)], 2.3),
+]
+S2 = [
+    ("argus", .15, [("In 1958, America secretly exploded three nuclear weapons high above the South Atlantic.", "Tahun 1958, Amerika diam-diam meledakkan tiga senjata nuklir tinggi di atas Atlantik Selatan.", .3)], .1),
+    ("claims", .2, [("Later, a story said those bombs destroyed a secret Nazi base in Antarctica.", "Belakangan, muncul cerita bahwa bom itu menghancurkan pangkalan rahasia Nazi di Antarktika.", .2)], .4),
+    ("pieces", .15, [("The bombs were real.", "Bomnya nyata.", .3), ("And the public was not told until the next year.", "Dan publik baru diberi tahu tahun berikutnya.", .2)], .1),
+    ("map", .3, [("But how far away was that base supposed to be?", "Tapi seberapa jauh pangkalan itu seharusnya berada?", .3)], 2.4),
+]
+
+
+def caps(lines):
+    """Teks layar 2 sampai 4 kata; waktunya dibagi menurut jumlah huruf."""
+    out = []
+    for x in lines:
+        chunks, cur = [], []
+        for w in x["en"].split():
+            cur.append(w)
+            if len(cur) >= 4 or len(" ".join(cur)) >= 17 or re.search(r"[.,?]$", w):
+                chunks.append(" ".join(cur))
+                cur = []
+        if cur:
+            chunks.append(" ".join(cur))
+        total, t = sum(len(c) + 2 for c in chunks), x["t"]
+        for c in chunks:
+            d, ws = x["d"] * (len(c) + 2) / total, c.upper().split()
+            k = min(range(1, len(ws)), key=lambda i: abs(len(" ".join(ws[:i])) - len(" ".join(ws[i:])))) if len(c) > 15 and len(ws) > 1 else 0
+            out.append({"t0": round(t, 3), "t1": round(t + d, 3), "s": " ".join(ws[:k]) + "\n" + " ".join(ws[k:]) if k else c.upper().rstrip(",."), "hot": bool(re.search(HOT, c, re.I))})
+            t += d
+    return out
+
+
+def end(d, **kw):
+    return dict(END, t=[d - 2.2, d + 1], **kw)
+
+
+def visuals(name, d, ln):
+    if name == "s1":
+        return {"white": B.clip("L004_whiteout_v", xf=0),
+                "wreck": B.clip("L004_wreck_v", xf=.25),
+                "globe": B.planet([(0, -96, -66, 1.5, -8, 0), (d["globe"], B.THURSTON[0], B.THURSTON[1] - 1, .72, -20, 0)], [B.pin(B.THURSTON, .6, "Thurston Island", "Six survivors", dx=-40, dy=-110, size=52, subsize=36)], fadeOut=.3, texts=[end(d["globe"])])}
+    return {"argus": B.clip("L004_argus_v", badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", .3, 3.0, size=130, x=.5, y=.17, align="center")]),
+            "claims": B.desk([B.sheet("k3", 0, 0, -2, 1.0)], [(0, .05, .1, 2.2, 26, -8, 0), (d["claims"], 0, .2, 1.75, 20, 3, 0)], stamps=[B.st("claim", 0, ln["claims"][0] + 2.4, v=.72)], src="NO EVIDENCE OFFERED · POLAR RECORD, 2007"),
+            "pieces": B.desk([B.sheet("r3", 0, 0, 2, 1.0)], [(0, -.05, .12, 2.1, 25, 6, 0), (d["pieces"], .02, .2, 1.72, 20, -3, 0)], stamps=[B.st("real", 0, ln["pieces"][0] + .7, v=.82, w=.4)], xf=.25),
+            "map": B.planet([(0, -8, -63, 1.15, -6, 0), (d["map"], -4, -66, 1.3, -14, 0)], [B.pin((-8, -50), .3, "Closest blast", "30 August 1958", dx=50, dy=-80, size=50, subsize=36), B.pin((2, -70.5), 1.5, "Supposed base", "Claim", color=B.RED, dx=-50, dy=-90, size=50, subsize=36)], fadeOut=.3, texts=[end(d["map"])])}
+
+
+def build(name, plan):
+    out = BASE / name
+    (out / "voice").mkdir(parents=True, exist_ok=True)
+    V.OUT = out
+    t, n, S, L = 0.0, 0, [], []
+    for sid, pre, rows, post in plan:
+        a, t = t, t + pre
+        for en, idn, gap in rows:
+            d = V.say(n, en)
+            L.append({"n": n, "shot": sid, "t": round(t, 3), "d": round(d, 3), "en": en, "id": idn})
+            n, t = n + 1, t + d + gap
+        t = round((t + post) * FPS) / FPS
+        S.append({"id": sid, "a": round(a, 4), "b": round(t, 4), "chapter": None})
+    d = {s["id"]: s["b"] - s["a"] for s in S}
+    ln = {s["id"]: [x["t"] - s["a"] for x in L if x["shot"] == s["id"]] for s in S}
+    vis = visuals(name, d, ln)
+    F = {"fps": FPS, "duration": t, "capY": .70, "caps": caps(L), "subs": dual_subs.pairs(L, 72, .1), "shots": [dict(vis[s["id"]], id=s["id"], a=s["a"], b=s["b"]) for s in S]}
+    (out / "film.json").write_text(json.dumps(F, ensure_ascii=False, indent=1))
+    (out / "timeline.json").write_text(json.dumps({"fps": FPS, "duration": t, "shots": S, "lines": L}, ensure_ascii=False, indent=1))
+    mix(name, out, F, L)
+    print(name, round(t, 2), "dtk", {k: round(v, 1) for k, v in d.items()}, {k: [round(x, 1) for x in v] for k, v in ln.items()})
+
+
+def mix(name, out, F, L):
+    dur, A = F["duration"], {s["id"]: s for s in F["shots"]}
+    mus, fx, amb = M.Track(dur), M.Track(dur), M.Track(dur)
+    for i, c in enumerate(("Am", "F", "Dm", "E")):
+        mus.put(i * dur / 4 - .6, M.pad(sound.CH[c], dur / 4 + 2, 950, 1.0, 1.6), .115)
+    last, t = F["shots"][-1], .3
+    while t < last["a"] - .3:
+        k = t / last["a"]
+        mus.put(t, M.beat(), .16 + .2 * k)
+        mus.put(t + .22, M.beat(), .07 + .1 * k)
+        t += 1.1 - .3 * k
+    for i, nn in enumerate(["A4", "C5", "E5", "D5"]):
+        mus.put(last["b"] - 2.6 + i * .5, M.keys(nn, 3), .07)
+    for s in F["shots"][1:]:
+        fx.put(s["a"] - .5, M.whoosh(1.0), .13)
+    for s in F["shots"]:
+        for m in s.get("stamps", []):
+            fx.put(s["a"] + m["t"] + .12, M.stamp(), .45)
+    if name == "s1":
+        for k, g in (("white", .20), ("wreck", .15)):
+            amb.put(A[k]["a"], M.air(A[k]["b"] - A[k]["a"] + .3, 250, 2000, jet=.9 if k == "white" else 0, gust=.6), g)
+        fx.put(A["wreck"]["a"] - .1, M.boom(4), .55)
+    else:
+        for at in (1.0, 2.8, 4.6):
+            fx.put(A["argus"]["a"] + at, M.boom(4), .36)
+    bed = mus.x + amb.x + fx.x + .3 * M.reverb(fx.x + .5 * mus.x, 2.2)
+    v, duck, grid = np.zeros(bed.shape[1], np.float32), np.ones(bed.shape[1], np.float32), np.arange(bed.shape[1]) / M.SR
+    for x in L:
+        w, sr = sf.read(out / "voice" / f"{x['n']:03d}.wav", dtype="float32")
+        w = M.filt(resample_poly(w, M.SR, sr), "high", 75)
+        w *= .13 / np.sqrt(np.mean(w[np.abs(w) > .01] ** 2))
+        a = int(x["t"] * M.SR)
+        v[a:a + len(w)] += w
+        duck = np.minimum(duck, np.interp(grid, [x["t"] - .2, x["t"], x["t"] + x["d"], x["t"] + x["d"] + .4], [1, .5, .5, 1])).astype(np.float32)
+    bed *= .8 * duck * np.interp(grid, [0, .1, dur - .5, dur], [0, 1, 1, 0]).astype(np.float32)
+    sf.write(out / "mix.wav", (np.tanh((bed + v) * 1.1) / 1.1).T, M.SR, subtype="PCM_24")
+
+
+if __name__ == "__main__":
+    build("s1", S1)
+    build("s2", S2)

@@ -356,6 +356,8 @@ def caption_layer(img: Image.Image, text: str) -> tuple[Image.Image, int]:
     """Bakar subtitle; kembalikan (gambar, y bawah subtitle) untuk QC area aman."""
     img = img.copy()
     hi = None
+    if isinstance(text, tuple) and len(text) == 3:
+        return _caption_dual(img, *text)
     if isinstance(text, tuple):   # (frasa, indeks kata aktif): subtitle karaoke
         text, hi = text
     if not text:
@@ -390,6 +392,42 @@ def caption_layer(img: Image.Image, text: str) -> tuple[Image.Image, int]:
                 x += d.textlength(word, font=f) + space
                 k += 1
         y += int(size * 1.2)
+    return img, y
+
+
+def _wrap(d, text, f, width):
+    lines = [""]
+    for w in text.split():
+        trial = f"{lines[-1]} {w}".strip()
+        if lines[-1] and d.textlength(trial, font=f) > width:
+            lines.append(w)
+        else:
+            lines[-1] = trial
+    return lines
+
+
+def _caption_dual(img, en, hi, idn):
+    """Subtitle dua bahasa: Inggris di atas, terjemahan Indonesia tepat di bawahnya (permintaan pemilik 2026-12-23)."""
+    d = ImageDraw.Draw(img)
+    a, b = (46, 40) if W > H else (66, 42)
+    while True:
+        fa, fb = font("ExtraBold", a), font("Bold", b)
+        la, lb = _wrap(d, en, fa, L["cap_w"]), _wrap(d, idn, fb, min(L["cap_w"], W * .84))
+        y = CAPTION_TOP - 10
+        if y + len(la) * int(a * 1.2) + len(lb) * int(b * 1.2) < SAFE_BOTTOM - 20 or b <= 30:
+            break
+        a, b = a - 3, b - 2
+    k = 0
+    for ln in la:
+        x, space = (W - d.textlength(ln, font=fa)) / 2, d.textlength(" ", font=fa)
+        for word in ln.split():
+            d.text((x, y), word, font=fa, fill=THEME["accent"] if k == hi else "#ffffff", stroke_width=7, stroke_fill="#000000")
+            x += d.textlength(word, font=fa) + space
+            k += 1
+        y += int(a * 1.2)
+    for ln in lb:
+        d.text(((W - d.textlength(ln, font=fb)) / 2, y), ln, font=fb, fill="#ffe2a8", stroke_width=6, stroke_fill="#000000")
+        y += int(b * 1.2)
     return img, y
 
 

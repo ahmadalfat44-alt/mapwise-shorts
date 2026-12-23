@@ -1,0 +1,74 @@
+{
+ "fps": 30,
+ "duration": 24.166666666666668,
+ "shots": [
+  {
+   "id": "white",
+   "a": 0.0,
+   "b": 7.6,
+   "chapter": null
+  },
+  {
+   "id": "wreck",
+   "a": 7.6,
+   "b": 17.0333,
+   "chapter": null
+  },
+  {
+   "id": "globe",
+   "a": 17.0333,
+   "b": 24.1667,
+   "chapter": null
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "shot": "white",
+   "t": 0.15,
+   "d": 4.38,
+   "en": "Nine men are on this plane, flying along the coast of Antarctica.",
+   "id": "Sembilan orang ada di pesawat ini, menyusuri pantai Antarktika."
+  },
+  {
+   "n": 1,
+   "shot": "white",
+   "t": 4.78,
+   "d": 2.215,
+   "en": "Then everything outside turns white.",
+   "id": "Lalu semua di luar jendela menjadi putih."
+  },
+  {
+   "n": 2,
+   "shot": "wreck",
+   "t": 7.85,
+   "d": 3.636,
+   "en": "The plane hits the ice and breaks apart. Three men die.",
+   "id": "Pesawat menghantam es dan hancur. Tiga orang tewas."
+  },
+  {
+   "n": 3,
+   "shot": "wreck",
+   "t": 11.786,
+   "d": 4.85,
+   "en": "On the wing, the others paint three names. Lopez. Hendersin. Williams.",
+   "id": "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams."
+  },
+  {
+   "n": 4,
+   "shot": "globe",
+   "t": 17.333,
+   "d": 2.549,
+   "en": "Nobody knows where the six survivors are.",
+   "id": "Tidak ada yang tahu di mana enam orang yang selamat itu."
+  },
+  {
+   "n": 5,
+   "shot": "globe",
+   "t": 20.183,
+   "d": 1.488,
+   "en": "So how did they get out?",
+   "id": "Jadi bagaimana mereka bisa keluar?"
+  }
+ ]
+}

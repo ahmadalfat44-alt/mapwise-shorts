@@ -225,7 +225,49 @@ async function buildFlight(S) {
 function buildFrames(S) {
   const img = new Image(); return { image: img, async draw(t) { const i = Math.min(S.count - 1, Math.max(0, Math.round((t * (S.rate || 1) + (S.from || 0)) * S.fps))); img.src = `/files/${S.dir}/${String(i + (S.base || 0)).padStart(5, '0')}.jpg`; await img.decode(); } };
 }
-const BUILD = { desk: buildDesk, photo: buildPhoto, flight: buildFlight, frames: buildFrames };
+// ---------- globe: pin, jalur, dan jarak (aman di kutub, tempat peta Mercator tidak bisa dipakai) ----------
+const onGlobe = (lon, lat, r = 1) => { const a = lon * Math.PI / 180, b = lat * Math.PI / 180; return new THREE.Vector3(Math.cos(b) * Math.sin(a), Math.sin(b), Math.cos(b) * Math.cos(a)).multiplyScalar(r); };
+async function buildPlanet(S) {
+  const map = await tex(S.tex || 'earth.jpg'), scene = new THREE.Scene(); map.wrapS = THREE.RepeatWrapping; map.anisotropy = 8;
+  const geo = new THREE.SphereGeometry(1, 256, 160); geo.rotateY(-Math.PI / 2);          // bujur 0 menghadap +z
+  const mat = new THREE.ShaderMaterial({ uniforms: { map: { value: map }, sun: { value: onGlobe(...(S.sun || [-40, -20])) } },
+    vertexShader: 'varying vec2 v; varying vec3 n, w; void main(){ v=uv; n=normalize(position); w=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: `varying vec2 v; varying vec3 n, w; uniform sampler2D map; uniform vec3 sun;
+    void main(){ vec3 c=texture2D(map,v).rgb; float l=dot(c,vec3(.3,.59,.11)), sea=smoothstep(.0,.10,c.b-c.r)*(1.-smoothstep(.42,.56,l));
+      vec3 land=mix(vec3(.05,.075,.12),vec3(.40,.50,.64),smoothstep(.12,.95,l)), x=mix(land,vec3(.010,.028,.062)+c*.05,sea);
+      float d=.42+.75*max(0.,dot(n,normalize(sun))), rim=pow(1.-max(0.,dot(n,normalize(cameraPosition-w))),3.2);
+      gl_FragColor=vec4(x*d+vec3(.10,.30,.62)*rim*.9,1.);
+      #include <colorspace_fragment>
+    }` });
+  scene.add(new THREE.Mesh(geo, mat));
+  scene.add(new THREE.Mesh(new THREE.SphereGeometry(1.035, 128, 80), new THREE.ShaderMaterial({ side: THREE.BackSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: 'varying vec3 n, w; void main(){ n=normalize(position); w=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: 'varying vec3 n, w; void main(){ float k=pow(clamp(-dot(n,normalize(cameraPosition-w))*2.6,0.,1.),2.); gl_FragColor=vec4(vec3(.16,.42,.85)*k*.8,k); }' })));
+  const r = seeded(31), sp = []; for (let i = 0; i < 1800; i++) { const a = r() * 6.2832, y = r() * 2 - 1, q = Math.sqrt(1 - y * y); sp.push(Math.cos(a) * q * 60, y * 60, Math.sin(a) * q * 60); }
+  scene.add(new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(sp, 3)), new THREE.PointsMaterial({ color: '#9fb4d0', size: 1.3, sizeAttenuation: false, transparent: true, opacity: .55 })));
+  const arcs = (S.arcs || []).map(k => {
+    const P = k.pts.map(p => onGlobe(...p)), pts = [], N = 160, seg = P.length - 1;
+    for (let i = 0; i <= N; i++) { const u = i / N * seg, j = Math.min(seg - 1, Math.floor(u)), f = u - j, a = P[j].angleTo(P[j + 1]), q = Math.sin(a) || 1; pts.push(P[j].clone().multiplyScalar(Math.sin((1 - f) * a) / q).addScaledVector(P[j + 1], Math.sin(f * a) / q).normalize().multiplyScalar(1.003 + (k.h || 0) * Math.sin(Math.PI * i / N))); }
+    const g3 = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 320, k.w || .0028, 8), m = new THREE.Mesh(g3, new THREE.MeshBasicMaterial({ color: k.color || '#ffab2e', transparent: true })); scene.add(m); return { k, m, n: g3.index.count };
+  });
+  const cam = new THREE.PerspectiveCamera(34, W / H, .01, 100);
+  return { draw(t) {
+    const c = track(S.cam, t, { lon: 0, lat: -80, d: 2, tilt: 0, az: 0 }), o = onGlobe(c.lon, c.lat), n = o.clone(), D = Math.PI / 180;
+    const north = new THREE.Vector3(0, 1, 0).addScaledVector(n, -n.y).normalize(), east = new THREE.Vector3().crossVectors(north, n), dir = north.multiplyScalar(Math.cos(c.az * D)).addScaledVector(east, Math.sin(c.az * D));
+    cam.position.copy(o).addScaledVector(n, Math.cos(c.tilt * D) * c.d * (TALL ? 1.5 : 1)).addScaledVector(dir, -Math.sin(c.tilt * D) * c.d * (TALL ? 1.5 : 1)); cam.up.copy(dir); cam.lookAt(o); cam.updateMatrixWorld();
+    for (const { k, m, n: all } of arcs) { m.geometry.setDrawRange(0, Math.floor(all / 48 * ease(t, k.t[0], k.t[1])) * 48); m.material.opacity = k.until ? 1 - ease(t, k.until, k.until + .4) : 1; }
+    gl.toneMappingExposure = 1; gl.setClearColor('#02040a'); gl.clear(); gl.render(scene, cam); gl.setClearColor('#000000');
+  }, labels(t) {
+    for (const k of S.pins || []) {
+      const a = show(t, k.t, k.until ?? 1e9), p = onGlobe(k.lon, k.lat, 1.003); if (a <= 0 || p.clone().normalize().dot(cam.position.clone().sub(p).normalize()) < .02) continue;
+      p.project(cam); const x = (p.x + 1) / 2 * W, y = (1 - p.y) / 2 * H, col = k.color || '#ffab2e', z = (k.size || 34) * U, dx = (k.dx ?? 46) * U, dy = (k.dy ?? -46) * U; g.globalAlpha = a; g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 10 * U;
+      if (!k.bare) { const w = (t * .8 - k.t * .8) % 1; g.strokeStyle = col; g.lineWidth = 2.5 * U; g.globalAlpha = a * (1 - w); g.beginPath(); g.arc(x, y, (10 + 34 * w) * U, 0, 6.2832); g.stroke(); g.globalAlpha = a; g.fillStyle = col; g.beginPath(); g.arc(x, y, 9 * U, 0, 6.2832); g.fill(); g.beginPath(); g.moveTo(x, y); g.lineTo(x + dx * .86, y + dy * .86); g.stroke(); }
+      const al = k.bare ? 'center' : dx < 0 ? 'right' : 'left'; type(k.label, x + dx, y + dy, k.size || 34, 900, k.bare ? col : '#ffffff', .5, al); if (k.sub) type(k.sub, x + dx, y + dy + z * .82, k.subsize || 22, 500, '#cfd8e4', .3, al);
+    }
+    g.globalAlpha = 1; g.shadowBlur = 0;
+  } };
+}
+const BUILD = { desk: buildDesk, photo: buildPhoto, flight: buildFlight, frames: buildFrames, planet: buildPlanet };
 
 // ---------- komposit ----------
 const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
@@ -238,6 +280,7 @@ const built = {};
 async function layer(i, t) {
   const S = F.shots[i]; built[i] ??= await BUILD[S.type](S); await built[i].draw(t - S.a);
   g.drawImage(built[i].image || gl.domElement, 0, 0, W, H);
+  built[i].labels?.(t - S.a);
   if (built[i].focus) {                                               // fokus sempit: tepi atas dan bawah melembut
     bg.filter = `blur(${3.2 * U}px)`; bg.globalCompositeOperation = 'copy'; bg.drawImage(cv, 0, 0, bl.width, bl.height); bg.filter = 'none'; bg.globalCompositeOperation = 'destination-in';
     const f = bg.createLinearGradient(0, 0, 0, bl.height); f.addColorStop(0, 'rgba(0,0,0,1)'); f.addColorStop(.24, 'rgba(0,0,0,0)'); f.addColorStop(.78, 'rgba(0,0,0,0)'); f.addColorStop(1, 'rgba(0,0,0,1)'); bg.fillStyle = f; bg.fillRect(0, 0, bl.width, bl.height);
@@ -257,18 +300,31 @@ async function compose(t) {
   g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
   const len = S.b - S.a, dark = Math.max(S.fadeIn ? 1 - ease(u, 0, S.fadeIn) : 0, S.fadeOut ? ease(u, len - S.fadeOut, len) : 0); if (dark) { g.fillStyle = `rgba(0,0,0,${dark})`; g.fillRect(0, 0, W, H); }
   overlay(S, u, len, 1);
+  const d = (F.subs || []).find(k => t >= k.t0 && t < k.t1); if (d) subs(d);
   const c = (F.caps || []).find(k => t >= k.t0 && t < k.t1); if (c) {              // teks narasi untuk versi vertikal
     const y = H * (F.capY || .69), z = 74 * U, k = 1 + .10 * (1 - ease(t, c.t0, c.t0 + .16)); g.save(); g.translate(W / 2, y); g.scale(k, k); g.font = `900 ${z}px Inter`; g.letterSpacing = '0px'; g.wordSpacing = `${14 * U}px`; g.textAlign = 'center'; g.lineJoin = 'round';
     const rows = c.s.split('\n'); rows.forEach((r, n) => { const yy = (n - (rows.length - 1) / 2) * z * 1.14; g.strokeStyle = 'rgba(0,0,0,.92)'; g.lineWidth = 15 * U; g.strokeText(r, 0, yy); g.fillStyle = c.hot ? '#ffc24a' : '#ffffff'; g.fillText(r, 0, yy); }); g.wordSpacing = '0px'; g.restore();
   }
 }
+function subs(d) {                                                   // dua bahasa: Inggris di atas, Indonesia di bawahnya
+  g.save(); g.textAlign = 'center'; g.lineJoin = 'round'; g.letterSpacing = '0px'; g.shadowBlur = 0; const font = (w, z) => { g.font = `${w} ${z}px Inter`; };
+  if (TALL) {                                                         // Inggris sudah tampil besar lewat caps; di sini hanya terjemahannya, maksimal dua baris
+    const z = 44 * U; font(700, z); const words = d.id.split(' '), rows = ['']; for (const w of words) { const s = `${rows.at(-1)} ${w}`.trim(); if (g.measureText(s).width > 830 * U && rows.at(-1)) rows.push(w); else rows[rows.length - 1] = s; }
+    rows.forEach((r, n) => { const y = H * (F.capY || .69) + (138 + n * 54) * U; g.strokeStyle = 'rgba(0,0,0,.9)'; g.lineWidth = 10 * U; g.strokeText(r, W / 2, y); g.fillStyle = '#ffe2a8'; g.fillText(r, W / 2, y); });
+  } else {
+    const a = 46 * U, b = 40 * U, x = W / 2; font(800, a); const wa = g.measureText(d.en).width; font(600, b); const w = Math.max(wa, g.measureText(d.id).width) + 56 * U;
+    g.fillStyle = 'rgba(4,8,16,.62)'; g.beginPath(); g.roundRect(x - w / 2, H - 158 * U, w, 128 * U, 12 * U); g.fill();
+    font(800, a); g.fillStyle = '#ffffff'; g.fillText(d.en, x, H - 104 * U); font(600, b); g.fillStyle = '#ffd68a'; g.fillText(d.id, x, H - 52 * U);
+  }
+  g.restore();
+}
 function overlay(S, u, len) {
   const mX = (TALL ? 60 : 72) * U; g.shadowColor = 'rgba(0,0,0,.85)'; g.shadowBlur = 12 * U;
-  if (S.src) { g.globalAlpha = .86 * show(u, .5, len + .4); g.fillStyle = 'rgba(0,0,0,.42)'; g.shadowBlur = 0; g.font = `500 ${19 * U}px Inter`; g.letterSpacing = `${.6 * U}px`; const w = g.measureText(S.src).width, y = H - (TALL ? 310 : 52) * U; g.fillRect(W - 40 * U - w - 14 * U, y - 24 * U, w + 28 * U, 34 * U); type(S.src, W - 40 * U, y, 19, 500, '#e6ebf2', .6, 'right'); g.shadowBlur = 12 * U; }
+  if (S.src) { g.globalAlpha = .86 * show(u, .5, len + .4); g.fillStyle = 'rgba(0,0,0,.42)'; g.shadowBlur = 0; g.font = `500 ${19 * U}px Inter`; g.letterSpacing = `${.6 * U}px`; const w = g.measureText(S.src).width, y = TALL ? H - 270 * U : F.subs ? (S.badge ? 112 : 56) * U : H - 52 * U; g.fillRect(W - 40 * U - w - 14 * U, y - 24 * U, w + 28 * U, 34 * U); type(S.src, W - 40 * U, y, 19, 500, '#e6ebf2', .6, 'right'); g.shadowBlur = 12 * U; }
   if (S.badge) { g.globalAlpha = .92 * show(u, .3, len + .4); g.font = `700 ${20 * U}px Inter`; g.letterSpacing = `${2 * U}px`; const w = g.measureText(S.badge).width, y = (TALL ? 170 : 62) * U; g.shadowBlur = 0; g.fillStyle = 'rgba(8,12,20,.6)'; g.fillRect(W - 40 * U - w - 32 * U, y - 28 * U, w + 32 * U, 42 * U); g.strokeStyle = '#ffab2e'; g.lineWidth = 1.5 * U; g.strokeRect(W - 40 * U - w - 32 * U, y - 28 * U, w + 32 * U, 42 * U); type(S.badge, W - 40 * U - 15 * U, y, 20, 700, '#ffcf87', 2, 'right'); g.shadowBlur = 12 * U; }
   if (S.chapter && !TALL) { g.globalAlpha = show(u, .3, 4.2); const y = 92 * U; g.fillStyle = '#ffab2e'; g.fillRect(mX, y - 48 * U, 5 * U, 64 * U); type(`PART ${S.chapter[0]}`, mX + 24 * U, y - 26 * U, 20, 700, '#ffab2e', 4); type(S.chapter[1].toUpperCase(), mX + 24 * U, y + 14 * U, 36, 900, '#ffffff', 2); }
   for (const T of S.texts || []) {
-    const a = show(u, T.t[0], T.t[1]); if (a <= 0) continue; g.globalAlpha = a; const al = T.align || 'left', x = (T.x ?? .0375) * W, y = (TALL && T.ty != null ? T.ty : T.y ?? .86) * H, z = T.size || 60, k = 1 - ease(u, T.t[0], T.t[0] + .7);
+    const a = show(u, T.t[0], T.t[1]); if (a <= 0) continue; g.globalAlpha = a; const al = T.align || 'left', x = (T.x ?? .0375) * W, y = (TALL && T.ty != null ? T.ty : T.y ?? (F.subs ? .77 : .86)) * H, z = T.size || 60, k = 1 - ease(u, T.t[0], T.t[0] + .7);
     const sz = TALL ? z * (T.tk || .8) : z; if (T.bar) { g.fillStyle = T.bar; g.fillRect(x - 24 * U, y - sz * .82 * U, 5 * U, (sz + (T.sub ? 40 : 0)) * U * (1 - k)); }
     type(T.s, x, y + k * 14 * U, sz, T.w || 900, T.color || '#ffffff', (T.sp ?? 1) + k * 5, al); if (T.sub) type(T.sub, x, y + (sz * .32 + 26) * U + k * 14 * U, T.subsize || 25, 500, T.subcolor || '#cfd8e4', 1, al);
   }

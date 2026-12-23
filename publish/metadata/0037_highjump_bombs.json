@@ -1,0 +1,78 @@
+{
+  "id": "0037_highjump_bombs",
+  "title": "The secret bombs were real. But were they aimed at a base? #history #antarctica",
+  "description": "In 1958, the United States secretly tested three nuclear weapons high above the South Atlantic. A later story says they destroyed a hidden base in Antarctica. Researchers found no evidence for that base.\n\nSources:\n- Summerhayes & Beeching, Polar Record, 2007; Smithsonian Air & Space; south-pole.com; U.S. report DNA 6039F.\n- Wikipedia (CC BY-SA 4.0): 1946 Antarctica PBM Mariner crash; Operation Highjump.\n- Map data: Natural Earth. Scenes marked \"3D RECONSTRUCTION\" are computer made.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #antarctica #mystery",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#antarctica",
+    "#mystery"
+  ],
+  "tags": [
+    "Antarctica",
+    "Operation Highjump",
+    "Richard Byrd",
+    "1946 plane crash",
+    "U-530",
+    "Operation Argus",
+    "history documentary",
+    "conspiracy theory"
+  ],
+  "pillar": "mystery",
+  "format": "short",
+  "sources_used": [
+    "highjump_research",
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "In 1958, America secretly exploded three nuclear weapons high above the South Atlantic.",
+    "Later, a story said those bombs destroyed a secret Nazi base in Antarctica.",
+    "The bombs were real.",
+    "And the public was not told until the next year.",
+    "But how far away was that base supposed to be?"
+  ],
+  "screen_texts": [
+    "IN 1958",
+    "AMERICA SECRETLY\nEXPLODED",
+    "THREE NUCLEAR\nWEAPONS",
+    "HIGH ABOVE\nTHE SOUTH",
+    "ATLANTIC",
+    "LATER",
+    "A STORY\nSAID THOSE",
+    "BOMBS\nDESTROYED A",
+    "SECRET NAZI\nBASE IN",
+    "ANTARCTICA",
+    "THE BOMBS\nWERE REAL.",
+    "AND THE\nPUBLIC WAS",
+    "NOT TOLD\nUNTIL THE",
+    "NEXT YEAR",
+    "BUT HOW\nFAR AWAY",
+    "WAS THAT\nBASE SUPPOSED",
+    "TO BE?",
+    "1958",
+    "Closest blast",
+    "30 August 1958",
+    "Supposed base",
+    "Claim",
+    "FULL STORY",
+    "on Mapwise"
+  ],
+  "voice": "am_michael",
+  "caption_bottom_max": 1620,
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "flag_for_review": false,
+    "reason": "Pesawat, bangkai, ledakan, dan kapal selam adalah rekonstruksi 3D (berlabel di layar); suara narasi AI."
+  },
+  "status": "draft - belum diupload",
+  "derived_from": "L004_highjump_1947",
+  "localizations": {
+    "id": {
+      "title": "Bom rahasianya nyata. Tapi apakah sasarannya pangkalan? #sejarah",
+      "description": "Tahun 1958, Amerika Serikat diam-diam menguji tiga senjata nuklir tinggi di atas Atlantik Selatan. Cerita yang muncul belakangan menyebut bom itu menghancurkan pangkalan tersembunyi di Antarktika. Peneliti tidak menemukan bukti adanya pangkalan itu.\n\nSources:\n- Summerhayes & Beeching, Polar Record, 2007; Smithsonian Air & Space; south-pole.com; U.S. report DNA 6039F.\n- Wikipedia (CC BY-SA 4.0): 1946 Antarctica PBM Mariner crash; Operation Highjump.\n- Map data: Natural Earth. Scenes marked \"3D RECONSTRUCTION\" are computer made.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #antarctica #mystery"
+    }
+  }
+}

@@ -45,4 +45,4 @@ Diambil gayanya, bukan isinya:
 - Label negara besar menyala (`glow: {text, color}`) dalam warna wilayahnya; panah/diagram untuk hubungan.
 - Potongan gambar cepat di 12 detik pertama (tiap 1-3 dtk), setelah itu boleh lebih panjang.
 - Tokoh manusia muncul di momen "orang" (pakai footage Pixabay orang sungguhan, bukan figur AI).
-Pembeda Mapwise: sudut Indonesia/Asia Tenggara, narasi "kamu ada di sana", footage asli, subtitle karaoke oranye.
+Pembeda Mapwise: sudut Indonesia/Asia Tenggara, narasi "kamu ada di sana", footage asli, subtitle karaoke oranye dengan terjemahan Indonesia di bawahnya.

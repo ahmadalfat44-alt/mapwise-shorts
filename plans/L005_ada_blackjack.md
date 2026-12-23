@@ -454,7 +454,8 @@ Belum ada render.
 ## STEP 10 — Paket YouTube
 Judul cadangan: "She Was Left Alone With Polar Bears" · "The Woman Who Survived, Then Got Blamed" ·
 "4 Men Took Her North. Only She Came Home." · "Her Diary Answers What Her Accuser Claimed"
-Thumbnail: satu sosok kecil bermantel bulu dan beruang kutub besar di es, teks "WHO'S TO BLAME?".
+Thumbnail (gaya "Gambar awal", strategy/creative.md PR 27, berlaku semua video): globe 3D dengan Pulau Wrangel menyala merah,
+cincin kuning, satu subjek besar (sosok bermantel bulu), teks "WHO'S TO BLAME?". Dua Short: 1080x1920, gambar yang sama jadi 3 frame pertama.
 Deskripsi: "In 1921 Ada Blackjack joined an expedition to Wrangel Island to pay for her son's care. Here is what her diary shows, what her accuser claimed, and what is still unknown. Sources below. 3D scenes are reconstructions."
 Tag: Ada Blackjack, Wrangel Island, Arctic survival, true story, history mystery, Stefansson, documentary
 

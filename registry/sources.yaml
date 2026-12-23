@@ -103,3 +103,21 @@ terrain_tiles_aws:
   license: Per source, open licenses
   attribution_required: true
   must_contain: ["Tilezen", "SRTM", "ETOPO1", "Copernicus"]
+copernicus_dem_glo30:
+  name: Copernicus DEM GLO-30 (AWS Open Data)
+  url: https://registry.opendata.aws/copernicus-dem/
+  license: Free Copernicus DEM licence, attribution required
+  attribution_required: true
+  must_contain: ["© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"]
+highjump_navy_photos:
+  name: U.S. Navy photos of Operation Highjump, 1946-47 (U.S. National Archives, via Wikimedia Commons)
+  url: https://commons.wikimedia.org/wiki/Category:Operation_Highjump
+  license: Public domain (US government work); per file in prototype/highjump_1947/film/arsip.json
+  attribution_required: true
+  must_contain: ["U.S. Navy", "U.S. National Archives"]
+highjump_research:
+  name: Summerhayes & Beeching, Polar Record 2007; Smithsonian Air & Space; south-pole.com; DNA 6039F; Military.com
+  url: https://www.cambridge.org/core/journals/polar-record/article/abs/hitlers-antarctic-base-the-myth-and-the-reality/56465FFEA98E416F559C7F02AB20CE19
+  license: Facts and one short quotation, cited with links; no other text reused
+  attribution_required: true
+  must_contain: ["Polar Record", "Smithsonian", "DNA 6039F"]

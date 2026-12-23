@@ -1,0 +1,110 @@
+{
+  "id": "0036_highjump_13_days",
+  "facts": {
+    "jatuh": {
+      "kind": "text",
+      "display": "December 30, 1946: PBM Mariner crash, Thurston Island, 9 aboard, 3 dead",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "selamat": {
+      "kind": "text",
+      "display": "Six survivors rescued after 13 days",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "ekspedisi": {
+      "kind": "text",
+      "display": "13 ships, 33 aircraft, 4,700 men",
+      "source": "wikipedia",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "foto": {
+      "kind": "text",
+      "display": "about 70,000 aerial photographs",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "schwabenland": {
+      "kind": "text",
+      "display": "German expedition off Queen Maud Land, January 19 to February 15, 1939",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "u530": {
+      "kind": "text",
+      "display": "U-530 reached Mar del Plata on July 10, 1945",
+      "source": "wikipedia",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "u977": {
+      "kind": "text",
+      "display": "U-977 reached Mar del Plata on August 17, 1945",
+      "source": "wikipedia",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "argus": {
+      "kind": "text",
+      "display": "three nuclear tests, August 27 to September 6, 1958; public in March 1959",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "jarak": {
+      "kind": "text",
+      "display": "closest Argus test about 2,280 km from the claimed base",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "berangkat": {
+      "kind": "text",
+      "display": "expedition of 1938-39 (39 = 1939), left Hamburg December 17, 1938",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "makam": {
+      "kind": "text",
+      "display": "burial on day 7",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "jalan": {
+      "kind": "text",
+      "display": "10 miles, about 16 km, to open water",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "es": {
+      "kind": "text",
+      "display": "about 1,000 km under ice, there and back",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "sisi": {
+      "kind": "text",
+      "display": "about 3,200 km from Thurston Island to the claimed base, calculated",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    },
+    "bunger": {
+      "kind": "text",
+      "display": "Bunger Hills lakes, 1947",
+      "source": "highjump_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L004_highjump_1947.md",
+      "accessed": "2026-12-23"
+    }
+  }
+}

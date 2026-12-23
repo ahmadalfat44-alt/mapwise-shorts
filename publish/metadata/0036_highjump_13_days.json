@@ -1,0 +1,79 @@
+{
+  "id": "0036_highjump_13_days",
+  "title": "Three names were painted on this wing in Antarctica #history #antarctica",
+  "description": "On December 30, 1946, an American flying boat with nine men crashed on Thurston Island, Antarctica. Six were still alive, and nobody knew where they were.\n\nSources:\n- Summerhayes & Beeching, Polar Record, 2007; Smithsonian Air & Space; south-pole.com; U.S. report DNA 6039F.\n- Wikipedia (CC BY-SA 4.0): 1946 Antarctica PBM Mariner crash; Operation Highjump.\n- Map data: Natural Earth. Scenes marked \"3D RECONSTRUCTION\" are computer made.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #antarctica #mystery",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#antarctica",
+    "#mystery"
+  ],
+  "tags": [
+    "Antarctica",
+    "Operation Highjump",
+    "Richard Byrd",
+    "1946 plane crash",
+    "U-530",
+    "Operation Argus",
+    "history documentary",
+    "conspiracy theory"
+  ],
+  "pillar": "mystery",
+  "format": "short",
+  "sources_used": [
+    "highjump_research",
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Nine men are on this plane, flying along the coast of Antarctica.",
+    "Then everything outside turns white.",
+    "The plane hits the ice and breaks apart. Three men die.",
+    "On the wing, the others paint three names. Lopez. Hendersin. Williams.",
+    "Nobody knows where the six survivors are.",
+    "So how did they get out?"
+  ],
+  "screen_texts": [
+    "NINE MEN ARE ON",
+    "THIS PLANE",
+    "FLYING ALONG\nTHE COAST",
+    "OF ANTARCTICA",
+    "THEN EVERYTHING\nOUTSIDE",
+    "TURNS WHITE",
+    "THE PLANE\nHITS THE",
+    "ICE AND\nBREAKS APART.",
+    "THREE MEN DIE",
+    "ON THE WING",
+    "THE OTHERS\nPAINT THREE",
+    "NAMES",
+    "LOPEZ",
+    "HENDERSIN",
+    "WILLIAMS",
+    "NOBODY\nKNOWS WHERE",
+    "THE SIX\nSURVIVORS",
+    "ARE",
+    "SO HOW DID THEY",
+    "GET OUT?",
+    "Thurston Island",
+    "Six survivors",
+    "FULL STORY",
+    "on Mapwise"
+  ],
+  "voice": "am_michael",
+  "caption_bottom_max": 1620,
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "flag_for_review": false,
+    "reason": "Pesawat, bangkai, ledakan, dan kapal selam adalah rekonstruksi 3D (berlabel di layar); suara narasi AI."
+  },
+  "status": "draft - belum diupload",
+  "derived_from": "L004_highjump_1947",
+  "localizations": {
+    "id": {
+      "title": "Tiga nama dicat di sayap ini, di Antarktika #sejarah",
+      "description": "Pada 30 Desember 1946, pesawat amfibi Amerika berisi sembilan orang jatuh di Pulau Thurston, Antarktika. Enam orang masih hidup, dan tidak ada yang tahu di mana mereka.\n\nSources:\n- Summerhayes & Beeching, Polar Record, 2007; Smithsonian Air & Space; south-pole.com; U.S. report DNA 6039F.\n- Wikipedia (CC BY-SA 4.0): 1946 Antarctica PBM Mariner crash; Operation Highjump.\n- Map data: Natural Earth. Scenes marked \"3D RECONSTRUCTION\" are computer made.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #antarctica #mystery"
+    }
+  }
+}

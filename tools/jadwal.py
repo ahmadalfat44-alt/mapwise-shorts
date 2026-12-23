@@ -46,7 +46,7 @@ def parent(vid: str, meta: Path | None = None) -> str | None:
 
 
 def pick_slot(vid: str, taken: dict[str, datetime], slots: list[str], now: datetime, parent_id: str | None = None) -> datetime:
-    """Slot tayang berikutnya: hari WIB pertama yang belum punya video apa pun (slot paling malam hari itu).
+    """Slot tayang berikutnya: hari WIB pertama yang belum punya video apa pun (slot paling pagi).
     Bila SPREAD_DAYS ke depan sudah terisi semua: slot kosong pertama. Short tidak tayang sebelum video panjang induknya."""
     after = now + timedelta(hours=1)
     if parent_id in taken:
@@ -63,8 +63,7 @@ def pick_slot(vid: str, taken: dict[str, datetime], slots: list[str], now: datet
     free.sort()
     empty = [t for t in free if t.astimezone(WIB).date() not in days and t <= now + timedelta(days=SPREAD_DAYS)]
     if empty:
-        first = empty[0].astimezone(WIB).date()
-        return max(t for t in empty if t.astimezone(WIB).date() == first)
+        return empty[0]
     if not free:
         raise RuntimeError("tidak ada slot kosong 60 hari ke depan")
     return free[0]

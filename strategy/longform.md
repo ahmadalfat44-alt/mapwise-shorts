@@ -11,7 +11,7 @@ Frekuensi diubah pemilik 22 Des 2026: 1 naskah video panjang per 48 jam (strateg
   L003 dan L004 tetap 270-390 dtk). Sekitar 1.250-1.450 kata narasi (Kokoro af_heart, ~150 kata/menit).
 - Spec di `scripts/approved/L<NNN>_<slug>.yaml` dengan `format: long` dan `anim: true`. Contoh lengkap: `L002_chile_long.yaml`.
 - Workflow `long` (tiap hari 15:00 WIB) membangun 1 video dari antrean, QC, upload; tayang publik di slot
-  `long_public_slots_utc` (22:00 WIB). Tanpa spec baru di antrean, hari itu tidak ada video panjang.
+  `long_public_slots_utc` (07:00 WIB). Tanpa spec baru di antrean, hari itu tidak ada video panjang.
 - 6-8 bab (`chapter:`), tiap bab 60-90 dtk. Bab pertama "Intro": hook pertanyaan + kejutan visual + janji jawaban.
 - Penutup: rangkuman per poin, lalu satu ajakan subscribe yang menyebut alasan konkret (cerita berikutnya). Jangan menjanjikan video tiap hari.
 

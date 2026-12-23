@@ -43,7 +43,8 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
 
 ## Tiap hari ada tayangan (keputusan pemilik 2026-12-23)
 - Tiap hari (WIB) minimal satu video tayang, panjang atau Short. Satu paket (1 video panjang + 2 Short) disebar ke 3 hari:
-  video panjang 22:00, lalu tiap Short 20:00 di hari berikutnya. Bila 7 hari ke depan sudah terisi, baru dua video sehari.
+  video panjang, lalu tiap Short di hari berikutnya, semuanya 07:00 WIB (pemilik, 23 Des: "jadwal tayang nya pagi aja").
+  Video harus sudah terunggah malam sebelumnya. Bila 7 hari ke depan sudah terisi, baru dua video sehari.
 - Ini menggantikan "2 Short per hari di 07:00 & 20:00" dan "slot kosong itu normal". Bentrok jadwal diatur tanpa bertanya ke pemilik.
 - "Izin tayang" tetap wajib. Hari yang terancam kosong diselesaikan dengan meminta izin lebih awal, bukan dengan melewatinya.
 - Alat: `python tools/jadwal.py` (kalender 7 hari). Workflow produce: input `kalender` (cek ke YouTube), `geser` (pindahkan jadwal).

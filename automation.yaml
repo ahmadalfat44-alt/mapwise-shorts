@@ -6,7 +6,8 @@ auto_approve_private: true
 
 # Keputusan pemilik 2026-12-20T02:12:34Z: "Kedepan nya gua mau lu punya jadwal sendiri buat post tanpa perlu izin gua".
 # auto_public_schedule: video yang QC-nya 0 gagal DAN 0 peringatan, tanpa .sensitive_ok, diupload privat dengan
-# jadwal tayang (publishAt): YouTube sendiri yang membuatnya PUBLIK pada slot berikutnya. Satu video per slot.
+# jadwal tayang (publishAt): YouTube sendiri yang membuatnya PUBLIK. Harinya dipilih tools/jadwal.py: hari kosong dulu,
+# supaya tiap hari ada tayangan (keputusan pemilik 2026-12-23).
 # Matikan dengan false: upload kembali privat biasa. Jadwal yang sudah dibuat bisa dibatalkan di YouTube Studio.
 # Diubah pemilik 2026-12-22: tiap video butuh izin pemilik lebih dulu (baris "Izin tayang:" di plans/<id>.md).
 auto_public_schedule: true

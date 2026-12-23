@@ -25,7 +25,7 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
 
 ## Jadwal penulis & status naskah (keputusan pemilik 2026-12-22, menggantikan target 1 video panjang per hari)
 - 1 naskah video panjang baru per 48 jam, dipotong jadi 2 Short. Siklus pertama 24 Des 2026 (tugas sekali jalan 08:30 WIB),
-  lalu 11:17 WIB tiap 48 jam mulai 26 Des. Jadwal build dan tayang tidak berubah; slot tanpa video dilewati.
+  lalu 11:17 WIB tiap 48 jam mulai 26 Des. Jadwal tayang: lihat "Tiap hari ada tayangan".
 - Prioritas tema: misteri geografis, fenomena dunia, lokasi tersembunyi, fakta geografis menarik; di dalam fokus topik di atas.
 - Ide harus baru: tidak sama dengan plans/, scripts/approved/, publish/, strategy/ideas.yaml (status used), atau PR terbuka.
 - Baris "Status:" di plans/<id>.md: IDEA -> RESEARCH -> SCRIPT READY -> REVIEW -> SIAP PRODUKSI (= APPROVED) -> PRODUCTION.
@@ -38,16 +38,23 @@ narasi kontroversial, 8 misteri ilmiah & fenomena tak terjelaskan.
 - Urutan: rencana disetujui -> uji build test_only di branch (bukan main) -> pemilik menonton videonya -> pemilik setuju ->
   isi "Izin tayang:" di plans/<id>.md. Tanpa baris itu mesin tidak membuat, mengunggah, atau menjadwalkan video dari antrean.
 - Tiap Short potongan butuh baris "Izin tayang:" sendiri di rencananya; izin video panjang tidak menular ke Short.
-- Hanya diisi setelah pemilik menonton dan menyetujui. Slot kosong karena belum disetujui itu normal.
+- Hanya diisi setelah pemilik menonton dan menyetujui.
 - Tidak berlaku mundur: Tunguska (0033) dan U-2 (L003 dan 2 Short-nya) sudah disetujui 2026-12-22.
+
+## Tiap hari ada tayangan (keputusan pemilik 2026-12-23)
+- Tiap hari (WIB) minimal satu video tayang, panjang atau Short. Satu paket (1 video panjang + 2 Short) disebar ke 3 hari:
+  video panjang 22:00, lalu tiap Short 20:00 di hari berikutnya. Bila 7 hari ke depan sudah terisi, baru dua video sehari.
+- Ini menggantikan "2 Short per hari di 07:00 & 20:00" dan "slot kosong itu normal". Bentrok jadwal diatur tanpa bertanya ke pemilik.
+- "Izin tayang" tetap wajib. Hari yang terancam kosong diselesaikan dengan meminta izin lebih awal, bukan dengan melewatinya.
+- Alat: `python tools/jadwal.py` (kalender 7 hari). Workflow produce: input `kalender` (cek ke YouTube), `geser` (pindahkan jadwal).
 
 ## Short dari video panjang (keputusan pemilik 2026-12-22: potongan video panjang jadi Short)
 - Urutan wajib: video panjang dibuat DULU, lalu 2 Short potongannya yang memancing rasa penasaran ke video panjang.
-  Kedua Short itu mengisi 2 slot harian (07:00 & 20:00 WIB). Tidak ada lagi Short mandiri; tugas harian Penulis Naskah
+  Kedua Short tayang di dua hari setelah video panjangnya (lihat "Tiap hari ada tayangan"). Tidak ada lagi Short mandiri; tugas harian Penulis Naskah
   dimatikan 2026-12-22.
 - Jalur video panjang membuat Short potongan sebagai spec biasa scripts/approved/<nnnn>_<slug>.yaml (id angka, bukan L)
   dengan `derived_from: <id video panjang>`, 20-27 dtk, lang_id, footage dari rencana induk.
 - Rencananya plans/<nnnn>_<slug>.md cukup berisi "Status: SIAP PRODUKSI" dan baris
   "Rencana induk: plans/<id video panjang>.md" (rencana induk harus SIAP PRODUKSI), plus baris "Izin tayang:" sendiri,
   catatan potongan & paket YouTube Short.
-- Antrean, jadwal 07:00/20:00 WIB, dan QC sama dengan Short lain.
+- Antrean, jadwal, dan QC sama dengan Short lain.

@@ -67,6 +67,10 @@ def run() -> dict:
             channel[key] = _rows(ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, **kw).execute())
         except Exception as e:  # noqa: BLE001
             channel[key + "_error"] = _err(e)
+    try:   # jumlah saat ini, tidak telat 24-72 jam seperti Analytics
+        channel["statistics"] = yt.channels().list(part="statistics", mine=True).execute()["items"][0]["statistics"]
+    except Exception as e:  # noqa: BLE001
+        channel["statistics_error"] = _err(e)
     s = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "end": end, "channel": channel, "videos": videos}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{end}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
@@ -75,6 +79,7 @@ def run() -> dict:
 
 if __name__ == "__main__":
     s = run()
+    print("SUBSCRIBER", s["channel"].get("statistics", {}).get("subscriberCount"))
     for v in s["videos"]:
         t = v.get("totals", {})
         print(v["id"], t.get("views"), t.get("engagedViews"), t.get("averageViewDuration"), t.get("averageViewPercentage"),

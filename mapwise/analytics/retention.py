@@ -62,7 +62,9 @@ def run() -> dict:
     channel = {}
     start = min((v["publishedAt"][:10] for v in videos), default=end)
     for key, kw in (("days", dict(metrics="views,engagedViews,averageViewPercentage,subscribersGained", dimensions="day", sort="day")),
-                    ("days_by_type", dict(metrics="views,engagedViews", dimensions="day,insightTrafficSourceType", sort="day"))):
+                    ("days_by_type", dict(metrics="views,engagedViews", dimensions="day,insightTrafficSourceType", sort="day")),
+                    ("countries", dict(metrics="views,engagedViews,averageViewPercentage,subscribersGained", dimensions="country",
+                                       sort="-views", maxResults=25))):
         try:
             channel[key] = _rows(ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, **kw).execute())
         except Exception as e:  # noqa: BLE001

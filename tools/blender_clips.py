@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "blender3d"))
 import scene_spec  # noqa: E402
 
 CLIP = re.compile(r"blender3d/out/([\w-]+)\.mp4")
-MIN_SCENES, MAX_SECONDS = 3, 45
+MIN_SCENES, MAX_SCENES, MAX_SECONDS = 6, 10, 90   # keputusan pemilik 2026-12-23: "Gunakan blender lebih banyak lagi", "Ubah sekarang"
 SEC_PER_WORD = .4        # suara Kokoro sekitar 150 kata per menit
 
 
@@ -54,6 +54,8 @@ def problems(spec: dict) -> list[str]:
     names, out, total = scenes_of(spec), [], 0.0
     if len(names) < MIN_SCENES:
         out.append(f"butuh minimal {MIN_SCENES} adegan Blender berbeda, baru ada {len(names)}")
+    if len(names) > MAX_SCENES:
+        out.append(f"maksimal {MAX_SCENES} adegan Blender, ada {len(names)}")
     if not at or at[0] > 1:
         out.append("adegan Blender pertama harus di pembuka (scene 1 atau 2)")
     if not at or at[-1] < len(sc) / 2:

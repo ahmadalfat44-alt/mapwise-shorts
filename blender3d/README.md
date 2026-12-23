@@ -1,14 +1,14 @@
 # blender3d: adegan 3D dari storyboard JSON
 
 Mesin visual tambahan untuk adegan utama yang pendek (maksimal 15 detik). Peta datar, label, dan grafis tetap memakai
-mesin lama. Folder ini **belum dipanggil pipeline produksi**.
+mesin lama. Dipakai workflow `long` untuk klip video panjang (`tools/blender_clips.py`).
 
     pip install -r blender3d/requirements.txt          # Python 3.13, Blender 5.2 LTS sebagai modul
     python blender3d/render.py blender3d/scenes/B001_globe.json /tmp/cek --stills 0,75,149 --scale 50
     python blender3d/render.py blender3d/scenes/B001_globe.json /tmp/frames
     python blender3d/qc.py blender3d/scenes/B001_globe.json /tmp/frames /tmp/hasil
 
-Di GitHub Actions: workflow `blender-render`, frame dibagi ke maksimal 8 server, hasilnya artifact. Atur lewat
+Di GitHub Actions: workflow `blender-render`, frame dibagi per 60 dan dikerjakan maksimal 14 server bersamaan, hasilnya artifact. Atur lewat
 `ops/blender_render.json`; isi `film` dengan id spec uji `T...` untuk langsung menggabungkannya dengan suara, subtitle, dan
 peta Mapwise. Klip masuk sebagai scene `footage` dengan `media: {source: local, path: blender3d/out/<id>.mp4}`, dan durasinya
 harus lebih panjang dari narasinya.

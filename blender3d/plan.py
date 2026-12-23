@@ -8,8 +8,9 @@ from pathlib import Path
 import scene_spec as sp
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_SCENES = 6
-MAX_SHARDS = 8        # sisakan server untuk produksi harian (batas akun gratis: 20 bersamaan)
+MAX_SCENES = 10       # sama dengan tools/blender_clips.py
+MAX_SHARDS = 14       # server bersamaan; sisakan untuk produksi harian (batas akun gratis: 20 bersamaan)
+CHUNK = 60            # frame per pekerjaan: potongan kecil supaya server yang selesai cepat langsung mengambil sisa adegan berat
 
 
 def make(cfg: dict) -> dict:
@@ -19,13 +20,9 @@ def make(cfg: dict) -> dict:
     if film and not re.fullmatch(r"T[\w-]+", film):
         raise ValueError("film: hanya spec uji berawalan T")
     n = {x: sp.n_frames(sp.load(ROOT / "blender3d/scenes" / f"{x}.json")) for x in scenes}
-    total, k = sum(n.values()), max(len(scenes), min(MAX_SHARDS, int(cfg.get("shards", MAX_SHARDS))))
-    # satu server per adegan, sisanya ke adegan dengan beban per server terbesar
-    share = dict.fromkeys(scenes, 1)
-    for _ in range(min(k, total) - len(scenes)):
-        share[max(scenes, key=lambda x: n[x] / share[x])] += 1
-    m = [{"scene": x, "from": a, "to": b} for x in scenes for a, b in sp.shards(n[x], share[x])]
-    return {"scenes": json.dumps(scenes), "matrix": json.dumps(m), "film": film}
+    m = [{"scene": x, "from": a, "to": b} for x in scenes for a, b in sp.shards(n[x], -(-n[x] // CHUNK))]
+    parallel = max(1, min(MAX_SHARDS, int(cfg.get("shards") or MAX_SHARDS)))
+    return {"scenes": json.dumps(scenes), "matrix": json.dumps(m), "parallel": parallel, "film": film}
 
 
 if __name__ == "__main__":

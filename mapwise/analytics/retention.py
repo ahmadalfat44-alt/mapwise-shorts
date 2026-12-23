@@ -31,6 +31,7 @@ def one(ya, vid: str, start: str, end: str) -> dict:
         ("traffic", dict(metrics="views,engagedViews,averageViewPercentage", dimensions="insightTrafficSourceType",
                          sort="-views")),
         ("days", dict(metrics="views,engagedViews", dimensions="day", sort="day")),
+        ("countries", dict(metrics="views,engagedViews,averageViewPercentage", dimensions="country", sort="-views", maxResults=10)),
     ):
         try:
             rows = _rows(ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, filters=f, **kw).execute())

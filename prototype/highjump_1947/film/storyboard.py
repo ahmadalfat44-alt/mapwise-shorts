@@ -5,7 +5,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "blender3d"))
+sys.path[:0] = [str(ROOT / "blender3d"), str(ROOT / "tools")]
+import dual_subs  # noqa: E402
 import scene_spec  # noqa: E402
 
 B = ROOT / "renders/hj"
@@ -83,17 +84,17 @@ V = {
     "pieces": desk([sheet("r1", -1.5, 0, 2), sheet("r2", 0, .05, -2), sheet("r3", 1.5, -.02, 3)], [(0, 0, 0, 3.7, 34, 0, 0), (L["pieces"][1] + .3, -1.4, 0, 1.75, 27, -4, 0), (L["pieces"][2] + .3, 0, .02, 1.75, 27, 0, 0), (L["pieces"][3] + .3, 1.45, 0, 1.7, 27, 4, 0), (D["pieces"], 1.5, .02, 1.5, 25, 6, 0)],
                    stamps=[st("real", 0, L["pieces"][1] + .9, v=.82, w=.4), st("real", 1, L["pieces"][2] + 1.0, v=.82, w=.4), st("real", 2, L["pieces"][3] + .7, v=.82, w=.4)]),
     "argus": clip("L004_argus", texts=[text("OPERATION ARGUS, 1958", 4.6, D["argus"], size=62, bar=GOLD, sub="Secret until March 1959")], src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F"),
-    "argus_map": planet([(0, -10, -46, 1.2, 0, 0), (D["argus_map"], -4, -58, 1.45, -18, 0)], [pin((-12, -38), .2, "27 August", dx=-60, dy=-30, size=28), pin((-8, -50), .5, "30 August", dx=60, dy=-24, size=28), pin((-10, -50), .8, "6 September", dx=-60, dy=30, size=28), pin((2, -70.5), 1.6, "Supposed base area", "Claim", color=RED, dx=60, dy=70), {**pin((-1, -60), 4.2, "2,280 KM", color="#ffcf87", bare=True, dx=130, dy=0, size=52)}],
+    "argus_map": planet([(0, -10, -46, 1.2, 0, 0), (D["argus_map"], -4, -58, 1.45, -18, 0)], [pin((-12, -38), .2, "27 August", dx=-60, dy=-30, size=28), pin((-8, -50), .5, "30 August", dx=60, dy=-24, size=28), pin((-10, -50), .8, "6 September", dx=-60, dy=30, size=28), pin((2, -70.5), 1.6, "Supposed base area", "Claim", color=RED, dx=60, dy=-70), {**pin((-1, -60), 4.2, "2,280 KM", color="#ffcf87", bare=True, dx=130, dy=0, size=52)}],
                         [{"pts": [(-8, -50), (2, -70.5)], "t": [2.6, 5.0], "color": GOLD, "w": .004}], src="DISTANCE: POLAR RECORD, 2007"),
     "coast": planet([(0, 2, -62, 1.2, -10, 0), (D["coast"], 4, -70, .62, -30, 0)], [pin((-4, -69.4), .8, "19 January 1939", "Arrives", dx=-50, dy=-70), pin((12, -69.4), 2.2, "15 February 1939", "Leaves", dx=50, dy=-60), {**pin((4, -74), L["coast"][2], "NO BASE PLAN FOUND", color=GREEN, bare=True, dx=0, dy=20, size=46)}],
                     [{"pts": [(-4, -69.4), (4, -69.2), (12, -69.2)], "t": [.9, 3.6], "color": BLUE, "w": .003}], src="SCHEMATIC · POLAR RECORD, 2007"),
     "under_ice": clip("L004_under_ice", texts=[text("ABOUT 1,000 KM UNDER ICE", L["under_ice"][1] + 2.4, L["under_ice"][2], size=58, bar=GOLD, sub="To the coast and back, for U-530"), text("\"physically impossible\"", L["under_ice"][2] + .2, D["under_ice"], size=70, x=.5, y=.5, align="center", w=700)], src="SUMMERHAYES & BEECHING, POLAR RECORD, 2007"),
-    "twosides": planet([(0, -99, -72, .8, 30, 0), (L["twosides"][3], -99, -73, .8, 28, 0), (L["twosides"][4] + 1.4, -45, -84, 1.55, 6, 0), (D["twosides"], -45, -85, 1.5, 4, 4)], [pin(THURSTON, L["twosides"][1] + .2, "LeBlanc's plane", "Thurston Island", dx=60, dy=-60), pin(QML, L["twosides"][4] + .1, "Supposed base", "Claim", color=RED, dx=60, dy=-50), {**pin((-45, -84), L["twosides"][5] + .2, "3,200 KM", color="#ffcf87", bare=True, dx=0, dy=-26, size=64)}],
+    "twosides": planet([(0, -99, -72, .8, 30, 0), (L["twosides"][3], -99, -73, .8, 28, 0), (L["twosides"][4] + 1.4, -45, -84, 1.55, 6, 0), (D["twosides"], -45, -85, 1.5, 4, 4)], [pin(THURSTON, L["twosides"][1] + .2, "LeBlanc's plane", "Thurston Island", dx=60, dy=-60), pin(QML, L["twosides"][4] + .1, "Supposed base", "Claim", color=RED, dx=60, dy=-50), {**pin((-45, -84), L["twosides"][5] + .2, "3,200 KM", color="#ffcf87", bare=True, dx=0, dy=70, size=64)}],
                        [{"pts": [THURSTON, QML], "t": [L["twosides"][4], L["twosides"][5] + .8], "color": GOLD, "w": .005, "h": .05}], src="STRAIGHT-LINE DISTANCE, CALCULATED BY MAPWISE"),
     "quote": desk([sheet("b1", -.8, 0, -2), sheet("b2", .8, .05, 3, slide=L["quote"][2] - .3)], [(0, -.8, -.4, 1.9, 34, -10, 0), (L["quote"][1], -.78, .02, 1.45, 26, -2, 0), (L["quote"][2] + .8, .7, .02, 1.5, 26, 4, 0), (D["quote"], .1, .0, 2.7, 32, 0, 0)],
                   [dict(x0=.055, x1=.62, y=.415, h=.07, t=L["quote"][1] + .4, dur=1.0), dict(x0=.055, x1=.36, y=.517, h=.07, t=L["quote"][1] + 1.4, dur=.6), dict(x0=.055, x1=.56, y=.314, h=.07, t=L["quote"][2] + 1.2, dur=.8, sheet=1, color="#ff9a5a")], src="EL MERCURIO INTERVIEW, TRANSLATED IN POLAR RECORD, 2007"),
     "bunger": planet([(0, 95, -52, 1.6, 0, 0), (D["bunger"], 100, -66.5, .5, -32, 0)], [pin((100.75, -66.28), 2.6, "Bunger Hills", "Ice-free lakes, 1947", dx=60, dy=-60)], texts=[text("VERIFIED", 4.6, D["bunger"], size=70, bar=GREEN, color=GREEN, sub="One \"lake\" was an arm of the sea")]),
-    "u530": planet([(0, -25, 25, 2.5, 8, 0), (D["u530"], -45, -20, 1.8, 20, 0)], [pin((8, 58), .4, "Norway", "Spring 1945", dx=50, dy=-40, until=6), pin((-57.5, -38), 5.0, "Mar del Plata", "10 July 1945", dx=60, dy=-50)], [{"pts": [(5, 58), (-16, 50), (-27, 15), (-29, -10), (-38, -27), (-57.5, -38)], "t": [.4, 6.5], "color": RED, "w": .004}],
+    "u530": planet([(0, -25, 25, 2.5, 8, 0), (D["u530"], -45, -32, 1.8, 20, 0)], [pin((8, 58), .4, "Norway", "Spring 1945", dx=50, dy=-40, until=6), pin((-57.5, -38), 5.0, "Mar del Plata", "10 July 1945", dx=60, dy=-50)], [{"pts": [(5, 58), (-16, 50), (-27, 15), (-29, -10), (-38, -27), (-57.5, -38)], "t": [.4, 6.5], "color": RED, "w": .004}],
                    src="APPROXIMATE ROUTE", texts=[text("UNEXPLAINED", 2.2, D["u530"], size=70, bar=GOLD, color=GOLD, sub="No logbook, no explanation for the delay")]),
     "empty": clip("L004_empty", badge="REAL TERRAIN, 3D", src="QUEEN MAUD LAND · CONTAINS MODIFIED COPERNICUS SENTINEL DATA 2024 · COPERNICUS DEM", texts=[text("THE BASE: NO EVIDENCE", L["empty"][3] + .2, D["empty"], size=76, bar=RED)]),
     "rescue": photo("camera", [(0, .5, .5, 1.1, 0, .01, 0), (D["rescue"], .32, .5, 1.5, .14, -.02, 0)], src="A NAVY PHOTOGRAPHER ON THE EXPEDITION · U.S. NAVY PHOTO", texts=[text("DAY 13", L["rescue"][1], D["rescue"], size=96, bar=GOLD)]),
@@ -112,7 +113,7 @@ def main():
             part += 1
             v["chapter"] = [part, s["chapter"]]
         shots.append(v)
-    (B / "film.json").write_text(json.dumps({"fps": T["fps"], "duration": T["duration"], "shots": shots}, ensure_ascii=False, indent=1))
+    (B / "film.json").write_text(json.dumps({"fps": T["fps"], "duration": T["duration"], "subs": dual_subs.pairs(T["lines"]), "shots": shots}, ensure_ascii=False, indent=1))
     print(len(shots), "shot,", T["duration"], "dtk")
 
 

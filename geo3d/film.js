@@ -300,18 +300,31 @@ async function compose(t) {
   g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
   const len = S.b - S.a, dark = Math.max(S.fadeIn ? 1 - ease(u, 0, S.fadeIn) : 0, S.fadeOut ? ease(u, len - S.fadeOut, len) : 0); if (dark) { g.fillStyle = `rgba(0,0,0,${dark})`; g.fillRect(0, 0, W, H); }
   overlay(S, u, len, 1);
+  const d = (F.subs || []).find(k => t >= k.t0 && t < k.t1); if (d) subs(d);
   const c = (F.caps || []).find(k => t >= k.t0 && t < k.t1); if (c) {              // teks narasi untuk versi vertikal
     const y = H * (F.capY || .69), z = 74 * U, k = 1 + .10 * (1 - ease(t, c.t0, c.t0 + .16)); g.save(); g.translate(W / 2, y); g.scale(k, k); g.font = `900 ${z}px Inter`; g.letterSpacing = '0px'; g.wordSpacing = `${14 * U}px`; g.textAlign = 'center'; g.lineJoin = 'round';
     const rows = c.s.split('\n'); rows.forEach((r, n) => { const yy = (n - (rows.length - 1) / 2) * z * 1.14; g.strokeStyle = 'rgba(0,0,0,.92)'; g.lineWidth = 15 * U; g.strokeText(r, 0, yy); g.fillStyle = c.hot ? '#ffc24a' : '#ffffff'; g.fillText(r, 0, yy); }); g.wordSpacing = '0px'; g.restore();
   }
 }
+function subs(d) {                                                   // dua bahasa: Inggris di atas, Indonesia di bawahnya
+  g.save(); g.textAlign = 'center'; g.lineJoin = 'round'; g.letterSpacing = '0px'; g.shadowBlur = 0; const font = (w, z) => { g.font = `${w} ${z}px Inter`; };
+  if (TALL) {                                                         // Inggris sudah tampil besar lewat caps; di sini hanya terjemahannya, maksimal dua baris
+    const z = 44 * U; font(700, z); const words = d.id.split(' '), rows = ['']; for (const w of words) { const s = `${rows.at(-1)} ${w}`.trim(); if (g.measureText(s).width > 830 * U && rows.at(-1)) rows.push(w); else rows[rows.length - 1] = s; }
+    rows.forEach((r, n) => { const y = H * (F.capY || .69) + (138 + n * 54) * U; g.strokeStyle = 'rgba(0,0,0,.9)'; g.lineWidth = 10 * U; g.strokeText(r, W / 2, y); g.fillStyle = '#ffe2a8'; g.fillText(r, W / 2, y); });
+  } else {
+    const a = 46 * U, b = 40 * U, x = W / 2; font(800, a); const wa = g.measureText(d.en).width; font(600, b); const w = Math.max(wa, g.measureText(d.id).width) + 56 * U;
+    g.fillStyle = 'rgba(4,8,16,.62)'; g.beginPath(); g.roundRect(x - w / 2, H - 158 * U, w, 128 * U, 12 * U); g.fill();
+    font(800, a); g.fillStyle = '#ffffff'; g.fillText(d.en, x, H - 104 * U); font(600, b); g.fillStyle = '#ffd68a'; g.fillText(d.id, x, H - 52 * U);
+  }
+  g.restore();
+}
 function overlay(S, u, len) {
   const mX = (TALL ? 60 : 72) * U; g.shadowColor = 'rgba(0,0,0,.85)'; g.shadowBlur = 12 * U;
-  if (S.src) { g.globalAlpha = .86 * show(u, .5, len + .4); g.fillStyle = 'rgba(0,0,0,.42)'; g.shadowBlur = 0; g.font = `500 ${19 * U}px Inter`; g.letterSpacing = `${.6 * U}px`; const w = g.measureText(S.src).width, y = H - (TALL ? 310 : 52) * U; g.fillRect(W - 40 * U - w - 14 * U, y - 24 * U, w + 28 * U, 34 * U); type(S.src, W - 40 * U, y, 19, 500, '#e6ebf2', .6, 'right'); g.shadowBlur = 12 * U; }
+  if (S.src) { g.globalAlpha = .86 * show(u, .5, len + .4); g.fillStyle = 'rgba(0,0,0,.42)'; g.shadowBlur = 0; g.font = `500 ${19 * U}px Inter`; g.letterSpacing = `${.6 * U}px`; const w = g.measureText(S.src).width, y = TALL ? H - 270 * U : F.subs ? (S.badge ? 112 : 56) * U : H - 52 * U; g.fillRect(W - 40 * U - w - 14 * U, y - 24 * U, w + 28 * U, 34 * U); type(S.src, W - 40 * U, y, 19, 500, '#e6ebf2', .6, 'right'); g.shadowBlur = 12 * U; }
   if (S.badge) { g.globalAlpha = .92 * show(u, .3, len + .4); g.font = `700 ${20 * U}px Inter`; g.letterSpacing = `${2 * U}px`; const w = g.measureText(S.badge).width, y = (TALL ? 170 : 62) * U; g.shadowBlur = 0; g.fillStyle = 'rgba(8,12,20,.6)'; g.fillRect(W - 40 * U - w - 32 * U, y - 28 * U, w + 32 * U, 42 * U); g.strokeStyle = '#ffab2e'; g.lineWidth = 1.5 * U; g.strokeRect(W - 40 * U - w - 32 * U, y - 28 * U, w + 32 * U, 42 * U); type(S.badge, W - 40 * U - 15 * U, y, 20, 700, '#ffcf87', 2, 'right'); g.shadowBlur = 12 * U; }
   if (S.chapter && !TALL) { g.globalAlpha = show(u, .3, 4.2); const y = 92 * U; g.fillStyle = '#ffab2e'; g.fillRect(mX, y - 48 * U, 5 * U, 64 * U); type(`PART ${S.chapter[0]}`, mX + 24 * U, y - 26 * U, 20, 700, '#ffab2e', 4); type(S.chapter[1].toUpperCase(), mX + 24 * U, y + 14 * U, 36, 900, '#ffffff', 2); }
   for (const T of S.texts || []) {
-    const a = show(u, T.t[0], T.t[1]); if (a <= 0) continue; g.globalAlpha = a; const al = T.align || 'left', x = (T.x ?? .0375) * W, y = (TALL && T.ty != null ? T.ty : T.y ?? .86) * H, z = T.size || 60, k = 1 - ease(u, T.t[0], T.t[0] + .7);
+    const a = show(u, T.t[0], T.t[1]); if (a <= 0) continue; g.globalAlpha = a; const al = T.align || 'left', x = (T.x ?? .0375) * W, y = (TALL && T.ty != null ? T.ty : T.y ?? (F.subs ? .77 : .86)) * H, z = T.size || 60, k = 1 - ease(u, T.t[0], T.t[0] + .7);
     const sz = TALL ? z * (T.tk || .8) : z; if (T.bar) { g.fillStyle = T.bar; g.fillRect(x - 24 * U, y - sz * .82 * U, 5 * U, (sz + (T.sub ? 40 : 0)) * U * (1 - k)); }
     type(T.s, x, y + k * 14 * U, sz, T.w || 900, T.color || '#ffffff', (T.sp ?? 1) + k * 5, al); if (T.sub) type(T.sub, x, y + (sz * .32 + 26) * U + k * 14 * U, T.subsize || 25, 500, T.subcolor || '#cfd8e4', 1, al);
   }

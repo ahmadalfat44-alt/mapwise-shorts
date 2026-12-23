@@ -225,7 +225,49 @@ async function buildFlight(S) {
 function buildFrames(S) {
   const img = new Image(); return { image: img, async draw(t) { const i = Math.min(S.count - 1, Math.max(0, Math.round((t * (S.rate || 1) + (S.from || 0)) * S.fps))); img.src = `/files/${S.dir}/${String(i + (S.base || 0)).padStart(5, '0')}.jpg`; await img.decode(); } };
 }
-const BUILD = { desk: buildDesk, photo: buildPhoto, flight: buildFlight, frames: buildFrames };
+// ---------- globe: pin, jalur, dan jarak (aman di kutub, tempat peta Mercator tidak bisa dipakai) ----------
+const onGlobe = (lon, lat, r = 1) => { const a = lon * Math.PI / 180, b = lat * Math.PI / 180; return new THREE.Vector3(Math.cos(b) * Math.sin(a), Math.sin(b), Math.cos(b) * Math.cos(a)).multiplyScalar(r); };
+async function buildPlanet(S) {
+  const map = await tex(S.tex || 'earth.jpg'), scene = new THREE.Scene(); map.wrapS = THREE.RepeatWrapping; map.anisotropy = 8;
+  const geo = new THREE.SphereGeometry(1, 256, 160); geo.rotateY(-Math.PI / 2);          // bujur 0 menghadap +z
+  const mat = new THREE.ShaderMaterial({ uniforms: { map: { value: map }, sun: { value: onGlobe(...(S.sun || [-40, -20])) } },
+    vertexShader: 'varying vec2 v; varying vec3 n, w; void main(){ v=uv; n=normalize(position); w=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: `varying vec2 v; varying vec3 n, w; uniform sampler2D map; uniform vec3 sun;
+    void main(){ vec3 c=texture2D(map,v).rgb; float l=dot(c,vec3(.3,.59,.11)), sea=smoothstep(.0,.10,c.b-c.r)*(1.-smoothstep(.42,.56,l));
+      vec3 land=mix(vec3(.05,.075,.12),vec3(.40,.50,.64),smoothstep(.12,.95,l)), x=mix(land,vec3(.010,.028,.062)+c*.05,sea);
+      float d=.42+.75*max(0.,dot(n,normalize(sun))), rim=pow(1.-max(0.,dot(n,normalize(cameraPosition-w))),3.2);
+      gl_FragColor=vec4(x*d+vec3(.10,.30,.62)*rim*.9,1.);
+      #include <colorspace_fragment>
+    }` });
+  scene.add(new THREE.Mesh(geo, mat));
+  scene.add(new THREE.Mesh(new THREE.SphereGeometry(1.035, 128, 80), new THREE.ShaderMaterial({ side: THREE.BackSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: 'varying vec3 n, w; void main(){ n=normalize(position); w=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+    fragmentShader: 'varying vec3 n, w; void main(){ float k=pow(clamp(-dot(n,normalize(cameraPosition-w))*2.6,0.,1.),2.); gl_FragColor=vec4(vec3(.16,.42,.85)*k*.8,k); }' })));
+  const r = seeded(31), sp = []; for (let i = 0; i < 1800; i++) { const a = r() * 6.2832, y = r() * 2 - 1, q = Math.sqrt(1 - y * y); sp.push(Math.cos(a) * q * 60, y * 60, Math.sin(a) * q * 60); }
+  scene.add(new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(sp, 3)), new THREE.PointsMaterial({ color: '#9fb4d0', size: 1.3, sizeAttenuation: false, transparent: true, opacity: .55 })));
+  const arcs = (S.arcs || []).map(k => {
+    const P = k.pts.map(p => onGlobe(...p)), pts = [], N = 160, seg = P.length - 1;
+    for (let i = 0; i <= N; i++) { const u = i / N * seg, j = Math.min(seg - 1, Math.floor(u)), f = u - j, a = P[j].angleTo(P[j + 1]), q = Math.sin(a) || 1; pts.push(P[j].clone().multiplyScalar(Math.sin((1 - f) * a) / q).addScaledVector(P[j + 1], Math.sin(f * a) / q).normalize().multiplyScalar(1.003 + (k.h || 0) * Math.sin(Math.PI * i / N))); }
+    const g3 = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 320, k.w || .0028, 8), m = new THREE.Mesh(g3, new THREE.MeshBasicMaterial({ color: k.color || '#ffab2e', transparent: true })); scene.add(m); return { k, m, n: g3.index.count };
+  });
+  const cam = new THREE.PerspectiveCamera(34, W / H, .01, 100);
+  return { draw(t) {
+    const c = track(S.cam, t, { lon: 0, lat: -80, d: 2, tilt: 0, az: 0 }), o = onGlobe(c.lon, c.lat), n = o.clone(), D = Math.PI / 180;
+    const north = new THREE.Vector3(0, 1, 0).addScaledVector(n, -n.y).normalize(), east = new THREE.Vector3().crossVectors(north, n), dir = north.multiplyScalar(Math.cos(c.az * D)).addScaledVector(east, Math.sin(c.az * D));
+    cam.position.copy(o).addScaledVector(n, Math.cos(c.tilt * D) * c.d * (TALL ? 1.5 : 1)).addScaledVector(dir, -Math.sin(c.tilt * D) * c.d * (TALL ? 1.5 : 1)); cam.up.copy(dir); cam.lookAt(o); cam.updateMatrixWorld();
+    for (const { k, m, n: all } of arcs) { m.geometry.setDrawRange(0, Math.floor(all / 48 * ease(t, k.t[0], k.t[1])) * 48); m.material.opacity = k.until ? 1 - ease(t, k.until, k.until + .4) : 1; }
+    gl.toneMappingExposure = 1; gl.setClearColor('#02040a'); gl.clear(); gl.render(scene, cam); gl.setClearColor('#000000');
+  }, labels(t) {
+    for (const k of S.pins || []) {
+      const a = show(t, k.t, k.until ?? 1e9), p = onGlobe(k.lon, k.lat, 1.003); if (a <= 0 || p.clone().normalize().dot(cam.position.clone().sub(p).normalize()) < .02) continue;
+      p.project(cam); const x = (p.x + 1) / 2 * W, y = (1 - p.y) / 2 * H, col = k.color || '#ffab2e', z = (k.size || 34) * U, dx = (k.dx ?? 46) * U, dy = (k.dy ?? -46) * U; g.globalAlpha = a; g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 10 * U;
+      if (!k.bare) { const w = (t * .8 - k.t * .8) % 1; g.strokeStyle = col; g.lineWidth = 2.5 * U; g.globalAlpha = a * (1 - w); g.beginPath(); g.arc(x, y, (10 + 34 * w) * U, 0, 6.2832); g.stroke(); g.globalAlpha = a; g.fillStyle = col; g.beginPath(); g.arc(x, y, 9 * U, 0, 6.2832); g.fill(); g.beginPath(); g.moveTo(x, y); g.lineTo(x + dx * .86, y + dy * .86); g.stroke(); }
+      const al = k.bare ? 'center' : dx < 0 ? 'right' : 'left'; type(k.label, x + dx, y + dy, k.size || 34, 900, k.bare ? col : '#ffffff', .5, al); if (k.sub) type(k.sub, x + dx, y + dy + z * .82, 22, 500, '#cfd8e4', .3, al);
+    }
+    g.globalAlpha = 1; g.shadowBlur = 0;
+  } };
+}
+const BUILD = { desk: buildDesk, photo: buildPhoto, flight: buildFlight, frames: buildFrames, planet: buildPlanet };
 
 // ---------- komposit ----------
 const cv = document.createElement('canvas'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
@@ -238,6 +280,7 @@ const built = {};
 async function layer(i, t) {
   const S = F.shots[i]; built[i] ??= await BUILD[S.type](S); await built[i].draw(t - S.a);
   g.drawImage(built[i].image || gl.domElement, 0, 0, W, H);
+  built[i].labels?.(t - S.a);
   if (built[i].focus) {                                               // fokus sempit: tepi atas dan bawah melembut
     bg.filter = `blur(${3.2 * U}px)`; bg.globalCompositeOperation = 'copy'; bg.drawImage(cv, 0, 0, bl.width, bl.height); bg.filter = 'none'; bg.globalCompositeOperation = 'destination-in';
     const f = bg.createLinearGradient(0, 0, 0, bl.height); f.addColorStop(0, 'rgba(0,0,0,1)'); f.addColorStop(.24, 'rgba(0,0,0,0)'); f.addColorStop(.78, 'rgba(0,0,0,0)'); f.addColorStop(1, 'rgba(0,0,0,1)'); bg.fillStyle = f; bg.fillRect(0, 0, bl.width, bl.height);

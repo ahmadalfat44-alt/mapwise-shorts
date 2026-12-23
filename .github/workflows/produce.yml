@@ -24,6 +24,14 @@ on:
         description: "jadwalkan tayang publik video lama yang masih privat (tanpa build/upload)"
         type: boolean
         default: false
+      kalender:
+        description: "cek kalender tayang ke YouTube (hanya baca, tanpa build/upload)"
+        type: boolean
+        default: false
+      geser:
+        description: "pindahkan jadwal video: id=waktu UTC, mis. 0035_x=2026-12-25T13:00:00Z (tanpa build/upload)"
+        required: false
+        default: ""
       candidates:
         description: "kurasi footage (branch uji saja): kueri 'sumber|kind|kata kunci' dipisah ';'"
         required: false
@@ -122,8 +130,14 @@ jobs:
         if: ${{ inputs.schedule_existing }}
         run: python tools/ci_run.py --schedule-existing
 
+      - name: Kalender tayang
+        if: ${{ inputs.kalender || inputs.geser }}
+        env:
+          GESER: ${{ inputs.geser }}
+        run: python tools/jadwal.py --live ${GESER:+--geser "$GESER"}
+
       - name: Produksi
-        if: ${{ !inputs.check_auth && !inputs.schedule_existing }}
+        if: ${{ !inputs.check_auth && !inputs.schedule_existing && !inputs.kalender && !inputs.geser }}
         env:
           GH_TOKEN: ${{ github.token }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}

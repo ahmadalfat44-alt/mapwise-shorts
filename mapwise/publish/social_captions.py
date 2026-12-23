@@ -14,12 +14,12 @@ import re
 MAX_CAPTION = 2200          # batas TikTok & Instagram
 MAX_TAGS = 5
 EXTRA_TAGS = {
-    "tiktok": ["#geography", "#learnontiktok"],
-    "instagram": ["#geography", "#mapfacts"],
+    "tiktok": ["#history", "#learnontiktok"],
+    "instagram": ["#history", "#documentary"],
 }
 CTA = {
-    "tiktok": "Follow for a new map story every day.",
-    "instagram": "Save this for later and send it to someone who loves maps. New map story every day.",
+    "tiktok": "Follow for more true stories from history.",
+    "instagram": "Save this for later and send it to someone who loves history.",
 }
 
 

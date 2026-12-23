@@ -34,11 +34,13 @@ def small(p):
     return np.asarray(Image.open(p).convert("L").resize((480, 270), Image.BOX)).astype(np.float32)
 
 
-def motion_checks(imgs):
-    """(beda antar-frame, lonjakan terbesar) dari daftar gambar kecil."""
+def motion_checks(imgs, skip=()):
+    """(beda antar-frame, lonjakan terbesar) dari daftar gambar kecil; `skip` = pasangan frame yang memang berkilat."""
     d = np.array([np.abs(b - a).mean() for a, b in zip(imgs, imgs[1:])])
     spike = 0.0
     for i in range(len(d)):
+        if i in skip:
+            continue
         near = np.delete(d[max(0, i - 3):i + 4], min(i, 3))
         if len(near):
             spike = max(spike, d[i] / max(np.median(near), .15))
@@ -107,7 +109,9 @@ def check(spec, frames_dir):
     lum = [float(i.mean()) for i in imgs]
     add("tidak gelap total", min(lum) > LIMITS["gelap"], round(min(lum), 2), f"> {LIMITS['gelap']}")
     add("tidak putih total", max(lum) < LIMITS["terang"], round(max(lum), 2), f"< {LIMITS['terang']}")
-    diff, spike = motion_checks(imgs)
+    # kilatan ledakan disengaja: 0,6 detik sejak tiap ledakan, ditambah 3 frame tetangga pembandingnya
+    flash = {i for b in s.get("burst", []) for i in range(round(b["at"] * s["fps"]) - 4, round((b["at"] + .6) * s["fps"]) + 4)}
+    diff, spike = motion_checks(imgs, flash)
     pick = np.unique(np.linspace(0, n - 2, min(12, n - 1)).astype(int))
     res = float(np.median([noise_level(imgs[i], imgs[i + 1]) for i in pick]))
     # kamera melambat halus di awal dan akhir, jadi gambar beku dinilai di 80% bagian tengah

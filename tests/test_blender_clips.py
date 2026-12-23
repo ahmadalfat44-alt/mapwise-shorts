@@ -21,7 +21,7 @@ def _spec(*names, words=5):
         for n in names]}
 
 
-NAMES = [f"L999_{i}" for i in range(12)]
+NAMES = [f"L999_{i}" for i in range(24)]
 GOOD = (*NAMES[:4], None, None, *NAMES[4:6])
 
 
@@ -50,9 +50,17 @@ def test_rule_violations(spec, word):
     assert any(word in p for p in bc.problems(spec))
 
 
+def test_longer_video_needs_more_blender():
+    talk = lambda *names: {"anim": True, "scenes": [{**s, "narration": "word " * 20} for s in _spec(*names)["scenes"]] +
+                           [{"narration": "word " * 1300, "visual": {"type": "anim"}}] * 1 + _spec(names[0])["scenes"]}
+    assert any("minimal 10" in p for p in bc.problems(talk(*NAMES[:6])))
+    assert bc.problems(talk(*NAMES[:18])) == []
+    assert any("maksimal 180" in p for p in bc.problems(talk(*NAMES[:21])))
+
+
 def test_limits_match_the_render_workflow():
     import plan
-    assert bc.MAX_SCENES == plan.MAX_SCENES
+    assert bc.LONG_LIMITS[1] == plan.MAX_SCENES
 
 
 def test_queued_long_specs_follow_the_rule():

@@ -1,0 +1,21 @@
+{
+ "id": "L004_farewell",
+ "duration": 11.5,
+ "template": "polar",
+ "samples": 16,
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "scene": "wreck",
+ "note": "3D reconstruction. The aircraft and the ice are illustrative.",
+ "sun": {
+  "azimuth": -50,
+  "elevation": 8
+ },
+ "clear": [300, 12000],
+ "camera": [
+  {"t": 0, "x": 19, "y": -30, "z": 11, "tx": 1, "ty": 3, "tz": 0},
+  {"t": 11.5, "x": 90, "y": -420, "z": 520, "tx": 0, "ty": 90, "tz": 0}
+ ],
+ "exposure": 0.4
+}

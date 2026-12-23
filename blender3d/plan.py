@@ -8,7 +8,7 @@ from pathlib import Path
 import scene_spec as sp
 
 ROOT = Path(__file__).resolve().parents[1]
-MAX_SCENES = 10       # sama dengan tools/blender_clips.py
+MAX_SCENES = 20       # sama dengan tools/blender_clips.py
 MAX_SHARDS = 14       # server bersamaan; sisakan untuk produksi harian (batas akun gratis: 20 bersamaan)
 CHUNK = 60            # frame per pekerjaan: potongan kecil supaya server yang selesai cepat langsung mengambil sisa adegan berat
 

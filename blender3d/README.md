@@ -23,6 +23,14 @@ Kamera berupa kunci waktu `t` (detik), digerakkan halus di antaranya. Koordinat 
 | `globe` | `lon`, `lat`, `dist` (jari-jari bumi dari pusat), `look_lon`, `look_lat`, `look` (0 pusat bumi, 1 permukaan) | `lon`, `lat` | `route {points, draw}`, `markers` |
 | `terrain` | `bearing` (arah kamera dari titik pusat), `dist_km`, `height_km` | `azimuth`, `elevation` | `center`, `zoom`, `tiles`, `snowline`, `exaggeration`, `markers`, `imagery`, `look_below_km`, `haze_start`, `sky_top` |
 | `climber` | `bearing` (0 = tepat di belakang pendaki), `dist`, `height`, `shift`, `tilt` (meter) | `azimuth`, `elevation` | `center` (titik pandang), `above_m`, `look_at`, `lens`, `fstop`, `start`, plus pilihan `terrain` |
+| `sea` | `x`, `y`, `z` letak kamera dan `tx`, `ty`, `tz` titik pandang, meter dari kapal utama (haluan +Y) | `azimuth`, `elevation` | `scene`: `icebreaker`, `submarine`, `under_ice`; `speed`, `depth`, `waves`, `haze`, `exposure` |
+| `polar` | sama dengan `sea`, dari pesawat | `azimuth`, `elevation` | `scene`: `flight` (`alt`, `speed`, `whiteout [mulai, selesai]`), `wreck`; `clear [dekat, jauh]` jarak kabut |
+
+`sea` dan `polar` seluruhnya buatan kode (`ships.py`, `plane.py`): bentuk umum tahun 1940-an tanpa lambang, bukan unit tertentu.
+`note` wajib menyebut reconstruction dan `markers` tidak dipakai.
+
+`globe` juga menerima `burst`: daftar `{lon, lat, km, at}` untuk kilatan di atas atmosfer yang cahayanya mengikuti garis medan
+magnet dipol. Garisnya ilustrasi, jadi `note` wajib menyebut reconstruction.
 
 `climber` = satu pendaki 3D berjalan di punggungan salju buatan, menghadap medan asli. Orangnya bukan tokoh nyata, jadi `note`
 wajib menyebut reconstruction. Bentuk tubuh dari MakeHuman (paket Ubuntu 1.1.1, diunduh saat render dan dicek sha256, tidak

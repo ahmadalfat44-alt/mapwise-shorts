@@ -1,0 +1,23 @@
+{
+ "id": "L004_under_ice",
+ "duration": 12,
+ "template": "sea",
+ "samples": 16,
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "scene": "under_ice",
+ "depth": 17,
+ "note": "3D reconstruction. No specific submarine is shown.",
+ "speed": 2,
+ "sun": {
+  "azimuth": 0,
+  "elevation": 60
+ },
+ "camera": [
+  {"t": 0, "x": 31, "y": 52, "z": -33, "tx": 0, "ty": 2, "tz": -14},
+  {"t": 12, "x": 21, "y": 39, "z": -31, "tx": 0, "ty": 4, "tz": -13}
+ ],
+ "ice_glow": 2.2,
+ "lens": 30
+}

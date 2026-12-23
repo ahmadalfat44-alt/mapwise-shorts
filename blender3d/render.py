@@ -135,6 +135,7 @@ class Globe:
         cam.data.clip_start = .01
         self.route = self._route() if s.get("route") else None
         dot = glow("titik", (1, .5, .12), 6)
+        self.bursts = [Burst(b, i) for i, b in enumerate(s.get("burst", []))]
         self.dots = []
         for lon, lat in s["markers"]:
             o = sphere("titik", .006, 16, dot)
@@ -193,12 +194,88 @@ class Globe:
             p = sp.smooth((t - a) / (b - a))
             self.route.hide_render = p <= 0
             self.route.data.bevel_factor_end = max(p, .001)
+        for b in self.bursts:
+            b.update(t)
 
     def point(self, lon, lat):
         return ll(lon, lat)
 
     def uv_lonlat(self, u, v):
         return u * 360 - 180, v * 180 - 90
+
+
+class Burst:
+    """Ledakan jauh di atas atmosfer: kilatan singkat, lalu cahaya menyebar mengikuti garis medan magnet dua kutub (dipol)."""
+
+    AXIS = (-71.0, 78.5)                                         # sumbu dipol geomagnetik sekitar tahun 1958
+
+    def __init__(self, b, i=0):
+        self.b = b
+        up = ll(*self.AXIS)
+        p0 = ll(b["lon"], b["lat"], 1 + b["km"] / 6371)
+        east = up.cross(p0).normalized()
+        lat0 = math.asin(up.dot(p0) / p0.length)
+        self.pos = p0
+        rng = np.random.default_rng(3 + i)
+        self.lines = []
+        for i in range(b.get("lines", 60)):
+            turn, dl = rng.normal(0, .10), rng.normal(0, .022)
+            a = lat0 + dl
+            L = p0.length / math.cos(a) ** 2
+            out = (p0 - up * up.dot(p0)).normalized()
+            out = Matrix.Rotation(turn, 3, up) @ out
+            cu = bpy.data.curves.new("medan-magnet", "CURVE")
+            cu.dimensions, cu.bevel_depth, cu.bevel_resolution = "3D", float(rng.uniform(.0004, .0012)), 1
+            q = cu.splines.new("POLY")
+            la = np.linspace(a, -a, 90)
+            q.points.add(len(la) - 1)
+            for k, x in enumerate(la):
+                q.points[k].co = (*((out * math.cos(x) + up * math.sin(x)) * L * math.cos(x) ** 2), 1)
+            m, gain = self.light("medan-magnet", [(.10, 1, .45), (.25, .9, .75), (.85, .22, .35)][int(rng.choice(3, p=[.55, .3, .15]))])
+            o = add(cu, "medan-magnet", m)
+            o.visible_shadow = o.visible_diffuse = o.visible_glossy = False
+            self.lines.append((cu, gain, abs(turn) * 9 + rng.uniform(0, .5), rng.uniform(.15, .8), rng.uniform(0, 6.3)))
+        self.balls = []
+        for at, r, col, pw in ((p0, .034, (1, .93, .78), 3), (p0, .16, (.45, .85, 1), 5), (p0, .42, (.10, .62, .45), 6)):
+            m, gain = self.light("kilat", col, pw)
+            o = sphere("kilat", r, 40, m)
+            o.location = at
+            o.visible_shadow = o.visible_diffuse = o.visible_glossy = False
+            self.balls.append((o, gain))
+        lamp = bpy.data.lights.new("kilat", "POINT")
+        lamp.shadow_soft_size = .03
+        self.lamp = add(lamp, "kilat")
+        self.lamp.location = p0
+
+    @staticmethod
+    def light(name, col, soft=0):
+        """Bahan bercahaya yang menambah terang di belakangnya; `soft` = pangkat pudar ke tepi bola."""
+        m, n = material(name)
+        gain = n("ShaderNodeValue")
+        k = gain.outputs[0]
+        if soft:
+            g = n("ShaderNodeNewGeometry")
+            d = n("ShaderNodeVectorMath", (0, g.outputs["Normal"]), (1, g.outputs["Incoming"]), operation="DOT_PRODUCT").outputs["Value"]
+            k = n.math("MULTIPLY", k, n.math("POWER", n.math("MAXIMUM", d, 0.0), float(soft)))
+            k = n.math("MULTIPLY", k, n.math("SUBTRACT", 1.0, g.outputs["Backfacing"]))
+        em = n("ShaderNodeEmission", (0, (*col, 1)), (1, k)).outputs[0]
+        n("ShaderNodeOutputMaterial", (0, n("ShaderNodeAddShader", (0, em), (1, n("ShaderNodeBsdfTransparent").outputs[0])).outputs[0]))
+        return m, gain.outputs[0]
+
+    def update(self, t):
+        u = t - self.b["at"]
+        on = u >= 0
+        flash = math.exp(-max(u, 0) / .38) * min(max(u, 0) / .07 + .3, 1) if on else 0
+        rest = sp.smooth(u / 1.6) * math.exp(-max(u - 2, 0) / 9) if on else 0
+        for (o, gain), a, b in zip(self.balls, (60, 7, 1.0), (2.2, .6, .16)):
+            o.hide_render = not on
+            gain.default_value = a * flash + b * rest
+        self.lamp.data.energy = 26 * flash + .5 * rest
+        self.lamp.data.color = (1, .95, .85)
+        for cu, gain, wait, amp, ph in self.lines:
+            p = sp.smooth((u - .25 - wait) / 2.6)
+            cu.bevel_factor_end = max(p, .0005)
+            gain.default_value = amp * p * .7 * (.8 + .2 * math.sin(1.7 * t + ph)) * math.exp(-max(u - 5, 0) / 12)
 
 
 class Terrain:
@@ -412,6 +489,8 @@ class Climber(Terrain):
 
 def read_back(scene3d, cam, s):
     """Tembakkan sinar dari kamera lewat piksel tiap penanda, baca lon/lat dari tekstur yang kena."""
+    if not s["markers"]:
+        return []
     sc = bpy.context.scene
     dg = bpy.context.evaluated_depsgraph_get()
     dg.update()
@@ -451,7 +530,7 @@ def setup(s, scale):
     c.device, c.samples, c.adaptive_threshold = "CPU", s["samples"], .03
     c.use_denoising, c.denoiser = True, "OPENIMAGEDENOISE"
     c.max_bounces = 1 if s["template"] == "globe" else 2
-    c.transparent_max_bounces, c.use_light_tree, c.use_auto_tile = 6, False, False
+    c.transparent_max_bounces, c.use_light_tree, c.use_auto_tile = 24 if s.get("burst") else 6, False, False
     c.seed = 7                       # sama di tiap frame dan tiap server: sambungan potongan tidak terlihat
     r.use_persistent_data = True
     r.resolution_x, r.resolution_y = s["size"]
@@ -462,6 +541,9 @@ def setup(s, scale):
     sc.camera = cam
     sun = add(bpy.data.lights.new("matahari", "SUN"), "matahari")
     sc.world = bpy.data.worlds.new("langit")
+    if s["template"] in ("sea", "polar"):
+        import polar
+        return {"sea": polar.Sea, "polar": polar.Polar}[s["template"]](s, cam, sun, sc.world), cam
     return {"globe": Globe, "terrain": Terrain, "climber": Climber}[s["template"]](s, cam, sun, sc.world), cam
 
 
@@ -504,4 +586,6 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys
+    sys.modules["render"] = sys.modules["__main__"]        # sea.py memakai alat bantu dari berkas ini
     main()

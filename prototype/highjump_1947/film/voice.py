@@ -12,7 +12,7 @@ from mapwise import tts  # noqa: E402
 from script import CHAPTERS, SHOTS  # noqa: E402
 
 OUT, FPS, GAP = ROOT / "renders/hj", 30, .32
-SAY = {"Hendersin": "Henderson", "U-530": "U five thirty"}      # ejaan khusus untuk mesin suara, subtitle tetap memakai ejaan asli
+SAY = {"Hendersin": "Henderson", "U-530": "U five thirty", "Byrd": "Bird"}      # ejaan khusus untuk mesin suara, subtitle tetap memakai ejaan asli
 cut = lambda s: re.split(r'(?<=[.?!])\s+(?=[A-Z0-9"])', s)      # noqa: E731
 
 

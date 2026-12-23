@@ -7,3 +7,7 @@ kalimantan: [calamantan, kalamantan]
 # (uji cloud L002 2026-12-21: "Chile's" -> "chillys").
 chile: [chilly, chili, chilli]
 chiles: [chillys, chilis, chillies, chilies]
+# L004: "Byrd" diucapkan sama dengan "bird" (homofon); "Hendersin" sengaja dibaca "Henderson" oleh mesin suara (voice.py SAY).
+byrd: [bird]
+byrds: [birds]
+hendersin: [henderson]

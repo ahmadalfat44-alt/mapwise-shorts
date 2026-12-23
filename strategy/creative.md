@@ -55,3 +55,9 @@ Pembeda Mapwise: sudut Indonesia/Asia Tenggara, narasi "kamu ada di sana", foota
 - Cek terbaca pada lebar 160 px. Ambil gayanya saja, jangan menyalin desain kanal lain.
 - Panjang: 1280x720. Short: 1080x1920, diunggah sebagai thumbnail YouTube dan dipasang di 3 frame pertama (sampul TikTok).
 - Contoh: prototype/highjump_1947/film/thumb.py.
+
+## Hook di detik pertama (Alfath, 23 Des 2026) — wajib untuk SEMUA video, panjang dan Short
+- Buka dengan klimaks atau poin utama cerita, lalu mundur ke awal. Jawabannya jangan dibuka semua.
+- Kalimat pertama dan gambar pertama sudah di tengah bahaya, keanehan, atau taruhan. Tanpa tanggal, salam, atau latar belakang di depan.
+- Video panjang: 0-5 dtk kejadian; 5-15 dtk hal yang tidak masuk akal; 15-30 dtk pertanyaan utama dan janji bukti. Short: ada kejadian baru pada detik 4-9.
+- Hook harus sesuai fakta di video. Naskah yang dibuka dengan tanggal atau latar ditolak saat cek naskah dan QC.

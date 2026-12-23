@@ -1,27 +1,31 @@
 1
-00:00:00,150 --> 00:00:04,760
-Sembilan orang ada di pesawat
-ini, menyusuri pantai Antarktika.
+00:00:00,150 --> 00:00:03,371
+Tiga dari sembilan orang di
+pesawat ini akan mati di sini.
 
 2
-00:00:04,780 --> 00:00:07,345
-Lalu semua di luar jendela menjadi putih.
+00:00:03,517 --> 00:00:06,588
+Mereka sedang terbang
+menyusuri pantai Antarktika.
 
 3
-00:00:07,850 --> 00:00:11,766
-Pesawat menghantam es dan
-hancur. Tiga orang tewas.
+00:00:06,608 --> 00:00:09,173
+Lalu semua di luar jendela menjadi putih.
 
 4
-00:00:11,786 --> 00:00:16,987
+00:00:09,683 --> 00:00:12,392
+Pesawat menghantam es dan hancur.
+
+5
+00:00:12,412 --> 00:00:17,613
 Di sayap, yang lain menulis tiga
 nama. Lopez. Hendersin. Williams.
 
-5
-00:00:17,333 --> 00:00:20,163
+6
+00:00:17,967 --> 00:00:20,796
 Tidak ada yang tahu di mana
 enam orang yang selamat itu.
 
-6
-00:00:20,183 --> 00:00:21,671
+7
+00:00:20,816 --> 00:00:22,304
 Jadi bagaimana mereka bisa keluar?

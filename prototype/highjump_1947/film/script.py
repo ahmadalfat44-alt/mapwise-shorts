@@ -1,8 +1,10 @@
 """Naskah L004: tiap shot = (id, jeda awal, narasi EN, terjemahan ID, jeda akhir). Durasi shot mengikuti suara. Teks sama dengan plans/L004_highjump_1947.md."""
 
-CHAPTERS = {'whiteout': 'Intro', 'ships': 'The mission', 'cockpit': 'On the ice', 'schwab': 'The legend', 'argus': 'The evidence', 'quote': 'What remains', 'rescue': 'Thirteen days'}
+CHAPTERS = {'cold': 'Intro', 'ships': 'The mission', 'cockpit': 'On the ice', 'schwab': 'The legend', 'argus': 'The evidence', 'quote': 'What remains', 'rescue': 'Thirteen days'}
 
 SHOTS = [
+    ('cold', .15, 'This plane has just broken apart on the Antarctic ice. Not all of its nine men will go home.',
+     'Pesawat ini baru saja hancur di es Antarktika. Tidak semua dari sembilan orang di dalamnya akan pulang.', 0.6),
     ('whiteout', 1.0, "December 30th, 1946. Ralph LeBlanc's flying boat is carrying nine men along the coast of Antarctica. Then everything outside turns white.",
      '30 Desember 1946. Pesawat amfibi Ralph LeBlanc membawa sembilan orang menyusuri pantai Antarktika. Lalu semua di luar jendela menjadi putih.', 0.5),
     ('wreck', 0.35, 'The plane clips the ice and breaks apart. Some of the men survive. But nobody knows where they are.',

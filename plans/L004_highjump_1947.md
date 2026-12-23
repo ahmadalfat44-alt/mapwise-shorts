@@ -12,6 +12,14 @@ Permintaan Alfath 23 Des: "Buat naskah dan narasi baru soal sejarah dunia", "Gun
 
 ## STEP 2 dan 3 — Naskah dan storyboard (29 adegan, 612 kata Inggris)
 
+### 0. Hook (klimaks dulu, lalu mundur)
+
+**Blender** `L004_wreck`, mulai detik 4. Bangkai pesawat di es
+
+> EN: This plane has just broken apart on the Antarctic ice. Not all of its nine men will go home.
+>
+> ID: Pesawat ini baru saja hancur di es Antarktika. Tidak semua dari sembilan orang di dalamnya akan pulang.
+
 ### 1. Putih
 
 **1.** **Blender** `L004_whiteout`, 10 dtk. Pesawat amfibi rendah di atas es, lalu semuanya putih

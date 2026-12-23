@@ -14,12 +14,13 @@ from mapwise import dual_subs
 
 M, FPS, BASE = sound.S, 30, V.OUT
 END = dict(s="FULL STORY", sub="on Mapwise", size=120, x=.5, y=.12, ty=.12, align="center", color="#ffc24a", subsize=46, tk=.85)
-HOT = r"nine men|white|three names|nuclear|secret|bombs|real|Nazi|get out|how far"
+HOT = r"will die|nine men|white|three names|nuclear|secret|bombs|real|Nazi|get out|how far"
 # (adegan, jeda awal, [(Inggris, Indonesia, jeda)], jeda akhir)
 S1 = [
-    ("white", .15, [("Nine men are on this plane, flying along the coast of Antarctica.", "Sembilan orang ada di pesawat ini, menyusuri pantai Antarktika.", .25),
+    ("cold", .15, [("Three of the nine men on this plane will die here.", "Tiga dari sembilan orang di pesawat ini akan mati di sini.", .2)], .15),
+    ("white", .15, [("They are flying along the coast of Antarctica.", "Mereka sedang terbang menyusuri pantai Antarktika.", .25),
                     ("Then everything outside turns white.", "Lalu semua di luar jendela menjadi putih.", .1)], .5),
-    ("wreck", .25, [("The plane hits the ice and breaks apart. Three men die.", "Pesawat menghantam es dan hancur. Tiga orang tewas.", .3),
+    ("wreck", .25, [("The plane hits the ice and breaks apart.", "Pesawat menghantam es dan hancur.", .3),
                     ("On the wing, the others paint three names. Lopez. Hendersin. Williams.", "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams.", .2)], .2),
     ("globe", .3, [("Nobody knows where the six survivors are.", "Tidak ada yang tahu di mana enam orang yang selamat itu.", .3),
                    ("So how did they get out?", "Jadi bagaimana mereka bisa keluar?", .2)], 2.3),
@@ -59,7 +60,8 @@ def end(d, **kw):
 
 def visuals(name, d, ln):
     if name == "s1":
-        return {"white": B.clip("L004_whiteout_v", xf=0),
+        return {"cold": B.clip("L004_wreck_v", 3.0, xf=0),
+                "white": B.clip("L004_whiteout_v", xf=.25),
                 "wreck": B.clip("L004_wreck_v", xf=.25),
                 "globe": B.planet([(0, -96, -66, 1.5, -8, 0), (d["globe"], B.THURSTON[0], B.THURSTON[1] - 1, .72, -20, 0)], [B.pin(B.THURSTON, .6, "Thurston Island", "Six survivors", dx=-40, dy=-110, size=52, subsize=36)], fadeOut=.3, texts=[end(d["globe"])])}
     return {"argus": B.clip("L004_argus_v", .1, badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", 1.0, 3.6, size=130, x=.5, y=.17, align="center")]),
@@ -112,6 +114,7 @@ def mix(name, out, F, L):
     if name == "s1":
         for k, g in (("white", .20), ("wreck", .15)):
             amb.put(A[k]["a"], M.air(A[k]["b"] - A[k]["a"] + .3, 250, 2000, jet=.9 if k == "white" else 0, gust=.6), g)
+        fx.put(.05, M.boom(4), .45)
         fx.put(A["wreck"]["a"] - .1, M.boom(4), .55)
     else:
         for at in (0, 2.4, 4.9):

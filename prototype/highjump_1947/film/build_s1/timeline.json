@@ -1,71 +1,85 @@
 {
  "fps": 30,
- "duration": 24.166666666666668,
+ "duration": 24.8,
  "shots": [
   {
-   "id": "white",
+   "id": "cold",
    "a": 0.0,
-   "b": 7.6,
+   "b": 3.3667,
+   "chapter": null
+  },
+  {
+   "id": "white",
+   "a": 3.3667,
+   "b": 9.4333,
    "chapter": null
   },
   {
    "id": "wreck",
-   "a": 7.6,
-   "b": 17.0333,
+   "a": 9.4333,
+   "b": 17.6667,
    "chapter": null
   },
   {
    "id": "globe",
-   "a": 17.0333,
-   "b": 24.1667,
+   "a": 17.6667,
+   "b": 24.8,
    "chapter": null
   }
  ],
  "lines": [
   {
    "n": 0,
-   "shot": "white",
+   "shot": "cold",
    "t": 0.15,
-   "d": 4.38,
-   "en": "Nine men are on this plane, flying along the coast of Antarctica.",
-   "id": "Sembilan orang ada di pesawat ini, menyusuri pantai Antarktika."
+   "d": 2.871,
+   "en": "Three of the nine men on this plane will die here.",
+   "id": "Tiga dari sembilan orang di pesawat ini akan mati di sini."
   },
   {
    "n": 1,
    "shot": "white",
-   "t": 4.78,
+   "t": 3.517,
+   "d": 2.841,
+   "en": "They are flying along the coast of Antarctica.",
+   "id": "Mereka sedang terbang menyusuri pantai Antarktika."
+  },
+  {
+   "n": 2,
+   "shot": "white",
+   "t": 6.608,
    "d": 2.215,
    "en": "Then everything outside turns white.",
    "id": "Lalu semua di luar jendela menjadi putih."
   },
   {
-   "n": 2,
-   "shot": "wreck",
-   "t": 7.85,
-   "d": 3.636,
-   "en": "The plane hits the ice and breaks apart. Three men die.",
-   "id": "Pesawat menghantam es dan hancur. Tiga orang tewas."
-  },
-  {
    "n": 3,
    "shot": "wreck",
-   "t": 11.786,
+   "t": 9.683,
+   "d": 2.428,
+   "en": "The plane hits the ice and breaks apart.",
+   "id": "Pesawat menghantam es dan hancur."
+  },
+  {
+   "n": 4,
+   "shot": "wreck",
+   "t": 12.412,
    "d": 4.851,
    "en": "On the wing, the others paint three names. Lopez. Hendersin. Williams.",
    "id": "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams."
   },
   {
-   "n": 4,
+   "n": 5,
    "shot": "globe",
-   "t": 17.333,
-   "d": 2.549,
+   "t": 17.967,
+   "d": 2.55,
    "en": "Nobody knows where the six survivors are.",
    "id": "Tidak ada yang tahu di mana enam orang yang selamat itu."
   },
   {
-   "n": 5,
+   "n": 6,
    "shot": "globe",
-   "t": 20.183,
+   "t": 20.816,
    "d": 1.488,
    "en": "So how did they get out?",
    "id": "Jadi bagaimana mereka bisa keluar?"

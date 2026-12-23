@@ -1,125 +1,125 @@
 {
  "fps": 30,
- "duration": 24.166666666666668,
+ "duration": 24.8,
  "capY": 0.7,
  "caps": [
   {
    "t0": 0.15,
-   "t1": 1.214,
-   "s": "NINE MEN ARE ON",
+   "t1": 1.16,
+   "s": "THREE OF\nTHE NINE",
+   "hot": false
+  },
+  {
+   "t0": 1.16,
+   "t1": 2.17,
+   "s": "MEN ON\nTHIS PLANE",
+   "hot": false
+  },
+  {
+   "t0": 2.17,
+   "t1": 3.021,
+   "s": "WILL DIE HERE",
    "hot": true
   },
   {
-   "t0": 1.214,
-   "t1": 2.027,
-   "s": "THIS PLANE",
+   "t0": 3.517,
+   "t1": 4.851,
+   "s": "THEY ARE\nFLYING ALONG",
    "hot": false
   },
   {
-   "t0": 2.027,
-   "t1": 3.529,
-   "s": "FLYING ALONG\nTHE COAST",
+   "t0": 4.851,
+   "t1": 6.358,
+   "s": "THE COAST OF\nANTARCTICA.",
    "hot": false
   },
   {
-   "t0": 3.529,
-   "t1": 4.53,
-   "s": "OF ANTARCTICA",
-   "hot": false
-  },
-  {
-   "t0": 4.78,
-   "t1": 6.2,
+   "t0": 6.608,
+   "t1": 8.028,
    "s": "THEN EVERYTHING\nOUTSIDE",
    "hot": false
   },
   {
-   "t0": 6.2,
-   "t1": 6.995,
+   "t0": 8.028,
+   "t1": 8.823,
    "s": "TURNS WHITE",
    "hot": true
   },
   {
-   "t0": 7.85,
-   "t1": 9.083,
+   "t0": 9.683,
+   "t1": 10.812,
    "s": "THE PLANE\nHITS THE",
    "hot": false
   },
   {
-   "t0": 9.083,
-   "t1": 10.5,
+   "t0": 10.812,
+   "t1": 12.111,
    "s": "ICE AND\nBREAKS APART.",
    "hot": false
   },
   {
-   "t0": 10.5,
-   "t1": 11.486,
-   "s": "THREE MEN DIE",
-   "hot": false
-  },
-  {
-   "t0": 11.786,
-   "t1": 12.668,
+   "t0": 12.412,
+   "t1": 13.294,
    "s": "ON THE WING",
    "hot": false
   },
   {
-   "t0": 12.668,
-   "t1": 14.18,
+   "t0": 13.294,
+   "t1": 14.806,
    "s": "THE OTHERS\nPAINT THREE",
    "hot": false
   },
   {
-   "t0": 14.18,
-   "t1": 14.684,
+   "t0": 14.806,
+   "t1": 15.31,
    "s": "NAMES",
    "hot": false
   },
   {
-   "t0": 14.684,
-   "t1": 15.188,
+   "t0": 15.31,
+   "t1": 15.814,
    "s": "LOPEZ",
    "hot": false
   },
   {
-   "t0": 15.188,
-   "t1": 15.944,
+   "t0": 15.814,
+   "t1": 16.57,
    "s": "HENDERSIN",
    "hot": false
   },
   {
-   "t0": 15.944,
-   "t1": 16.637,
+   "t0": 16.57,
+   "t1": 17.263,
    "s": "WILLIAMS",
    "hot": false
   },
   {
-   "t0": 17.333,
-   "t1": 18.466,
+   "t0": 17.967,
+   "t1": 19.1,
    "s": "NOBODY\nKNOWS WHERE",
    "hot": false
   },
   {
-   "t0": 18.466,
-   "t1": 19.542,
+   "t0": 19.1,
+   "t1": 20.177,
    "s": "THE SIX\nSURVIVORS",
    "hot": false
   },
   {
-   "t0": 19.542,
-   "t1": 19.882,
+   "t0": 20.177,
+   "t1": 20.517,
    "s": "ARE",
    "hot": false
   },
   {
-   "t0": 20.183,
-   "t1": 21.12,
+   "t0": 20.816,
+   "t1": 21.753,
    "s": "SO HOW DID THEY",
    "hot": false
   },
   {
-   "t0": 21.12,
-   "t1": 21.671,
+   "t0": 21.753,
+   "t1": 22.304,
    "s": "GET OUT?",
    "hot": true
   }
@@ -127,37 +127,43 @@
  "subs": [
   {
    "t0": 0.15,
-   "t1": 4.63,
-   "en": "Nine men are on this plane, flying along the coast of Antarctica.",
-   "id": "Sembilan orang ada di pesawat ini, menyusuri pantai Antarktika."
+   "t1": 3.121,
+   "en": "Three of the nine men on this plane will die here.",
+   "id": "Tiga dari sembilan orang di pesawat ini akan mati di sini."
   },
   {
-   "t0": 4.78,
-   "t1": 7.095,
+   "t0": 3.517,
+   "t1": 6.458,
+   "en": "They are flying along the coast of Antarctica.",
+   "id": "Mereka sedang terbang menyusuri pantai Antarktika."
+  },
+  {
+   "t0": 6.608,
+   "t1": 8.923,
    "en": "Then everything outside turns white.",
    "id": "Lalu semua di luar jendela menjadi putih."
   },
   {
-   "t0": 7.85,
-   "t1": 11.586,
-   "en": "The plane hits the ice and breaks apart. Three men die.",
-   "id": "Pesawat menghantam es dan hancur. Tiga orang tewas."
+   "t0": 9.683,
+   "t1": 12.211,
+   "en": "The plane hits the ice and breaks apart.",
+   "id": "Pesawat menghantam es dan hancur."
   },
   {
-   "t0": 11.786,
-   "t1": 16.737,
+   "t0": 12.412,
+   "t1": 17.363,
    "en": "On the wing, the others paint three names. Lopez. Hendersin. Williams.",
    "id": "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams."
   },
   {
-   "t0": 17.333,
-   "t1": 19.982,
+   "t0": 17.967,
+   "t1": 20.617,
    "en": "Nobody knows where the six survivors are.",
    "id": "Tidak ada yang tahu di mana enam orang yang selamat itu."
   },
   {
-   "t0": 20.183,
-   "t1": 21.771,
+   "t0": 20.816,
+   "t1": 22.404,
    "en": "So how did they get out?",
    "id": "Jadi bagaimana mereka bisa keluar?"
   }
@@ -165,15 +171,27 @@
  "shots": [
   {
    "type": "frames",
+   "dir": "L004_wreck_v",
+   "count": 300,
+   "fps": 30,
+   "from": 3.0,
+   "badge": "3D RECONSTRUCTION",
+   "xf": 0,
+   "id": "cold",
+   "a": 0.0,
+   "b": 3.3667
+  },
+  {
+   "type": "frames",
    "dir": "L004_whiteout_v",
    "count": 240,
    "fps": 30,
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",
-   "xf": 0,
+   "xf": 0.25,
    "id": "white",
-   "a": 0.0,
-   "b": 7.6
+   "a": 3.3667,
+   "b": 9.4333
   },
   {
    "type": "frames",
@@ -184,8 +202,8 @@
    "badge": "3D RECONSTRUCTION",
    "xf": 0.25,
    "id": "wreck",
-   "a": 7.6,
-   "b": 17.0333
+   "a": 9.4333,
+   "b": 17.6667
   },
   {
    "type": "planet",
@@ -199,7 +217,7 @@
      "az": 0
     },
     {
-     "t": 7.133399999999998,
+     "t": 7.133300000000002,
      "lon": -99.33,
      "lat": -72.37,
      "d": 0.72,
@@ -236,14 +254,14 @@
      "subsize": 46,
      "tk": 0.85,
      "t": [
-      4.933399999999998,
-      8.133399999999998
+      4.933300000000002,
+      8.133300000000002
      ]
     }
    ],
    "id": "globe",
-   "a": 17.0333,
-   "b": 24.1667
+   "a": 17.6667,
+   "b": 24.8
   }
  ]
 }

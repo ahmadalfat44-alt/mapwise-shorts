@@ -9,7 +9,10 @@ TEMPLATES = {
     "globe": {"lon", "lat", "dist", "look_lon", "look_lat", "look"},
     "terrain": {"bearing", "dist_km", "height_km"},
     "climber": {"bearing", "dist", "height", "shift", "tilt"},
+    "sea": {"x", "y", "z", "tx", "ty", "tz"},
+    "polar": {"x", "y", "z", "tx", "ty", "tz"},
 }
+MADE = {"sea": {"icebreaker", "submarine", "under_ice"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
 
@@ -60,6 +63,21 @@ def validate(s: dict) -> dict:
                 err.append("route: butuh minimal 2 points dan draw [mulai, selesai]")
             for i, p in enumerate(s["route"].get("points", [])):
                 _lonlat(p, f"route.points[{i}]", err)
+        for b in s.get("burst", []):
+            _lonlat([b.get("lon", 999), b.get("lat", 999)], "burst", err)
+            if not 80 <= b.get("km", 0) <= 1000 or not 0 <= b.get("at", -1) < s["duration"]:
+                err.append("burst: km harus 80-1000 dan at di dalam durasi")
+            if "reconstruction" not in s.get("note", "").lower():
+                err.append("burst: 'note' wajib menyebut reconstruction")
+    elif tpl in MADE:
+        if s.get("scene") not in MADE[tpl]:
+            err.append(f"scene harus salah satu dari {sorted(MADE[tpl])}")
+        if "reconstruction" not in s.get("note", "").lower():
+            err.append(f"{tpl}: 'note' wajib menyebut reconstruction, isinya buatan")
+        if not {"azimuth", "elevation"} <= set(s.get("sun", {})):
+            err.append("sun: butuh azimuth dan elevation")
+        if s["markers"]:
+            err.append(f"{tpl}: markers tidak didukung, adegannya bukan lokasi terukur")
     else:
         _lonlat(s.get("center"), "center", err)
         if tpl == "climber":

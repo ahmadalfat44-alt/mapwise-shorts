@@ -100,12 +100,38 @@ def test_plan_limits_servers_and_covers_frames():
     import plan
     r = plan.make({"scenes": ["B001_globe", "B002_everest"], "shards": 99, "film": "T003_everest_blender"})
     m = json.loads(r["matrix"])
-    assert len(m) == plan.MAX_SHARDS
+    assert r["parallel"] == plan.MAX_SHARDS and all(0 < j["to"] - j["from"] <= plan.CHUNK for j in m)
     for x in ("B001_globe", "B002_everest"):
         got = [i for j in m if j["scene"] == x for i in range(j["from"], j["to"])]
         assert got == list(range(sp.n_frames(sp.load(B / "scenes" / f"{x}.json"))))
     with pytest.raises(ValueError):
         plan.make({"scenes": ["B001_globe"], "film": "L003_u2_1960"})
+
+
+def test_made_up_scenes_must_say_reconstruction():
+    cam = [dict.fromkeys(("t", "x", "y", "z", "tx", "ty", "tz"), 0), {**dict.fromkeys(("x", "y", "z", "tx", "ty", "tz"), 1), "t": 5}]
+    s = {"id": "x", "template": "polar", "scene": "wreck", "duration": 5, "camera": cam, "sources": ["x"],
+         "sun": {"azimuth": 0, "elevation": 9}, "note": "3D reconstruction."}
+    sp.validate(s)
+    for bad in ({"note": "3D."}, {"scene": "under_ice"}, {"markers": [[0, 0]]}):
+        with pytest.raises(sp.SpecError):
+            sp.validate({**s, **bad})
+
+
+def test_flash_is_allowed_only_where_the_scene_has_a_burst():
+    import qc
+    rng = np.random.default_rng(1)
+    base = rng.uniform(20, 60, (27, 48))
+    imgs = [np.roll(base, i, 1) + (90 if i == 20 else 0) for i in range(40)]
+    assert qc.motion_checks(imgs)[1] > qc.LIMITS["lonjakan"] > qc.motion_checks(imgs, set(range(16, 24)))[1]
+
+
+def test_models_are_finite_and_symmetric():
+    import plane
+    import ships
+    for co, faces, mats in (plane.whole().mesh(), ships.submarine()[0].mesh(), ships.icebreaker()[0].mesh()):
+        assert np.isfinite(co).all() and len(faces) == len(mats) and max(map(max, faces)) < len(co)
+        assert abs(co[:, 0].min() + co[:, 0].max()) < 1
 
 
 def test_noise_ignores_camera_motion_but_catches_flicker():

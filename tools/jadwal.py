@@ -3,8 +3,9 @@
     python tools/jadwal.py                          # kalender 7 hari dari catatan repo; exit 1 bila besok/lusa kosong
     python tools/jadwal.py --live                   # cocokkan dulu dengan YouTube (hanya baca; butuh token)
     python tools/jadwal.py --geser <id>=<waktu UTC> # pindahkan video yang sudah terjadwal, mis. 0035_x=2026-12-25T13:00:00Z
+    python tools/jadwal.py --terbit <id>            # publikkan sekarang (hanya atas permintaan pemilik)
 
-Hanya memindahkan video privat yang memang sudah punya jadwal, jadi tidak bisa menayangkan video yang belum diizinkan.
+Hanya menyentuh video privat yang memang sudah punya jadwal, jadi tidak bisa menayangkan video yang belum diizinkan.
 """
 import argparse
 import json
@@ -128,16 +129,45 @@ def move(yt, vid: str, t: datetime, now: datetime | None = None) -> str:
     return f"{vid}: {fmt(parse(st['publishAt']))} -> {fmt(t)} (dibaca ulang dari YouTube)"
 
 
+def publish_now(yt, vid: str, now: datetime | None = None) -> str:
+    """Video yang sudah terjadwal dibuat publik sekarang. Status dibaca ulang dari YouTube sebelum dicatat."""
+    now = now or datetime.now(timezone.utc)
+    p = QUEUE / f"{vid}.uploaded.json"
+    r = json.loads(p.read_text(encoding="utf-8"))
+    yid = r["youtube_video_id"]
+    st = live_status(yt, [yid]).get(yid) or {}
+    if st.get("privacyStatus") != "public":
+        if st.get("privacyStatus") != "private" or not st.get("publishAt"):
+            raise SystemExit(f"{vid}: di YouTube bukan video privat terjadwal, tidak diubah ({st})")
+        body = {"id": yid, "status": {k: v for k, v in st.items() if k in KEEP}}
+        body["status"]["privacyStatus"] = "public"
+        yt.videos().update(part="status", body=body).execute()
+    for wait in (0, 5, 15, 30, 60):
+        time.sleep(wait)
+        got = live_status(yt, [yid]).get(yid) or {}
+        if got.get("privacyStatus") == "public":
+            break
+    else:
+        raise SystemExit(f"{vid}: YouTube belum mencatat publik ({got})")
+    r.setdefault("publish_at_history", []).append(r.get("publish_at"))
+    r.update(privacy="public", publish_at=fmt(now), published_now_at=now.isoformat(timespec="seconds"))
+    p.write_text(json.dumps(r, indent=2), encoding="utf-8")
+    return f"{vid}: PUBLIK, dibaca ulang dari YouTube: {json.dumps(got)}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--live", action="store_true")
     ap.add_argument("--geser", default="", metavar="ID=WAKTU")
+    ap.add_argument("--terbit", default="", metavar="ID")
     a = ap.parse_args()
     out, bad = [], False
-    yt = youtube() if a.live or a.geser else None
+    yt = youtube() if a.live or a.geser or a.terbit else None
     if a.geser:
         vid, _, iso = a.geser.partition("=")
         out.append(move(yt, vid.strip(), parse(iso.strip())))
+    if a.terbit:
+        out.append(publish_now(yt, a.terbit.strip()))
     now = datetime.now(timezone.utc)
     rs = records()
     taken = times(rs)

@@ -99,3 +99,15 @@ def test_move_refuses(tmp_path, monkeypatch, status, when):
     with pytest.raises(SystemExit):
         jadwal.move(yt, "s", t(when), NOW)
     assert yt.updates == 0
+
+
+def test_publish_now(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch)
+    monkeypatch.setattr(jadwal.time, "sleep", lambda s: None)
+    with pytest.raises(SystemExit):                       # privat tanpa jadwal = belum diizinkan
+        jadwal.publish_now(FakeYT({"privacyStatus": "private"}), "s", NOW)
+    yt = FakeYT({"privacyStatus": "private", "publishAt": "2026-12-26T00:00:00Z", "containsSyntheticMedia": True}, stale=1)
+    jadwal.publish_now(yt, "s", NOW)
+    r = json.loads((tmp_path / "s.uploaded.json").read_text(encoding="utf-8"))
+    assert yt.status["privacyStatus"] == r["privacy"] == "public" and r["publish_at"] == "2026-12-25T02:00:00Z"
+    assert yt.status["containsSyntheticMedia"] is True

@@ -33,18 +33,25 @@ S2 = [
 ]
 
 
+WEAK = set("a an the of on in to and with from for at by is are was were be that this three nine so but its their".split())
+BREAK = set("of on in to and with from for at by that the a high until".split())
+
+
 def caps(lines):
-    """Teks layar 2 sampai 4 kata; waktunya dibagi menurut jumlah huruf."""
+    """Teks layar per frasa (tidak putus di "the", "of", dst.); waktunya dibagi menurut jumlah huruf."""
     out = []
     for x in lines:
-        chunks, cur = [], []
-        for w in x["en"].split():
-            cur.append(w)
-            if len(cur) >= 4 or len(" ".join(cur)) >= 17 or re.search(r"[.,?]$", w):
-                chunks.append(" ".join(cur))
-                cur = []
-        if cur:
-            chunks.append(" ".join(cur))
+        chunks = []
+        for clause in re.split(r"(?<=[.,?])\s+", x["en"]):          # pecah per anak kalimat, lalu di batas frasa
+            ws = clause.split()
+            while len(ws) > 4 or len(" ".join(ws)) > 24:
+                ok = [i for i in range(2, min(6, len(ws) - 1)) if ws[i - 1].lower() not in WEAK and len(" ".join(ws[:i])) <= 24]
+                if not ok:
+                    break
+                k = min(ok, key=lambda i: (ws[i].lower() not in BREAK, abs(len(" ".join(ws[:i])) - 16)))
+                chunks.append(" ".join(ws[:k]))
+                ws = ws[k:]
+            chunks.append(" ".join(ws))
         total, t = sum(len(c) + 2 for c in chunks), x["t"]
         for c in chunks:
             d, ws = x["d"] * (len(c) + 2) / total, c.upper().split()

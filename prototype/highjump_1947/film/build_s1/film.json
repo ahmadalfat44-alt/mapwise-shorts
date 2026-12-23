@@ -5,21 +5,21 @@
  "caps": [
   {
    "t0": 0.15,
-   "t1": 1.16,
-   "s": "THREE OF\nTHE NINE",
-   "hot": false
-  },
-  {
-   "t0": 1.16,
-   "t1": 2.17,
-   "s": "MEN ON\nTHIS PLANE",
-   "hot": false
-  },
-  {
-   "t0": 2.17,
-   "t1": 3.021,
-   "s": "WILL DIE HERE",
+   "t1": 1.373,
+   "s": "THREE OF\nTHE NINE MEN",
    "hot": true
+  },
+  {
+   "t0": 1.373,
+   "t1": 2.436,
+   "s": "ON THIS\nPLANE WILL",
+   "hot": false
+  },
+  {
+   "t0": 2.436,
+   "t1": 3.021,
+   "s": "DIE HERE",
+   "hot": false
   },
   {
    "t0": 3.517,
@@ -35,26 +35,32 @@
   },
   {
    "t0": 6.608,
-   "t1": 8.028,
-   "s": "THEN EVERYTHING\nOUTSIDE",
+   "t1": 7.574,
+   "s": "THEN EVERYTHING",
    "hot": false
   },
   {
-   "t0": 8.028,
+   "t0": 7.574,
    "t1": 8.823,
-   "s": "TURNS WHITE",
+   "s": "OUTSIDE\nTURNS WHITE.",
    "hot": true
   },
   {
    "t0": 9.683,
-   "t1": 10.812,
-   "s": "THE PLANE\nHITS THE",
+   "t1": 10.566,
+   "s": "THE PLANE HITS",
    "hot": false
   },
   {
-   "t0": 10.812,
+   "t0": 10.566,
+   "t1": 11.063,
+   "s": "THE ICE",
+   "hot": false
+  },
+  {
+   "t0": 11.063,
    "t1": 12.111,
-   "s": "ICE AND\nBREAKS APART.",
+   "s": "AND BREAKS\nAPART.",
    "hot": false
   },
   {
@@ -65,50 +71,44 @@
   },
   {
    "t0": 13.294,
-   "t1": 14.806,
-   "s": "THE OTHERS\nPAINT THREE",
+   "t1": 14.428,
+   "s": "THE OTHERS\nPAINT",
    "hot": false
   },
   {
-   "t0": 14.806,
-   "t1": 15.31,
-   "s": "NAMES",
-   "hot": false
+   "t0": 14.428,
+   "t1": 15.309,
+   "s": "THREE NAMES",
+   "hot": true
   },
   {
-   "t0": 15.31,
-   "t1": 15.814,
+   "t0": 15.309,
+   "t1": 15.813,
    "s": "LOPEZ",
    "hot": false
   },
   {
-   "t0": 15.814,
-   "t1": 16.57,
+   "t0": 15.813,
+   "t1": 16.569,
    "s": "HENDERSIN",
    "hot": false
   },
   {
-   "t0": 16.57,
-   "t1": 17.263,
+   "t0": 16.569,
+   "t1": 17.262,
    "s": "WILLIAMS",
    "hot": false
   },
   {
    "t0": 17.967,
-   "t1": 19.1,
+   "t1": 19.126,
    "s": "NOBODY\nKNOWS WHERE",
    "hot": false
   },
   {
-   "t0": 19.1,
-   "t1": 20.177,
-   "s": "THE SIX\nSURVIVORS",
-   "hot": false
-  },
-  {
-   "t0": 20.177,
+   "t0": 19.126,
    "t1": 20.517,
-   "s": "ARE",
+   "s": "THE SIX\nSURVIVORS ARE.",
    "hot": false
   },
   {
@@ -151,7 +151,7 @@
   },
   {
    "t0": 12.412,
-   "t1": 17.363,
+   "t1": 17.362,
    "en": "On the wing, the others paint three names. Lopez. Hendersin. Williams.",
    "id": "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams."
   },

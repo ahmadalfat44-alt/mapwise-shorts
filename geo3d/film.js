@@ -262,7 +262,7 @@ async function buildPlanet(S) {
       const a = show(t, k.t, k.until ?? 1e9), p = onGlobe(k.lon, k.lat, 1.003); if (a <= 0 || p.clone().normalize().dot(cam.position.clone().sub(p).normalize()) < .02) continue;
       p.project(cam); const x = (p.x + 1) / 2 * W, y = (1 - p.y) / 2 * H, col = k.color || '#ffab2e', z = (k.size || 34) * U, dx = (k.dx ?? 46) * U, dy = (k.dy ?? -46) * U; g.globalAlpha = a; g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 10 * U;
       if (!k.bare) { const w = (t * .8 - k.t * .8) % 1; g.strokeStyle = col; g.lineWidth = 2.5 * U; g.globalAlpha = a * (1 - w); g.beginPath(); g.arc(x, y, (10 + 34 * w) * U, 0, 6.2832); g.stroke(); g.globalAlpha = a; g.fillStyle = col; g.beginPath(); g.arc(x, y, 9 * U, 0, 6.2832); g.fill(); g.beginPath(); g.moveTo(x, y); g.lineTo(x + dx * .86, y + dy * .86); g.stroke(); }
-      const al = k.bare ? 'center' : dx < 0 ? 'right' : 'left'; type(k.label, x + dx, y + dy, k.size || 34, 900, k.bare ? col : '#ffffff', .5, al); if (k.sub) type(k.sub, x + dx, y + dy + z * .82, 22, 500, '#cfd8e4', .3, al);
+      const al = k.bare ? 'center' : dx < 0 ? 'right' : 'left'; type(k.label, x + dx, y + dy, k.size || 34, 900, k.bare ? col : '#ffffff', .5, al); if (k.sub) type(k.sub, x + dx, y + dy + z * .82, k.subsize || 22, 500, '#cfd8e4', .3, al);
     }
     g.globalAlpha = 1; g.shadowBlur = 0;
   } };

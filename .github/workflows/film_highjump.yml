@@ -55,3 +55,34 @@ jobs:
           cp $B/hj_en.srt $B/hj_id.srt $B/timeline.json hasil/
       - uses: actions/upload-artifact@v4
         with: {name: film-L004, path: hasil, retention-days: 30, compression-level: 0}
+  short:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {id: 0036_highjump_13_days, k: s1}
+          - {id: 0037_highjump_bombs, k: s2}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      S: prototype/highjump_1947/film/build_${{ matrix.k }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Klip Blender dan alat
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q pyyaml==6.0.4
+          python3 prototype/highjump_1947/film/clips.py $S/film.json $B/src
+          npm install --silent --prefix geo3d --legacy-peer-deps && npm install --silent -g playwright@1.63.0
+          playwright install --with-deps chromium > /dev/null
+      - name: Render dan gabungkan
+        run: |
+          export NODE_PATH=$(npm root -g); mkdir -p hasil
+          n=$(python3 -c "import json; f=json.load(open('$S/film.json')); print(round(f['duration']*f['fps']))")
+          node geo3d/record.mjs $S/film.json out/film.mp4 --page film.html --files $B/src --size 1080x1920 --range 0:$n --workers 4 | awk 'NR%15==0'
+          test "$(ls out/film.mp4.frames | wc -l)" = "$n"
+          ffmpeg -y -v error -framerate 30 -i out/film.mp4.frames/%05d.jpg -i $S/audio.m4a -c:v libx264 -preset medium -crf 19 -maxrate 24M -bufsize 48M \
+            -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -vf "scale=out_color_matrix=bt709:out_range=tv" -c:a copy -movflags +faststart hasil/${{ matrix.id }}.mp4
+          cp $S/hj_en.srt $S/hj_id.srt $S/timeline.json hasil/
+      - uses: actions/upload-artifact@v4
+        with: {name: "film-${{ matrix.id }}", path: hasil, retention-days: 30, compression-level: 0}

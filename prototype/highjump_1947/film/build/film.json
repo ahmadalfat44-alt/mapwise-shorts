@@ -5,7 +5,7 @@
   {
    "type": "frames",
    "dir": "L004_whiteout",
-   "count": 300,
+   "count": 405,
    "fps": 30,
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",
@@ -41,7 +41,7 @@
   {
    "type": "frames",
    "dir": "L004_wreck",
-   "count": 300,
+   "count": 435,
    "fps": 30,
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",
@@ -371,7 +371,7 @@
   {
    "type": "frames",
    "dir": "L004_wreck",
-   "count": 300,
+   "count": 435,
    "fps": 30,
    "from": 7.7,
    "badge": "3D RECONSTRUCTION",
@@ -1082,7 +1082,7 @@
   {
    "type": "frames",
    "dir": "L004_argus",
-   "count": 300,
+   "count": 360,
    "fps": 30,
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",
@@ -1292,7 +1292,7 @@
   {
    "type": "frames",
    "dir": "L004_under_ice",
-   "count": 300,
+   "count": 360,
    "fps": 30,
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",
@@ -1794,7 +1794,7 @@
   {
    "type": "frames",
    "dir": "L004_farewell",
-   "count": 300,
+   "count": 345,
    "fps": 30,
    "from": 0.0,
    "badge": "3D RECONSTRUCTION",

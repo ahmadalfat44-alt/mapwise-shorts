@@ -78,7 +78,7 @@ def main():
         fx.put(A["under_ice"] + at, np.sin(2 * np.pi * 1130 * p) * np.exp(-p * 3.2), .05, .3)
     fx.put(A["whiteout"] + 10.4, S.whoosh(1.8, 200, 3200), .22)
     fx.put(A["wreck"] - .15, S.boom(5), .5)
-    for at in (3.0, 6.0, 9.0):
+    for at in (3.0, 5.6, 8.0):
         fx.put(A["argus"] + at, S.boom(4), .34)
 
     for i, v in enumerate(F["shots"]):

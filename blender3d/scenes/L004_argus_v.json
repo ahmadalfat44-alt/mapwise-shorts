@@ -1,0 +1,59 @@
+{
+ "id": "L004_argus_v",
+ "template": "globe",
+ "duration": 8,
+ "samples": 12,
+ "note": "3D reconstruction. Light and clouds are illustrative.",
+ "sources": [
+  "Natural Earth II (public domain)"
+ ],
+ "sun": {
+  "lon": 72,
+  "lat": -24
+ },
+ "lens": 38,
+ "burst": [
+  {
+   "lon": -12,
+   "lat": -38,
+   "km": 160,
+   "at": 1.0
+  },
+  {
+   "lon": -8,
+   "lat": -50,
+   "km": 250,
+   "at": 2.8
+  },
+  {
+   "lon": -10,
+   "lat": -50,
+   "km": 480,
+   "at": 4.6
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "lon": -20,
+   "lat": -52,
+   "dist": 3.0,
+   "look_lon": -12,
+   "look_lat": -46,
+   "look": 0.8
+  },
+  {
+   "t": 8,
+   "lon": -50,
+   "lat": -38,
+   "dist": 5.0,
+   "look_lon": -15,
+   "look_lat": -20,
+   "look": 0.7
+  }
+ ],
+ "size": [
+  1080,
+  1920
+ ]
+}

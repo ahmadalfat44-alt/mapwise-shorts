@@ -15,7 +15,7 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 
 ### Intro
 
-**1.** 3D* beruang kutub dan anaknya mendekati tenda, kamera dari balik pintu
+**1.** 3D* beruang dan anaknya di kejauhan, dilihat dari pintu tenda
 
 > EN: June 1923. Ada Blackjack hears a strange noise outside her tent. She looks out and sees a polar bear with a cub.
 >
@@ -144,7 +144,7 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 >
 > ID: Lalu es menutup lagi. Musim dingin berikutnya dimulai, makanan menipis, dan hewan buruan makin sulit ditemukan.
 
-**21.** 3D* kereta anjing di es, lima anjing
+**21.** 3D* kereta lima anjing, kamera jauh dari atas
 
 > EN: In January 1923, Crawford and Knight tried to walk to Siberia with five dogs. But Knight became ill, and after 14 days they turned back.
 >
@@ -183,7 +183,7 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 >
 > ID: Ia memotong kayu. Ia memasak. Ia merawat orang sakit itu sepanjang bulan-bulan tergelap. Dan ia harus mencari makanan.
 
-**27.** 3D* rubah dan perangkap di salju
+**27.** 3D* perangkap dan jejak kaki di salju
 
 > EN: She set traps for foxes. But one person cannot live on a few foxes. To get more, she needed the rifle.
 >
@@ -252,7 +252,7 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 >
 > ID: Buku hariannya juga mencatat kegagalan. Suatu hari senapannya meletus tanpa sengaja. Di hari lain ia menulis soal anjing laut: "Aku mengejar anjing laut tepat di depan perkemahan, ia menyelam lolos dariku."
 
-**38.** 3D* beruang dan anaknya, ulangan pembuka dari sudut lain
+**38.** 3D* beruang dan anaknya di kejauhan, ulangan pembuka dari sudut lain
 
 > EN: Then came the afternoon with the noise outside. A bear and her cub were close. She wrote that she was very afraid, so she fired over their heads.
 >
@@ -270,7 +270,7 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 >
 > ID: Pada Agustus 1923, sebuah kapal layar bernama Donaldson muncul. Di atasnya ada Harold Noice, orang yang pernah bekerja untuk Stefansson.
 
-**41.** 3D* sosok di pantai melambai, kucing di kakinya
+**41.** 3D* sosok di pantai melambai
 
 > EN: She had lived on the island for almost two years. For the last two months, she had been completely alone. Her story should have ended here.
 >
@@ -438,7 +438,7 @@ Perlu dicek lagi sebelum produksi (halaman dibaca lewat ringkasan alat, sebagian
 Gaya: cahaya matahari kutub rendah, biru dingin melawan cahaya hangat tenda, kamera selalu bergerak pelan, sosok dilihat dari jauh atau belakang.
 Prompt adegan 3D: (a) globe turun ke 71 LU 180; (b) terrain Wrangel dengan citra Sentinel-2 musim panas dan musim dingin;
 (c) sea: kapal layar di antara es, lensa lebar, kabut tipis; (d) climber: sosok bermantel bulu di salju, lensa panjang, latar pegunungan asli.
-**BUTUH TEMPLATE BARU** (`3D*`): perkemahan tenda, beruang dan anak, sosok perempuan dengan senapan, kereta anjing, rubah, kucing.
+**BUTUH TEMPLATE BARU** (`3D*`): perkemahan tenda, kapal layar 1920-an, perahu kulit, sosok perempuan bermantel bulu (jarak sedang), beruang dan kereta anjing (jauh/siluet). Tanpa rubah dan kucing dari dekat.
 20 adegan 3D, rata-rata 9 detik, maksimal 180 detik total. Arsip: hanya foto domain publik yang lisensinya dicek per berkas; foto Ada belum dicek.
 
 ## STEP 6 sampai 7 — Suara, subtitle, edit

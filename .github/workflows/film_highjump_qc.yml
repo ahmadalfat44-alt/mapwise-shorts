@@ -34,6 +34,7 @@ jobs:
           gh run download "$(jq -r .run ops/film_highjump_qc.json)" -n ${{ matrix.art }} -D /tmp/a
           mv /tmp/a/$id.mp4 $D/; cp /tmp/a/timeline.json $D/$id.timeline.json
           cp /tmp/a/hj_en.srt $D/$id.en.srt; cp /tmp/a/hj_id.srt $D/$id.id.srt
+          cp /tmp/a/${id}_thumb.jpg $D/ 2>/dev/null || true
           if [ $id = L004_highjump_1947 ]; then python prototype/highjump_1947/film/thumb.py $D/${id}_thumb.jpg; fi
           python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"
       - name: QC

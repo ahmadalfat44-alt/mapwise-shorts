@@ -15,29 +15,29 @@ Target 10-12 menit (16:9), semua kalangan: tanpa gambar atau detail mengerikan. 
 
 ### Intro
 
-**1.** 3D* beruang dan anaknya di kejauhan, dilihat dari pintu tenda
+**1.** 3D* sosok di pantai es, koran dengan tuduhan menimpanya. Label CLAIM
 
-> EN: Ada Blackjack is alone on an Arctic island, and a polar bear is outside her tent.
+> EN: Ada Blackjack survived alone on an Arctic island. Then the man who rescued her said she let her companion die.
 >
-> ID: Ada Blackjack sendirian di sebuah pulau Arktik, dan ada beruang kutub di luar tendanya.
+> ID: Ada Blackjack bertahan hidup sendirian di pulau Arktik. Lalu orang yang menyelamatkannya berkata bahwa ia membiarkan rekannya meninggal.
 
-**2.** 3D globe: turun dari angkasa ke Pulau Wrangel di utara Siberia
+**2.** Buku harian dengan halaman hilang, label CLAIM
 
-> EN: She has a rifle, a cat, and no way to leave. The men who came here with her are gone.
+> EN: He said she had a gun and did not hunt for him. He even said she tore pages from the man's diary.
 >
-> ID: Ia punya senapan, seekor kucing, dan tidak ada jalan untuk pergi. Para pria yang datang bersamanya sudah tiada.
+> ID: Katanya, Ada punya senapan tetapi tidak berburu untuk orang itu. Ia bahkan berkata Ada merobek halaman dari buku harian orang tersebut.
 
-**3.** Halaman koran bergaya, label CLAIM
+**3.** 3D* beruang dan anaknya di kejauhan, dilihat dari pintu tenda
 
-> EN: And months from now, the man who rescues her will say she let one of them die.
+> EN: But her own diary shows a woman who was hunting, nursing a dying man and facing polar bears.
 >
-> ID: Dan beberapa bulan lagi, orang yang menyelamatkannya akan berkata bahwa ia membiarkan salah satu dari mereka meninggal.
+> ID: Tetapi buku hariannya sendiri menunjukkan perempuan yang berburu, merawat orang sekarat, dan menghadapi beruang kutub.
 
-**4.** Judul di atas pulau 3D, buku harian terbuka
+**4.** 3D globe: turun dari angkasa ke Pulau Wrangel di utara Siberia
 
-> EN: Did she? We will test his claim against the diary she wrote on that island.
+> EN: So who was telling the truth? To find out, we have to go back to the day she left home.
 >
-> ID: Benarkah begitu? Kita akan menguji tuduhannya dengan buku harian yang ia tulis di pulau itu.
+> ID: Jadi, siapa yang berkata jujur? Untuk mengetahuinya, kita harus kembali ke hari ketika ia meninggalkan rumah.
 
 
 ### 1. Seorang ibu yang butuh uang
@@ -445,8 +445,8 @@ Prompt adegan 3D: (a) globe turun ke 71 LU 180; (b) terrain Wrangel dengan citra
 Narasi Kokoro, subtitle Inggris di atas dan Indonesia di bawahnya menempel di gambar. Angin, derit es, musik tenang buatan sendiri.
 
 ## STEP 8 — Dua Short
-1. **Beruang:** adegan pembuka sampai tembakan peringatan, berhenti sebelum nasibnya diketahui.
-2. **Tuduhan:** tuduhan Noice dan halaman yang hilang, berhenti sebelum buktinya. Label CLAIM di layar.
+1. **Beruang:** dibuka dengan klimaks (beruang di luar tenda), mundur ke kematian Knight, sampai tembakan peringatan, berhenti sebelum nasibnya diketahui.
+2. **Tuduhan:** dibuka dengan tuduhan Noice dan halaman yang hilang, berhenti sebelum buktinya. Label CLAIM di layar.
 
 ## STEP 9 — QC
 Belum ada render.
@@ -461,5 +461,5 @@ Tag: Ada Blackjack, Wrangel Island, Arctic survival, true story, history mystery
 
 ## Cek sebelum REVIEW
 YA: judul paham tanpa penjelasan; tokoh bernama di kalimat kedua; kalimat pertama di tengah kejadian; bab ditutup celah; klaim disajikan lalu diuji.
-YA: hook di kalimat pertama (tokoh, tempat, bahaya), tuduhan di adegan 3 (dalam 15 detik), pertanyaan dan janji bukti di adegan 4.
+YA: hook diambil dari klimaks (selamat sendirian lalu dituduh) di kalimat pertama dan membayar judul, lalu cerita mundur; ralat dan nasib akhirnya ditahan.
 SEBAGIAN: angka dan kutipan masih perlu cek ulang (STEP 1).

@@ -46,14 +46,16 @@ def test_calendar_lists_gaps():
 
 
 class FakeYT:
-    def __init__(self, status):
-        self.status, self.updates = status, 0
+    def __init__(self, status, stale=0):
+        self.status, self.updates, self.stale, self.old = status, 0, stale, dict(status)
 
     def videos(self):
         return self
 
     def list(self, **k):
-        self.res = {"items": [{"id": "yt1", "status": dict(self.status)}]}
+        late = self.updates and self.stale > 0      # YouTube masih membalas status lama
+        self.stale -= bool(late)
+        self.res = {"items": [{"id": "yt1", "status": dict(self.old if late else self.status)}]}
         return self
 
     def update(self, part, body):
@@ -77,7 +79,8 @@ def setup(tmp_path, monkeypatch):
 
 def test_move_updates_youtube_and_record(tmp_path, monkeypatch):
     setup(tmp_path, monkeypatch)
-    yt = FakeYT({"privacyStatus": "private", "publishAt": "2026-12-26T00:00:00Z", "license": "youtube"})
+    monkeypatch.setattr(jadwal.time, "sleep", lambda s: None)
+    yt = FakeYT({"privacyStatus": "private", "publishAt": "2026-12-26T00:00:00Z", "license": "youtube"}, stale=2)
     jadwal.move(yt, "s", t("2026-12-27T13:00"), NOW)
     r = json.loads((tmp_path / "s.uploaded.json").read_text(encoding="utf-8"))
     assert yt.status["publishAt"] == r["publish_at"] == "2026-12-27T13:00:00Z"

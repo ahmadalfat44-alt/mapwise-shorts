@@ -10,6 +10,7 @@ import argparse
 import json
 import os
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -112,8 +113,13 @@ def move(yt, vid: str, t: datetime, now: datetime | None = None) -> str:
         raise SystemExit(f"{vid}: di YouTube bukan video privat terjadwal, tidak diubah ({st})")
     body = {"id": r["youtube_video_id"], "status": {k: v for k, v in st.items() if k in KEEP}}
     body["status"].update(privacyStatus="private", publishAt=fmt(t))
-    yt.videos().update(part="status", body=body).execute()
-    got = live_status(yt, [r["youtube_video_id"]])[r["youtube_video_id"]].get("publishAt")   # baca ulang, bukan percaya balasan
+    if parse(st["publishAt"]) != t:       # sudah pindah di percobaan sebelumnya: tinggal catat
+        yt.videos().update(part="status", body=body).execute()
+    for wait in (0, 5, 15, 30, 60):       # baca ulang, bukan percaya balasan; bacaan YouTube bisa telat beberapa saat
+        time.sleep(wait)
+        got = live_status(yt, [r["youtube_video_id"]])[r["youtube_video_id"]].get("publishAt")
+        if got and parse(got) == t:
+            break
     if not got or parse(got) != t:
         raise SystemExit(f"{vid}: YouTube mencatat {got}, bukan {fmt(t)}")
     r.setdefault("publish_at_history", []).append(r.get("publish_at"))

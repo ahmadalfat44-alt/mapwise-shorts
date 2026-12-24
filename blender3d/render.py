@@ -118,11 +118,13 @@ class Globe:
         b = n("ShaderNodeBsdfPrincipled", ("Base Color", mix), ("Roughness", n.ramp(sea, 0, 1, .9, .5)), ("Specular IOR Level", .3))
         n("ShaderNodeOutputMaterial", (0, b.outputs[0]))
         self.surface = sphere("earth", 1, 180, m)
+        dot_r = s.get("dot", .006)
         m, n = material("clouds")
         sh = n("ShaderNodeMixShader", (0, n.img(c / "clouds.png", False)), (1, n("ShaderNodeBsdfTransparent").outputs[0]),
                (2, n("ShaderNodeBsdfDiffuse").outputs[0]))
         n("ShaderNodeOutputMaterial", (0, sh.outputs[0]))
         self.clouds = sphere("clouds", 1.006, 120, m)
+        self.clouds.hide_render = not s.get("clouds", True)
         sd = ll(s["sun"]["lon"], s["sun"]["lat"])
         self._atmosphere(sd)
         sun.data.energy, sun.data.angle = 4.2, .009
@@ -138,8 +140,8 @@ class Globe:
         self.bursts = [Burst(b, i) for i, b in enumerate(s.get("burst", []))]
         self.dots = []
         for lon, lat in s["markers"]:
-            o = sphere("titik", .006, 16, dot)
-            o.location = ll(lon, lat, 1.008)
+            o = sphere("titik", dot_r, 16, dot)
+            o.location = ll(lon, lat, 1 + dot_r * 1.3)
             self.dots.append(o)
 
     def _atmosphere(self, sd):
@@ -175,7 +177,7 @@ class Globe:
                 t = i / steps
                 out.append((a * math.sin((1 - t) * w) + b * math.sin(t * w)) / math.sin(w))
         cu = bpy.data.curves.new("jalur", "CURVE")
-        cu.dimensions, cu.bevel_depth, cu.bevel_resolution = "3D", .0024, 3
+        cu.dimensions, cu.bevel_depth, cu.bevel_resolution = "3D", self.s["route"].get("width", .0024), 3
         sp_ = cu.splines.new("POLY")
         sp_.points.add(len(out) - 1)
         lift = self.s["route"].get("lift", .03)
@@ -296,14 +298,23 @@ class Terrain:
             if not path.exists():
                 tx.satellite(s, self.x0, self.y0, path)
         else:
-            tx.terrain_albedo(h, self.size / self.KM * 1000 / n0, s.get("snowline", 5300), path)
+            tx.terrain_albedo(h, self.size / self.KM * 1000 / n0, s.get("snowline", 5300), path, sea=s.get("sea_color"))
+        later = None
+        if s.get("snowline_end") is not None:               # musim berganti: warna kedua dicampur seiring waktu
+            later = tx.CACHE / f"{s['id']}_warna_akhir.jpg"
+            tx.terrain_albedo(h, self.size / self.KM * 1000 / n0, s["snowline_end"], later, sea=s.get("sea_color_end", s.get("sea_color")))
         step = 1 if n0 <= 1536 else 2
         g = h[::step, ::step]
         r = (np.arange(g.shape[0]) * step + .5) / n0          # pusat piksel
         u, d = np.meshgrid(r, r)
         co = np.stack([(u - .5) * self.size, (.5 - d) * self.size, g / 1000 * self.KM * self.ex], -1)
         m, n = material("medan")
-        b = n("ShaderNodeBsdfPrincipled", ("Base Color", n.img(path)), ("Roughness", .85))
+        base = n.img(path)
+        self.season = None
+        if later:
+            mix = n("ShaderNodeMix", (0, 0.0), (6, base), (7, n.img(later)), data_type="RGBA")
+            base, self.season = mix.outputs[2], mix.inputs[0]
+        b = n("ShaderNodeBsdfPrincipled", ("Base Color", base), ("Roughness", .85))
         sky = tuple(s.get("sky", (.42, .5, .66)))
         far = self.size * .75
         fog = n.ramp(n("ShaderNodeCameraData").outputs["View Distance"], far * s.get("haze_start", .12), far, 0, .9)
@@ -343,6 +354,8 @@ class Terrain:
 
     def update(self, t):
         c = sp.camera_at(self.s, t)
+        if self.season:
+            self.season.default_value = sp.smooth((t / self.s["duration"] - .1) / .8)
         p = self.point(*self.s["center"])
         a = math.radians(c["bearing"])      # arah kamera dari titik pusat: 0 = utara, 90 = timur
         aim(self.cam, p + Vector((math.sin(a) * c["dist_km"], math.cos(a) * c["dist_km"], c["height_km"])) * self.KM, p - Vector((0, 0, self.s.get("look_below_km", 0) * self.KM)))
@@ -541,9 +554,12 @@ def setup(s, scale):
     sc.camera = cam
     sun = add(bpy.data.lights.new("matahari", "SUN"), "matahari")
     sc.world = bpy.data.worlds.new("langit")
-    if s["template"] in ("sea", "polar"):
-        import polar
-        return {"sea": polar.Sea, "polar": polar.Polar}[s["template"]](s, cam, sun, sc.world), cam
+    if s["template"] == "engine" or s.get("scene") == "joyita":
+        import joyita
+        return (joyita.Engine if s["template"] == "engine" else joyita.Joyita)(s, cam, sun, sc.world), cam
+    if s["template"] in ("sea", "polar", "arctic"):
+        import arctic
+        return {"sea": arctic.polar.Sea, "polar": arctic.polar.Polar, "arctic": arctic.Arctic}[s["template"]](s, cam, sun, sc.world), cam
     return {"globe": Globe, "terrain": Terrain, "climber": Climber}[s["template"]](s, cam, sun, sc.world), cam
 
 

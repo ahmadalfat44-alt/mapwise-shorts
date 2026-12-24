@@ -1,0 +1,4 @@
+{"id": "L005_s20", "duration": 7.5, "template": "terrain", "samples": 12, "center": [178.8, 71.05], "zoom": 10, "tiles": 6, "dem": "copernicus30", "sea_color": [22, 42, 60], "sources": ["Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"], "markers": [], "snowline": 950, "snowline_end": -500, "sea_color_end": [186, 198, 214], "sun": {"azimuth": 150, "elevation": 11}, "note": "3D terrain from real elevation data. Snow cover and ice are illustrative.", 
+ "camera": [
+  {"t": 0, "bearing": 160, "dist_km": 20, "height_km": 5.5},
+  {"t": 7.5, "bearing": 184, "dist_km": 16, "height_km": 4.2}]}

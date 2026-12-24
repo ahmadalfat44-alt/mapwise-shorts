@@ -1,0 +1,7 @@
+{"id": "L005_s27", "template": "arctic", "scene": "camp", "duration": 8.0, "samples": 14, "note": "3D reconstruction. People, animals and places are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -65, "elevation": 12}, 
+ "camera": [
+  {"t": 0, "x": 1.25, "y": -1.75, "z": 0.85, "tx": 0.05, "ty": 0.25, "tz": 0.03},
+  {"t": 8.0, "x": 0.8, "y": -1.15, "z": 0.6, "tx": 0, "ty": 0.15, "tz": 0.03}], 
+ "items": [
+  {"kind": "trap", "at": [0, 0], "heading": 25},
+  {"kind": "tracks", "from": [-5.5, 8], "to": [-0.25, 0.55]}], "lens": 45, "fstop": 2.8}

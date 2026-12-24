@@ -1,6 +1,5 @@
 # Video panjang L006: MV Joyita. Rencana: plans/L006_joyita.md (disetujui Alfath 2026-12-24).
 # Klip Blender blender3d/out/L006_*.mp4 dibuat dari blender3d/scenes/L006_*.json (thread Blender).
-# Disimpan di drafts sampai blender3d/scenes/L006_*.json ada; lalu pindahkan ke scripts/approved (test antrean mewajibkannya).
 id: L006_joyita
 format: long
 anim: true
@@ -15,6 +14,8 @@ sources_used:
 - wikipedia
 - inter_font
 - kokoro_tts
+- copernicus_sentinel2
+- copernicus_dem_glo30
 facts:
   type: cited_only
   cited:
@@ -182,6 +183,10 @@ sources:
 - 'Facts: Wikipedia (CC BY-SA 4.0), articles MV Joyita and World War II.'
 - 'Contemporary newspaper reports: The Press (Christchurch), Papers Past, National Library of New Zealand.'
 - 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 'Elevation: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence
+  and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations
+  in charge of the Copernicus programme do not incur any liability for any use of the data.'
+- 'Satellite imagery: contains modified Copernicus Sentinel data 2023. It shows Apia today, not in {voyage_year}.'
 - 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
 - 'Animation and the Pip mascot: original work by Mapwise.'
 hashtags:
@@ -525,7 +530,7 @@ scenes:
     media:
       source: local
       path: blender3d/out/L006_globe_route.mp4
-      credit: '3D scene: Mapwise. Illustrative'
+      credit: '3D globe: Mapwise'
       license: own
     proj: oceania_laea
     headline: Apia to Tokelau
@@ -608,10 +613,17 @@ scenes:
     media:
       source: local
       path: blender3d/out/L006_apia.mp4
-      credit: '3D reconstruction: Mapwise'
+      credit: '3D terrain: Mapwise. Modern image (2023). Copernicus Sentinel and DEM data'
       license: own
     proj: oceania_laea
     headline: Apia harbor
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1500
+      - 160
+      text: Modern view, not {voyage_year}
 - narration: A clutch connects an engine to the propeller. Without it, one of her engines could not push.
   visual:
     type: anim
@@ -878,10 +890,17 @@ scenes:
     media:
       source: local
       path: blender3d/out/L006_search.mp4
-      credit: '3D scene: Mapwise. Illustrative'
+      credit: '3D globe: Mapwise. Search pattern illustrative'
       license: own
     proj: oceania_laea
     headline: Searching the Pacific
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1540
+      - 160
+      text: Illustrative pattern
 - narration: The officer who led the search told a newspaper he could not explain it. The sea had been covered thoroughly.
   visual:
     type: anim

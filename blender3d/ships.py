@@ -247,3 +247,127 @@ def submarine():
             c = np.array([k * .95, -30.4, -2.5])
             p.rod(c, c + [math.sin(a) * .75, .1, math.cos(a) * .75], .17, "sub", .08, n=6)
     return p, h
+
+
+def sail(p, pts, belly, mat="sail", n=10):
+    """Layar empat sudut (a, b atas; c, d bawah), menggembung ke arah +X sebesar `belly` meter."""
+    a, b, c, d = (np.asarray(q, float) for q in pts)
+    u, v = np.meshgrid(np.linspace(0, 1, n), np.linspace(0, 1, n))
+    top, low = a + (b - a) * u[..., None], d + (c - d) * u[..., None]
+    co = top + (low - top) * v[..., None]
+    co[..., 0] += belly * np.sin(np.pi * u) * np.sin(np.pi * np.clip(v * .85 + .1, 0, 1))
+    p.grid(co, mat)
+
+
+def schooner():
+    """Sekunar dua tiang gaya 1920-an, sekitar 34 m."""
+    p, h = Parts(), Hull(34, 7.8, 3.2, 1.9, fwd=1.4, aft=.8, bow=.36, stern=.26, rake=3.6, over=2.6, rise=.25, full=.72)
+    h.build(p, "wood", "deck", bulwark=.7)
+    d = 1.4
+    p.box(0, -8.5, d, 3.8, 5, 1.7, "paint", top=(.9, .92))
+    windows(p, 1.9, -10.4, -6.4, d + .8, "glass", 1.3, (.5, .5))
+    p.box(0, 1, d, 2.6, 3, .6, "canvas")
+    for y, tall, boom in ((5.5, 23, 9.5), (-4.5, 26, 11.5)):
+        p.rod([0, y, d - .5], [0, y - .7, d + tall], .28, "wood", .1)
+        low, up = d + 2.6, d + tall * .62
+        p.rod([0, y - .2, low], [0, y - boom, low + .3], .14, "wood")
+        p.rod([0, y - .45, up], [0, y - boom * .68, up + 4.2], .11, "wood")
+        sail(p, ([0, y - .55, up - .2], [0, y - boom * .66, up + 4], [0, y - boom + .2, low + .5], [0, y - .3, low + .2]), 1.3)
+        for k in (-1, 1):
+            for off in (-.9, .9):
+                p.rod([0, y - .6, d + tall * .8], [k * 3.5, y + off, d + .3], .03, "black", n=4)
+    bow = np.array([0, 21.5, d + 2.3])
+    p.rod([0, 15, d + .6], bow, .16, "wood", .08)
+    for a, foot in ((19, (13.5, 1.7)), (15.5, (9.5, 1.9))):
+        head = np.array([0, 5.5 - .7 * a / 23, d + a])
+        sail(p, (head, head + [0, .05, -.1], [0, foot[0], d + foot[1] + 1], [0, 6.2, d + 2.4]), .9)
+        p.rod(head, [0, foot[0] + 2, d + 1.8], .03, "black", n=4)
+    p.rail([[-3.0, -13, d + .2], [-3.6, -4, d], [-3.6, 4, d], [-2.4, 11, d + .2]], "wood", .9, 2.4, .05)
+    p.rail([[3.0, -13, d + .2], [3.6, -4, d], [3.6, 4, d], [2.4, 11, d + .2]], "wood", .9, 2.4, .05)
+    return p, h
+
+
+def drifter():
+    """Kapal motor kecil kosong sekitar 21 m (bukan replika kapal tertentu)."""
+    p, h = Parts(), Hull(21, 6.2, 2.0, 1.5, fwd=1.1, aft=.3, bow=.38, stern=.2, rake=1.8, over=.8, rise=.3, full=.66)
+    h.build(p, "paint", "deck", bulwark=.6)
+    h.ports(p, "glass", .72, .25, .7, 2.2, .18)
+    d = 1.0
+    p.box(0, -3.5, d, 4.0, 7, 2.1, "paint", top=(.95, .96))
+    p.box(0, -1.8, d + 2.1, 3.0, 3, 1.8, "paint", top=(.9, .85))
+    windows(p, 2.0, -6.2, -.6, d + 1.0, "glass", 1.4, (.6, .55))
+    for x in (-1.0, 0, 1.0):
+        p.box(x, -.3, d + 2.9, .7, .1, .65, "glass")
+    p.rod([0, 2.5, d], [0, 2.2, d + 7.5], .16, "wood", .08)
+    p.rod([0, 2.3, d + 4.5], [0, 7.5, d + 3.2], .08, "wood")
+    p.rail([[-2.4, -9, d + .2], [-2.8, 0, d + .1], [-1.9, 6, d + .4]], "black", .8, 2, .04)
+    p.rail([[2.4, -9, d + .2], [2.8, 0, d + .1], [1.9, 6, d + .4]], "black", .8, 2, .04)
+    return p, h
+
+
+def joyita(damaged=False):
+    """Kapal motor kayu putih sekitar 21 m (rekonstruksi bentuk umum MV Joyita, bukan gambar teknik). `damaged`: flying
+    bridge hancur, hanya tiang patah dan papan berserak."""
+    p, h = Parts(), Hull(21, 5.6, 1.9, 1.25, fwd=1.0, aft=.35, bow=.38, stern=.22, rake=1.7, over=1.0, rise=.28, full=.68)
+    h.build(p, "white", "deck", bulwark=.65)
+    h.ports(p, "glass", .72, .3, .66, 2.0, .17)
+    d = .62
+    p.box(0, -3.2, d, 3.5, 7.4, 2.1, "white", top=(.97, .97))               # rumah geladak
+    p.box(0, 1.4, d, 3.0, 2.0, 2.45, "white", top=(.9, .85))                # ruang kemudi
+    windows(p, 1.71, -6.2, .2, d + 1.05, "glass", 1.25, (.62, .55))
+    windows(p, 1.47, .9, 2.0, d + 1.45, "glass", .8, (.55, .55))
+    for x in (-.85, 0, .85):
+        p.box(x, 2.38, d + 1.5, .6, .08, .55, "glass")
+    p.box(0, -3.2, d + 2.1, 3.7, 7.6, .09, "wood")
+    top = d + 2.2
+    if damaged:
+        r = np.random.default_rng(8)
+        for x, y in ((-1.6, .2), (1.6, .2), (-1.6, -3.0), (1.6, -5.8), (-1.6, -5.8)):
+            p.rod([x, y, top], [x + r.uniform(-.25, .25), y + r.uniform(-.3, .3), top + r.uniform(.25, .9)], .05, "wood", .02, n=5)
+        for _ in range(26):
+            a = np.array([r.uniform(-1.6, 1.6), r.uniform(-6.4, .8), top + r.uniform(0, .18)])
+            t = r.uniform(0, 6.3)
+            p.rod(a, a + [np.cos(t) * r.uniform(.4, 1.5), np.sin(t) * r.uniform(.4, 1.5), r.uniform(-.05, .35)], r.uniform(.025, .06), "wood", n=4)
+    else:                                                                   # flying bridge: pagar, meja kemudi, atap kanvas
+        p.rail([[-1.6, -2.6, top], [-1.6, 1.0, top], [1.6, 1.0, top], [1.6, -2.6, top], [-1.6, -2.6, top]], "white", .95, 1.2, .035)
+        p.box(0, .55, top, 1.3, .5, .95, "wood")
+        for x in (-1.45, 1.45):
+            for y in (-2.45, .2):
+                p.rod([x, y, top], [x, y, top + 2.0], .035, "white", n=6)
+        p.box(0, -1.1, top + 2.0, 3.2, 3.0, .07, "canvas")
+    p.rod([0, -5.4, top], [0, -5.6, top + 1.4], .28, "white", .26, n=14)    # cerobong
+    p.rod([0, -5.59, top + 1.35], [0, -5.62, top + 1.65], .28, "black", .28, n=14)
+    p.rod([0, 3.2, d], [0, 3.0, d + 8.5], .13, "wood", .07)
+    p.rod([0, 3.1, d + 3.6], [0, 8.2, d + 2.6], .07, "wood")
+    p.rod([-1.1, 3.05, d + 6.6], [1.1, 3.05, d + 6.6], .04, "wood")
+    for a, b in (((0, 3.0, d + 8.4), (0, 10.6, d + 1.9)), ((0, 3.0, d + 8.4), (0, -5.0, top + .2))):
+        p.rod(a, b, .015, "black", n=4)
+    for k in (-1, 1):
+        p.rail([[k * 2.35, -9.6, d + .15], [k * 2.7, -4, d], [k * 2.7, 2, d], [k * 2.05, 6.5, d + .25], [k * .5, 10.0, d + 1.0]], "white", .95, 1.6, .035)
+    for x, y, a, b, c in ((.9, 5.6, 1.1, 1.3, .7), (-.8, 4.6, .9, .9, .6), (0, -8.2, 1.6, 1.4, .55)):
+        p.box(x, y, d, a, b, c, "canvas", top=(.9, .92))
+    for x, y in ((-1.0, 6.9), (1.3, 3.8)):                                  # drum minyak kosong
+        p.rod([x, y, d], [x, y, d + .85], .3, "slats", n=14)
+    return p, h
+
+
+def carley():
+    """Rakit Carley: cincin lonjong berlapis kanvas dengan lantai bilah kayu."""
+    p = Parts()
+    t = np.linspace(0, 2 * np.pi, 33)
+    c = np.stack([np.sign(np.cos(t)) * np.abs(np.cos(t)) ** .6 * .85, np.sign(np.sin(t)) * np.abs(np.sin(t)) ** .6 * 1.35, 0 * t + .12], -1)
+    for a, b in zip(c, c[1:]):
+        p.rod(a, b, .2, "raft", n=10)
+    for y in np.arange(-.95, 1.0, .22):
+        p.box(0, y, -.05, 1.3, .15, .05, "wood")
+    for i in range(0, 32, 4):
+        p.rod(c[i] + [0, 0, .2], c[i + 4] + [0, 0, .12], .016, "black", n=4)
+    return p, None
+
+
+def dinghy():
+    p, h = Parts(), Hull(4.6, 1.7, .25, .42, fwd=.2, aft=.1, bow=.45, stern=.2, rake=.3, over=.1, rise=.35)
+    h.build(p, "wood", "deck", bulwark=.34, ns=24, nf=8)
+    for y in (-1.1, .1, 1.1):
+        p.box(0, y, .18, 1.35 - abs(y) * .2, .22, .05, "wood")
+    return p, h

@@ -1,5 +1,6 @@
 # Video panjang L006: MV Joyita. Rencana: plans/L006_joyita.md (disetujui Alfath 2026-12-24).
 # Klip Blender blender3d/out/L006_*.mp4 dibuat dari blender3d/scenes/L006_*.json (thread Blender).
+# Disimpan di drafts sampai blender3d/scenes/L006_*.json ada; lalu pindahkan ke scripts/approved (test antrean mewajibkannya).
 id: L006_joyita
 format: long
 anim: true

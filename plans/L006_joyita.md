@@ -37,7 +37,7 @@ Dicek 24 Des 2026. Halaman dibaca lewat alat baca web (bukan unduhan langsung), 
 | Teori | Robin Maugham, The Joyita Mystery (1962): pemberontakan lalu meninggalkan kapal; Kapten S.B. Brown: Miller takkan meninggalkan kapal hidup-hidup | Wikipedia; matauala |
 | Sesudahnya | dijual lelang Juli 1956; kandas Jan 1957 (Press 17 Jan 1957: CHP19570117.2.33, primer); kemudian terdampar; perangko Samoa 1975; peringatan 2012 | Wikipedia; paperspast; matauala |
 
-Belum dibuka: laporan resmi komisi penyelidik. Dibaca hanya ringkasannya lewat sumber sekunder. Di spec: klaim "tidak ada bandara" dibuang; jarak Jakarta-Denpasar dicek 963 km (geodesik WGS84). Narasi di spec (scripts/approved/L006_joyita.yaml) sedikit disesuaikan dari naskah ini agar lolos QC angka.
+Belum dibuka: laporan resmi komisi penyelidik. Dibaca hanya ringkasannya lewat sumber sekunder. Di spec: klaim "tidak ada bandara" dibuang; jarak Jakarta-Denpasar dicek 963 km (geodesik WGS84). Narasi di spec (scripts/drafts/L006_joyita.yaml) sedikit disesuaikan dari naskah ini agar lolos QC angka.
 
 ## STEP 2 — Naskah dokumenter
 Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec dibuat, semua angka jadi {placeholder} fakta (QC menolak angka berbentuk kata).
@@ -709,7 +709,7 @@ Visual: drift (detik 0), night (detik 5, kejadian baru), rafts, drift. Label "3D
 Visual: deck (detik 0), engine (detik 5), anim radio, night.
 
 ## STEP 9 — QC
-`python tools/blender_clips.py check scripts/approved/L006_joyita.yaml`, QC otomatis 0 gagal 0 peringatan, durasi 600-720 dtk, cek frame per adegan, label CLAIM/UNPROVEN terlihat. Belum dijalankan (belum ada spec dan render).
+`python tools/blender_clips.py check scripts/drafts/L006_joyita.yaml`, QC otomatis 0 gagal 0 peringatan, durasi 600-720 dtk, cek frame per adegan, label CLAIM/UNPROVEN terlihat. Belum dijalankan (belum ada spec dan render).
 
 ## STEP 10 — Paket YouTube
 **Judul:** Their Boat Stayed Afloat. All 25 People Were Gone.

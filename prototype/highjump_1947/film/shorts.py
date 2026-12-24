@@ -14,36 +14,44 @@ from mapwise import dual_subs
 
 M, FPS, BASE = sound.S, 30, V.OUT
 END = dict(s="FULL STORY", sub="on Mapwise", size=120, x=.5, y=.12, ty=.12, align="center", color="#ffc24a", subsize=46, tk=.85)
-HOT = r"nine men|white|three names|nuclear|secret|bombs|real|Nazi|get out|how far"
+HOT = r"will die|nine men|white|three names|nuclear|secret|bombs|real|Nazi|get out|how far"
 # (adegan, jeda awal, [(Inggris, Indonesia, jeda)], jeda akhir)
 S1 = [
-    ("white", .15, [("Nine men are on this plane, flying along the coast of Antarctica.", "Sembilan orang ada di pesawat ini, menyusuri pantai Antarktika.", .25),
+    ("cold", .15, [("Three of the nine men on this plane will die here.", "Tiga dari sembilan orang di pesawat ini akan mati di sini.", .2)], .15),
+    ("white", .15, [("They are flying along the coast of Antarctica.", "Mereka sedang terbang menyusuri pantai Antarktika.", .25),
                     ("Then everything outside turns white.", "Lalu semua di luar jendela menjadi putih.", .1)], .5),
-    ("wreck", .25, [("The plane hits the ice and breaks apart. Three men die.", "Pesawat menghantam es dan hancur. Tiga orang tewas.", .3),
+    ("wreck", .25, [("The plane hits the ice and breaks apart.", "Pesawat menghantam es dan hancur.", .3),
                     ("On the wing, the others paint three names. Lopez. Hendersin. Williams.", "Di sayap, yang lain menulis tiga nama. Lopez. Hendersin. Williams.", .2)], .2),
     ("globe", .3, [("Nobody knows where the six survivors are.", "Tidak ada yang tahu di mana enam orang yang selamat itu.", .3),
                    ("So how did they get out?", "Jadi bagaimana mereka bisa keluar?", .2)], 2.3),
 ]
 S2 = [
-    ("argus", .15, [("In 1958, America secretly exploded three nuclear weapons high above the South Atlantic.", "Tahun 1958, Amerika diam-diam meledakkan tiga senjata nuklir tinggi di atas Atlantik Selatan.", .3)], .1),
+    ("argus", .15, [("In 1958, America secretly set off three nuclear bombs in space.", "Tahun 1958, Amerika diam-diam meledakkan tiga bom nuklir di luar angkasa.", .3)], .1),
     ("claims", .2, [("Later, a story said those bombs destroyed a secret Nazi base in Antarctica.", "Belakangan, muncul cerita bahwa bom itu menghancurkan pangkalan rahasia Nazi di Antarktika.", .2)], .4),
     ("pieces", .15, [("The bombs were real.", "Bomnya nyata.", .3), ("And the public was not told until the next year.", "Dan publik baru diberi tahu tahun berikutnya.", .2)], .1),
     ("map", .3, [("But how far away was that base supposed to be?", "Tapi seberapa jauh pangkalan itu seharusnya berada?", .3)], 2.4),
 ]
 
 
+WEAK = set("a an the of on in to and with from for at by is are was were be that this three nine so but its their".split())
+BREAK = set("of on in to and with from for at by that the a high until".split())
+
+
 def caps(lines):
-    """Teks layar 2 sampai 4 kata; waktunya dibagi menurut jumlah huruf."""
+    """Teks layar per frasa (tidak putus di "the", "of", dst.); waktunya dibagi menurut jumlah huruf."""
     out = []
     for x in lines:
-        chunks, cur = [], []
-        for w in x["en"].split():
-            cur.append(w)
-            if len(cur) >= 4 or len(" ".join(cur)) >= 17 or re.search(r"[.,?]$", w):
-                chunks.append(" ".join(cur))
-                cur = []
-        if cur:
-            chunks.append(" ".join(cur))
+        chunks = []
+        for clause in re.split(r"(?<=[.,?])\s+", x["en"]):          # pecah per anak kalimat, lalu di batas frasa
+            ws = clause.split()
+            while len(ws) > 4 or len(" ".join(ws)) > 24:
+                ok = [i for i in range(2, min(6, len(ws) - 1)) if ws[i - 1].lower() not in WEAK and len(" ".join(ws[:i])) <= 24]
+                if not ok:
+                    break
+                k = min(ok, key=lambda i: (ws[i].lower() not in BREAK, abs(len(" ".join(ws[:i])) - 16)))
+                chunks.append(" ".join(ws[:k]))
+                ws = ws[k:]
+            chunks.append(" ".join(ws))
         total, t = sum(len(c) + 2 for c in chunks), x["t"]
         for c in chunks:
             d, ws = x["d"] * (len(c) + 2) / total, c.upper().split()
@@ -59,10 +67,11 @@ def end(d, **kw):
 
 def visuals(name, d, ln):
     if name == "s1":
-        return {"white": B.clip("L004_whiteout_v", xf=0),
+        return {"cold": B.clip("L004_wreck_v", 3.0, xf=0),
+                "white": B.clip("L004_whiteout_v", xf=.25),
                 "wreck": B.clip("L004_wreck_v", xf=.25),
                 "globe": B.planet([(0, -96, -66, 1.5, -8, 0), (d["globe"], B.THURSTON[0], B.THURSTON[1] - 1, .72, -20, 0)], [B.pin(B.THURSTON, .6, "Thurston Island", "Six survivors", dx=-40, dy=-110, size=52, subsize=36)], fadeOut=.3, texts=[end(d["globe"])])}
-    return {"argus": B.clip("L004_argus_v", badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", .3, 3.0, size=130, x=.5, y=.17, align="center")]),
+    return {"argus": B.clip("L004_argus_v", .1, badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", 1.0, 3.6, size=130, x=.5, y=.17, align="center")]),
             "claims": B.desk([B.sheet("k3", 0, 0, -2, 1.0)], [(0, .05, .1, 2.2, 26, -8, 0), (d["claims"], 0, .2, 1.75, 20, 3, 0)], stamps=[B.st("claim", 0, ln["claims"][0] + 2.4, v=.72)], src="NO EVIDENCE OFFERED · POLAR RECORD, 2007"),
             "pieces": B.desk([B.sheet("r3", 0, 0, 2, 1.0)], [(0, -.05, .12, 2.1, 25, 6, 0), (d["pieces"], .02, .2, 1.72, 20, -3, 0)], stamps=[B.st("real", 0, ln["pieces"][0] + .7, v=.82, w=.4)], xf=.25),
             "map": B.planet([(0, -8, -63, 1.15, -6, 0), (d["map"], -4, -66, 1.3, -14, 0)], [B.pin((-8, -50), .3, "Closest blast", "30 August 1958", dx=50, dy=-80, size=50, subsize=36), B.pin((2, -70.5), 1.5, "Supposed base", "Claim", color=B.RED, dx=-50, dy=-90, size=50, subsize=36)], fadeOut=.3, texts=[end(d["map"])])}
@@ -112,9 +121,10 @@ def mix(name, out, F, L):
     if name == "s1":
         for k, g in (("white", .20), ("wreck", .15)):
             amb.put(A[k]["a"], M.air(A[k]["b"] - A[k]["a"] + .3, 250, 2000, jet=.9 if k == "white" else 0, gust=.6), g)
+        fx.put(.05, M.boom(4), .45)
         fx.put(A["wreck"]["a"] - .1, M.boom(4), .55)
     else:
-        for at in (1.0, 2.8, 4.6):
+        for at in (0, 2.4, 4.9):
             fx.put(A["argus"]["a"] + at, M.boom(4), .36)
     bed = mus.x + amb.x + fx.x + .3 * M.reverb(fx.x + .5 * mus.x, 2.2)
     v, duck, grid = np.zeros(bed.shape[1], np.float32), np.ones(bed.shape[1], np.float32), np.arange(bed.shape[1]) / M.SR

@@ -53,7 +53,8 @@ def sheet(tex, x=0.0, z=0.0, rot=0.0, w=1.3, slide=None, **kw):
 
 
 V = {
-    "whiteout": clip("L004_whiteout", fadeIn=1.0, xf=0, texts=[text("30 DECEMBER 1946", .8, 4.2, size=66, sub="Coast of Antarctica", bar=GOLD, ty=.74), text("RALPH LeBLANC", L["whiteout"][1] + .3, 9.2, size=50, sub="Pilot", bar=GOLD)]),
+    "cold": clip("L004_wreck", 4.0, xf=0),
+    "whiteout": clip("L004_whiteout", xf=0, texts=[text("30 DECEMBER 1946", .8, 4.2, size=66, sub="Coast of Antarctica", bar=GOLD, ty=.74), text("RALPH LeBLANC", L["whiteout"][1] + .3, 9.2, size=50, sub="Pilot", bar=GOLD)]),
     "wreck": clip("L004_wreck"),
     "peaks": clip("L004_peaks", badge="REAL TERRAIN, 3D", src="QUEEN MAUD LAND · CONTAINS MODIFIED COPERNICUS SENTINEL DATA 2024 · COPERNICUS DEM",
                   texts=[text("CLAIM", L["peaks"][1], D["peaks"], size=92, color=RED, bar=RED, sub="A secret Nazi base in Antarctica")]),
@@ -99,7 +100,7 @@ V = {
     "empty": clip("L004_empty", badge="REAL TERRAIN, 3D", src="QUEEN MAUD LAND · CONTAINS MODIFIED COPERNICUS SENTINEL DATA 2024 · COPERNICUS DEM", texts=[text("THE BASE: NO EVIDENCE", L["empty"][3] + .2, D["empty"], size=76, bar=RED)]),
     "rescue": photo("camera", [(0, .5, .5, 1.1, 0, .01, 0), (D["rescue"], .32, .5, 1.5, .14, -.02, 0)], src="A NAVY PHOTOGRAPHER ON THE EXPEDITION · U.S. NAVY PHOTO", texts=[text("DAY 13", L["rescue"][1], D["rescue"], size=96, bar=GOLD)]),
     "walk": photo("sled", [(0, .5, .8, 1.5, 0, 0, .01), (D["walk"], .5, .42, 1.12, .2, 0, -.02)], src="EXPEDITION SHIPS AT THE ICE EDGE · U.S. NAVY PHOTO", texts=[text("10 MILES", .8, L["walk"][1], size=84, bar=GOLD, sub="About 16 km to open water"), text("SIX RESCUED", L["walk"][1] + .1, D["walk"], size=84, bar=GREEN)]),
-    "farewell": clip("L004_farewell", fadeOut=1.6, texts=[text("LOPEZ  ·  HENDERSIN  ·  WILLIAMS", L["farewell"][1], D["farewell"] - .5, size=54, x=.5, y=.3, align="center", sub="Still in Antarctica", subsize=30)]),
+    "farewell": clip("L004_farewell", texts=[text("LOPEZ  ·  HENDERSIN  ·  WILLIAMS", L["farewell"][1], D["farewell"] - .5, size=54, x=.5, y=.3, align="center", sub="Still in Antarctica", subsize=30)]),
 }
 
 

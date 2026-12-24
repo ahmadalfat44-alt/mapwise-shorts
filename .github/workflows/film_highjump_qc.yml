@@ -1,0 +1,44 @@
+# QC film L004 dan dua Short dari artifact film-highjump. Tanpa secret, tanpa upload. Jalan saat ops/film_highjump_qc.json berubah: {"run": <id run film-highjump>}
+name: film-highjump-qc
+on:
+  push:
+    branches: ["claude/project-thread-2exbc2"]
+    paths: ["ops/film_highjump_qc.json"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  qc:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {id: L004_highjump_1947, art: film-L004}
+          - {id: 0036_highjump_13_days, art: film-0036_highjump_13_days}
+          - {id: 0037_highjump_bombs, art: film-0037_highjump_bombs}
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock.txt}
+      - name: Pasang FFmpeg dan paket
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt
+      - name: Ambil video dan Whisper
+        run: |
+          id=${{ matrix.id }}; D=renders/draft; mkdir -p $D
+          gh run download "$(jq -r .run ops/film_highjump_qc.json)" -n ${{ matrix.art }} -D /tmp/a
+          mv /tmp/a/$id.mp4 $D/; cp /tmp/a/timeline.json $D/$id.timeline.json
+          cp /tmp/a/hj_en.srt $D/$id.en.srt; cp /tmp/a/hj_id.srt $D/$id.id.srt
+          cp /tmp/a/${id}_thumb.jpg $D/ 2>/dev/null || true
+          if [ $id = L004_highjump_1947 ]; then python prototype/highjump_1947/film/thumb.py $D/${id}_thumb.jpg; fi
+          python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"
+      - name: QC
+        run: python tools/film_publish.py ${{ matrix.id }} --qc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "qc-${{ matrix.id }}", path: "qc/reports/${{ matrix.id }}.*\nrenders/draft/00*.mp4", retention-days: 30, if-no-files-found: ignore}

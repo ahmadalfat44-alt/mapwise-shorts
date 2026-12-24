@@ -1,409 +1,424 @@
 1
-00:00:01,000 --> 00:00:04,352
-30 Desember 1946.
+00:00:00,150 --> 00:00:03,993
+Pesawat ini baru saja
+hancur di es Antarktika.
 
 2
-00:00:04,372 --> 00:00:09,337
+00:00:04,013 --> 00:00:06,581
+Tidak semua dari sembilan
+orang di dalamnya akan pulang.
+
+3
+00:00:07,833 --> 00:00:11,184
+30 Desember 1946.
+
+4
+00:00:11,204 --> 00:00:16,175
 Pesawat amfibi Ralph LeBlanc membawa
 sembilan orang menyusuri pantai
 
-3
-00:00:09,357 --> 00:00:10,463
+5
+00:00:16,195 --> 00:00:17,302
 Antarktika.
 
-4
-00:00:10,483 --> 00:00:13,048
+6
+00:00:17,322 --> 00:00:19,887
 Lalu semua di luar jendela menjadi putih.
 
-5
-00:00:13,550 --> 00:00:16,295
+7
+00:00:20,383 --> 00:00:23,136
 Pesawat menyentuh es dan hancur.
 
-6
-00:00:16,315 --> 00:00:18,102
+8
+00:00:23,156 --> 00:00:24,943
 Beberapa orang selamat.
 
-7
-00:00:18,122 --> 00:00:20,384
+9
+00:00:24,963 --> 00:00:27,225
 Tapi tidak ada yang tahu di mana mereka.
 
-8
-00:00:21,183 --> 00:00:24,689
+10
+00:00:28,017 --> 00:00:31,518
 Bertahun-tahun kemudian, muncul cerita
 yang lebih gelap tentang misi mereka.
 
-9
-00:00:24,709 --> 00:00:28,089
+11
+00:00:31,538 --> 00:00:34,916
 Katanya, mereka datang untuk
 menyerang pangkalan rahasia Nazi.
 
-10
-00:00:28,833 --> 00:00:31,344
+12
+00:00:35,667 --> 00:00:38,188
 Jadi, apa yang sebenarnya
 disembunyikan misi itu?
 
-11
-00:00:31,364 --> 00:00:33,349
+13
+00:00:38,208 --> 00:00:40,193
 Dan siapa yang berhasil keluar dari es?
 
-12
-00:00:36,600 --> 00:00:39,864
+14
+00:00:43,433 --> 00:00:46,696
 Mereka bagian dari
 ekspedisi besar Amerika.
 
-13
-00:00:39,884 --> 00:00:41,308
+15
+00:00:46,716 --> 00:00:48,140
 Tiga belas kapal.
 
-14
-00:00:41,328 --> 00:00:43,035
+16
+00:00:48,160 --> 00:00:49,860
 Tiga puluh tiga pesawat.
 
-15
-00:00:43,055 --> 00:00:45,582
+17
+00:00:49,880 --> 00:00:52,408
 Empat ribu tujuh ratus orang.
 
-16
-00:00:46,083 --> 00:00:50,619
+18
+00:00:52,917 --> 00:00:57,403
 Perwira penanggung jawabnya
 penjelajah terkenal, Richard Byrd.
 
-17
-00:00:50,639 --> 00:00:54,642
+19
+00:00:57,423 --> 00:01:01,439
 Awaknya mengambil sekitar tujuh
 puluh ribu foto dari udara.
 
-18
-00:00:55,150 --> 00:00:57,465
+20
+00:01:01,950 --> 00:01:04,266
 Tapi perintahnya memuat satu tujuan lagi.
 
-19
-00:00:57,485 --> 00:01:02,751
+21
+00:01:04,286 --> 00:01:09,549
 Memperluas kedaulatan Amerika
 di Antarktika seluas mungkin.
 
-20
-00:01:02,771 --> 00:01:05,278
+22
+00:01:09,569 --> 00:01:12,076
 Di depan publik, tujuan itu dibantah.
 
-21
-00:01:05,783 --> 00:01:08,488
+23
+00:01:12,583 --> 00:01:15,275
 Jadi misi itu memang
 menyembunyikan sesuatu.
 
-22
-00:01:08,508 --> 00:01:10,572
+24
+00:01:15,295 --> 00:01:17,359
 Pertanyaannya, seberapa banyak?
 
-23
-00:01:11,333 --> 00:01:14,064
+25
+00:01:18,100 --> 00:01:20,831
 LeBlanc terjebak di kokpit yang terbakar.
 
-24
-00:01:14,084 --> 00:01:17,319
+26
+00:01:20,851 --> 00:01:24,086
 Tiga awaknya menariknya keluar
 dengan luka bakar parah.
 
-25
-00:01:17,817 --> 00:01:19,299
+27
+00:01:24,583 --> 00:01:26,064
 Dua orang tewas.
 
-26
-00:01:19,319 --> 00:01:21,422
+28
+00:01:26,084 --> 00:01:28,183
 Yang ketiga meninggal
 beberapa jam kemudian.
 
-27
-00:01:21,442 --> 00:01:24,395
+29
+00:01:28,203 --> 00:01:31,155
 Di sayap, yang lain menulis tiga nama.
 
-28
-00:01:24,415 --> 00:01:25,586
+30
+00:01:31,175 --> 00:01:32,350
 Lopez.
 
-29
-00:01:25,606 --> 00:01:26,852
+31
+00:01:32,370 --> 00:01:33,616
 Hendersin.
 
-30
-00:01:26,872 --> 00:01:28,057
+32
+00:01:33,636 --> 00:01:34,821
 Williams.
 
-31
-00:01:29,050 --> 00:01:30,677
+33
+00:01:35,817 --> 00:01:37,452
 Tersisa enam orang.
 
-32
-00:01:30,697 --> 00:01:35,208
+34
+00:01:37,472 --> 00:01:41,983
 Mereka mencari makanan di bangkai
 pesawat, dan menunggu suara mesin.
 
-33
-00:01:35,717 --> 00:01:39,877
+35
+00:01:42,483 --> 00:01:46,708
 Di hari ketujuh, mereka menguburkan
 tiga teman mereka di dekat sayap.
 
-34
-00:01:39,897 --> 00:01:43,624
+36
+00:01:46,728 --> 00:01:50,453
 Owen McCarty menulis surat
 perpisahan untuk istrinya.
 
-35
-00:01:43,644 --> 00:01:45,285
+37
+00:01:50,473 --> 00:01:52,112
 Masih belum ada suara mesin.
 
-36
-00:01:46,433 --> 00:01:48,889
+38
+00:01:53,267 --> 00:01:55,720
 Legendanya berawal dari hal yang benar.
 
-37
-00:01:48,909 --> 00:01:55,229
+39
+00:01:55,740 --> 00:02:02,061
 Tahun 1939, sebuah kapal Jerman memang
 datang ke Antarktika, diam-diam.
 
-38
-00:01:55,717 --> 00:02:00,195
+40
+00:02:02,550 --> 00:02:07,028
 Lalu, Juli 1945, dua bulan
 setelah Jerman menyerah,
 
-39
-00:02:00,215 --> 00:02:04,572
+41
+00:02:07,048 --> 00:02:11,405
 sebuah kapal selam Jerman
 muncul di Argentina.
 
-40
-00:02:04,592 --> 00:02:06,522
+42
+00:02:11,425 --> 00:02:13,355
 Agustus, muncul satu lagi.
 
-41
-00:02:07,017 --> 00:02:12,164
-Dalam hitungan hari, sebuah koran di
-Buenos Aires mengklaim Hitler kabur ke
-
-42
-00:02:12,184 --> 00:02:12,691
-es.
-
 43
-00:02:12,711 --> 00:02:15,333
-Lalu koran di Toronto ikut memuatnya.
+00:02:13,850 --> 00:02:16,828
+Hanya beberapa hari setelah
+kapal selam pertama itu,
 
 44
-00:02:15,353 --> 00:02:17,769
-"Hitler's on Ice in Antarctic."
+00:02:16,848 --> 00:02:20,491
+sebuah koran di Buenos Aires
+mengklaim Hitler kabur ke es.
 
 45
-00:02:18,283 --> 00:02:20,052
-Buku-buku berikutnya melangkah lebih jauh.
+00:02:20,511 --> 00:02:23,138
+Lalu koran di Toronto ikut memuatnya.
 
 46
-00:02:20,072 --> 00:02:21,798
-Byrd menyerang pangkalan itu.
+00:02:23,158 --> 00:02:25,570
+"Hitler's on Ice in Antarctic."
 
 47
-00:02:21,818 --> 00:02:24,784
+00:02:26,083 --> 00:02:27,852
+Buku-buku berikutnya melangkah lebih jauh.
+
+48
+00:02:27,872 --> 00:02:29,589
+Byrd menyerang pangkalan itu.
+
+49
+00:02:29,609 --> 00:02:32,575
 Senjata rahasia Jerman
 menembak jatuh anak buahnya.
 
-48
-00:02:24,804 --> 00:02:29,598
+50
+00:02:32,595 --> 00:02:37,390
 Dan tahun 1958, tiga
 bom atom menuntaskannya.
 
-49
-00:02:30,083 --> 00:02:31,839
+51
+00:02:37,883 --> 00:02:39,639
 Kedengarannya mustahil.
 
-50
-00:02:31,859 --> 00:02:33,521
+52
+00:02:39,659 --> 00:02:41,321
 Tapi kapalnya nyata.
 
-51
-00:02:33,541 --> 00:02:35,336
+53
+00:02:41,341 --> 00:02:43,137
 Kapal selamnya nyata.
 
-52
-00:02:35,356 --> 00:02:37,197
+54
+00:02:43,157 --> 00:02:44,994
 Dan bomnya juga nyata.
 
-53
-00:02:38,433 --> 00:02:44,300
+55
+00:02:46,233 --> 00:02:52,100
 Tahun 1958, Amerika diam-diam meledakkan
 tiga senjata nuklir tinggi di atas
 
-54
-00:02:44,320 --> 00:02:45,955
+56
+00:02:52,120 --> 00:02:53,755
 Atlantik Selatan.
 
-55
-00:02:45,975 --> 00:02:49,036
+57
+00:02:53,775 --> 00:02:56,836
 Publik baru diberi tahu tahun berikutnya.
 
-56
-00:02:49,550 --> 00:02:51,038
+58
+00:02:57,350 --> 00:02:58,838
 Tapi lihat petanya.
 
-57
-00:02:51,058 --> 00:02:55,264
+59
+00:02:58,858 --> 00:03:03,065
 Ledakan terdekat berjarak lebih dari
 dua ribu kilometer dari pangkalan yang
 
-58
-00:02:55,284 --> 00:02:56,254
+60
+00:03:03,085 --> 00:03:04,055
 dituduhkan.
 
-59
-00:02:56,750 --> 00:03:00,493
+61
+00:03:04,550 --> 00:03:08,290
 Kapal Jerman itu bekerja di
 pantai ini kurang dari sebulan.
 
-60
-00:03:00,513 --> 00:03:02,806
+62
+00:03:08,310 --> 00:03:10,601
 Dua peneliti menelusuri catatannya.
 
-61
-00:03:02,826 --> 00:03:05,047
+63
+00:03:10,621 --> 00:03:12,843
 Mereka tidak menemukan rencana pangkalan.
 
-62
-00:03:05,550 --> 00:03:08,201
+64
+00:03:13,350 --> 00:03:16,001
 Dan kapal selam itu datang
 saat musim dingin di selatan.
 
-63
-00:03:08,221 --> 00:03:13,115
+65
+00:03:16,021 --> 00:03:20,916
 Mencapai pantai lalu kembali berarti
 sekitar seribu kilometer di bawah es
 
-64
-00:03:13,135 --> 00:03:13,772
+66
+00:03:20,936 --> 00:03:21,573
 laut.
 
-65
-00:03:13,792 --> 00:03:16,523
+67
+00:03:21,593 --> 00:03:24,324
 Mustahil secara fisik, simpul mereka.
 
-66
-00:03:17,017 --> 00:03:19,110
+68
+00:03:24,817 --> 00:03:26,911
 Bagaimana dengan pesawat
 yang ditembak jatuh?
 
-67
-00:03:19,130 --> 00:03:21,643
+69
+00:03:26,931 --> 00:03:29,442
 Studi itu menemukan satu pesawat hilang.
 
-68
-00:03:21,663 --> 00:03:22,919
+70
+00:03:29,462 --> 00:03:30,718
 Pesawat LeBlanc.
 
-69
-00:03:22,939 --> 00:03:24,158
+71
+00:03:30,738 --> 00:03:31,959
 Jatuhnya di sini.
 
-70
-00:03:24,178 --> 00:03:26,116
+72
+00:03:31,979 --> 00:03:33,917
 Pangkalan yang dituduhkan di sini.
 
-71
-00:03:26,136 --> 00:03:28,479
+73
+00:03:33,937 --> 00:03:36,276
 Jaraknya tiga ribu kilometer.
 
-72
-00:03:29,633 --> 00:03:32,282
+74
+00:03:37,433 --> 00:03:39,960
 Bahkan peringatan Byrd
 yang terkenal pun berubah.
 
-73
-00:03:32,302 --> 00:03:35,055
+75
+00:03:39,980 --> 00:03:42,732
 Ia bicara soal pesawat yang
 terbang melintasi kutub.
 
-74
-00:03:35,075 --> 00:03:38,450
+76
+00:03:42,752 --> 00:03:46,059
 Versi berikutnya mengubahnya
 jadi benda terbang.
 
-75
-00:03:38,950 --> 00:03:42,052
+77
+00:03:46,550 --> 00:03:49,702
 Dan ekspedisi itu memang
 menemukan sesuatu yang aneh.
 
-76
-00:03:42,072 --> 00:03:47,407
+78
+00:03:49,722 --> 00:03:55,082
 Pilot bernama David Bunger melihat
-danau biru dan hijau di tengah es.
+danau biru dan hijau di tengah daratan
 
-77
-00:03:47,427 --> 00:03:50,381
+79
+00:03:55,102 --> 00:03:55,771
+beku.
+
+80
+00:03:55,791 --> 00:03:58,755
 Pengujian kemudian menunjukkan
 salah satunya adalah lengan laut.
 
-78
-00:03:50,883 --> 00:03:52,484
+81
+00:03:59,250 --> 00:04:00,851
 Ada satu celah yang nyata.
 
-79
-00:03:52,504 --> 00:03:55,005
+82
+00:04:00,871 --> 00:04:03,369
 Kapal selam pertama tiba tanpa buku log,
 
-80
-00:03:55,025 --> 00:03:59,660
+83
+00:04:03,389 --> 00:04:08,019
 dan kaptennya tidak bisa menjelaskan
 kenapa perjalanannya dua bulan.
 
-81
-00:04:00,150 --> 00:04:02,017
+84
+00:04:08,517 --> 00:04:10,387
 Tapi celah bukan pangkalan.
 
-82
-00:04:02,037 --> 00:04:04,001
+85
+00:04:10,407 --> 00:04:12,361
 Tujuan tersembunyinya nyata.
 
-83
-00:04:04,021 --> 00:04:05,938
+86
+00:04:12,381 --> 00:04:14,299
 Bom rahasianya nyata.
 
-84
-00:04:05,958 --> 00:04:08,382
+87
+00:04:14,319 --> 00:04:16,743
 Untuk pangkalannya, tidak ada bukti.
 
-85
-00:04:09,733 --> 00:04:11,664
+88
+00:04:18,100 --> 00:04:20,029
 Lalu enam orang di atas es itu?
 
-86
-00:04:11,684 --> 00:04:14,233
+89
+00:04:20,049 --> 00:04:22,597
 Di hari ketiga belas,
 sebuah pesawat muncul.
 
-87
-00:04:14,253 --> 00:04:17,059
+90
+00:04:22,617 --> 00:04:25,423
 Mereka membakar rakit supaya terlihat.
 
-88
-00:04:17,550 --> 00:04:21,103
+91
+00:04:25,917 --> 00:04:29,467
 Lalu mereka menempuh sekitar enam belas
 kilometer es sampai ke air terbuka.
 
-89
-00:04:21,123 --> 00:04:22,762
+92
+00:04:29,487 --> 00:04:31,125
 Keenamnya selamat.
 
-90
-00:04:22,782 --> 00:04:25,737
+93
+00:04:31,145 --> 00:04:34,099
 LeBlanc kehilangan kedua
 kakinya, tapi ia hidup.
 
-91
-00:04:26,550 --> 00:04:29,772
+94
+00:04:34,883 --> 00:04:38,105
 Orang masih mencari pangkalan
 yang tak ada buktinya.
 
-92
-00:04:29,792 --> 00:04:33,062
+95
+00:04:38,125 --> 00:04:41,396
 Lopez, Hendersin, dan Williams
 benar-benar ada di sana.
 
-93
-00:04:33,082 --> 00:04:34,818
+96
+00:04:41,416 --> 00:04:43,152
 Mereka belum pernah dibawa pulang.

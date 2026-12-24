@@ -1,31 +1,27 @@
 1
-00:00:00,150 --> 00:00:06,018
+00:00:00,150 --> 00:00:06,165
 Tahun 1958, Amerika diam-diam meledakkan
-tiga senjata nuklir tinggi di atas
+tiga bom nuklir di luar angkasa.
 
 2
-00:00:06,038 --> 00:00:07,722
-Atlantik Selatan.
-
-3
-00:00:07,967 --> 00:00:12,532
+00:00:06,400 --> 00:00:10,965
 Belakangan, muncul cerita bahwa bom itu
 menghancurkan pangkalan rahasia Nazi
 
-4
-00:00:12,552 --> 00:00:13,747
+3
+00:00:10,985 --> 00:00:12,180
 di Antarktika.
 
-5
-00:00:14,150 --> 00:00:15,761
+4
+00:00:12,583 --> 00:00:14,186
 Bomnya nyata.
 
-6
-00:00:15,781 --> 00:00:19,027
+5
+00:00:14,206 --> 00:00:17,452
 Dan publik baru diberi
 tahu tahun berikutnya.
 
-7
-00:00:19,267 --> 00:00:22,129
+6
+00:00:17,700 --> 00:00:20,562
 Tapi seberapa jauh pangkalan
 itu seharusnya berada?

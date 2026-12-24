@@ -1,8 +1,10 @@
 """Naskah L004: tiap shot = (id, jeda awal, narasi EN, terjemahan ID, jeda akhir). Durasi shot mengikuti suara. Teks sama dengan plans/L004_highjump_1947.md."""
 
-CHAPTERS = {'whiteout': 'Intro', 'ships': 'The mission', 'cockpit': 'On the ice', 'schwab': 'The legend', 'argus': 'The evidence', 'quote': 'What remains', 'rescue': 'Thirteen days'}
+CHAPTERS = {'cold': 'Intro', 'ships': 'The mission', 'cockpit': 'On the ice', 'schwab': 'The legend', 'argus': 'The evidence', 'quote': 'What remains', 'rescue': 'Thirteen days'}
 
 SHOTS = [
+    ('cold', .15, 'This plane has just broken apart on the Antarctic ice. Not all of its nine men will go home.',
+     'Pesawat ini baru saja hancur di es Antarktika. Tidak semua dari sembilan orang di dalamnya akan pulang.', 0.6),
     ('whiteout', 1.0, "December 30th, 1946. Ralph LeBlanc's flying boat is carrying nine men along the coast of Antarctica. Then everything outside turns white.",
      '30 Desember 1946. Pesawat amfibi Ralph LeBlanc membawa sembilan orang menyusuri pantai Antarktika. Lalu semua di luar jendela menjadi putih.', 0.5),
     ('wreck', 0.35, 'The plane clips the ice and breaks apart. Some of the men survive. But nobody knows where they are.',
@@ -31,8 +33,8 @@ SHOTS = [
      'Legendanya berawal dari hal yang benar. Tahun 1939, sebuah kapal Jerman memang datang ke Antarktika, diam-diam.', 0.5),
     ('uboats', 0.35, 'Then, in July 1945, two months after Germany surrendered, a German submarine appeared in Argentina. In August, another one.',
      'Lalu, Juli 1945, dua bulan setelah Jerman menyerah, sebuah kapal selam Jerman muncul di Argentina. Agustus, muncul satu lagi.', 0.5),
-    ('papers', 0.35, "Within days, a newspaper in Buenos Aires claimed Hitler had escaped to the ice. Then a paper in Toronto ran it too. Hitler's on Ice in Antarctic.",
-     'Dalam hitungan hari, sebuah koran di Buenos Aires mengklaim Hitler kabur ke es. Lalu koran di Toronto ikut memuatnya. "Hitler\'s on Ice in Antarctic."', 0.5),
+    ('papers', 0.35, "Within days of that first one, a newspaper in Buenos Aires claimed Hitler had escaped to the ice. Then a paper in Toronto ran it too. Hitler's on Ice in Antarctic.",
+     'Hanya beberapa hari setelah kapal selam pertama itu, sebuah koran di Buenos Aires mengklaim Hitler kabur ke es. Lalu koran di Toronto ikut memuatnya. "Hitler\'s on Ice in Antarctic."', 0.5),
     ('claims', 0.35, 'Later books went further. Byrd attacked the base. German secret weapons shot down his men. And in 1958, three atomic bombs finished the job.',
      'Buku-buku berikutnya melangkah lebih jauh. Byrd menyerang pangkalan itu. Senjata rahasia Jerman menembak jatuh anak buahnya. Dan tahun 1958, tiga bom atom menuntaskannya.', 0.5),
     ('pieces', 0.35, 'It sounds impossible. But the ship was real. The submarines were real. And so were the bombs.',
@@ -49,8 +51,8 @@ SHOTS = [
      'Bagaimana dengan pesawat yang ditembak jatuh? Studi itu menemukan satu pesawat hilang. Pesawat LeBlanc. Jatuhnya di sini. Pangkalan yang dituduhkan di sini. Jaraknya tiga ribu kilometer.', 0.9),
     ('quote', 0.6, "Even Byrd's famous warning changed. He spoke of planes flying over the poles. Later versions turned them into flying objects.",
      'Bahkan peringatan Byrd yang terkenal pun berubah. Ia bicara soal pesawat yang terbang melintasi kutub. Versi berikutnya mengubahnya jadi benda terbang.', 0.5),
-    ('bunger', 0.35, 'And the expedition did find something strange. A pilot named David Bunger saw blue and green lakes in the middle of the ice. Later tests showed one was an arm of the sea.',
-     'Dan ekspedisi itu memang menemukan sesuatu yang aneh. Pilot bernama David Bunger melihat danau biru dan hijau di tengah es. Pengujian kemudian menunjukkan salah satunya adalah lengan laut.', 0.5),
+    ('bunger', 0.35, 'And the expedition did find something strange. A pilot named David Bunger saw blue and green lakes in the middle of the frozen land. Later tests showed one was an arm of the sea.',
+     'Dan ekspedisi itu memang menemukan sesuatu yang aneh. Pilot bernama David Bunger melihat danau biru dan hijau di tengah daratan beku. Pengujian kemudian menunjukkan salah satunya adalah lengan laut.', 0.5),
     ('u530', 0.35, 'One gap is real. The first submarine arrived without its logbook, and its captain could not explain why the trip took two months.',
      'Ada satu celah yang nyata. Kapal selam pertama tiba tanpa buku log, dan kaptennya tidak bisa menjelaskan kenapa perjalanannya dua bulan.', 0.5),
     ('empty', 0.35, 'But a gap is not a base. The hidden goal was real. The hidden bombs were real. For the base, there is no evidence.',

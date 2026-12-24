@@ -61,7 +61,7 @@ def main():
     motif(A["quote"] + .5, "C5 - B4 A4 - E4 - F4 E4", 1.1, .04)
     motif(A["rescue"] + .6, "C4 E4 G4 - C5 - D5 - E5 - G4 C5", 1.2, .055)
     motif(A["farewell"] + .6, "A4 - E4 C5 - B4 - E4 A3", 1.15, .06)
-    pulse(3.5, 10.6, 1.1, .12, .34)
+    pulse(A["whiteout"] + 3.5, A["whiteout"] + 10.6, 1.1, .12, .34)
     pulse(A["peaks"], E["peaks"], 1.2, .14, .26)
     pulse(A["orders"] + 2, E["orders"], 1.2, .12, .26)
     pulse(A["claims"], E["pieces"] - 1, 1.15, .12, .30)
@@ -77,6 +77,8 @@ def main():
         p = S.tm(2.2)
         fx.put(A["under_ice"] + at, np.sin(2 * np.pi * 1130 * p) * np.exp(-p * 3.2), .05, .3)
     fx.put(A["whiteout"] + 10.4, S.whoosh(1.8, 200, 3200), .22)
+    fx.put(A["cold"] + .05, S.boom(5), .45)
+    amb.put(0, S.air(E["cold"] + .3, 300, 2400, gust=.6), .15)
     fx.put(A["wreck"] - .15, S.boom(5), .5)
     for at in (3.0, 5.6, 8.0):
         fx.put(A["argus"] + at, S.boom(4), .34)
@@ -117,7 +119,7 @@ def main():
         a = int(ln["t"] * SR)
         voice[a:a + len(x)] += x
         i, j = max(0, a - SR // 3), min(len(duck), a + len(x) + int(.6 * SR))
-        duck[i:j] = np.minimum(duck[i:j], np.interp(grid[i:j], [ln["t"] - .28, ln["t"], ln["t"] + len(x) / SR, ln["t"] + len(x) / SR + .55], [1, .5, .5, 1]))
+        duck[i:j] = np.minimum(duck[i:j], np.interp(grid[i:j], [ln["t"] - .28, ln["t"], ln["t"] + len(x) / SR, ln["t"] + len(x) / SR + .55], [1, .36, .36, 1]))
     bed *= .7 * duck * np.interp(grid, [0, .6, dur - 1.8, dur], [0, 1, 1, 0]).astype(np.float32)
     v2 = np.stack([voice, voice])
     mix = np.tanh((bed + v2 + .045 * S.reverb(v2, 1.1)) * 1.1) / 1.1

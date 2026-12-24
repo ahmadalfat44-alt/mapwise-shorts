@@ -108,7 +108,7 @@ copernicus_dem_glo30:
   url: https://registry.opendata.aws/copernicus-dem/
   license: Free Copernicus DEM licence, attribution required
   attribution_required: true
-  must_contain: ["© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"]
+  must_contain: ["produced using Copernicus WorldDEM-30", "do not incur any liability", "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved"]
 highjump_navy_photos:
   name: U.S. Navy photos of Operation Highjump, 1946-47 (U.S. National Archives, via Wikimedia Commons)
   url: https://commons.wikimedia.org/wiki/Category:Operation_Highjump

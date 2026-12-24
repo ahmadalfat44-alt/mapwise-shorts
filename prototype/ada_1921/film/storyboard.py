@@ -42,8 +42,8 @@ def card(sid, k):
     """Satu kartu di meja; kamera selalu bergerak pelan, arah berganti tiap kartu."""
     _, rows, mark, src = CARDS[sid]
     d, s = D[sid], 1 if k % 2 else -1
-    keys = [(0, .12 * s, -.28, 2.0, 34, 9 * s, 0), (d * .5, 0, -.02, 1.62, 27, 2 * s, 0), (d, -.05 * s, .06, 1.5, 24, -5 * s, 0)]
-    stamps = [{"tex": f"{mark}.png", "sheet": 0, "u": .74, "v": .68, "w": .42, "t": round(d * .55, 2)}] if mark else []
+    keys = [(0, .12 * s, -.16, 2.1, 34, 9 * s, 0), (d * .5, 0, .06, 1.8, 27, 2 * s, 0), (d, -.05 * s, .1, 1.72, 24, -5 * s, 0)]   # kartu di atas subtitle
+    stamps = [{"tex": f"{mark}.png", "sheet": 0, "u": .76, "v": .82, "w": .38, "t": round(d * .55, 2)}] if mark else []
     return {"type": "desk", "sheets": [{"tex": f"{sid}.jpg", "w": 1.6, "x": 0, "z": 0, "rot": 1.6 * s, "curl": .02}],
             "cam": [dict(zip(("t", "x", "z", "d", "tilt", "az", "roll"), r)) for r in keys], "marks": [], "stamps": stamps,
             "light": {"follow": 1, "power": 90, "angle": .8}, "src": src}

@@ -4,12 +4,12 @@ DIARY = "QUOTED FROM ADA BLACKJACK'S DIARY, DARTMOUTH COLLEGE LIBRARY"
 
 CARDS = {
     "s01": ("ADA BLACKJACK", ["Wrangel Island, 1921 to 1923.", "", "Came home alive.", "Then she was accused."], "claim", SUMMARY),
-    "s02": ("THE ACCUSATION", ["Published February 1924.", "", "\"She did not hunt for him.\"", "\"Pages were torn from his diary.\""], "claim", "PARAPHRASE OF HAROLD NOICE'S CLAIMS"),
+    "s02": ("THE ACCUSATION", ["Published February 1924.", "", "He says: she did not hunt for him.", "He says: she tore diary pages."], "claim", "PARAPHRASE OF HAROLD NOICE'S CLAIMS"),
     "s04": ("HER DIARY", ["Written on the island.", "Kept today by", "Dartmouth College Library."], "verified", SUMMARY),
     "s06": ("EARLY LIFE", ["Raised by missionaries.", "Sewing, cooking, Bible reading.", "Not trained as a hunter."], None, "SOURCE: JSTOR DAILY"),
     "s07": ("A SON", ["Married at 16 to Jack Blackjack.", "Three children.", "One survived infancy: Bennett."], None, "SOURCE: ALASKA WOMEN'S HALL OF FAME"),
     "s08": ("BENNETT", ["Ill with tuberculosis.", "Placed in an orphanage because", "she could not pay for his care."], None, "SOURCE: ALASKA WOMEN'S HALL OF FAME"),
-    "s09": ("WANTED", ["A seamstress and cook", "for an Arctic expedition.", "", "Pay: $50 a month."], None, "SUMMARY CARD, NOT THE ORIGINAL NOTICE"),
+    "s09": ("WANTED", ["A seamstress and cook", "for an Arctic expedition.", "Pay: $50 a month."], None, "SUMMARY CARD, NOT THE ORIGINAL NOTICE"),
     "s10": ("THE PARTY", ["Allan Crawford", "Lorne Knight", "Fred Maurer", "Milton Galle", "Ada Blackjack"], None, SUMMARY),
     "s15": ("THE KARLUK, 1914", ["Survivors of an earlier expedition", "were stranded on Wrangel Island", "for months."], "verified", SUMMARY),
     "s18": ("SUPPLIES", ["About 6 months.", "", "A ship was expected", "the next summer."], "verified", "SOURCE: U.S. NATIONAL PARK SERVICE"),

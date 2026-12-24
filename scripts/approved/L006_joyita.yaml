@@ -194,15 +194,7 @@ hashtags:
 - '#mystery'
 - '#history'
 thumbnail:
-  visual:
-    type: map
-    proj: oceania_laea
-    view: joyita
-  size: 170
-  y: 330
-  lines:
-  - - WHY LEAVE IT?
-    - accent
+  file: assets/thumbnails/L006_joyita.jpg
 scenes:
 - chapter: The empty boat
   narration: Captain Dusty Miller's boat is still floating. But Miller and the other {others} people on board are

@@ -1,6 +1,6 @@
 # Rencana produksi L004_highjump_1947
 Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-23 08:24 WIB lewat kartu keputusan -->
-Izin tayang: BELUM
+Izin tayang: 2026-12-24
 Siklus: 2026-12-23
 Riwayat: IDEA, RESEARCH, SCRIPT READY, REVIEW, SIAP PRODUKSI, PRODUCTION 2026-12-23 (WIB)
 

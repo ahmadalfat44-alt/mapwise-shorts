@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT))
 from mapwise import align  # noqa: E402
 from mapwise.paths import FACTS_DIR, FFMPEG, PUBLISH_META, QC_REPORTS, RENDERS_DRAFT  # noqa: E402
 from mapwise.publish import uploader  # noqa: E402
+from mapwise.qc.policy import APPROVALS  # noqa: E402
 from mapwise.qc import checks, policy, technical, to_markdown  # noqa: E402
 
 NOT_RUN = {
@@ -43,6 +44,17 @@ def whisper_scenes(mp4: Path, lines: list[dict]) -> list[dict]:
     return out
 
 
+def waived(vid: str, check: str, value) -> bool:
+    """Pengecualian satu cek untuk satu video, hanya bila pemilik sudah menyetujui video itu (.approved).
+    <id>.waive = {"nama cek": [kata]}; semua temuan (bagian sebelum " -> " atau " (") harus terdiri dari kata-kata itu."""
+    f, appr = APPROVALS / f"{vid}.waive", APPROVALS / f"{vid}.approved"
+    if not f.exists() or not appr.exists():
+        return False
+    allowed = set(json.loads(f.read_text(encoding="utf-8")).get(check, []))
+    items = value if isinstance(value, list) else [value]
+    return bool(allowed and items) and all(set(str(x).split(" -> ")[0].split(" (")[0].split()) <= allowed for x in items)
+
+
 def qc(vid: str) -> dict:
     mp4 = RENDERS_DRAFT / f"{vid}.mp4"
     meta = json.loads((PUBLISH_META / f"{vid}.json").read_text(encoding="utf-8"))
@@ -55,6 +67,8 @@ def qc(vid: str) -> dict:
             return
         if meta.get("derived_from") and check.startswith("pilar berbeda"):
             return      # keputusan pemilik 2026-12-22: 2 Short per video panjang, jadi pilarnya pasti sama
+        if not ok and waived(vid, check, value):
+            ok, value = True, f"DIKECUALIKAN pemilik (qc/approvals/{vid}.waive): {value}"
         results.append({"group": group, "check": check, "ok": bool(ok), "value": value, "expected": expected,
                         "severity": severity})
 
@@ -95,6 +109,9 @@ def main():
     ap.add_argument("--qc", action="store_true")
     ap.add_argument("--upload", action="store_true")
     a = ap.parse_args()
+    if a.upload and (ROOT / "qc" / "hold" / f"{a.id}.hold").exists():
+        print(f"Tidak diupload: ditahan (qc/hold/{a.id}.hold)")
+        return 3
     r = qc(a.id)
     if r["n_failed"] or r["n_warnings"]:
         print("Tidak diupload: QC belum bersih")

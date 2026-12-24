@@ -20,7 +20,7 @@ import json
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(os.environ.get("SHORTS_ROOT", Path(__file__).resolve().parents[1]))
@@ -175,6 +175,17 @@ def release_ok(vid: str) -> bool:
     return p.exists() and bool(re.search(r"^Izin tayang: \d{4}-\d{2}-\d{2}\b", p.read_text(encoding="utf-8"), re.M))
 
 
+def planned_slot(vid: str, now: datetime) -> str | None:
+    """Tanggal yang disetujui pemilik untuk video ini: baris "Jadwal tayang: YYYY-MM-DDTHH:MM:SSZ" di plans/<id>.md.
+    Mengalahkan pemilihan hari kosong otomatis; diabaikan bila sudah lewat atau kurang dari 1 jam lagi."""
+    p = ROOT / "plans" / f"{vid}.md"
+    m = re.search(r"^Jadwal tayang: (\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)\b", p.read_text(encoding="utf-8"), re.M) \
+        if p.exists() else None
+    if not m or datetime.fromisoformat(m.group(1).replace("Z", "+00:00")) < now + timedelta(hours=1):
+        return None
+    return m.group(1)
+
+
 def maybe_schedule(vid: str, qc: dict) -> str | None:
     """Tulis qc/approvals/<id>.schedule bila jadwal publik otomatis aktif dan video bersih. Kembalikan waktu (UTC).
     Video panjang (L...) punya jam sendiri (long_public_slots_utc). Harinya dibagi bersama Shorts lewat jadwal.pick_slot."""
@@ -189,7 +200,7 @@ def maybe_schedule(vid: str, qc: dict) -> str | None:
     # Tiap hari minimal satu video tayang (keputusan pemilik 2026-12-23): isi dulu hari yang masih kosong.
     t = jadwal.pick_slot(vid, jadwal.times(jadwal.records(QUEUE)), slots, datetime.now(timezone.utc),
                          jadwal.parent(vid, ROOT / "publish" / "metadata"))
-    iso = t.strftime("%Y-%m-%dT%H:%M:%SZ")
+    iso = planned_slot(vid, datetime.now(timezone.utc)) or t.strftime("%Y-%m-%dT%H:%M:%SZ")
     APPROVALS.mkdir(parents=True, exist_ok=True)
     (APPROVALS / f"{vid}.schedule").write_text(iso + "\n", encoding="utf-8")
     return iso
@@ -199,7 +210,6 @@ def schedule_existing() -> int:
     """Video lama (sudah diupload, masih privat, tanpa jadwal) dijadwalkan tayang publik di slot kosong berikutnya.
     Keputusan pemilik 2026-12-20 (posting terjadwal tanpa izin per video). Dilewati: video L*, .sensitive_ok, ditahan."""
     sys.path.insert(0, str(ROOT))
-    from datetime import timedelta
     from googleapiclient.discovery import build
     from mapwise.google_auth import credentials
     cfg = load_cfg()

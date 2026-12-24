@@ -1,6 +1,7 @@
 # Rencana produksi L006_joyita
 Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-24 11:57 WIB lewat kartu keputusan -->
-Izin tayang: BELUM
+Izin tayang: 2026-12-25   <!-- Alfath menonton video uji dan memilih "Setuju, tayangkan 1 Jan" 25 Des 06:45 WIB -->
+Jadwal tayang: 2027-01-01T00:00:00Z   <!-- 1 Jan 07:00 WIB, disetujui Alfath -->
 Siklus: 2026-12-24
 Riwayat: IDEA 2026-12-23, RESEARCH, SCRIPT READY, REVIEW 2026-12-24 (WIB), SIAP PRODUKSI 2026-12-24 (WIB), uji render lolos QC 2026-12-24
 

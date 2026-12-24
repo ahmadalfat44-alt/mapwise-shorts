@@ -1,0 +1,30 @@
+{
+  "id": "0036_highjump_13_days",
+  "youtube_video_id": "b5tYxIe_yfE",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-27T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/b5tYxIe_yfE/edit",
+  "requested_privacy": "private",
+  "thumbnail": "set",
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2026-12-27T00:00:00Z",
+  "requested_publish_at": "2026-12-27T00:00:00Z",
+  "uploaded_at": "2026-12-24T08:17:36+00:00",
+  "sha256": "81f636818226b7eb62966eb1dd86c25af2ff49a7c4858db70fae7c9772b5b19a"
+}

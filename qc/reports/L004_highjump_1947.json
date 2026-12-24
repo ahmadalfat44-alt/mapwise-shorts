@@ -1,0 +1,543 @@
+{
+  "id": "L004_highjump_1947",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L004_highjump_1947.mp4",
+  "checked_at": "2026-12-24T08:03:58+00:00",
+  "passed_automatic": true,
+  "n_checks": 30,
+  "n_failed": 0,
+  "n_warnings": 0,
+  "n_info": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1920x1080",
+      "ok": true,
+      "value": "1920x1080",
+      "expected": "1920x1080",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 270-390 dtk",
+      "ok": true,
+      "value": 285.57,
+      "expected": "270-390",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 8 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 8 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -1.8,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.1,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -1.8,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "subtitle di dalam frame",
+      "ok": true,
+      "value": 1062,
+      "expected": "<= 1072px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.0785,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": true,
+      "value": "DIKECUALIKAN pemilik (qc/approvals/L004_highjump_1947.waive): ['lopez hendersin -> bells (… the others painted three names lopez hendersin williams six men were left …)', 'leblancs -> leblanc leblanc (… study found one aircraft lost leblancs it fell here the supposed …)']",
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 15,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5",
+      "ok": true,
+      "value": "0.4 (vs 0036_highjump_13_days)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 18 bit (vs 0008_russia_fit)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "pilar berbeda dari video sebelumnya",
+      "ok": true,
+      "value": "DIKECUALIKAN pemilik (qc/approvals/L004_highjump_1947.waive): mystery (sebelumnya L003_u2_1960: mystery)",
+      "expected": "berbeda",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "highjump_research",
+        "wikipedia",
+        "natural_earth",
+        "inter_font",
+        "kokoro_tts",
+        "highjump_navy_photos",
+        "copernicus_sentinel2",
+        "copernicus_dem_glo30"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 50,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 4,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": true,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": "tidak ada yang terlihat",
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    }
+  ],
+  "not_run": {
+    "angka dalam bentuk kata": "narasi sejarah memakai angka dalam kata; tiap klaim ditelusuri di tabel fakta plans/<id>.md",
+    "retensi & longform": "mengukur struktur spec mapwise.build, yang tidak dipakai film ini",
+    "pilar berbeda (hanya Short turunan)": "keputusan pemilik 2026-12-22: tiap video panjang dipotong jadi 2 Short",
+    "rotasi/kesegaran econ_geo": "bukan econ_geo"
+  },
+  "technical": {
+    "duration": 285.567,
+    "lufs": -14.1,
+    "true_peak": -1.8,
+    "max_volume": -1.8,
+    "size_bytes": 284507750,
+    "bit_rate": 7970334
+  },
+  "speech": {
+    "wer": 0.0785,
+    "errors": [
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "united states",
+        "script_words": [],
+        "context": "then everything outside turns white the plane clips the ice",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "d c",
+        "script_words": [],
+        "context": "nobody knows where they are years later a darker story",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "d alesson d",
+        "script_words": [],
+        "context": "attack a secret nazi base so what was their mission",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "hendersin",
+        "script_words": [],
+        "context": "huge american expedition thirteen ships thirty three aircraft four thousand",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "aircraft the united",
+        "script_words": [],
+        "context": "thirteen ships thirty three aircraft four thousand seven hundred men",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "thousand"
+        ],
+        "context": "ships thirty three aircraft four thousand seven hundred men the officer",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "canadian american nazi american",
+        "script_words": [],
+        "context": "four thousand seven hundred men the officer in charge was",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "crews",
+        "heard": "cruise",
+        "script_words": [
+          "crews"
+        ],
+        "context": "famous explorer richard byrd his crews took about seventy thousand photographs",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "thousand",
+        "heard": "zero",
+        "script_words": [
+          "thousand"
+        ],
+        "context": "his crews took about seventy thousand photographs from the air but",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "the u s",
+        "script_words": [],
+        "context": "thousand photographs from the air but the orders held one",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "united states",
+        "script_words": [],
+        "context": "mission really was hiding something the question is how much",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "nasa jet propulsion laboratory california institute",
+        "script_words": [],
+        "context": "pulled him out badly burned two men were dead a",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "pfizer",
+        "script_words": [],
+        "context": "a third died hours later on the wing the others",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "lopez hendersin",
+        "heard": "bells",
+        "script_words": [
+          "Hendersin.",
+          "Lopez."
+        ],
+        "context": "the others painted three names lopez hendersin williams six men were left",
+        "proper_noun": true
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "john",
+        "script_words": [],
+        "context": "argentina in august another one within days of that first",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "well see",
+        "script_words": [],
+        "context": "further byrd attacked the base german secret weapons shot down",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "american united states",
+        "script_words": [],
+        "context": "weapons shot down his men and in one thousand nine",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "moms",
+        "script_words": [],
+        "context": "and so were the bombs in one thousand nine hundred",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "thousand",
+        "heard": "zero",
+        "script_words": [
+          "thousand"
+        ],
+        "context": "blast was more than two thousand kilometers from the supposed base",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "searched",
+        "heard": "search",
+        "script_words": [
+          "searched"
+        ],
+        "context": "than a month two researchers searched the records they found no",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "records",
+        "heard": "record geert",
+        "script_words": [
+          "records."
+        ],
+        "context": "month two researchers searched the records they found no plan for",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "keloland",
+        "script_words": [],
+        "context": "ice physically impossible they concluded what about the planes shot",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "leblancs",
+        "heard": "leblanc leblanc",
+        "script_words": [
+          "LeBlanc's."
+        ],
+        "context": "study found one aircraft lost leblancs it fell here the supposed",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "kilometers",
+        "heard": "km",
+        "script_words": [
+          "kilometers"
+        ],
+        "context": "base was here three thousand kilometers away even byrds famous warning",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "arctic",
+        "script_words": [],
+        "context": "turned them into flying objects and the expedition did find",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "nasa jet",
+        "script_words": [],
+        "context": "six men on the ice on the thirteenth day a",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "thirteenth",
+        "heard": "13th",
+        "script_words": [
+          "thirteenth"
+        ],
+        "context": "on the ice on the thirteenth day a plane appeared they",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "hendersin",
+        "script_words": [],
+        "context": "both legs but he lived people still search for a",
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 15,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.4,
+    "text_sim_vs": "0036_highjump_13_days",
+    "phash_min_dist": 18
+  },
+  "keyframe_phash": [
+    "0493462d3cb647db",
+    "546a2b6b2b613d34",
+    "463939ed21b63233"
+  ],
+  "manual_review": [
+    "Ditonton dan disetujui pemilik (lihat qc/approvals)"
+  ],
+  "format": "long"
+}

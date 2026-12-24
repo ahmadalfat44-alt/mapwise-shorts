@@ -1,8 +1,8 @@
 # Rencana produksi L006_joyita
-Status: REVIEW
+Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-24 11:57 WIB lewat kartu keputusan -->
 Izin tayang: BELUM
 Siklus: 2026-12-24
-Riwayat: IDEA 2026-12-23, RESEARCH, SCRIPT READY, REVIEW 2026-12-24 (WIB)
+Riwayat: IDEA 2026-12-23, RESEARCH, SCRIPT READY, REVIEW 2026-12-24 (WIB), SIAP PRODUKSI 2026-12-24 (WIB)
 
 Video ke-2 dari 3 video panjang yang diminta Alfath 23 Des (semua kalangan, pesaing kecil). Durasi target 10-12 menit (sekitar 1.600 kata Inggris, 9 bab).
 Jadwal (tim/README.md, baris L006): rencana disetujui paling lambat 27 Des, video 1 Jan 07:00 WIB (izin tayang paling lambat 31 Des 21:00), 2 Short 2 dan 3 Jan.

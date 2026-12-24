@@ -1,0 +1,28 @@
+{
+  "id": "L004_highjump_1947",
+  "youtube_video_id": "J39traXW12E",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-26T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/J39traXW12E/edit",
+  "requested_privacy": "private",
+  "thumbnail": "set",
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [],
+  "publish_at": "2026-12-26T00:00:00Z",
+  "requested_publish_at": "2026-12-26T00:00:00Z",
+  "uploaded_at": "2026-12-24T08:04:11+00:00",
+  "sha256": "16514a2bcbb253ab59b027534aa2f3e3cbf469a59dd36475b272c433ca1b1305"
+}

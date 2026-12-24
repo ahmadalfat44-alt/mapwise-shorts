@@ -12,8 +12,9 @@ TEMPLATES = {
     "sea": {"x", "y", "z", "tx", "ty", "tz"},
     "polar": {"x", "y", "z", "tx", "ty", "tz"},
     "arctic": {"x", "y", "z", "tx", "ty", "tz"},
+    "engine": {"x", "y", "z", "tx", "ty", "tz"},
 }
-MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter"}, "arctic": {"camp"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
+MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter", "joyita"}, "arctic": {"camp"}, "engine": {"leak"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
 
@@ -103,7 +104,7 @@ def validate(s: dict) -> dict:
         if s["exaggeration"] != 1 and "exaggerat" not in s.get("note", "").lower():
             err.append("exaggeration bukan 1: 'note' wajib menyebut relief exaggerated untuk label di layar")
         for m in s.get("imagery", []):
-            if not re.fullmatch(r"S2[A-D]_\d{2}[A-Z]{3}_\d{8}_\d_L2A", str(m)):
+            if not re.fullmatch(r"S2[A-D]_\d{1,2}[A-Z]{3}_\d{8}_\d_L2A", str(m)):
                 err.append(f"imagery: '{m}' bukan nama citra Sentinel-2 L2A")
         if s.get("imagery") and not any("Copernicus Sentinel" in x for x in s["sources"]):
             err.append("imagery: 'sources' wajib menyebut Copernicus Sentinel data")

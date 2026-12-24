@@ -250,8 +250,8 @@ class Sea:
             b = self.L * .47 - ly
             arm = np.exp(-((k * self.wx - half - .30 * b + .4) / (.7 + .05 * np.maximum(b, 0))) ** 2) * np.exp(-np.maximum(b, 0) / 26) * (b > 0)
             wake = np.maximum(wake, arm * .8)
-            z = z + arm * .45
-        foam = np.maximum(foam, wake)
+            z = z + arm * .45 * self.s.get("wake", 1)
+        foam = np.maximum(foam * self.s.get("wake", 1), wake * self.s.get("wake", 1))
         me = self.sea.data
         me.vertices.foreach_set("co", np.stack([X + dx, Y + dy, z], -1).astype(np.float32).ravel())
         me.attributes["buih"].data.foreach_set("value", foam.astype(np.float32).ravel())

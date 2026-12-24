@@ -118,11 +118,13 @@ class Globe:
         b = n("ShaderNodeBsdfPrincipled", ("Base Color", mix), ("Roughness", n.ramp(sea, 0, 1, .9, .5)), ("Specular IOR Level", .3))
         n("ShaderNodeOutputMaterial", (0, b.outputs[0]))
         self.surface = sphere("earth", 1, 180, m)
+        dot_r = s.get("dot", .006)
         m, n = material("clouds")
         sh = n("ShaderNodeMixShader", (0, n.img(c / "clouds.png", False)), (1, n("ShaderNodeBsdfTransparent").outputs[0]),
                (2, n("ShaderNodeBsdfDiffuse").outputs[0]))
         n("ShaderNodeOutputMaterial", (0, sh.outputs[0]))
         self.clouds = sphere("clouds", 1.006, 120, m)
+        self.clouds.hide_render = not s.get("clouds", True)
         sd = ll(s["sun"]["lon"], s["sun"]["lat"])
         self._atmosphere(sd)
         sun.data.energy, sun.data.angle = 4.2, .009
@@ -138,8 +140,8 @@ class Globe:
         self.bursts = [Burst(b, i) for i, b in enumerate(s.get("burst", []))]
         self.dots = []
         for lon, lat in s["markers"]:
-            o = sphere("titik", .006, 16, dot)
-            o.location = ll(lon, lat, 1.008)
+            o = sphere("titik", dot_r, 16, dot)
+            o.location = ll(lon, lat, 1 + dot_r * 1.3)
             self.dots.append(o)
 
     def _atmosphere(self, sd):
@@ -175,7 +177,7 @@ class Globe:
                 t = i / steps
                 out.append((a * math.sin((1 - t) * w) + b * math.sin(t * w)) / math.sin(w))
         cu = bpy.data.curves.new("jalur", "CURVE")
-        cu.dimensions, cu.bevel_depth, cu.bevel_resolution = "3D", .0024, 3
+        cu.dimensions, cu.bevel_depth, cu.bevel_resolution = "3D", self.s["route"].get("width", .0024), 3
         sp_ = cu.splines.new("POLY")
         sp_.points.add(len(out) - 1)
         lift = self.s["route"].get("lift", .03)
@@ -552,6 +554,9 @@ def setup(s, scale):
     sc.camera = cam
     sun = add(bpy.data.lights.new("matahari", "SUN"), "matahari")
     sc.world = bpy.data.worlds.new("langit")
+    if s["template"] == "engine" or s.get("scene") == "joyita":
+        import joyita
+        return (joyita.Engine if s["template"] == "engine" else joyita.Joyita)(s, cam, sun, sc.world), cam
     if s["template"] in ("sea", "polar", "arctic"):
         import arctic
         return {"sea": arctic.polar.Sea, "polar": arctic.polar.Polar, "arctic": arctic.Arctic}[s["template"]](s, cam, sun, sc.world), cam

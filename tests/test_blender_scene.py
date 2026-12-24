@@ -137,7 +137,8 @@ def test_models_are_finite_and_symmetric():
     import plane
     import ships
     for co, faces, mats in (plane.whole().mesh(), ships.submarine()[0].mesh(), ships.icebreaker()[0].mesh(),
-                            ships.schooner()[0].mesh(), ships.drifter()[0].mesh()):
+                            ships.schooner()[0].mesh(), ships.drifter()[0].mesh(),
+                            ships.joyita()[0].mesh(), ships.joyita(True)[0].mesh(), ships.carley()[0].mesh()):
         assert np.isfinite(co).all() and len(faces) == len(mats) and max(map(max, faces)) < len(co)
         assert abs(co[:, 0].min() + co[:, 0].max()) < 1
 

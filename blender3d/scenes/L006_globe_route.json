@@ -1,0 +1,4 @@
+{"id": "L006_globe_route", "duration": 10, "template": "globe", "samples": 12, "sources": ["Natural Earth II (public domain)"], "note": "3D globe. Marker and line sizes are not to scale.", "clouds": false, "dot": 0.0022, "sun": {"lon": -150, "lat": 8}, 
+ "camera": [
+  {"t": 0, "lon": -168, "lat": -18, "dist": 3.0, "look_lon": -171.5, "look_lat": -12, "look": 0.3},
+  {"t": 10, "lon": -171.5, "lat": -13, "dist": 1.28, "look_lon": -171.5, "look_lat": -11.6, "look": 1.0}], "route": {"points": [[-171.77, -13.83], [-171.25, -9.37]], "draw": [2.0, 7.5], "lift": 0.004, "width": 0.0008}, "markers": [[-171.77, -13.83], [-171.25, -9.37]]}

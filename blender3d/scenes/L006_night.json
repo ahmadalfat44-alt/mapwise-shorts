@@ -1,0 +1,4 @@
+{"id": "L006_night", "template": "sea", "scene": "joyita", "duration": 9, "samples": 14, "note": "3D reconstruction. The vessel, sea and surroundings are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -60, "elevation": 28, "energy": 0.22, "color": [0.5, 0.65, 1]}, 
+ "camera": [
+  {"t": 0.0, "x": -19, "y": 27, "z": 3.4, "tx": 0, "ty": 0, "tz": 2.6},
+  {"t": 9.0, "x": -13, "y": 18, "z": 2.8, "tx": 0, "ty": 0, "tz": 2.4}], "lights": 5.0, "damaged": true, "list": -0.35, "sink": 0.2, "speed": 0, "wake": 0, "waves": 0.14, "haze": [0.006, 0.012, 0.026], "glow": [0, 0, 0], "sky_top": [0.001, 0.002, 0.008], "sky_mid": [0.005, 0.012, 0.03], "cloud": 0.6, "cloud_dark": [0.008, 0.014, 0.028], "cloud_lit": [0.03, 0.045, 0.07], "clear": [120, 2500], "water": [0.001, 0.004, 0.01]}

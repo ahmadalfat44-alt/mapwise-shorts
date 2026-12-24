@@ -165,7 +165,7 @@ def satellite(s, x0, y0, path, n=8192):
     def band(job):
         item, b = job
         tile, date = item.split("_")[1:3]
-        url = f"{S2}/{tile[:2]}/{tile[2]}/{tile[3:]}/{date[:4]}/{int(date[4:6])}/{item}/{b}.tif"
+        url = f"{S2}/{tile[:-3]}/{tile[-3]}/{tile[-2:]}/{date[:4]}/{int(date[4:6])}/{item}/{b}.tif"
         out = np.zeros((n, n), np.uint16)
         with rasterio.open(url) as src:         # ambil potongan sekali jalan, lalu proyeksikan di memori
             win = to_window(*transform_bounds("EPSG:3857", src.crs, *box), src.transform)

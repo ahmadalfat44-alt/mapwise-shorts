@@ -1,0 +1,4 @@
+{"id": "L006_flooded", "template": "sea", "scene": "joyita", "duration": 9, "samples": 14, "note": "3D reconstruction. The vessel, sea and surroundings are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -65, "elevation": 20, "energy": 2.6, "color": [1, 0.78, 0.55]}, 
+ "camera": [
+  {"t": 0.0, "x": -17, "y": 7, "z": 0.9, "tx": 0, "ty": 0, "tz": 1.2},
+  {"t": 9.0, "x": -12, "y": -6, "z": 1.3, "tx": 0, "ty": 0, "tz": 1.2}], "damaged": true, "list": -0.3, "sink": 1.25, "speed": 0, "wake": 0, "roll": 0.03, "waves": 0.28, "haze": [0.36, 0.4, 0.45], "glow": [0.1, 0.08, 0.06], "sky_top": [0.1, 0.14, 0.2], "sky_mid": [0.24, 0.29, 0.36], "cloud": 0.42, "cloud_dark": [0.16, 0.18, 0.22], "cloud_lit": [0.55, 0.55, 0.58]}

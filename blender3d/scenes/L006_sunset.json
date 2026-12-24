@@ -1,0 +1,4 @@
+{"id": "L006_sunset", "template": "sea", "scene": "joyita", "duration": 10, "samples": 14, "note": "3D reconstruction. The vessel, sea and surroundings are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": 27, "elevation": 3.2, "energy": 2.0, "color": [1, 0.45, 0.18]}, 
+ "camera": [
+  {"t": 0.0, "x": -70, "y": -150, "z": 7, "tx": 0, "ty": 60, "tz": 8},
+  {"t": 10.0, "x": -64, "y": -120, "z": 9, "tx": 0, "ty": 70, "tz": 10}], "list": -0.3, "sink": 0.5, "damaged": true, "speed": 0, "wake": 0, "waves": 0.2, "haze": [0.48, 0.3, 0.24], "glow": [1.2, 0.45, 0.12], "cloud": 0.46}

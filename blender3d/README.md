@@ -23,13 +23,15 @@ Kamera berupa kunci waktu `t` (detik), digerakkan halus di antaranya. Koordinat 
 | `globe` | `lon`, `lat`, `dist` (jari-jari bumi dari pusat), `look_lon`, `look_lat`, `look` (0 pusat bumi, 1 permukaan) | `lon`, `lat` | `route {points, draw}`, `markers` |
 | `terrain` | `bearing` (arah kamera dari titik pusat), `dist_km`, `height_km` | `azimuth`, `elevation` | `center`, `zoom`, `tiles`, `snowline`, `exaggeration`, `markers`, `imagery`, `look_below_km`, `haze_start`, `sky_top` |
 | `climber` | `bearing` (0 = tepat di belakang pendaki), `dist`, `height`, `shift`, `tilt` (meter) | `azimuth`, `elevation` | `center` (titik pandang), `above_m`, `look_at`, `lens`, `fstop`, `start`, plus pilihan `terrain` |
+| `engine` | sama dengan `sea` | wajib diisi, tidak dipakai | `scene`: `leak` (potongan ruang mesin, pipa bocor); `water [awal, akhir]` |
 | `arctic` | sama dengan `sea`, dalam meter dari titik asal adegan | `azimuth`, `elevation` | `scene`: `camp`; `items`, `shore` (y garis pantai), `lamp`, `calm`, `fstop`, `lens` |
-| `sea` | `x`, `y`, `z` letak kamera dan `tx`, `ty`, `tz` titik pandang, meter dari kapal utama (haluan +Y) | `azimuth`, `elevation` | `scene`: `icebreaker`, `submarine`, `under_ice`, `schooner`, `drifter`; `clear`, `ice`, `list`, `speed`, `depth`, `waves`, `haze`, `exposure` |
+| `sea` | `x`, `y`, `z` letak kamera dan `tx`, `ty`, `tz` titik pandang, meter dari kapal utama (haluan +Y) | `azimuth`, `elevation` | `scene`: `icebreaker`, `submarine`, `under_ice`, `schooner`, `drifter`, `joyita` (`damaged`, `list` radian, `sink`, `lights`, `bag`, `rafts`, `dinghy`, `merchant`, `reef`, `boat`, `wake`); `clear`, `ice`, `list`, `speed`, `depth`, `waves`, `haze`, `exposure` |
 | `polar` | sama dengan `sea`, dari pesawat | `azimuth`, `elevation` | `scene`: `flight` (`alt`, `speed`, `whiteout [mulai, selesai]`), `wreck`; `clear [dekat, jauh]` jarak kabut |
 
 `arctic` (`arctic.py`) = adegan darat Arktik. `items` berisi benda dengan `kind`: `tent`, `person`, `child`, `bear`, `cub`,
 `sled`, `trap`, `cabin`, `wood_pile`, `papers` (pakai `at [x, y]`, `heading`), atau `tracks` (`from`, `to`). `person` punya
 `action`: `stand`, `walk`, `carry`, `aim`, `wave`. Orang, hewan, dan tempatnya ilustrasi, bukan potret tokoh nyata.
+`globe` juga menerima `dot` (ukuran penanda), `clouds: false`, dan `route.width`.
 `terrain` menerima `sea_color` (elevasi 0 diwarnai laut) dan `snowline_end` (musim berganti selama klip).
 
 `sea` dan `polar` seluruhnya buatan kode (`ships.py`, `plane.py`): bentuk umum tahun 1940-an tanpa lambang, bukan unit tertentu.

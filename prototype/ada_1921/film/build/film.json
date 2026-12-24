@@ -1658,18 +1658,7 @@
    "src": "SUMMARY CARD, NOT THE ORIGINAL NOTICE",
    "id": "s09",
    "a": 73.2333,
-   "b": 83.6667,
-   "texts": [
-    {
-     "s": "$50 A MONTH",
-     "t": [
-      5.465699999999998,
-      10.433400000000006
-     ],
-     "size": 84,
-     "bar": "#ffab2e"
-    }
-   ]
+   "b": 83.6667
   },
   {
    "type": "desk",
@@ -2315,19 +2304,7 @@
    "src": "SUMMARY CARD BY MAPWISE, NOT AN ORIGINAL PAGE",
    "id": "s24",
    "a": 221.7333,
-   "b": 232.3667,
-   "texts": [
-    {
-     "s": "UNPROVEN",
-     "t": [
-      1.0,
-      10.633399999999995
-     ],
-     "size": 70,
-     "bar": "#ffab2e",
-     "color": "#ffab2e"
-    }
-   ]
+   "b": 232.3667
   },
   {
    "type": "frames",

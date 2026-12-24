@@ -523,8 +523,28 @@ scenes:
       dur: 2.5
       color: white
       width: 6
-- narration: Tokelau is a few tiny coral islands, about {dist_km} kilometers north of Apia. Boats were the main
-    way in.
+- narration: A charter means someone pays to use your boat for a job. For Miller, it was money he badly needed.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CHARTER
+      title: Paid work
+      size: 110
+      sub: for a boat and its captain
+- narration: The islands of Tokelau are tiny rings of coral, about {dist_km} kilometers north of Apia. Boats were
+    the main way in.
   visual:
     type: footage
     media:
@@ -884,6 +904,26 @@ scenes:
       color: teal
       alpha: 90
     pip: think
+- narration: Searching from the air is hard. A small boat is only a tiny dot on a very large ocean.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: FROM THE AIR
+      title: A tiny dot
+      size: 130
+      sub: on a very large ocean
 - narration: They covered nearly {search_km2} square kilometers of ocean. That is about the size of New Zealand.
   visual:
     type: footage
@@ -1146,6 +1186,26 @@ scenes:
       title: Logbook and instruments
       size: 76
       sub: The sextant and the ship's clock too
+- narration: A sextant measures the height of the sun or the stars. With it, sailors can work out where they are.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WHAT IS A SEXTANT?
+      title: A tool to find your place
+      size: 84
+      sub: It uses the sun and stars
 - narration: Miller's guns were also gone. So were about {cargo_t} tons of cargo.
   visual:
     type: anim
@@ -1183,6 +1243,26 @@ scenes:
       - 1680
       - 160
       text: Illustration
+- narration: A life raft like this is a simple float. People on it stay open to wind, sun and spray.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: LIFE RAFT
+      title: No roof, no engine
+      size: 92
+      sub: Open to wind, sun and spray
 - narration: But a doctor's bag lay on the deck. Inside were a stethoscope, a scalpel and used bandages with blood
     on them.
   visual:
@@ -1245,6 +1325,26 @@ scenes:
       title: Cable broken
       size: 100
       sub: The break was painted over
+- narration: That channel is one that ships use to call for help. Other ships and stations listen for it.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: DISTRESS CHANNEL
+      title: A call for help
+      size: 110
+      sub: Others listen for it
 - narration: With that damage, a call could travel only about {range_km} kilometers. Someone may have shouted into
     silence.
   visual:
@@ -1295,6 +1395,26 @@ scenes:
       title: Leaning for weeks
       size: 96
       sub: Growth high on her left side
+- narration: Barnacles are small sea animals that stick to things left in water. They do not grow overnight.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: BARNACLES
+      title: Small sea animals
+      size: 100
+      sub: They take time to grow
 - narration: Her fuel showed she had travelled about {fuel_km} kilometers. That put her near Tokelau, almost at
     her goal.
   visual:
@@ -1400,6 +1520,26 @@ scenes:
       kicker: RUMORS
       title: Did someone come aboard?
       size: 76
+- narration: So picture the scene again. A leaning boat, no rafts, no logbook, and nobody to explain any of it.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE SCENE
+      title: No one to explain
+      size: 110
+      sub: Only clues
 - chapter: The rumors
   narration: In Fiji, a newspaper quoted a source who said the Joyita had passed Japanese fishing boats.
   visual:
@@ -1702,6 +1842,26 @@ scenes:
       title: Corroded
       size: 130
       sub: Seawater poured in
+- narration: Corrosion is slow. Salt water can eat away metal in a place where nobody is looking.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CORROSION
+      title: Slow damage
+      size: 130
+      sub: Out of sight
 - narration: The crew would not have known until the water rose above the floor of the engine room.
   visual:
     type: anim
@@ -1803,6 +1963,27 @@ scenes:
       title: Inquiry
       size: 130
       sub: The boat was in poor repair
+- narration: An inquiry is an official investigation. Witnesses speak, experts check the boat, and the commission
+    writes its findings.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WHAT IS AN INQUIRY?
+      title: An official investigation
+      size: 84
+      sub: Witnesses. Experts. Findings.
 - narration: It blamed Miller for going to sea with one engine, without a working radio or proper lifeboat.
   visual:
     type: anim
@@ -2004,6 +2185,26 @@ scenes:
       title: Panic?
       size: 130
       sub: Without their captain
+- narration: Imagine standing on that deck at night. Water is inside the boat, and you cannot see any land.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: IMAGINE
+      title: Night on deck
+      size: 130
+      sub: Water inside. No land in sight.
 - narration: In {book_year}, the writer Robin Maugham proposed a mutiny. The mate, Chuck Simpson, wanted to turn
     back.
   visual:
@@ -2079,7 +2280,7 @@ scenes:
       - 1680
       - 160
       text: Illustration
-- narration: Maugham's version fits some clues. But it is a theory, not a witness account.
+- narration: His version fits some clues. But it is a theory, not a witness account.
   visual:
     type: anim
     proj: oceania_laea
@@ -2180,6 +2381,26 @@ scenes:
       title: Flood, fear, night
       size: 100
       sub: A likely picture, not proof
+- narration: What would you have done? Stay with a boat that still floats, or trust a small raft?
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: YOUR CHOICE
+      title: Stay, or leave?
+      size: 130
+      sub: The boat still floated
 - narration: But that is our best reading, not proof. The logbook that could tell us is gone.
   visual:
     type: anim
@@ -2325,6 +2546,8 @@ lang_id:
   - Miller berusia {miller_age} tahun, orang Inggris, dan kekurangan uang. Perjalanan ikan yang gagal membuatnya
     berutang besar.
   - Kontrak pemerintah untuk membawa barang dan orang ke Tokelau bisa menyelamatkan usahanya.
+  - Sewa kapal artinya orang membayar untuk memakai kapalmu untuk suatu tugas. Bagi Miller, itu uang yang sangat
+    ia butuhkan.
   - Tokelau hanya beberapa pulau karang kecil, sekitar {dist_km} kilometer di utara Apia. Kapal adalah jalan utama
     ke sana.
   - Bagi warga di sana, kapal itu seperti jalan raya. Perjalanannya seharusnya sekitar {days} hari.
@@ -2342,6 +2565,7 @@ lang_id:
   - Pada {overdue_date} Oktober, pesan dikirim dari Tokelau. Joyita belum datang.
   - Ke mana kapal {length_m} meter bisa pergi di laut tenang? Angkatan udara pergi mencari tahu.
   - Pesawat amfibi Angkatan Udara Selandia Baru mencari dari {overdue_date} sampai {search_end} Oktober.
+  - Mencari dari udara itu sulit. Kapal kecil hanya seperti titik mungil di lautan yang sangat luas.
   - Mereka menyisir hampir {search_km2} kilometer persegi laut. Itu kira-kira seluas Selandia Baru.
   - Perwira pemimpin pencarian bilang pada koran ia tak bisa menjelaskannya. Laut sudah disisir dengan teliti.
   - Minggu demi minggu berlalu. Lalu {found_date} November, kapal dagang Tuvalu melihat sesuatu di utara Fiji.
@@ -2352,18 +2576,25 @@ lang_id:
   - Anjungan atasnya, tempat kemudi kecil di bagian atas, sudah hancur.
   - Kapal itu dibawa ke Suva, di Fiji, dan penyelidik mulai membaca petunjuknya.
   - Mulai dari yang hilang. Buku catatan, sekstan, jam kapal, dan alat navigasi lain tidak ada.
+  - Sekstan mengukur ketinggian matahari atau bintang. Dengan itu, pelaut bisa tahu posisi mereka.
   - Senjata Miller juga hilang. Begitu pula sekitar {cargo_t} ton muatan.
   - Sekoci kecil dan semua rakit penyelamat juga hilang.
+  - Rakit penyelamat seperti ini hanyalah pelampung sederhana. Orang di atasnya tetap terkena angin, matahari, dan
+    cipratan.
   - Tapi tas dokter tergeletak di dek. Isinya stetoskop, pisau bedah, dan perban bekas berdarah.
   - Jam listriknya berhenti di pukul {clock} malam. Tak ada yang tahu malam yang mana.
   - Radionya di saluran darurat. Tapi kabel ke antena putus, dan bagian putusnya tertutup cat.
+  - Saluran itu dipakai kapal untuk meminta tolong. Kapal dan stasiun lain mendengarkannya.
   - Dengan kerusakan itu, panggilan hanya sampai sekitar {range_km} kilometer. Mungkin seseorang berteriak ke keheningan.
   - Teritip tumbuh tinggi di sisi kirinya. Artinya ia sudah lama miring.
+  - Teritip adalah hewan laut kecil yang menempel pada benda di dalam air. Mereka tidak tumbuh dalam semalam.
   - Bahan bakarnya menunjukkan ia sudah menempuh sekitar {fuel_km} kilometer. Artinya ia sudah dekat Tokelau, hampir
     sampai.
   - Penyelidik menduga ia ditinggalkan di sana, lalu hanyut berminggu-minggu, kosong dan miring, ke arah Fiji.
   - Di dalam, matras ditumpuk menutupi satu mesin, dan sebuah pompa dipasang tapi tak pernah disambung.
   - Bagi banyak orang, ini tidak mirip kecelakaan. Ini seperti ada orang lain yang naik ke kapal.
+  - Jadi bayangkan lagi pemandangannya. Kapal miring, tanpa rakit, tanpa buku catatan, dan tak seorang pun bisa
+    menjelaskannya.
   - 'Di Fiji, sebuah koran mengutip sumber: Joyita melewati kapal-kapal nelayan Jepang.'
   - Sumber itu mengklaim ia melihat sesuatu yang tidak mau dilihat orang Jepang.
   - Sebuah koran Australia memuat klaim itu dengan judul yang menyebut orang Jepang membunuh para awak.
@@ -2380,11 +2611,13 @@ lang_id:
   - Air tidak masuk lewat katup lambung yang dibuka, cara biasa menenggelamkan kapal dengan sengaja.
   - 'Lalu teknisi menemukan sesuatu yang jauh lebih kecil dari kapal selam: sebuah pipa.'
   - Pipa pendingin mesin keropos karena karat. Air laut mengalir ke dasar kapal.
+  - Karat bekerja pelan. Air asin bisa menggerogoti logam di tempat yang tak diperhatikan siapa pun.
   - Awak baru akan tahu saat air naik melewati lantai ruang mesin.
   - Pompanya tanpa saringan dan tersumbat sampah. Air tak bisa dibuang cukup cepat.
   - Satu rekonstruksi bilang bocor mulai setelah jam {leak_hour} malam di hari kedua. Di bawah dek pasti gelap.
   - Matras di atas mesin bisa jadi usaha melindunginya dari air yang naik atau cipratan.
   - Februari {inq_year}, komisi penyelidik bersidang di Apia. Kapal itu dinyatakan tidak terawat.
+  - Komisi penyelidik adalah penyelidikan resmi. Saksi bicara, ahli memeriksa kapal, lalu komisi menulis temuannya.
   - Komisi menyalahkan Miller karena berlayar dengan satu mesin, tanpa radio dan sekoci yang layak.
   - 'Tapi soal orang-orangnya, komisi menulis: nasib mereka tak dapat dijelaskan dari bukti yang diajukan.'
   - Inilah teka-teki sebenarnya. Kapal berlapis gabus yang tergenang tidak cepat tenggelam.
@@ -2395,6 +2628,7 @@ lang_id:
   - Seorang kapten yang mengenalnya yakin Miller tak akan meninggalkan kapal selagi hidup.
   - Kalau Miller terluka, dokter di kapal mungkin merawatnya. Itu bisa menjelaskan perban bekas.
   - Tanpa kapten, orang yang ketakutan bisa mengira kapal hampir tenggelam, lalu pergi.
+  - Bayangkan berdiri di dek itu pada malam hari. Air sudah masuk ke kapal, dan daratan tidak terlihat.
   - Tahun {book_year}, penulis Robin Maugham mengusulkan pemberontakan. Mualim Chuck Simpson ingin berbalik.
   - Dalam ceritanya, Miller terluka, lalu yang lain melihat karang dan mencoba mencapainya.
   - Rakit akan hanyut. Tidak pernah ditemukan rakit, jenazah, atau pesan.
@@ -2404,6 +2638,7 @@ lang_id:
   - 'Yang tidak bisa: mengapa mereka turun dari kapal. Bagian itu belum pernah dibuktikan.'
   - Jadi, tidak ada bukti bahwa bajak laut, kapal selam, atau Jepang menyerang.
   - 'Gambaran paling masuk akal: kapal kemasukan air, rombongan ketakutan, dan keputusan buruk di malam hari.'
+  - Apa yang akan kamu lakukan? Tetap di kapal yang masih terapung, atau percaya pada rakit kecil?
   - Tapi itu tafsiran terbaik kami, bukan bukti. Buku catatan yang bisa menjawabnya sudah hilang.
   - Lalu kapalnya? Dijual tahun {sold_year}, kemudian kandas di karang Fiji pada Januari {aground_year}.
   - Kemudian ia terdampar dan perlahan hancur. Tahun {stamp_year}, Samoa Barat mencetak perangko tentang misterinya.

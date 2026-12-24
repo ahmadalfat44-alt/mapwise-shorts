@@ -340,7 +340,7 @@ scenes:
       do: card
       kicker: LOS ANGELES
       title: '{built}'
-      size: 180
+      size: 130
       sub: Built as a luxury yacht
 - narration: A film director, Roland West, named her after his wife, the actress Jewel Carmen. Joyita means little
     jewel.
@@ -554,7 +554,7 @@ scenes:
       license: own
     proj: oceania_laea
     headline: Apia to Tokelau
-- narration: For the people there, a boat was like a road. The trip should take about {days} days.
+- narration: For the people there, a boat was like a road. The trip was expected to take {days} days.
   visual:
     type: anim
     proj: oceania_laea
@@ -1024,7 +1024,7 @@ scenes:
       license: own
     proj: oceania_laea
     headline: The Joyita, found
-- narration: She was more than {off_km} kilometers from the route she should have taken. No one was aboard.
+- narration: She was more than {off_km} kilometers from her planned route. No one was aboard.
   visual:
     type: anim
     proj: oceania_laea
@@ -1302,7 +1302,7 @@ scenes:
       do: card
       kicker: ELECTRIC CLOCKS
       title: '{clock} p.m.'
-      size: 170
+      size: 130
       sub: Which night? Nobody knows.
 - narration: The radio was tuned to the distress channel. But a break had been painted over in the cable to the
     antenna.
@@ -2034,7 +2034,7 @@ scenes:
       license: own
     proj: oceania_laea
     headline: Flooded, but floating
-- narration: Suva's harbourmaster said she should not have sunk unless she broke apart.
+- narration: Suva's harbourmaster said she would not sink unless she broke apart.
   visual:
     type: anim
     proj: oceania_laea
@@ -2051,7 +2051,7 @@ scenes:
     - at: 0
       do: card
       kicker: SUVA HARBOURMASTER
-      title: Should not sink
+      title: Would not sink
       size: 96
       sub: unless she broke apart
 - narration: So why would {aboard} people leave a floating boat for small rafts in the open ocean?
@@ -2449,7 +2449,7 @@ scenes:
       do: card
       kicker: WESTERN SAMOA
       title: '{stamp_year}'
-      size: 180
+      size: 130
       sub: Her mystery on stamps
 - narration: A New Zealand newspaper called her a ghost ship. The name has stayed with her.
   visual:

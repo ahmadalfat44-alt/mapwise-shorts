@@ -77,7 +77,11 @@ def maps():
     }
 
 
+BADGE = {"s04": "3D GLOBE, CLOUDS ILLUSTRATIVE", "s14": "REAL TERRAIN, 3D", "s20": "REAL TERRAIN, 3D"}
+SOURCE = {"s14": "TERRAIN: COPERNICUS DEM · GROUND COLOURS ILLUSTRATIVE", "s20": "TERRAIN: COPERNICUS DEM · SNOW AND ICE ILLUSTRATIVE"}
+
 TEXTS = {
+    "s01": lambda d: [text("CLAIM", L["s01"][1], d, size=92, color=RED, bar=RED, sub="That she let her companion die")],
     "s04": lambda d: [text("WHO TOLD THE TRUTH?", .8, d - .2, size=100, x=.5, y=.66, align="center")],
     "s05": lambda d: [text("ADA BLACKJACK", L["s05"][1], d, size=60, bar=GOLD, sub="Inupiaq")],
     "s09": lambda d: [text("$50 A MONTH", L["s09"][1], d, size=84, bar=GOLD)],
@@ -95,9 +99,14 @@ def main():
         sid = s["id"]
         scene = ROOT / f"blender3d/scenes/L005_{sid}.json"
         if scene.exists():
-            v = {"type": "frames", "dir": f"L005_{sid}", "count": scene_spec.n_frames(scene_spec.load(scene)), "fps": 30, "from": 0, "badge": "3D RECONSTRUCTION"}
-            if v["count"] / 30 + .05 < D[sid]:
-                raise SystemExit(f"klip L005_{sid} kurang panjang: {v['count'] / 30:.1f} < {D[sid]:.1f}")
+            v = {"type": "frames", "dir": f"L005_{sid}", "count": scene_spec.n_frames(scene_spec.load(scene)), "fps": 30, "from": 0, "badge": BADGE.get(sid, "3D RECONSTRUCTION")}
+            have = (v["count"] - 1) / 30
+            if have < D[sid] * .93:
+                raise SystemExit(f"klip L005_{sid} kurang panjang: {have:.1f} < {D[sid]:.1f}")
+            if have < D[sid]:
+                v["rate"] = round(have / D[sid], 4)         # klip dibulatkan ke 0,5 dtk: diperlambat paling banyak 7%
+            if sid in SOURCE:
+                v["src"] = SOURCE[sid]
         elif sid in V:
             v = dict(V[sid])
         else:

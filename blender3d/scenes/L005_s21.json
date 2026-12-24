@@ -1,0 +1,9 @@
+{"id": "L005_s21", "template": "arctic", "scene": "camp", "duration": 11.5, "samples": 14, "note": "3D reconstruction. People, animals and places are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -70, "elevation": 8}, 
+ "camera": [
+  {"t": 0, "x": -1, "y": -19, "z": 21, "tx": 2, "ty": 3, "tz": 0},
+  {"t": 11.5, "x": 7, "y": -16, "z": 27, "tx": 3.5, "ty": 4.5, "tz": 0}], 
+ "items": [
+  {"kind": "sled", "at": [0, 0], "heading": 40, "walk": 0.4, "dogs": 5},
+  {"kind": "person", "at": [-1.8, -1.0], "heading": 40, "action": "walk"},
+  {"kind": "person", "at": [0.4, -2.6], "heading": 40, "action": "walk", "coat": 2, "start": 0.6},
+  {"kind": "tracks", "from": [-19, -23], "to": [-1.6, -2]}], "lens": 42}

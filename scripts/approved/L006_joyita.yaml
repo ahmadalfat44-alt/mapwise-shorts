@@ -1,0 +1,2641 @@
+# Video panjang L006: MV Joyita. Rencana: plans/L006_joyita.md (disetujui Alfath 2026-12-24).
+# Klip Blender blender3d/out/L006_*.mp4 dibuat dari blender3d/scenes/L006_*.json (thread Blender).
+id: L006_joyita
+format: long
+anim: true
+title: Their Boat Stayed Afloat. All {aboard} People Were Gone.
+youtube_title: Their Boat Stayed Afloat. All {aboard} People Were Gone.
+pillar: borders_records
+voice: af_heart
+speed: 1.0
+sources_used:
+- natural_earth
+- own_media
+- wikipedia
+- inter_font
+- kokoro_tts
+- copernicus_sentinel2
+- copernicus_dem_glo30
+facts:
+  type: cited_only
+  cited:
+  - key: aboard
+    value: 25
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: She was carrying sixteen crew members and nine passengers
+  - key: others
+    value: 24
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: She was carrying sixteen crew members and nine passengers
+  - key: crew
+    value: 16
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: She was carrying sixteen crew members and nine passengers
+  - key: passengers
+    value: 9
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: She was carrying sixteen crew members and nine passengers
+  - key: built
+    value: '1931'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: '1931'
+  - key: length_m
+    value: 21
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 21 m
+  - key: voyage_year
+    value: '1955'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 3 October 1955
+  - key: dep_date
+    value: '3'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: About 5:00 AM on 3 October 1955, Joyita left Samoa's
+  - key: dep_hour
+    value: '5'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: About 5:00 AM on 3 October 1955, Joyita left Samoa's
+  - key: miller_age
+    value: 41
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: Miller
+  - key: dist_km
+    value: 430
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: Tokelau Islands, about 270 miles (430 km) away.
+  - key: days
+    value: 2
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: '41'
+  - key: drums
+    value: 80
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 80 empty 45-gallon (200 L) oil drums
+  - key: due_date
+    value: '5'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 5 October
+  - key: overdue_date
+    value: '6'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 6 October
+  - key: search_end
+    value: '12'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 12 October
+  - key: search_km2
+    value: 260,000
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: nearly 100,000 square miles
+  - key: found_date
+    value: '10'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 10 November
+  - key: off_km
+    value: 970
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: more than 600 miles (970 km) west
+  - key: cargo_t
+    value: 4
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: four tons of cargo were also missing
+  - key: clock
+    value: '10:25'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: had stopped at 10:25 p.m.
+  - key: range_km
+    value: 3
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 2 miles (3.2 km)
+  - key: fuel_km
+    value: 390
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 243 miles (391 km)
+  - key: war_years
+    value: 10
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/World_War_II
+    phrase: '1945'
+  - key: inq_year
+    value: '1956'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: inexplicable on the evidence submitted at the inquiry.
+  - key: leak_hour
+    value: '9'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: after 9 p.m.
+  - key: book_year
+    value: '1962'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: '1962'
+  - key: sold_year
+    value: '1956'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: July 1956
+  - key: aground_year
+    value: '1957'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: January 1957
+  - key: stamp_year
+    value: '1975'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: '1975'
+  - key: memorial_year
+    value: '2012'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: '2012'
+description: 'In {voyage_year} the Joyita was found drifting and tilted in the Pacific, with all {aboard} people
+  missing. We test the rumors (pirates, a submarine, insurance fraud, Japanese fishermen) against the evidence found
+  on board.
+
+  '
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), articles MV Joyita and World War II.'
+- 'Contemporary newspaper reports: The Press (Christchurch), Papers Past, National Library of New Zealand.'
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 'Elevation: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence
+  and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations
+  in charge of the Copernicus programme do not incur any liability for any use of the data.'
+- 'Satellite imagery: contains modified Copernicus Sentinel data 2023. It shows Apia today, not in {voyage_year}.'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+- 'Animation and the Pip mascot: original work by Mapwise.'
+hashtags:
+- '#joyita'
+- '#mystery'
+- '#history'
+thumbnail:
+  file: assets/thumbnails/L006_joyita.jpg
+scenes:
+- chapter: The empty boat
+  narration: Captain Dusty Miller's boat is still floating. But Miller and the other {others} people on board are
+    gone.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_drift.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Found drifting
+- narration: The lights are switched on. The radio is set to the channel for ships in trouble.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_night.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: The lights are on
+- narration: The logbook is missing. So are the life rafts, the small boat and the captain's guns.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: MISSING FROM THE BOAT
+      title: Logbook. Rafts. Guns.
+      size: 80
+      sub: and every person on board
+- narration: People blamed pirates, a submarine, even Japanese fishermen. So what really happened on the Joyita?
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Who did this?
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -179
+      - -8
+      text: Pirates?
+    - at: 1.6
+      do: label
+      lonlat:
+      - -170
+      - -17
+      text: A submarine?
+    - at: 2.9
+      do: label
+      lonlat:
+      - 176
+      - -9
+      text: Fishermen?
+    pip: think
+- narration: We will check the clues one by one, and end with what the evidence can and cannot prove.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE JOYITA MYSTERY
+      title: What can we prove?
+      size: 96
+      sub: Pacific Ocean, {voyage_year}
+- narration: Keep these questions in mind. Why was she empty? Why did she not sink? And why did nobody call for
+    help?
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE QUESTIONS
+      title: Why empty?
+      size: 96
+      sub: Why still afloat? Why no help?
+- chapter: The captain and his boat
+  narration: The Joyita began life in comfort. She was built in Los Angeles in {built} as a luxury yacht.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: LOS ANGELES
+      title: '{built}'
+      size: 130
+      sub: Built as a luxury yacht
+- narration: A film director, Roland West, named her after his wife, the actress Jewel Carmen. Joyita means little
+    jewel.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: NAMED FOR
+      title: Jewel Carmen
+      size: 96
+      sub: Joyita means little jewel
+- narration: During the Second World War, the US Navy used her as a patrol boat.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WARTIME
+      title: Navy patrol boat
+      size: 92
+      sub: US Navy
+- narration: She was about {length_m} meters long, made of wood. Her holds were lined with cork.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: HOW BIG
+      title: '{length_m} meters'
+      size: 150
+      sub: Wooden hull
+- narration: Cork floats. That lining made the boat extremely hard to sink, even when water got in.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: INSIDE THE HOLDS
+      title: Cork lining
+      size: 100
+      sub: It floats, even in a flood
+- narration: 'Quick guess: if a boat like this fills with water, does it go straight down? Hold that answer.'
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: QUICK GUESS
+      title: Does it sink?
+      size: 110
+      sub: Hold your answer
+- narration: By {voyage_year}, she worked in Samoa. A university researcher owned her, and Miller rented her.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Working in Samoa
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    pip: happy
+- narration: Miller was {miller_age}, British, and short of money. A string of failed fishing trips had left him
+    deep in debt.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE CAPTAIN
+      title: Dusty Miller
+      size: 110
+      sub: Age {miller_age}. Deep in debt.
+- narration: A government charter to carry goods and people to the Tokelau Islands could help save his business.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: A charter that could save him
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    - at: 1.1
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 2.0
+      do: route
+      points:
+      - - -171.76
+        - -13.83
+      - - -171.25
+        - -9.2
+      dur: 2.5
+      color: white
+      width: 6
+- narration: A charter means someone pays to use your boat for a job. For Miller, it was money he badly needed.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CHARTER
+      title: Paid work
+      size: 110
+      sub: for a boat and its captain
+- narration: The islands of Tokelau are tiny rings of coral, about {dist_km} kilometers north of Apia. Boats were
+    the main way in.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_globe_route.mp4
+      credit: '3D globe: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Apia to Tokelau
+- narration: For the people there, a boat was like a road. The trip was expected to take {days} days.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: About {days} days by sea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    - at: 1.1
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 0.8
+      do: route
+      points:
+      - - -171.76
+        - -13.83
+      - - -171.25
+        - -9.2
+      dur: 2.5
+      color: white
+      width: 6
+    - at: 3.2
+      do: count
+      value: '{dist_km}'
+      suffix: ' km'
+      sub: to Tokelau
+      pos: left
+      y: 320
+      size: 120
+- narration: So when a boat was late, a whole community waited for food, medicine and family.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: A community waiting
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.6
+      do: label
+      lonlat:
+      - -171
+      - -6.5
+      text: Food. Medicine. Family.
+- chapter: Leaving on one engine
+  narration: The Joyita was supposed to leave earlier. Then the clutch on her left engine failed.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_apia.mp4
+      credit: '3D terrain: Mapwise. Modern image (2023). Copernicus Sentinel and DEM data'
+      license: own
+    proj: oceania_laea
+    headline: Apia harbor
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1500
+      - 160
+      text: Modern view, not {voyage_year}
+- narration: A clutch connects an engine to the propeller. Without it, one of her engines could not push.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: LEFT ENGINE
+      title: Clutch failed
+      size: 100
+      sub: Only one engine could push
+- narration: Miller loaded medical supplies, timber, food and {drums} empty oil drums.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CARGO
+      title: '{drums} empty drums'
+      size: 90
+      sub: Plus medicine, timber and food
+- narration: There were {crew} crew and {passengers} passengers, including children.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: ON BOARD
+      title: '{crew} crew + {passengers} passengers'
+      size: 72
+      sub: Including children
+- narration: One passenger was a doctor, Alfred Parsons. A patient in Tokelau needed urgent surgery.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: ONE PASSENGER
+      title: Dr. Alfred Parsons
+      size: 90
+      sub: A patient was waiting
+- narration: Others included a government officer, a pharmacist, families, and a man going to buy coconut meat.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: ALSO ON BOARD
+      title: Officials and families
+      size: 80
+      sub: A pharmacist and a copra buyer
+- narration: At about {dep_hour} in the morning on October {dep_date}, {voyage_year}, she left Samoa on one engine.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_departure.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: She sails on one engine
+- narration: One engine still moves a boat, but it leaves no backup if something else goes wrong.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: NO BACKUP
+      title: One engine
+      size: 110
+      sub: If something else fails, then what?
+- narration: She was due in Tokelau on October {due_date}. The sea was calm that day. No ship reported a distress
+    call.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Due in Tokelau
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    - at: 1.1
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 0.6
+      do: route
+      points:
+      - - -171.76
+        - -13.83
+      - - -171.25
+        - -9.2
+      dur: 2.5
+      color: white
+      width: 6
+    - at: 3.0
+      do: label
+      lonlat:
+      - -176
+      - -8
+      text: Calm sea. No distress call.
+- narration: On October {overdue_date}, a message went out from Tokelau. The Joyita was overdue.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Overdue
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.0
+      do: year
+      value: '{overdue_date} Oct'
+- narration: Where could a {length_m} meter boat go on a calm sea? The air force went to find out.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE BIG QUESTION
+      title: Where did she go?
+      size: 96
+      sub: A {length_m} meter boat on a calm sea
+- chapter: A boat disappears
+  narration: Flying boats of the New Zealand air force searched from October {overdue_date} to October {search_end}.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: The search begins
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    - at: 1.1
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.4
+      do: area
+      points:
+      - - -179
+        - -7
+      - - -166
+        - -7
+      - - -166
+        - -15
+      - - -179
+        - -15
+      color: teal
+      alpha: 90
+    pip: think
+- narration: Searching from the air is hard. A small boat is only a tiny dot on a very large ocean.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: FROM THE AIR
+      title: A tiny dot
+      size: 130
+      sub: on a very large ocean
+- narration: They covered nearly {search_km2} square kilometers of ocean. That is about the size of New Zealand.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_search.mp4
+      credit: '3D globe: Mapwise. Search pattern illustrative'
+      license: own
+    proj: oceania_laea
+    headline: Searching the Pacific
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1540
+      - 160
+      text: Illustrative pattern
+- narration: The officer who led the search told a newspaper he could not explain it. The sea had been covered thoroughly.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE PRESS, OCTOBER {voyage_year}
+      title: No explanation
+      size: 92
+      sub: Said the officer who led the search
+- narration: Weeks passed. Then, on November {found_date}, the merchant ship Tuvalu spotted something north of Fiji.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Then, a sighting
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    - at: 1.1
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 2.0
+      do: pin
+      lonlat:
+      - 179.2
+      - -15.7
+      label: North of Fiji
+- narration: For those waiting at home, each day without news made the worst answer seem more likely.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WAITING
+      title: No news
+      size: 120
+      sub: Day after day
+- narration: It was the Joyita, heavily tilted to one side, with water over the edge of her deck.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_found.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: The Joyita, found
+- narration: She was more than {off_km} kilometers from her planned route. No one was aboard.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Far off her route
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.76
+      - -13.83
+      label: Apia, Samoa
+    - at: 1.1
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.9000000000000001
+      do: pin
+      lonlat:
+      - 179.2
+      - -15.7
+      label: Found here (roughly)
+    - at: 0.5
+      do: route
+      points:
+      - - -171.4
+        - -9.8
+      - - -178
+        - -12
+      - - 179.2
+        - -15.7
+      dur: 3.0
+      color: accent
+      width: 6
+    - at: 2.6
+      do: count
+      value: '{off_km}'
+      suffix: ' km'
+      sub: off her route
+      pos: left
+      y: 300
+      size: 130
+- narration: That is about as far as Jakarta to Bali. So how did she get there with nobody steering?
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Who was steering?
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.1
+      do: pin
+      lonlat:
+      - 179.2
+      - -15.7
+      label: Found here (roughly)
+    - at: 0.5
+      do: route
+      points:
+      - - -171.4
+        - -9.8
+      - - -178
+        - -12
+      - - 179.2
+        - -15.7
+      dur: 3.0
+      color: accent
+      width: 6
+    pip: think
+- narration: Her flying bridge, the small lookout on top, had been smashed away.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_deck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Smashed on top
+- narration: She was taken to Suva, in Fiji, where investigators began to read the clues.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Towed to Fiji
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - 179.2
+      - -15.7
+      label: Found here (roughly)
+    - at: 1.1
+      do: pin
+      lonlat:
+      - 178.42
+      - -18.14
+      label: Suva, Fiji
+    - at: 1.8
+      do: route
+      points:
+      - - 179.2
+        - -15.7
+      - - 178.42
+        - -18.14
+      dur: 2.0
+      color: white
+      width: 6
+- chapter: Clues on board
+  narration: Start with what was gone. The logbook, the sextant, the chronometer and other navigation tools were
+    missing.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: GONE
+      title: Logbook and instruments
+      size: 76
+      sub: The sextant and the ship's clock too
+- narration: A sextant measures the height of the sun or the stars. With it, sailors can work out where they are.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WHAT IS A SEXTANT?
+      title: A tool to find your place
+      size: 84
+      sub: It uses the sun and stars
+- narration: Miller's guns were also gone. So were about {cargo_t} tons of cargo.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: ALSO GONE
+      title: Guns and cargo
+      size: 100
+      sub: About {cargo_t} tons
+- narration: The dinghy, a small boat, and all of the life rafts were missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_rafts.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: No boats left
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1680
+      - 160
+      text: Illustration
+- narration: A life raft like this is a simple float. People on it stay open to wind, sun and spray.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: LIFE RAFT
+      title: No roof, no engine
+      size: 92
+      sub: Open to wind, sun and spray
+- narration: But a doctor's bag lay on the deck. Inside were a stethoscope, a scalpel and used bandages with blood
+    on them.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: LEFT ON DECK
+      title: A doctor's bag
+      size: 90
+      sub: Stethoscope, scalpel, used bandages
+- narration: The electric clocks had stopped at {clock} at night. Nobody knows which night.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: ELECTRIC CLOCKS
+      title: '{clock} p.m.'
+      size: 130
+      sub: Which night? Nobody knows.
+- narration: The radio was tuned to the distress channel. But a break had been painted over in the cable to the
+    antenna.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE RADIO
+      title: Cable broken
+      size: 100
+      sub: The break was painted over
+- narration: That channel is one that ships use to call for help. Other ships and stations listen for it.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: DISTRESS CHANNEL
+      title: A call for help
+      size: 110
+      sub: Others listen for it
+- narration: With that damage, a call could travel only about {range_km} kilometers. Someone may have shouted into
+    silence.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Radio range
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.2
+      do: count
+      value: '{range_km}'
+      suffix: ' km'
+      sub: how far a call could go
+      pos: left
+      y: 300
+      size: 150
+- narration: Barnacles had grown high on her left side. That means she had been leaning for a long time.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: BARNACLES
+      title: Leaning for weeks
+      size: 96
+      sub: Growth high on her left side
+- narration: Barnacles are small sea animals that stick to things left in water. They do not grow overnight.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: BARNACLES
+      title: Small sea animals
+      size: 100
+      sub: They take time to grow
+- narration: Her fuel showed she had travelled about {fuel_km} kilometers. That put her near Tokelau, almost at
+    her goal.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: FUEL USED
+      title: About {fuel_km} km
+      size: 100
+      sub: She was close to Tokelau
+- narration: Investigators think she was abandoned there, then drifted for weeks, empty and leaning, toward Fiji.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: Then she drifted
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.1
+      do: pin
+      lonlat:
+      - 179.2
+      - -15.7
+      label: Found here (roughly)
+    - at: 0.5
+      do: route
+      points:
+      - - -171.4
+        - -9.8
+      - - -178
+        - -12
+      - - 179.2
+        - -15.7
+      dur: 3.0
+      color: accent
+      width: 6
+    - at: 3.5
+      do: label
+      lonlat:
+      - -175
+      - -17
+      text: Investigators' estimate
+- narration: Inside, mattresses were stuffed over one engine, and a pump had been set up but never connected.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: INSIDE
+      title: Mattresses on an engine
+      size: 76
+      sub: A pump that was never connected
+- narration: To many people, this did not look like an accident. It looked like someone else had come aboard.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: RUMORS
+      title: Did someone come aboard?
+      size: 76
+- narration: So picture the scene again. A leaning boat, no rafts, no logbook, and nobody to explain any of it.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE SCENE
+      title: No one to explain
+      size: 110
+      sub: Only clues
+- chapter: The rumors
+  narration: In Fiji, a newspaper quoted a source who said the Joyita had passed Japanese fishing boats.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: 'CLAIM: FIJI TIMES AND HERALD'
+      title: A secret source
+      size: 92
+      sub: She passed Japanese fishing boats
+- narration: The source claimed she had seen something the Japanese did not want her to see.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: “Did not want them to see”
+      size: 72
+      sub: The source's words about the Japanese
+- narration: An Australian newspaper ran the claim under a headline saying the Japanese had murdered the crew.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: AN AUSTRALIAN HEADLINE
+      title: “Japs murdered” claim
+      size: 76
+      sub: A newspaper headline, not proof
+- narration: Knives marked Made in Japan were found on board. In {voyage_year}, the war with Japan had ended just
+    {war_years} years before.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Made in Japan
+      size: 110
+      sub: Knives found on board
+- narration: But tests on the knives came up negative, and they turned out to be old and broken.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: VERIFIED
+      title: 'Test: negative'
+      size: 100
+      sub: The knives were old and broken
+- narration: Another story said a Soviet submarine had kidnapped everyone. This was the Cold War.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: A Soviet submarine?
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.4
+      do: label
+      lonlat:
+      - -178
+      - -12
+      text: 'CLAIM: kidnapped'
+    - at: 2.2
+      do: label
+      lonlat:
+      - -172
+      - -9
+      text: Cold War
+    pip: think
+- narration: No record, witness or wreckage that we have seen points to a submarine.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: No evidence
+      size: 100
+      sub: No record, witness or wreckage
+- narration: 'Quick guess: which clue is strongest, the knives, the missing cargo or a broken pipe?'
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: QUICK GUESS
+      title: Which clue is strongest?
+      size: 84
+      sub: Knives, cargo or a pipe?
+- narration: Pirates sounded likely too. Cargo was missing, and early reports spoke of a collision.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Pirates?
+      size: 120
+      sub: Missing cargo. Talk of a collision.
+- narration: But nothing on board proves that anyone attacked her. Lost cargo could also have been thrown over to
+    stay afloat.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: No proof of attack
+      size: 84
+      sub: Cargo might have been thrown overboard
+- narration: A third suspicion looked at Miller himself. Was he faking a loss to claim insurance money?
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Insurance fraud?
+      size: 100
+      sub: Was Miller faking a loss?
+- narration: Miller had debts, so people asked the question. A question is not proof.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: A question, not proof
+      size: 88
+      sub: Debt is not evidence
+- narration: Water did not come from open valves in the hull, the usual way to sink a boat on purpose.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: VERIFIED
+      title: Valves not open
+      size: 100
+      sub: Nobody sank her that way
+- chapter: What the evidence says
+  narration: 'Then the engineers found something much smaller than a submarine: a pipe.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_engine.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: A broken pipe
+- narration: A cooling pipe for one engine had rotted from corrosion. Seawater poured into the bottom of the boat.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: COOLING PIPE
+      title: Corroded
+      size: 130
+      sub: Seawater poured in
+- narration: Corrosion is slow. Salt water can eat away metal in a place where nobody is looking.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CORROSION
+      title: Slow damage
+      size: 130
+      sub: Out of sight
+- narration: The crew would not have known until the water rose above the floor of the engine room.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: BELOW THE FLOOR
+      title: Hidden flood
+      size: 92
+      sub: Seen only when it rose above the boards
+- narration: The pumps had no filters and clogged with rubbish. They could not clear the water fast enough.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE PUMPS
+      title: No filters
+      size: 120
+      sub: Clogged with rubbish
+- narration: One reconstruction says the leak began after {leak_hour} at night on the second day. It would have
+    been dark below deck.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: ONE RECONSTRUCTION
+      title: After {leak_hour} p.m.
+      size: 110
+      sub: The second night of the voyage
+- narration: The mattresses over the engine could have been an attempt to protect it from the rising water or spray.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: Mattresses
+      size: 110
+      sub: Protection from water?
+- narration: In February {inq_year}, a commission of inquiry met in Apia. It found the boat in poor repair.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: APIA, FEBRUARY {inq_year}
+      title: Inquiry
+      size: 130
+      sub: The boat was in poor repair
+- narration: An inquiry is an official investigation. Witnesses speak, experts check the boat, and the commission
+    writes its findings.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WHAT IS AN INQUIRY?
+      title: An official investigation
+      size: 84
+      sub: Witnesses. Experts. Findings.
+- narration: It blamed Miller for going to sea with one engine, without a working radio or proper lifeboat.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: 'BLAMED: MILLER'
+      title: One engine
+      size: 110
+      sub: No working radio or proper lifeboat
+- narration: But about the people, it wrote that their fate was inexplicable on the evidence submitted.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE COMMISSION WROTE
+      title: “Inexplicable”
+      size: 130
+      sub: on the evidence submitted at the inquiry
+- narration: Here is the real puzzle. A flooded boat lined with cork does not quickly go down.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_flooded.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Flooded, but floating
+- narration: Suva's harbourmaster said she would not sink unless she broke apart.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: SUVA HARBOURMASTER
+      title: Would not sink
+      size: 96
+      sub: unless she broke apart
+- narration: So why would {aboard} people leave a floating boat for small rafts in the open ocean?
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE REAL PUZZLE
+      title: Why leave?
+      size: 130
+      sub: For small rafts in the open ocean
+- narration: Remember, the ocean around them was huge, and the nearest land might be far out of sight.
+  visual:
+    type: anim
+    proj: oceania_laea
+    headline: A huge ocean
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.5
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.08
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -171.25
+      - -9.2
+      label: Tokelau
+    - at: 1.1
+      do: pin
+      lonlat:
+      - 179.2
+      - -15.7
+      label: Found here (roughly)
+    - at: 1.8
+      do: label
+      lonlat:
+      - -177
+      - -7
+      text: Land far out of sight?
+- chapter: Why did they leave?
+  narration: One idea begins with the doctor's bag. Perhaps Miller was badly hurt.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_deck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: The doctor's bag
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1680
+      - 160
+      text: CLAIM
+- narration: A captain who knew him believed Miller would never have left his ship alive.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Never alive
+      size: 120
+      sub: A captain who knew Miller
+- narration: If Miller was hurt, the doctor on board may have treated him. That could explain the used bandages.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Treating Miller?
+      size: 100
+      sub: It could explain the bandages
+- narration: Without their captain, frightened people might think the boat was about to sink, and leave.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Panic?
+      size: 130
+      sub: Without their captain
+- narration: Imagine standing on that deck at night. Water is inside the boat, and you cannot see any land.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: IMAGINE
+      title: Night on deck
+      size: 130
+      sub: Water inside. No land in sight.
+- narration: In {book_year}, the writer Robin Maugham proposed a mutiny. The mate, Chuck Simpson, wanted to turn
+    back.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: '{book_year}'
+      title: Mutiny theory
+      size: 110
+      sub: Writer Robin Maugham
+- narration: In his story, Miller was injured, and later the rest saw a reef and tried to reach it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_reef.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Maugham's version
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1680
+      - 160
+      text: CLAIM
+- narration: Rafts would have drifted. No raft, no body and no message was ever found.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: Nothing found
+      size: 110
+      sub: No raft, no body, no message
+- narration: A small raft is slow, wet and hard to spot. In this ocean, a few days can carry it very far.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_rafts.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Small rafts
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 1680
+      - 160
+      text: Illustration
+- narration: His version fits some clues. But it is a theory, not a witness account.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: A THEORY
+      title: Not a witness
+      size: 100
+      sub: It fits only some clues
+- narration: 'What we can say: a broken pipe, weak pumps, one engine and a useless radio are all evidence.'
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: EVIDENCE
+      title: Pipe. Pumps. Engine. Radio.
+      size: 68
+      sub: What we can say
+- narration: 'What we cannot say: why they stepped off. That part nobody has proved.'
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: Why did they leave?
+      size: 92
+      sub: What we cannot say
+- chapter: What happened to the boat
+  narration: So, no pirates, no submarine and no Japanese attack have ever been shown by evidence.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: VERIFIED
+      title: No attack shown
+      size: 100
+      sub: Pirates, submarine or Japan
+- narration: The most grounded picture is a flooding boat, a scared group and a bad decision at night.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: OUR BEST READING
+      title: Flood, fear, night
+      size: 100
+      sub: A likely picture, not proof
+- narration: What would you have done? Stay with a boat that still floats, or trust a small raft?
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: YOUR CHOICE
+      title: Stay, or leave?
+      size: 130
+      sub: The boat still floated
+- narration: But that is our best reading, not proof. The logbook that could tell us is gone.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: BUT
+      title: The logbook is gone
+      size: 92
+      sub: It could have answered
+- narration: And the boat? She was sold in {sold_year}, then ran aground on a Fiji reef in January {aground_year}.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_aground.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Aground in Fiji
+- narration: Later she was beached and slowly fell apart. In {stamp_year}, Western Samoa put her mystery on stamps.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: WESTERN SAMOA
+      title: '{stamp_year}'
+      size: 130
+      sub: Her mystery on stamps
+- narration: A New Zealand newspaper called her a ghost ship. The name has stayed with her.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: A NEW ZEALAND NEWSPAPER
+      title: “Ghost ship”
+      size: 130
+      sub: The Press, January {aground_year}
+- narration: The {aboard} people are still listed as missing. In {memorial_year}, memorial stones were placed for
+    them.
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: STILL MISSING
+      title: '{aboard} people'
+      size: 130
+      sub: Memorial stones, {memorial_year}
+- narration: The boat that would not sink kept floating. The people who trusted her were never seen again.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_sunset.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: oceania_laea
+    headline: Still afloat
+- narration: 'Next on Mapwise: a giant ship that said it was mining the sea floor, while secretly trying to lift
+    a Soviet submarine. Subscribe to follow that story.'
+  visual:
+    type: anim
+    proj: oceania_laea
+    camera:
+    - at: 0
+      view: joyita
+    - at: 0.4
+      lonlat:
+      - -176
+      - -13
+      zoom: 1.1
+      dur: 4
+    steps:
+    - at: 0
+      do: card
+      kicker: NEXT ON MAPWISE
+      title: The secret ship
+      size: 100
+      sub: A Soviet submarine on the sea floor. Subscribe.
+lang_id:
+  title: Kapalnya masih terapung. Semua {aboard} orangnya hilang.
+  description: 'Tahun {voyage_year}, kapal Joyita ditemukan miring dan kosong di Pasifik. Semua {aboard} orangnya
+    hilang. Kita uji rumor bajak laut, kapal selam, asuransi, dan nelayan Jepang dengan bukti di kapal.
+
+    '
+  narration:
+  - Kapal Kapten Dusty Miller masih terapung. Tapi Miller dan {others} orang lain di atasnya sudah hilang.
+  - Lampu-lampunya dalam posisi menyala. Radionya disetel ke saluran untuk kapal dalam bahaya.
+  - Buku catatan kapal hilang. Rakit penyelamat, sekoci, dan senjata kapten juga hilang.
+  - Orang menuduh bajak laut, kapal selam, bahkan nelayan Jepang. Jadi apa yang sebenarnya terjadi di Joyita?
+  - Kita periksa petunjuknya satu per satu, lalu lihat apa yang bisa dan tidak bisa dibuktikan.
+  - Ingat pertanyaan ini. Kenapa ia kosong? Kenapa ia tidak tenggelam? Dan kenapa tak ada yang minta tolong?
+  - Joyita memulai hidupnya dalam kemewahan. Ia dibuat di Los Angeles tahun {built} sebagai yacht.
+  - Sutradara Roland West menamainya untuk istrinya, aktris Jewel Carmen. Joyita berarti permata kecil.
+  - Saat Perang Dunia II, Angkatan Laut Amerika memakainya sebagai kapal patroli.
+  - Panjangnya sekitar {length_m} meter, dari kayu. Ruang muatnya dilapisi gabus.
+  - Gabus mengapung. Lapisan itu membuat kapal sangat sulit tenggelam, bahkan saat air masuk.
+  - 'Tebak cepat: kalau kapal seperti ini kemasukan air, apakah langsung tenggelam? Simpan jawabanmu.'
+  - Tahun {voyage_year} ia bekerja di Samoa. Pemiliknya seorang peneliti universitas, dan Miller menyewanya.
+  - Miller berusia {miller_age} tahun, orang Inggris, dan kekurangan uang. Perjalanan ikan yang gagal membuatnya
+    berutang besar.
+  - Kontrak pemerintah untuk membawa barang dan orang ke Tokelau bisa menyelamatkan usahanya.
+  - Sewa kapal artinya orang membayar untuk memakai kapalmu untuk suatu tugas. Bagi Miller, itu uang yang sangat
+    ia butuhkan.
+  - Tokelau hanya beberapa pulau karang kecil, sekitar {dist_km} kilometer di utara Apia. Kapal adalah jalan utama
+    ke sana.
+  - Bagi warga di sana, kapal itu seperti jalan raya. Perjalanannya seharusnya sekitar {days} hari.
+  - Jadi kalau kapal terlambat, satu kampung menunggu makanan, obat, dan keluarga.
+  - Joyita seharusnya berangkat lebih awal. Lalu kopling di mesin kirinya rusak.
+  - Kopling menghubungkan mesin ke baling-baling. Tanpanya, salah satu mesinnya tak bisa mendorong.
+  - Miller memuat obat-obatan, kayu, makanan, dan {drums} drum minyak kosong.
+  - Ada {crew} awak dan {passengers} penumpang, termasuk anak-anak.
+  - Salah satu penumpang adalah dokter Alfred Parsons. Ada pasien di Tokelau yang butuh operasi segera.
+  - Ada juga pejabat pemerintah, apoteker, keluarga-keluarga, dan seorang pembeli daging kelapa.
+  - Sekitar jam {dep_hour} pagi, {dep_date} Oktober {voyage_year}, ia meninggalkan Samoa dengan satu mesin.
+  - Satu mesin masih bisa menggerakkan kapal, tapi tak ada cadangan kalau ada yang rusak lagi.
+  - Ia dijadwalkan tiba di Tokelau {due_date} Oktober. Laut tenang hari itu. Tidak ada kapal yang melaporkan panggilan
+    darurat.
+  - Pada {overdue_date} Oktober, pesan dikirim dari Tokelau. Joyita belum datang.
+  - Ke mana kapal {length_m} meter bisa pergi di laut tenang? Angkatan udara pergi mencari tahu.
+  - Pesawat amfibi Angkatan Udara Selandia Baru mencari dari {overdue_date} sampai {search_end} Oktober.
+  - Mencari dari udara itu sulit. Kapal kecil hanya seperti titik mungil di lautan yang sangat luas.
+  - Mereka menyisir hampir {search_km2} kilometer persegi laut. Itu kira-kira seluas Selandia Baru.
+  - Perwira pemimpin pencarian bilang pada koran ia tak bisa menjelaskannya. Laut sudah disisir dengan teliti.
+  - Minggu demi minggu berlalu. Lalu {found_date} November, kapal dagang Tuvalu melihat sesuatu di utara Fiji.
+  - Bagi yang menunggu di rumah, tiap hari tanpa kabar membuat kemungkinan terburuk terasa makin dekat.
+  - Itu Joyita, miring berat ke satu sisi, dan air sudah menutup tepi deknya.
+  - Ia lebih dari {off_km} kilometer dari jalur yang seharusnya. Tidak ada satu orang pun di atasnya.
+  - Itu kira-kira sejauh Jakarta ke Bali. Jadi bagaimana ia bisa sampai ke sana tanpa yang mengemudi?
+  - Anjungan atasnya, tempat kemudi kecil di bagian atas, sudah hancur.
+  - Kapal itu dibawa ke Suva, di Fiji, dan penyelidik mulai membaca petunjuknya.
+  - Mulai dari yang hilang. Buku catatan, sekstan, jam kapal, dan alat navigasi lain tidak ada.
+  - Sekstan mengukur ketinggian matahari atau bintang. Dengan itu, pelaut bisa tahu posisi mereka.
+  - Senjata Miller juga hilang. Begitu pula sekitar {cargo_t} ton muatan.
+  - Sekoci kecil dan semua rakit penyelamat juga hilang.
+  - Rakit penyelamat seperti ini hanyalah pelampung sederhana. Orang di atasnya tetap terkena angin, matahari, dan
+    cipratan.
+  - Tapi tas dokter tergeletak di dek. Isinya stetoskop, pisau bedah, dan perban bekas berdarah.
+  - Jam listriknya berhenti di pukul {clock} malam. Tak ada yang tahu malam yang mana.
+  - Radionya di saluran darurat. Tapi kabel ke antena putus, dan bagian putusnya tertutup cat.
+  - Saluran itu dipakai kapal untuk meminta tolong. Kapal dan stasiun lain mendengarkannya.
+  - Dengan kerusakan itu, panggilan hanya sampai sekitar {range_km} kilometer. Mungkin seseorang berteriak ke keheningan.
+  - Teritip tumbuh tinggi di sisi kirinya. Artinya ia sudah lama miring.
+  - Teritip adalah hewan laut kecil yang menempel pada benda di dalam air. Mereka tidak tumbuh dalam semalam.
+  - Bahan bakarnya menunjukkan ia sudah menempuh sekitar {fuel_km} kilometer. Artinya ia sudah dekat Tokelau, hampir
+    sampai.
+  - Penyelidik menduga ia ditinggalkan di sana, lalu hanyut berminggu-minggu, kosong dan miring, ke arah Fiji.
+  - Di dalam, matras ditumpuk menutupi satu mesin, dan sebuah pompa dipasang tapi tak pernah disambung.
+  - Bagi banyak orang, ini tidak mirip kecelakaan. Ini seperti ada orang lain yang naik ke kapal.
+  - Jadi bayangkan lagi pemandangannya. Kapal miring, tanpa rakit, tanpa buku catatan, dan tak seorang pun bisa
+    menjelaskannya.
+  - 'Di Fiji, sebuah koran mengutip sumber: Joyita melewati kapal-kapal nelayan Jepang.'
+  - Sumber itu mengklaim ia melihat sesuatu yang tidak mau dilihat orang Jepang.
+  - Sebuah koran Australia memuat klaim itu dengan judul yang menyebut orang Jepang membunuh para awak.
+  - Ditemukan pisau bertuliskan Made in Japan. Tahun {voyage_year}, perang dengan Jepang baru berakhir {war_years}
+    tahun.
+  - Tapi hasil uji pisaunya negatif, dan pisaunya ternyata tua dan rusak.
+  - 'Cerita lain: kapal selam Soviet menculik semua orang. Ini masa Perang Dingin.'
+  - Tidak ada catatan, saksi, atau puing yang kami temukan yang mengarah ke kapal selam.
+  - 'Tebak cepat: petunjuk mana yang paling kuat, pisau, muatan hilang, atau pipa rusak?'
+  - Bajak laut juga terdengar masuk akal. Muatan hilang, dan laporan awal menyebut tabrakan.
+  - Tapi tak ada bukti di kapal bahwa ada yang menyerangnya. Muatan juga bisa dibuang agar kapal tetap terapung.
+  - Kecurigaan ketiga mengarah ke Miller. Apakah ia memalsukan kerugian demi uang asuransi?
+  - Miller punya utang, jadi orang bertanya. Pertanyaan bukan bukti.
+  - Air tidak masuk lewat katup lambung yang dibuka, cara biasa menenggelamkan kapal dengan sengaja.
+  - 'Lalu teknisi menemukan sesuatu yang jauh lebih kecil dari kapal selam: sebuah pipa.'
+  - Pipa pendingin mesin keropos karena karat. Air laut mengalir ke dasar kapal.
+  - Karat bekerja pelan. Air asin bisa menggerogoti logam di tempat yang tak diperhatikan siapa pun.
+  - Awak baru akan tahu saat air naik melewati lantai ruang mesin.
+  - Pompanya tanpa saringan dan tersumbat sampah. Air tak bisa dibuang cukup cepat.
+  - Satu rekonstruksi bilang bocor mulai setelah jam {leak_hour} malam di hari kedua. Di bawah dek pasti gelap.
+  - Matras di atas mesin bisa jadi usaha melindunginya dari air yang naik atau cipratan.
+  - Februari {inq_year}, komisi penyelidik bersidang di Apia. Kapal itu dinyatakan tidak terawat.
+  - Komisi penyelidik adalah penyelidikan resmi. Saksi bicara, ahli memeriksa kapal, lalu komisi menulis temuannya.
+  - Komisi menyalahkan Miller karena berlayar dengan satu mesin, tanpa radio dan sekoci yang layak.
+  - 'Tapi soal orang-orangnya, komisi menulis: nasib mereka tak dapat dijelaskan dari bukti yang diajukan.'
+  - Inilah teka-teki sebenarnya. Kapal berlapis gabus yang tergenang tidak cepat tenggelam.
+  - Kepala pelabuhan Suva bilang kapal itu tidak seharusnya tenggelam kecuali pecah.
+  - Jadi mengapa {aboard} orang meninggalkan kapal yang terapung demi rakit kecil di laut lepas?
+  - Ingat, lautan di sekitar mereka luas sekali, dan daratan terdekat bisa jauh di luar pandangan.
+  - Satu dugaan berawal dari tas dokter. Mungkin Miller terluka parah.
+  - Seorang kapten yang mengenalnya yakin Miller tak akan meninggalkan kapal selagi hidup.
+  - Kalau Miller terluka, dokter di kapal mungkin merawatnya. Itu bisa menjelaskan perban bekas.
+  - Tanpa kapten, orang yang ketakutan bisa mengira kapal hampir tenggelam, lalu pergi.
+  - Bayangkan berdiri di dek itu pada malam hari. Air sudah masuk ke kapal, dan daratan tidak terlihat.
+  - Tahun {book_year}, penulis Robin Maugham mengusulkan pemberontakan. Mualim Chuck Simpson ingin berbalik.
+  - Dalam ceritanya, Miller terluka, lalu yang lain melihat karang dan mencoba mencapainya.
+  - Rakit akan hanyut. Tidak pernah ditemukan rakit, jenazah, atau pesan.
+  - Rakit kecil itu lambat, basah, dan sulit terlihat. Di lautan ini, beberapa hari bisa membawanya sangat jauh.
+  - Versi Maugham cocok dengan sebagian petunjuk. Tapi itu teori, bukan kesaksian.
+  - 'Yang bisa kita katakan: pipa rusak, pompa lemah, satu mesin, dan radio tak berguna, semuanya bukti.'
+  - 'Yang tidak bisa: mengapa mereka turun dari kapal. Bagian itu belum pernah dibuktikan.'
+  - Jadi, tidak ada bukti bahwa bajak laut, kapal selam, atau Jepang menyerang.
+  - 'Gambaran paling masuk akal: kapal kemasukan air, rombongan ketakutan, dan keputusan buruk di malam hari.'
+  - Apa yang akan kamu lakukan? Tetap di kapal yang masih terapung, atau percaya pada rakit kecil?
+  - Tapi itu tafsiran terbaik kami, bukan bukti. Buku catatan yang bisa menjawabnya sudah hilang.
+  - Lalu kapalnya? Dijual tahun {sold_year}, kemudian kandas di karang Fiji pada Januari {aground_year}.
+  - Kemudian ia terdampar dan perlahan hancur. Tahun {stamp_year}, Samoa Barat mencetak perangko tentang misterinya.
+  - Sebuah koran Selandia Baru menyebutnya kapal hantu. Julukan itu melekat sampai sekarang.
+  - Ke-{aboard} orang masih tercatat hilang. Tahun {memorial_year}, batu peringatan dipasang untuk mereka.
+  - Kapal yang tak mau tenggelam itu tetap terapung. Orang yang mempercayainya tak pernah terlihat lagi.
+  - 'Berikutnya di Mapwise: kapal raksasa yang mengaku menambang dasar laut, padahal diam-diam mengangkat kapal
+    selam Soviet. Subscribe agar tidak ketinggalan.'

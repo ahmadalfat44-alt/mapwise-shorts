@@ -15,7 +15,7 @@ import numpy as np
 import soundfile as sf
 
 from . import align, captions, dual_subs, facts as facts_mod, maps, media, metadata, monitor, motion, qc, render, tts
-from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT
+from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT, ROOT
 from .spec import fill, load_spec
 
 FPS = maps.FPS
@@ -77,6 +77,10 @@ def thumbnail(spec, fs, fx, out_path):
     """Thumbnail 1280x720: frame peta dari spec['thumbnail']['visual'] + teks besar (judul pendek)."""
     from PIL import Image, ImageDraw
     th = spec["thumbnail"]
+    if th.get("file"):   # gambar jadi dari Desainer (mis. assets/thumbnails/<id>.jpg), dipakai apa adanya
+        img = Image.open(ROOT / th["file"]).convert("RGB").resize((1280, 720), Image.LANCZOS)
+        img.save(out_path, quality=90)
+        return {"path": str(out_path), "size": img.size, "bytes": out_path.stat().st_size}
     v = _fill_deep(th["visual"], fx)
     img = maps.scene_segments(v, 1.0, fs)[-1][2].convert("RGBA")
     d = ImageDraw.Draw(img)

@@ -1,0 +1,5 @@
+{"id": "L006_deck", "template": "sea", "scene": "joyita", "duration": 8, "samples": 14, "note": "3D reconstruction. The vessel, sea and surroundings are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": 60, "elevation": 40, "energy": 3.6, "color": [1, 0.95, 0.86]}, 
+ "camera": [
+  {"t": 0.0, "x": -6.5, "y": 10.5, "z": 6.0, "tx": 0, "ty": 0.5, "tz": 2.2},
+  {"t": 4.0, "x": -2.6, "y": 11.2, "z": 4.6, "tx": 0.4, "ty": 6.0, "tz": 1.5},
+  {"t": 8.0, "x": -0.6, "y": 10.2, "z": 3.1, "tx": 0.6, "ty": 8.0, "tz": 1.2}], "damaged": true, "bag": true, "list": -0.1, "sink": 0, "speed": 0, "wake": 0, "roll": 0.02, "waves": 0.15, "lens": 38, "haze": [0.5, 0.58, 0.66], "glow": [0.25, 0.18, 0.1], "sky_top": [0.06, 0.17, 0.38], "sky_mid": [0.25, 0.4, 0.58], "cloud": 0.55, "cloud_dark": [0.45, 0.48, 0.55], "cloud_lit": [1.1, 1.0, 0.9]}

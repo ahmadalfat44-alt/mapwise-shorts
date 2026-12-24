@@ -1,0 +1,4 @@
+{"id": "L006_apia", "template": "terrain", "duration": 9, "samples": 12, "center": [-171.745, -13.86], "zoom": 12, "tiles": 4, "dem": "copernicus30", "sea_color": [16, 40, 62], "imagery": ["S2A_2LMK_20230822_0_L2A"], "markers": [], "note": "3D terrain from real elevation data with a modern satellite image (2023), not Apia in 1955.", "sources": ["Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA", "Contains modified Copernicus Sentinel data 2023"], "sun": {"azimuth": 40, "elevation": 18}, "haze_start": 0.55, 
+ "camera": [
+  {"t": 0, "bearing": 30, "dist_km": 13, "height_km": 3.2},
+  {"t": 9, "bearing": 2, "dist_km": 8, "height_km": 1.9}]}

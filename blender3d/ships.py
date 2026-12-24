@@ -303,3 +303,71 @@ def drifter():
     p.rail([[-2.4, -9, d + .2], [-2.8, 0, d + .1], [-1.9, 6, d + .4]], "black", .8, 2, .04)
     p.rail([[2.4, -9, d + .2], [2.8, 0, d + .1], [1.9, 6, d + .4]], "black", .8, 2, .04)
     return p, h
+
+
+def joyita(damaged=False):
+    """Kapal motor kayu putih sekitar 21 m (rekonstruksi bentuk umum MV Joyita, bukan gambar teknik). `damaged`: flying
+    bridge hancur, hanya tiang patah dan papan berserak."""
+    p, h = Parts(), Hull(21, 5.6, 1.9, 1.25, fwd=1.0, aft=.35, bow=.38, stern=.22, rake=1.7, over=1.0, rise=.28, full=.68)
+    h.build(p, "white", "deck", bulwark=.65)
+    h.ports(p, "glass", .72, .3, .66, 2.0, .17)
+    d = .62
+    p.box(0, -3.2, d, 3.5, 7.4, 2.1, "white", top=(.97, .97))               # rumah geladak
+    p.box(0, 1.4, d, 3.0, 2.0, 2.45, "white", top=(.9, .85))                # ruang kemudi
+    windows(p, 1.71, -6.2, .2, d + 1.05, "glass", 1.25, (.62, .55))
+    windows(p, 1.47, .9, 2.0, d + 1.45, "glass", .8, (.55, .55))
+    for x in (-.85, 0, .85):
+        p.box(x, 2.38, d + 1.5, .6, .08, .55, "glass")
+    p.box(0, -3.2, d + 2.1, 3.7, 7.6, .09, "wood")
+    top = d + 2.2
+    if damaged:
+        r = np.random.default_rng(8)
+        for x, y in ((-1.6, .2), (1.6, .2), (-1.6, -3.0), (1.6, -5.8), (-1.6, -5.8)):
+            p.rod([x, y, top], [x + r.uniform(-.25, .25), y + r.uniform(-.3, .3), top + r.uniform(.25, .9)], .05, "wood", .02, n=5)
+        for _ in range(26):
+            a = np.array([r.uniform(-1.6, 1.6), r.uniform(-6.4, .8), top + r.uniform(0, .18)])
+            t = r.uniform(0, 6.3)
+            p.rod(a, a + [np.cos(t) * r.uniform(.4, 1.5), np.sin(t) * r.uniform(.4, 1.5), r.uniform(-.05, .35)], r.uniform(.025, .06), "wood", n=4)
+    else:                                                                   # flying bridge: pagar, meja kemudi, atap kanvas
+        p.rail([[-1.6, -2.6, top], [-1.6, 1.0, top], [1.6, 1.0, top], [1.6, -2.6, top], [-1.6, -2.6, top]], "white", .95, 1.2, .035)
+        p.box(0, .55, top, 1.3, .5, .95, "wood")
+        for x in (-1.45, 1.45):
+            for y in (-2.45, .2):
+                p.rod([x, y, top], [x, y, top + 2.0], .035, "white", n=6)
+        p.box(0, -1.1, top + 2.0, 3.2, 3.0, .07, "canvas")
+    p.rod([0, -5.4, top], [0, -5.6, top + 1.4], .28, "white", .26, n=14)    # cerobong
+    p.rod([0, -5.59, top + 1.35], [0, -5.62, top + 1.65], .28, "black", .28, n=14)
+    p.rod([0, 3.2, d], [0, 3.0, d + 8.5], .13, "wood", .07)
+    p.rod([0, 3.1, d + 3.6], [0, 8.2, d + 2.6], .07, "wood")
+    p.rod([-1.1, 3.05, d + 6.6], [1.1, 3.05, d + 6.6], .04, "wood")
+    for a, b in (((0, 3.0, d + 8.4), (0, 10.6, d + 1.9)), ((0, 3.0, d + 8.4), (0, -5.0, top + .2))):
+        p.rod(a, b, .015, "black", n=4)
+    for k in (-1, 1):
+        p.rail([[k * 2.35, -9.6, d + .15], [k * 2.7, -4, d], [k * 2.7, 2, d], [k * 2.05, 6.5, d + .25], [k * .5, 10.0, d + 1.0]], "white", .95, 1.6, .035)
+    for x, y, a, b, c in ((.9, 5.6, 1.1, 1.3, .7), (-.8, 4.6, .9, .9, .6), (0, -8.2, 1.6, 1.4, .55)):
+        p.box(x, y, d, a, b, c, "canvas", top=(.9, .92))
+    for x, y in ((-1.0, 6.9), (1.3, 3.8)):                                  # drum minyak kosong
+        p.rod([x, y, d], [x, y, d + .85], .3, "slats", n=14)
+    return p, h
+
+
+def carley():
+    """Rakit Carley: cincin lonjong berlapis kanvas dengan lantai bilah kayu."""
+    p = Parts()
+    t = np.linspace(0, 2 * np.pi, 33)
+    c = np.stack([np.sign(np.cos(t)) * np.abs(np.cos(t)) ** .6 * .85, np.sign(np.sin(t)) * np.abs(np.sin(t)) ** .6 * 1.35, 0 * t + .12], -1)
+    for a, b in zip(c, c[1:]):
+        p.rod(a, b, .2, "raft", n=10)
+    for y in np.arange(-.95, 1.0, .22):
+        p.box(0, y, -.05, 1.3, .15, .05, "wood")
+    for i in range(0, 32, 4):
+        p.rod(c[i] + [0, 0, .2], c[i + 4] + [0, 0, .12], .016, "black", n=4)
+    return p, None
+
+
+def dinghy():
+    p, h = Parts(), Hull(4.6, 1.7, .25, .42, fwd=.2, aft=.1, bow=.45, stern=.2, rake=.3, over=.1, rise=.35)
+    h.build(p, "wood", "deck", bulwark=.34, ns=24, nf=8)
+    for y in (-1.1, .1, 1.1):
+        p.box(0, y, .18, 1.35 - abs(y) * .2, .22, .05, "wood")
+    return p, h

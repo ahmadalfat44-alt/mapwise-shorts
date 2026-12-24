@@ -37,7 +37,7 @@ Dicek 24 Des 2026. Halaman dibaca lewat alat baca web (bukan unduhan langsung), 
 | Teori | Robin Maugham, The Joyita Mystery (1962): pemberontakan lalu meninggalkan kapal; Kapten S.B. Brown: Miller takkan meninggalkan kapal hidup-hidup | Wikipedia; matauala |
 | Sesudahnya | dijual lelang Juli 1956; kandas Jan 1957 (Press 17 Jan 1957: CHP19570117.2.33, primer); kemudian terdampar; perangko Samoa 1975; peringatan 2012 | Wikipedia; paperspast; matauala |
 
-Belum dibuka: laporan resmi komisi penyelidik. Dibaca hanya ringkasannya lewat sumber sekunder. Sebelum spec: cek sumber "Tokelau tidak punya bandara" (Wikipedia Tokelau) dan jarak Jakarta-Bali (hitung dari Natural Earth).
+Belum dibuka: laporan resmi komisi penyelidik. Dibaca hanya ringkasannya lewat sumber sekunder. Di spec: klaim "tidak ada bandara" dibuang; jarak Jakarta-Denpasar dicek 963 km (geodesik WGS84). Narasi di spec (scripts/approved/L006_joyita.yaml) sedikit disesuaikan dari naskah ini agar lolos QC angka.
 
 ## STEP 2 — Naskah dokumenter
 Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec dibuat, semua angka jadi {placeholder} fakta (QC menolak angka berbentuk kata).

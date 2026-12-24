@@ -1,0 +1,56 @@
+# Rakit film uji L005 (prototype/ada_1921). Tanpa secret, tanpa upload. Jalan saat ops/film_ada.json berubah. Hasil: artifact film-L005.
+name: film-ada
+on:
+  push:
+    branches: ["claude/project-thread-paj5jr"]
+    paths: ["ops/film_ada.json"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: film-ada-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  B: prototype/ada_1921/film/build
+jobs:
+  frames:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Klip Blender dan alat
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q pyyaml==6.0.4
+          python3 prototype/highjump_1947/film/clips.py $B/film.json $B/src
+          npm install --silent --prefix geo3d --legacy-peer-deps && npm install --silent -g playwright@1.63.0
+          playwright install --with-deps chromium > /dev/null
+      - name: Render bagian ${{ matrix.k }}
+        run: |
+          export NODE_PATH=$(npm root -g)
+          n=$(python3 -c "import json; f=json.load(open('$B/film.json')); print(round(f['duration']*f['fps']))")
+          node geo3d/record.mjs $B/film.json out/film.mp4 --page film.html --files $B/src --range $((n*${{ matrix.k }}/10)):$((n*(${{ matrix.k }}+1)/10)) --workers 4
+      - uses: actions/upload-artifact@v4
+        with: {name: "film-frames-${{ matrix.k }}", path: out/film.mp4.frames, retention-days: 1, compression-level: 0}
+  film:
+    needs: frames
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "film-frames-*", path: frames, merge-multiple: true}
+      - name: Gabungkan
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          n=$(python3 -c "import json; f=json.load(open('$B/film.json')); print(round(f['duration']*f['fps']))")
+          test "$(ls frames | wc -l)" = "$n"
+          mkdir -p hasil
+          ffmpeg -y -v error -framerate 30 -i frames/%05d.jpg -i $B/audio.m4a -c:v libx264 -preset medium -crf 21 -maxrate 16M -bufsize 32M \
+            -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -vf "scale=out_color_matrix=bt709:out_range=tv" -c:a copy -movflags +faststart hasil/L005_ada_blackjack_uji.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: film-L005, path: hasil, retention-days: 30, compression-level: 0}

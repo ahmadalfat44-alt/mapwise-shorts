@@ -1,0 +1,1732 @@
+{
+ "fps": 30,
+ "duration": 621.9333333333333,
+ "shots": [
+  {
+   "id": "s01",
+   "a": 0.0,
+   "b": 7.8333,
+   "chapter": "Intro"
+  },
+  {
+   "id": "s02",
+   "a": 7.8333,
+   "b": 14.9667,
+   "chapter": null
+  },
+  {
+   "id": "s03",
+   "a": 14.9667,
+   "b": 22.0,
+   "chapter": null
+  },
+  {
+   "id": "s04",
+   "a": 22.0,
+   "b": 28.5667,
+   "chapter": null
+  },
+  {
+   "id": "s05",
+   "a": 28.5667,
+   "b": 42.0,
+   "chapter": "A mother needs money"
+  },
+  {
+   "id": "s06",
+   "a": 42.0,
+   "b": 52.5333,
+   "chapter": null
+  },
+  {
+   "id": "s07",
+   "a": 52.5333,
+   "b": 63.7667,
+   "chapter": null
+  },
+  {
+   "id": "s08",
+   "a": 63.7667,
+   "b": 73.2333,
+   "chapter": null
+  },
+  {
+   "id": "s09",
+   "a": 73.2333,
+   "b": 83.6667,
+   "chapter": null
+  },
+  {
+   "id": "s10",
+   "a": 83.6667,
+   "b": 94.1333,
+   "chapter": null
+  },
+  {
+   "id": "s11",
+   "a": 94.1333,
+   "b": 106.2,
+   "chapter": "The plan behind it"
+  },
+  {
+   "id": "s12",
+   "a": 106.2,
+   "b": 114.6333,
+   "chapter": null
+  },
+  {
+   "id": "s13",
+   "a": 114.6333,
+   "b": 125.7667,
+   "chapter": null
+  },
+  {
+   "id": "s14",
+   "a": 125.7667,
+   "b": 135.3667,
+   "chapter": null
+  },
+  {
+   "id": "s15",
+   "a": 135.3667,
+   "b": 146.5,
+   "chapter": null
+  },
+  {
+   "id": "s16",
+   "a": 146.5,
+   "b": 158.1,
+   "chapter": null
+  },
+  {
+   "id": "s17",
+   "a": 158.1,
+   "b": 168.8333,
+   "chapter": null
+  },
+  {
+   "id": "s18",
+   "a": 168.8333,
+   "b": 177.9667,
+   "chapter": null
+  },
+  {
+   "id": "s19",
+   "a": 177.9667,
+   "b": 185.0,
+   "chapter": "The ship that never came"
+  },
+  {
+   "id": "s20",
+   "a": 185.0,
+   "b": 192.8333,
+   "chapter": null
+  },
+  {
+   "id": "s21",
+   "a": 192.8333,
+   "b": 204.4667,
+   "chapter": null
+  },
+  {
+   "id": "s22",
+   "a": 204.4667,
+   "b": 213.3333,
+   "chapter": null
+  },
+  {
+   "id": "s23",
+   "a": 213.3333,
+   "b": 221.7333,
+   "chapter": null
+  },
+  {
+   "id": "s24",
+   "a": 221.7333,
+   "b": 232.3667,
+   "chapter": null
+  },
+  {
+   "id": "s25",
+   "a": 232.3667,
+   "b": 243.1333,
+   "chapter": null
+  },
+  {
+   "id": "s26",
+   "a": 243.1333,
+   "b": 252.3,
+   "chapter": "Learning to survive"
+  },
+  {
+   "id": "s27",
+   "a": 252.3,
+   "b": 260.3333,
+   "chapter": null
+  },
+  {
+   "id": "s28",
+   "a": 260.3333,
+   "b": 271.4667,
+   "chapter": null
+  },
+  {
+   "id": "s29",
+   "a": 271.4667,
+   "b": 279.9333,
+   "chapter": null
+  },
+  {
+   "id": "s30",
+   "a": 279.9333,
+   "b": 286.3,
+   "chapter": null
+  },
+  {
+   "id": "s31",
+   "a": 286.3,
+   "b": 299.5667,
+   "chapter": null
+  },
+  {
+   "id": "s32",
+   "a": 299.5667,
+   "b": 306.9667,
+   "chapter": null
+  },
+  {
+   "id": "s33",
+   "a": 306.9667,
+   "b": 315.1,
+   "chapter": "Alone"
+  },
+  {
+   "id": "s34",
+   "a": 315.1,
+   "b": 322.5,
+   "chapter": null
+  },
+  {
+   "id": "s35",
+   "a": 322.5,
+   "b": 332.2333,
+   "chapter": null
+  },
+  {
+   "id": "s36",
+   "a": 332.2333,
+   "b": 339.3667,
+   "chapter": null
+  },
+  {
+   "id": "s37",
+   "a": 339.3667,
+   "b": 352.1333,
+   "chapter": null
+  },
+  {
+   "id": "s38",
+   "a": 352.1333,
+   "b": 362.1,
+   "chapter": null
+  },
+  {
+   "id": "s39",
+   "a": 362.1,
+   "b": 370.2667,
+   "chapter": null
+  },
+  {
+   "id": "s40",
+   "a": 370.2667,
+   "b": 381.0333,
+   "chapter": null
+  },
+  {
+   "id": "s41",
+   "a": 381.0333,
+   "b": 390.0333,
+   "chapter": null
+  },
+  {
+   "id": "s42",
+   "a": 390.0333,
+   "b": 399.3667,
+   "chapter": "The accusation"
+  },
+  {
+   "id": "s43",
+   "a": 399.3667,
+   "b": 410.3,
+   "chapter": null
+  },
+  {
+   "id": "s44",
+   "a": 410.3,
+   "b": 420.7667,
+   "chapter": null
+  },
+  {
+   "id": "s45",
+   "a": 420.7667,
+   "b": 431.2333,
+   "chapter": null
+  },
+  {
+   "id": "s46",
+   "a": 431.2333,
+   "b": 439.0333,
+   "chapter": "The evidence"
+  },
+  {
+   "id": "s47",
+   "a": 439.0333,
+   "b": 448.8,
+   "chapter": null
+  },
+  {
+   "id": "s48",
+   "a": 448.8,
+   "b": 460.0,
+   "chapter": null
+  },
+  {
+   "id": "s49",
+   "a": 460.0,
+   "b": 470.3,
+   "chapter": null
+  },
+  {
+   "id": "s50",
+   "a": 470.3,
+   "b": 485.9667,
+   "chapter": null
+  },
+  {
+   "id": "s51",
+   "a": 485.9667,
+   "b": 496.6667,
+   "chapter": null
+  },
+  {
+   "id": "s52",
+   "a": 496.6667,
+   "b": 506.5333,
+   "chapter": null
+  },
+  {
+   "id": "s53",
+   "a": 506.5333,
+   "b": 517.6333,
+   "chapter": null
+  },
+  {
+   "id": "s54",
+   "a": 517.6333,
+   "b": 527.0667,
+   "chapter": "Who was to blame?"
+  },
+  {
+   "id": "s55",
+   "a": 527.0667,
+   "b": 539.2667,
+   "chapter": null
+  },
+  {
+   "id": "s56",
+   "a": 539.2667,
+   "b": 553.4667,
+   "chapter": null
+  },
+  {
+   "id": "s57",
+   "a": 553.4667,
+   "b": 565.0,
+   "chapter": null
+  },
+  {
+   "id": "s58",
+   "a": 565.0,
+   "b": 577.5333,
+   "chapter": null
+  },
+  {
+   "id": "s59",
+   "a": 577.5333,
+   "b": 589.7333,
+   "chapter": null
+  },
+  {
+   "id": "s60",
+   "a": 589.7333,
+   "b": 600.7,
+   "chapter": "What happened next"
+  },
+  {
+   "id": "s61",
+   "a": 600.7,
+   "b": 610.4667,
+   "chapter": null
+  },
+  {
+   "id": "s62",
+   "a": 610.4667,
+   "b": 621.9333,
+   "chapter": null
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "shot": "s01",
+   "t": 0.15,
+   "d": 3.308,
+   "en": "Ada Blackjack survived alone on an Arctic island.",
+   "id": "Ada Blackjack bertahan hidup sendirian di pulau Arktik."
+  },
+  {
+   "n": 1,
+   "shot": "s01",
+   "t": 3.778,
+   "d": 3.607,
+   "en": "Then the man who rescued her said she let her companion die.",
+   "id": "Lalu orang yang menyelamatkannya berkata bahwa ia membiarkan rekannya meninggal."
+  },
+  {
+   "n": 2,
+   "shot": "s02",
+   "t": 8.133,
+   "d": 2.842,
+   "en": "He said she had a gun and did not hunt for him.",
+   "id": "Katanya, Ada punya senapan tetapi tidak berburu untuk orang itu."
+  },
+  {
+   "n": 3,
+   "shot": "s02",
+   "t": 11.295,
+   "d": 3.207,
+   "en": "He even said she tore pages from the man's diary.",
+   "id": "Ia bahkan berkata Ada merobek halaman dari buku harian orang tersebut."
+  },
+  {
+   "n": 4,
+   "shot": "s03",
+   "t": 15.267,
+   "d": 6.29,
+   "en": "But her own diary shows a woman who was hunting, nursing a dying man and facing polar bears.",
+   "id": "Tetapi buku hariannya sendiri menunjukkan perempuan yang berburu, merawat orang sekarat, dan menghadapi beruang kutub."
+  },
+  {
+   "n": 5,
+   "shot": "s04",
+   "t": 22.3,
+   "d": 1.635,
+   "en": "So who was telling the truth?",
+   "id": "Jadi, siapa yang berkata jujur?"
+  },
+  {
+   "n": 6,
+   "shot": "s04",
+   "t": 24.255,
+   "d": 3.303,
+   "en": "To find out, we have to go back to the day she left home.",
+   "id": "Untuk mengetahuinya, kita harus kembali ke hari ketika ia meninggalkan rumah."
+  },
+  {
+   "n": 7,
+   "shot": "s05",
+   "t": 29.167,
+   "d": 7.923,
+   "en": "Ada was born near Nome, Alaska, in 1898 or 1899.",
+   "id": "Ada lahir dekat Nome, Alaska, tahun 1898 atau 1899."
+  },
+  {
+   "n": 8,
+   "shot": "s05",
+   "t": 37.409,
+   "d": 4.14,
+   "en": "She was Inupiaq, one of the Native peoples of the far north.",
+   "id": "Ia orang Inupiaq, salah satu penduduk asli di ujung utara."
+  },
+  {
+   "n": 9,
+   "shot": "s06",
+   "t": 42.3,
+   "d": 2.072,
+   "en": "But she did not grow up as a hunter.",
+   "id": "Tetapi ia tidak tumbuh sebagai pemburu."
+  },
+  {
+   "n": 10,
+   "shot": "s06",
+   "t": 44.692,
+   "d": 4.435,
+   "en": "Missionaries raised her, and she learned sewing, cooking and Bible reading.",
+   "id": "Ia dibesarkan para misionaris, dan belajar menjahit, memasak, serta membaca Alkitab."
+  },
+  {
+   "n": 11,
+   "shot": "s06",
+   "t": 49.447,
+   "d": 2.628,
+   "en": "She was also very afraid of polar bears.",
+   "id": "Ia juga sangat takut pada beruang kutub."
+  },
+  {
+   "n": 12,
+   "shot": "s07",
+   "t": 52.833,
+   "d": 2.451,
+   "en": "At 16 she married Jack Blackjack.",
+   "id": "Pada usia 16 tahun ia menikah dengan Jack Blackjack."
+  },
+  {
+   "n": 13,
+   "shot": "s07",
+   "t": 55.604,
+   "d": 2.511,
+   "en": "The marriage was unhappy, and he left her.",
+   "id": "Pernikahan itu tidak bahagia, lalu suaminya pergi."
+  },
+  {
+   "n": 14,
+   "shot": "s07",
+   "t": 58.436,
+   "d": 4.866,
+   "en": "Of their three children, only one survived infancy, a boy named Bennett.",
+   "id": "Dari tiga anak mereka, hanya satu yang bertahan hidup, anak laki-laki bernama Bennett."
+  },
+  {
+   "n": 15,
+   "shot": "s08",
+   "t": 64.067,
+   "d": 3.968,
+   "en": "Bennett was sick with tuberculosis, a disease of the lungs.",
+   "id": "Bennett sakit tuberkulosis, penyakit paru-paru."
+  },
+  {
+   "n": 16,
+   "shot": "s08",
+   "t": 68.355,
+   "d": 4.424,
+   "en": "Ada could not pay for his care, so she had to place him in an orphanage.",
+   "id": "Ada tidak sanggup membayar perawatannya, jadi ia terpaksa menitipkannya di panti asuhan."
+  },
+  {
+   "n": 17,
+   "shot": "s09",
+   "t": 73.533,
+   "d": 4.846,
+   "en": "Then she heard about an expedition that needed a woman to sew fur clothing and cook.",
+   "id": "Lalu ia mendengar ada ekspedisi yang butuh perempuan untuk menjahit pakaian bulu dan memasak."
+  },
+  {
+   "n": 18,
+   "shot": "s09",
+   "t": 78.699,
+   "d": 2.167,
+   "en": "The pay was 50 dollars a month.",
+   "id": "Gajinya 50 dolar per bulan."
+  },
+  {
+   "n": 19,
+   "shot": "s09",
+   "t": 81.186,
+   "d": 2.035,
+   "en": "It was a chance to get her son back.",
+   "id": "Itu kesempatan untuk membawa anaknya pulang."
+  },
+  {
+   "n": 20,
+   "shot": "s10",
+   "t": 83.967,
+   "d": 6.259,
+   "en": "She would travel with four young men: Allan Crawford, Lorne Knight, Fred Maurer and Milton Galle.",
+   "id": "Ia akan berangkat bersama empat pemuda: Allan Crawford, Lorne Knight, Fred Maurer, dan Milton Galle."
+  },
+  {
+   "n": 21,
+   "shot": "s10",
+   "t": 90.546,
+   "d": 3.144,
+   "en": "But why did anyone want to live on such an island?",
+   "id": "Tetapi mengapa ada orang yang ingin tinggal di pulau seperti itu?"
+  },
+  {
+   "n": 22,
+   "shot": "s11",
+   "t": 94.733,
+   "d": 5.047,
+   "en": "The plan came from Vilhjalmur Stefansson, a famous Arctic explorer.",
+   "id": "Rencana itu datang dari Vilhjalmur Stefansson, penjelajah Arktik terkenal."
+  },
+  {
+   "n": 23,
+   "shot": "s11",
+   "t": 100.1,
+   "d": 3.877,
+   "en": "He believed the far north was far friendlier than people thought.",
+   "id": "Ia percaya daerah kutub jauh lebih ramah daripada dugaan orang."
+  },
+  {
+   "n": 24,
+   "shot": "s11",
+   "t": 104.297,
+   "d": 1.441,
+   "en": "He did not go with them.",
+   "id": "Ia sendiri tidak ikut."
+  },
+  {
+   "n": 25,
+   "shot": "s12",
+   "t": 106.5,
+   "d": 3.066,
+   "en": "Their real job was bigger than sewing and hunting.",
+   "id": "Tugas mereka sebenarnya lebih besar daripada menjahit dan berburu."
+  },
+  {
+   "n": 26,
+   "shot": "s12",
+   "t": 109.886,
+   "d": 4.294,
+   "en": "By living there, they would claim Wrangel Island for Britain and Canada.",
+   "id": "Dengan tinggal di sana, mereka akan mengklaim Pulau Wrangel untuk Inggris dan Kanada."
+  },
+  {
+   "n": 27,
+   "shot": "s13",
+   "t": 114.933,
+   "d": 1.27,
+   "en": "There was a problem.",
+   "id": "Ada satu masalah."
+  },
+  {
+   "n": 28,
+   "shot": "s13",
+   "t": 116.523,
+   "d": 4.83,
+   "en": "The island lies only about 140 kilometres from Siberia.",
+   "id": "Pulau itu hanya sekitar 140 kilometer dari Siberia."
+  },
+  {
+   "n": 29,
+   "shot": "s13",
+   "t": 121.673,
+   "d": 3.656,
+   "en": "And the Canadian government refused to help the expedition.",
+   "id": "Dan pemerintah Kanada menolak membantu ekspedisi tersebut."
+  },
+  {
+   "n": 30,
+   "shot": "s14",
+   "t": 126.067,
+   "d": 2.32,
+   "en": "Wrangel is about the size of Crete.",
+   "id": "Luas Wrangel kira-kira sebesar Pulau Kreta."
+  },
+  {
+   "n": 31,
+   "shot": "s14",
+   "t": 128.707,
+   "d": 4.285,
+   "en": "It has mountains, long gravel coasts and many polar bear dens.",
+   "id": "Ada pegunungan, pantai kerikil panjang, dan banyak sarang beruang kutub."
+  },
+  {
+   "n": 32,
+   "shot": "s14",
+   "t": 133.312,
+   "d": 1.621,
+   "en": "Winter locks it in ice.",
+   "id": "Musim dingin menguncinya dengan es."
+  },
+  {
+   "n": 33,
+   "shot": "s15",
+   "t": 135.667,
+   "d": 2.478,
+   "en": "Stefansson knew the island could trap people.",
+   "id": "Stefansson tahu pulau itu bisa menjebak orang."
+  },
+  {
+   "n": 34,
+   "shot": "s15",
+   "t": 138.464,
+   "d": 7.592,
+   "en": "In 1914, survivors of the ship Karluk, from his own earlier expedition, were stuck there for months.",
+   "id": "Pada 1914, korban selamat kapal Karluk, dari ekspedisinya sendiri sebelumnya, terjebak di sana berbulan-bulan."
+  },
+  {
+   "n": 35,
+   "shot": "s16",
+   "t": 146.8,
+   "d": 1.797,
+   "en": "Quick question before we land.",
+   "id": "Pertanyaan cepat sebelum mendarat."
+  },
+  {
+   "n": 36,
+   "shot": "s16",
+   "t": 148.917,
+   "d": 4.534,
+   "en": "How many months each year can a ship easily reach an island locked in ice?",
+   "id": "Berapa bulan dalam setahun kapal bisa dengan mudah mencapai pulau yang terkunci es?"
+  },
+  {
+   "n": 37,
+   "shot": "s16",
+   "t": 153.771,
+   "d": 3.895,
+   "en": "Only a short window in summer, and in a bad year, maybe none.",
+   "id": "Hanya sebentar di musim panas, dan di tahun yang buruk, mungkin tidak sama sekali."
+  },
+  {
+   "n": 38,
+   "shot": "s17",
+   "t": 158.4,
+   "d": 6.22,
+   "en": "On September 15th, 1921, the five settlers and their cat went ashore.",
+   "id": "Pada 15 September 1921, lima pendatang itu dan seekor kucing turun ke darat."
+  },
+  {
+   "n": 39,
+   "shot": "s17",
+   "t": 164.94,
+   "d": 1.648,
+   "en": "They raised the British flag.",
+   "id": "Mereka mengibarkan bendera Inggris."
+  },
+  {
+   "n": 40,
+   "shot": "s17",
+   "t": 166.908,
+   "d": 1.483,
+   "en": "Then the ship sailed away.",
+   "id": "Lalu kapalnya pergi."
+  },
+  {
+   "n": 41,
+   "shot": "s18",
+   "t": 169.133,
+   "d": 2.932,
+   "en": "They had brought supplies for only about six months.",
+   "id": "Mereka hanya membawa persediaan untuk sekitar enam bulan."
+  },
+  {
+   "n": 42,
+   "shot": "s18",
+   "t": 172.385,
+   "d": 3.05,
+   "en": "Stefansson had told them they did not need more.",
+   "id": "Stefansson bilang mereka tidak perlu lebih."
+  },
+  {
+   "n": 43,
+   "shot": "s18",
+   "t": 175.755,
+   "d": 1.749,
+   "en": "A ship would come the next summer.",
+   "id": "Sebuah kapal akan datang pada musim panas berikutnya."
+  },
+  {
+   "n": 44,
+   "shot": "s19",
+   "t": 178.567,
+   "d": 2.786,
+   "en": "The summer of 1922 came.",
+   "id": "Musim panas 1922 tiba."
+  },
+  {
+   "n": 45,
+   "shot": "s19",
+   "t": 181.673,
+   "d": 1.223,
+   "en": "They watched the sea.",
+   "id": "Mereka mengawasi laut."
+  },
+  {
+   "n": 46,
+   "shot": "s19",
+   "t": 183.215,
+   "d": 1.351,
+   "en": "No ship got through.",
+   "id": "Tidak ada kapal yang berhasil menembus."
+  },
+  {
+   "n": 47,
+   "shot": "s20",
+   "t": 185.3,
+   "d": 1.596,
+   "en": "Then the ice closed again.",
+   "id": "Lalu es menutup lagi."
+  },
+  {
+   "n": 48,
+   "shot": "s20",
+   "t": 187.216,
+   "d": 5.169,
+   "en": "Another winter began, the food was running low, and game became harder to find.",
+   "id": "Musim dingin berikutnya dimulai, makanan menipis, dan hewan buruan makin sulit ditemukan."
+  },
+  {
+   "n": 49,
+   "shot": "s21",
+   "t": 193.133,
+   "d": 6.593,
+   "en": "In January 1923, Crawford and Knight tried to walk to Siberia with five dogs.",
+   "id": "Pada Januari 1923, Crawford dan Knight mencoba berjalan ke Siberia dengan lima anjing."
+  },
+  {
+   "n": 50,
+   "shot": "s21",
+   "t": 200.046,
+   "d": 3.966,
+   "en": "But Knight became ill, and after 14 days they turned back.",
+   "id": "Tetapi Knight jatuh sakit, dan setelah 14 hari mereka kembali."
+  },
+  {
+   "n": 51,
+   "shot": "s22",
+   "t": 204.767,
+   "d": 6.294,
+   "en": "At the end of January, Crawford, Maurer and Galle set out across the frozen sea to find help.",
+   "id": "Pada akhir Januari, Crawford, Maurer, dan Galle berangkat melintasi laut beku untuk mencari bantuan."
+  },
+  {
+   "n": 52,
+   "shot": "s22",
+   "t": 211.381,
+   "d": 1.516,
+   "en": "They were never seen again.",
+   "id": "Mereka tidak pernah terlihat lagi."
+  },
+  {
+   "n": 53,
+   "shot": "s23",
+   "t": 213.633,
+   "d": 2.281,
+   "en": "No one knows where their journey ended.",
+   "id": "Tidak ada yang tahu di mana perjalanan mereka berakhir."
+  },
+  {
+   "n": 54,
+   "shot": "s23",
+   "t": 216.234,
+   "d": 5.034,
+   "en": "The ice between the island and Siberia moves, cracks and opens into water.",
+   "id": "Es antara pulau itu dan Siberia bergerak, retak, dan terbuka menjadi air."
+  },
+  {
+   "n": 55,
+   "shot": "s24",
+   "t": 222.033,
+   "d": 1.9,
+   "en": "They may have fallen through thin ice.",
+   "id": "Mereka mungkin jatuh menembus es tipis."
+  },
+  {
+   "n": 56,
+   "shot": "s24",
+   "t": 224.253,
+   "d": 2.82,
+   "en": "They may have been caught by a storm or by the cold.",
+   "id": "Mereka mungkin terjebak badai atau kedinginan."
+  },
+  {
+   "n": 57,
+   "shot": "s24",
+   "t": 227.394,
+   "d": 4.536,
+   "en": "These are possible explanations, but no evidence proves any of them.",
+   "id": "Itu penjelasan yang mungkin, tetapi tidak ada bukti yang memastikan salah satunya."
+  },
+  {
+   "n": 58,
+   "shot": "s25",
+   "t": 232.667,
+   "d": 1.755,
+   "en": "That left two people in camp.",
+   "id": "Tinggallah dua orang di perkemahan."
+  },
+  {
+   "n": 59,
+   "shot": "s25",
+   "t": 234.742,
+   "d": 4.181,
+   "en": "Knight had scurvy, a sickness caused by a lack of vitamin C.",
+   "id": "Knight terkena skorbut, penyakit karena kekurangan vitamin C."
+  },
+  {
+   "n": 60,
+   "shot": "s25",
+   "t": 239.243,
+   "d": 1.387,
+   "en": "He could barely stand.",
+   "id": "Ia hampir tidak bisa berdiri."
+  },
+  {
+   "n": 61,
+   "shot": "s25",
+   "t": 240.95,
+   "d": 1.719,
+   "en": "Ada had to do everything.",
+   "id": "Ada harus mengerjakan semuanya."
+  },
+  {
+   "n": 62,
+   "shot": "s26",
+   "t": 243.733,
+   "d": 1.009,
+   "en": "She cut wood.",
+   "id": "Ia memotong kayu."
+  },
+  {
+   "n": 63,
+   "shot": "s26",
+   "t": 245.063,
+   "d": 0.9,
+   "en": "She cooked.",
+   "id": "Ia memasak."
+  },
+  {
+   "n": 64,
+   "shot": "s26",
+   "t": 246.283,
+   "d": 3.603,
+   "en": "She cared for the sick man through the darkest months of the year.",
+   "id": "Ia merawat orang sakit itu sepanjang bulan-bulan tergelap."
+  },
+  {
+   "n": 65,
+   "shot": "s26",
+   "t": 250.207,
+   "d": 1.628,
+   "en": "And she had to find food.",
+   "id": "Dan ia harus mencari makanan."
+  },
+  {
+   "n": 66,
+   "shot": "s27",
+   "t": 252.6,
+   "d": 1.716,
+   "en": "She set traps for foxes.",
+   "id": "Ia memasang perangkap untuk rubah."
+  },
+  {
+   "n": 67,
+   "shot": "s27",
+   "t": 254.636,
+   "d": 2.909,
+   "en": "But one person cannot live on a few foxes.",
+   "id": "Tetapi orang tidak bisa hidup hanya dari beberapa rubah."
+  },
+  {
+   "n": 68,
+   "shot": "s27",
+   "t": 257.866,
+   "d": 2.032,
+   "en": "To get more, she needed the rifle.",
+   "id": "Untuk mendapat lebih, ia butuh senapan."
+  },
+  {
+   "n": 69,
+   "shot": "s28",
+   "t": 260.633,
+   "d": 3.0,
+   "en": "She also collected eggs and gathered sweet roots.",
+   "id": "Ia juga mengumpulkan telur dan akar manis."
+  },
+  {
+   "n": 70,
+   "shot": "s28",
+   "t": 263.953,
+   "d": 4.261,
+   "en": "She sewed warm clothes, the job she had first been hired to do.",
+   "id": "Ia menjahit pakaian hangat, pekerjaan yang dulu menjadi alasan ia direkrut."
+  },
+  {
+   "n": 71,
+   "shot": "s28",
+   "t": 268.534,
+   "d": 2.477,
+   "en": "Every small thing kept two people going.",
+   "id": "Setiap hal kecil membuat dua orang itu bertahan."
+  },
+  {
+   "n": 72,
+   "shot": "s29",
+   "t": 271.767,
+   "d": 0.852,
+   "en": "Quick guess.",
+   "id": "Tebak cepat."
+  },
+  {
+   "n": 73,
+   "shot": "s29",
+   "t": 272.938,
+   "d": 2.19,
+   "en": "What animal frightened Ada the most?",
+   "id": "Hewan apa yang paling ditakuti Ada?"
+  },
+  {
+   "n": 74,
+   "shot": "s29",
+   "t": 275.448,
+   "d": 4.019,
+   "en": "It was the polar bear, the one that could walk right into her camp.",
+   "id": "Beruang kutub, hewan yang bisa langsung masuk ke perkemahannya."
+  },
+  {
+   "n": 75,
+   "shot": "s30",
+   "t": 280.233,
+   "d": 1.819,
+   "en": "Still, she taught herself to shoot.",
+   "id": "Meski begitu, ia belajar sendiri menembak."
+  },
+  {
+   "n": 76,
+   "shot": "s30",
+   "t": 282.373,
+   "d": 3.471,
+   "en": "She practised until she could hunt birds, and later seals.",
+   "id": "Ia berlatih sampai bisa berburu burung, dan kemudian anjing laut."
+  },
+  {
+   "n": 77,
+   "shot": "s31",
+   "t": 286.6,
+   "d": 4.68,
+   "en": "On April 2nd, with her eye swollen and Knight very weak, she wrote a note.",
+   "id": "Pada 2 April, saat matanya bengkak dan Knight sangat lemah, ia menulis pesan."
+  },
+  {
+   "n": 78,
+   "shot": "s31",
+   "t": 291.6,
+   "d": 7.51,
+   "en": "\"If anything happen to me and my death is known, there is black stirp for Bennett school book bag, for my only son.\"",
+   "id": "\"Kalau sesuatu terjadi padaku dan kematianku diketahui, ada tali hitam untuk tas sekolah Bennett, anakku satu-satunya.\""
+  },
+  {
+   "n": 79,
+   "shot": "s32",
+   "t": 299.867,
+   "d": 2.913,
+   "en": "She asked that everything she owned be given to him.",
+   "id": "Ia meminta semua miliknya diberikan kepada anaknya."
+  },
+  {
+   "n": 80,
+   "shot": "s32",
+   "t": 303.1,
+   "d": 3.405,
+   "en": "She did not know if anyone would ever read those words.",
+   "id": "Ia tidak tahu apakah kata-kata itu akan pernah dibaca orang."
+  },
+  {
+   "n": 81,
+   "shot": "s33",
+   "t": 307.567,
+   "d": 1.97,
+   "en": "In June, Lorne Knight died.",
+   "id": "Pada bulan Juni, Lorne Knight meninggal."
+  },
+  {
+   "n": 82,
+   "shot": "s33",
+   "t": 309.857,
+   "d": 4.785,
+   "en": "Ada wrote it down in simple words: \"He died on June 23d.\"",
+   "id": "Ada mencatatnya dengan kata-kata sederhana: \"Ia meninggal pada 23 Juni.\""
+  },
+  {
+   "n": 83,
+   "shot": "s34",
+   "t": 315.4,
+   "d": 2.537,
+   "en": "Now she was the only person on the island.",
+   "id": "Sekarang ia satu-satunya manusia di pulau itu."
+  },
+  {
+   "n": 84,
+   "shot": "s34",
+   "t": 318.257,
+   "d": 3.798,
+   "en": "It was summer, but no one knew if a ship would come this year either.",
+   "id": "Saat itu musim panas, tetapi tidak ada yang tahu apakah tahun ini kapal akan datang."
+  },
+  {
+   "n": 85,
+   "shot": "s35",
+   "t": 322.8,
+   "d": 1.296,
+   "en": "So she kept building.",
+   "id": "Jadi ia terus membuat sesuatu."
+  },
+  {
+   "n": 86,
+   "shot": "s35",
+   "t": 324.416,
+   "d": 1.632,
+   "en": "She made a boat from skins.",
+   "id": "Ia membuat perahu dari kulit."
+  },
+  {
+   "n": 87,
+   "shot": "s35",
+   "t": 326.368,
+   "d": 2.108,
+   "en": "She made a rack to keep her gun close.",
+   "id": "Ia membuat rak agar senapannya selalu dekat."
+  },
+  {
+   "n": 88,
+   "shot": "s35",
+   "t": 328.796,
+   "d": 2.975,
+   "en": "And she built a high platform to watch for bears.",
+   "id": "Dan ia membangun panggung tinggi untuk mengawasi beruang."
+  },
+  {
+   "n": 89,
+   "shot": "s36",
+   "t": 332.533,
+   "d": 2.128,
+   "en": "She went after seals along the shore.",
+   "id": "Ia memburu anjing laut di sepanjang pantai."
+  },
+  {
+   "n": 90,
+   "shot": "s36",
+   "t": 334.981,
+   "d": 1.116,
+   "en": "Some got away.",
+   "id": "Sebagian lolos."
+  },
+  {
+   "n": 91,
+   "shot": "s36",
+   "t": 336.418,
+   "d": 2.505,
+   "en": "Each one she caught meant food for many days.",
+   "id": "Setiap yang berhasil ditangkap berarti makanan untuk banyak hari."
+  },
+  {
+   "n": 92,
+   "shot": "s37",
+   "t": 339.667,
+   "d": 1.94,
+   "en": "Her diary shows the misses too.",
+   "id": "Buku hariannya juga mencatat kegagalan."
+  },
+  {
+   "n": 93,
+   "shot": "s37",
+   "t": 341.926,
+   "d": 2.913,
+   "en": "On one day she fired the rifle by accident.",
+   "id": "Suatu hari senapannya meletus tanpa sengaja."
+  },
+  {
+   "n": 94,
+   "shot": "s37",
+   "t": 345.159,
+   "d": 6.529,
+   "en": "On another she wrote about a seal: \"I was after a seal right out in the front of the camp she went down on me.\"",
+   "id": "Di hari lain ia menulis soal anjing laut: \"Aku mengejar anjing laut tepat di depan perkemahan, ia menyelam lolos dariku.\""
+  },
+  {
+   "n": 95,
+   "shot": "s38",
+   "t": 352.433,
+   "d": 2.738,
+   "en": "Then came the afternoon with the noise outside.",
+   "id": "Lalu tibalah sore dengan suara di luar itu."
+  },
+  {
+   "n": 96,
+   "shot": "s38",
+   "t": 355.491,
+   "d": 1.801,
+   "en": "A bear and her cub were close.",
+   "id": "Induk beruang dan anaknya sudah dekat."
+  },
+  {
+   "n": 97,
+   "shot": "s38",
+   "t": 357.612,
+   "d": 4.037,
+   "en": "She wrote that she was very afraid, so she fired over their heads.",
+   "id": "Ia menulis bahwa ia sangat takut, jadi ia menembak ke atas kepala mereka."
+  },
+  {
+   "n": 98,
+   "shot": "s39",
+   "t": 362.4,
+   "d": 1.789,
+   "en": "The bears came back in July.",
+   "id": "Beruang-beruang itu kembali pada bulan Juli."
+  },
+  {
+   "n": 99,
+   "shot": "s39",
+   "t": 364.509,
+   "d": 3.158,
+   "en": "She kept watching, kept hunting and kept writing.",
+   "id": "Ia terus berjaga, terus berburu, dan terus menulis."
+  },
+  {
+   "n": 100,
+   "shot": "s39",
+   "t": 367.987,
+   "d": 1.819,
+   "en": "Her cat, Vic, stayed with her.",
+   "id": "Kucingnya, Vic, tetap bersamanya."
+  },
+  {
+   "n": 101,
+   "shot": "s40",
+   "t": 370.567,
+   "d": 4.964,
+   "en": "In August 1923, a schooner called the Donaldson appeared.",
+   "id": "Pada Agustus 1923, sebuah kapal layar bernama Donaldson muncul."
+  },
+  {
+   "n": 102,
+   "shot": "s40",
+   "t": 375.85,
+   "d": 4.734,
+   "en": "On board was Harold Noice, a man who had worked with Stefansson before.",
+   "id": "Di atasnya ada Harold Noice, orang yang pernah bekerja untuk Stefansson."
+  },
+  {
+   "n": 103,
+   "shot": "s41",
+   "t": 381.333,
+   "d": 2.696,
+   "en": "She had lived on the island for almost two years.",
+   "id": "Ia sudah hidup di pulau itu hampir dua tahun."
+  },
+  {
+   "n": 104,
+   "shot": "s41",
+   "t": 384.35,
+   "d": 3.138,
+   "en": "For the last two months, she had been completely alone.",
+   "id": "Dua bulan terakhir, ia benar-benar sendirian."
+  },
+  {
+   "n": 105,
+   "shot": "s41",
+   "t": 387.808,
+   "d": 1.762,
+   "en": "Her story should have ended here.",
+   "id": "Kisahnya seharusnya berakhir di sini."
+  },
+  {
+   "n": 106,
+   "shot": "s42",
+   "t": 390.633,
+   "d": 4.76,
+   "en": "At first, newspapers called her a hero, a female Robinson Crusoe.",
+   "id": "Awalnya koran menyebutnya pahlawan, Robinson Crusoe perempuan."
+  },
+  {
+   "n": 107,
+   "shot": "s42",
+   "t": 395.713,
+   "d": 3.202,
+   "en": "She used her pay to take Bennett to Seattle for treatment.",
+   "id": "Ia memakai gajinya untuk membawa Bennett berobat ke Seattle."
+  },
+  {
+   "n": 108,
+   "shot": "s43",
+   "t": 399.667,
+   "d": 7.374,
+   "en": "Then, in February 1924, Harold Noice, the man who rescued her, published an article.",
+   "id": "Lalu pada Februari 1924, Harold Noice, orang yang menyelamatkannya, menerbitkan artikel."
+  },
+  {
+   "n": 109,
+   "shot": "s43",
+   "t": 407.361,
+   "d": 2.502,
+   "en": "He claimed that she had let Lorne Knight starve.",
+   "id": "Ia menuduh Ada membiarkan Lorne Knight kelaparan."
+  },
+  {
+   "n": 110,
+   "shot": "s44",
+   "t": 410.6,
+   "d": 1.515,
+   "en": "His case sounded simple.",
+   "id": "Tuduhannya terdengar sederhana."
+  },
+  {
+   "n": 111,
+   "shot": "s44",
+   "t": 412.435,
+   "d": 4.026,
+   "en": "She knew how to use a gun, he said, but did not hunt to save him.",
+   "id": "Katanya, Ada bisa memakai senapan tetapi tidak berburu untuk menyelamatkan Knight."
+  },
+  {
+   "n": 112,
+   "shot": "s44",
+   "t": 416.781,
+   "d": 3.522,
+   "en": "He called her fat and healthy, while Knight was terribly thin.",
+   "id": "Ia menyebut Ada gemuk dan sehat, sementara Knight sangat kurus."
+  },
+  {
+   "n": 113,
+   "shot": "s45",
+   "t": 421.067,
+   "d": 1.688,
+   "en": "He added something darker.",
+   "id": "Ia menambahkan hal yang lebih gelap."
+  },
+  {
+   "n": 114,
+   "shot": "s45",
+   "t": 423.075,
+   "d": 3.788,
+   "en": "She had torn out the last 10 pages of Knight's diary, he said.",
+   "id": "Katanya, Ada merobek 10 halaman terakhir buku harian Knight."
+  },
+  {
+   "n": 115,
+   "shot": "s45",
+   "t": 427.182,
+   "d": 3.616,
+   "en": "Why would anyone do that, unless there was something to hide?",
+   "id": "Untuk apa orang melakukan itu, kalau tidak ada yang disembunyikan?"
+  },
+  {
+   "n": 116,
+   "shot": "s46",
+   "t": 431.833,
+   "d": 1.17,
+   "en": "Let us test it.",
+   "id": "Mari kita uji."
+  },
+  {
+   "n": 117,
+   "shot": "s46",
+   "t": 433.324,
+   "d": 1.438,
+   "en": "Did she try to feed him?",
+   "id": "Apakah ia berusaha memberi Knight makan?"
+  },
+  {
+   "n": 118,
+   "shot": "s46",
+   "t": 435.082,
+   "d": 1.705,
+   "en": "Did she remove the pages?",
+   "id": "Apakah ia membuang halaman itu?"
+  },
+  {
+   "n": 119,
+   "shot": "s46",
+   "t": 437.107,
+   "d": 1.475,
+   "en": "And why did Noice say it?",
+   "id": "Dan mengapa Noice mengatakannya?"
+  },
+  {
+   "n": 120,
+   "shot": "s47",
+   "t": 439.333,
+   "d": 4.926,
+   "en": "In her report, written days after the rescue, she says Knight could hardly eat.",
+   "id": "Dalam laporannya, yang ditulis beberapa hari setelah diselamatkan, ia berkata Knight hampir tidak bisa makan."
+  },
+  {
+   "n": 121,
+   "shot": "s47",
+   "t": 444.579,
+   "d": 3.787,
+   "en": "She mentions shooting a goose and finding a gull egg for him.",
+   "id": "Ia menyebut menembak angsa dan mencarikan telur camar untuknya."
+  },
+  {
+   "n": 122,
+   "shot": "s48",
+   "t": 449.1,
+   "d": 5.178,
+   "en": "She also wrote that Knight was often weak and fainted when he tried to chop wood.",
+   "id": "Ia juga menulis bahwa Knight sering lemah dan pingsan ketika mencoba memotong kayu."
+  },
+  {
+   "n": 123,
+   "shot": "s48",
+   "t": 454.598,
+   "d": 2.257,
+   "en": "By February he was staying in bed.",
+   "id": "Sejak Februari ia terus di tempat tidur."
+  },
+  {
+   "n": 124,
+   "shot": "s48",
+   "t": 457.175,
+   "d": 2.373,
+   "en": "That means the work of the camp fell to her.",
+   "id": "Artinya, seluruh pekerjaan perkemahan jatuh ke tangan Ada."
+  },
+  {
+   "n": 125,
+   "shot": "s49",
+   "t": 460.3,
+   "d": 2.854,
+   "en": "Knight's own diary is not all kind to her.",
+   "id": "Buku harian Knight sendiri tidak selalu memujinya."
+  },
+  {
+   "n": 126,
+   "shot": "s49",
+   "t": 463.474,
+   "d": 2.951,
+   "en": "Early on, he complained that she was not working.",
+   "id": "Di awal, ia mengeluh Ada tidak bekerja."
+  },
+  {
+   "n": 127,
+   "shot": "s49",
+   "t": 466.745,
+   "d": 3.113,
+   "en": "Then he wrote that she was \"now sewing industriously.\"",
+   "id": "Lalu ia menulis bahwa Ada \"sekarang menjahit dengan rajin\"."
+  },
+  {
+   "n": 128,
+   "shot": "s50",
+   "t": 470.6,
+   "d": 4.261,
+   "en": "His diary also has crossed out passages and missing pages.",
+   "id": "Buku hariannya juga punya bagian yang dicoret dan halaman yang hilang."
+  },
+  {
+   "n": 129,
+   "shot": "s50",
+   "t": 475.181,
+   "d": 4.445,
+   "en": "Some accounts say Noice himself removed pages, then blamed Ada.",
+   "id": "Sebagian catatan menyebut Noice sendiri yang membuang halaman, lalu menyalahkan Ada."
+  },
+  {
+   "n": 130,
+   "shot": "s50",
+   "t": 479.946,
+   "d": 5.565,
+   "en": "A student study at Dartmouth thinks Knight most likely crossed out some lines himself.",
+   "id": "Sebuah kajian mahasiswa di Dartmouth menduga Knight sendiri yang paling mungkin mencoret sebagian baris."
+  },
+  {
+   "n": 131,
+   "shot": "s51",
+   "t": 486.267,
+   "d": 1.308,
+   "en": "Then came the twist.",
+   "id": "Lalu datang kejutannya."
+  },
+  {
+   "n": 132,
+   "shot": "s51",
+   "t": 487.895,
+   "d": 2.556,
+   "en": "Noice took his accusation back in writing.",
+   "id": "Noice menarik tuduhannya secara tertulis."
+  },
+  {
+   "n": 133,
+   "shot": "s51",
+   "t": 490.771,
+   "d": 3.102,
+   "en": "One account says his wife pushed him to tell the truth.",
+   "id": "Satu catatan menyebut istrinya mendesak ia untuk jujur."
+  },
+  {
+   "n": 134,
+   "shot": "s51",
+   "t": 494.193,
+   "d": 2.022,
+   "en": "Another says Stefansson forced him.",
+   "id": "Catatan lain menyebut Stefansson memaksanya."
+  },
+  {
+   "n": 135,
+   "shot": "s52",
+   "t": 496.967,
+   "d": 2.2,
+   "en": "Why did he accuse her in the first place?",
+   "id": "Mengapa ia menuduhnya?"
+  },
+  {
+   "n": 136,
+   "shot": "s52",
+   "t": 499.487,
+   "d": 2.072,
+   "en": "We do not know his reason for sure.",
+   "id": "Kita tidak tahu pasti alasannya."
+  },
+  {
+   "n": 137,
+   "shot": "s52",
+   "t": 501.879,
+   "d": 4.2,
+   "en": "But an accusation in a newspaper travels faster than a correction.",
+   "id": "Tetapi tuduhan di koran menyebar lebih cepat daripada ralatnya."
+  },
+  {
+   "n": 138,
+   "shot": "s53",
+   "t": 506.833,
+   "d": 1.245,
+   "en": "And the Knight family?",
+   "id": "Bagaimana dengan keluarga Knight?"
+  },
+  {
+   "n": 139,
+   "shot": "s53",
+   "t": 508.399,
+   "d": 4.37,
+   "en": "Ada visited them in Oregon and tried to return Lorne's Bible.",
+   "id": "Ada mengunjungi mereka di Oregon dan mencoba mengembalikan Alkitab milik Lorne."
+  },
+  {
+   "n": 140,
+   "shot": "s53",
+   "t": 513.089,
+   "d": 1.755,
+   "en": "They insisted that she keep it.",
+   "id": "Mereka memaksa agar ia menyimpannya."
+  },
+  {
+   "n": 141,
+   "shot": "s53",
+   "t": 515.164,
+   "d": 2.012,
+   "en": "She used it until she died.",
+   "id": "Ia memakainya sampai akhir hayat."
+  },
+  {
+   "n": 142,
+   "shot": "s54",
+   "t": 518.233,
+   "d": 1.454,
+   "en": "Look again at the start.",
+   "id": "Lihat lagi dari awal."
+  },
+  {
+   "n": 143,
+   "shot": "s54",
+   "t": 520.007,
+   "d": 2.548,
+   "en": "Young men with little Arctic experience.",
+   "id": "Pemuda dengan sedikit pengalaman kutub."
+  },
+  {
+   "n": 144,
+   "shot": "s54",
+   "t": 522.875,
+   "d": 1.612,
+   "en": "Supplies for six months.",
+   "id": "Persediaan untuk enam bulan."
+  },
+  {
+   "n": 145,
+   "shot": "s54",
+   "t": 524.807,
+   "d": 1.804,
+   "en": "A ship that could not get through.",
+   "id": "Kapal yang tidak bisa menembus es."
+  },
+  {
+   "n": 146,
+   "shot": "s55",
+   "t": 527.367,
+   "d": 4.715,
+   "en": "The public and the families of the lost men turned their anger on Stefansson.",
+   "id": "Publik dan keluarga korban mengarahkan kemarahan kepada Stefansson."
+  },
+  {
+   "n": 147,
+   "shot": "s55",
+   "t": 532.401,
+   "d": 2.454,
+   "en": "He published a book about the expedition.",
+   "id": "Ia menerbitkan buku tentang ekspedisi itu."
+  },
+  {
+   "n": 148,
+   "shot": "s55",
+   "t": 535.176,
+   "d": 3.635,
+   "en": "Ada was promised a share of the money, but never received it.",
+   "id": "Ada dijanjikan bagian dari hasilnya, tetapi tidak pernah menerimanya."
+  },
+  {
+   "n": 149,
+   "shot": "s56",
+   "t": 539.567,
+   "d": 3.086,
+   "en": "So there are competing explanations for the disaster.",
+   "id": "Jadi ada beberapa penjelasan untuk bencana itu."
+  },
+  {
+   "n": 150,
+   "shot": "s56",
+   "t": 542.973,
+   "d": 1.786,
+   "en": "One is bad luck with the ice.",
+   "id": "Pertama, nasib buruk karena es."
+  },
+  {
+   "n": 151,
+   "shot": "s56",
+   "t": 545.079,
+   "d": 5.152,
+   "en": "Another is poor planning, with too little food for a place where a ship might not come.",
+   "id": "Kedua, perencanaan yang lemah, dengan makanan terlalu sedikit untuk tempat yang mungkin tidak didatangi kapal."
+  },
+  {
+   "n": 152,
+   "shot": "s56",
+   "t": 550.551,
+   "d": 2.466,
+   "en": "The evidence supports that both played a part.",
+   "id": "Bukti menunjukkan keduanya ikut berperan."
+  },
+  {
+   "n": 153,
+   "shot": "s57",
+   "t": 553.767,
+   "d": 1.099,
+   "en": "And the island?",
+   "id": "Lalu pulaunya?"
+  },
+  {
+   "n": 154,
+   "shot": "s57",
+   "t": 555.185,
+   "d": 4.756,
+   "en": "By 1924 a new group was living there to hold the claim.",
+   "id": "Pada 1924, kelompok baru tinggal di sana untuk mempertahankan klaim."
+  },
+  {
+   "n": 155,
+   "shot": "s57",
+   "t": 560.261,
+   "d": 1.819,
+   "en": "A Soviet ship took them away.",
+   "id": "Sebuah kapal Soviet mengangkut mereka."
+  },
+  {
+   "n": 156,
+   "shot": "s57",
+   "t": 562.4,
+   "d": 2.141,
+   "en": "Today Wrangel belongs to Russia.",
+   "id": "Sekarang Wrangel milik Rusia."
+  },
+  {
+   "n": 157,
+   "shot": "s58",
+   "t": 565.3,
+   "d": 1.766,
+   "en": "Think back to the three questions.",
+   "id": "Ingat tiga pertanyaan tadi."
+  },
+  {
+   "n": 158,
+   "shot": "s58",
+   "t": 567.386,
+   "d": 4.291,
+   "en": "Her report and her diary show a woman hunting, nursing and writing.",
+   "id": "Laporan dan buku hariannya menunjukkan seorang perempuan yang berburu, merawat, dan menulis."
+  },
+  {
+   "n": 159,
+   "shot": "s58",
+   "t": 571.997,
+   "d": 5.083,
+   "en": "Her accuser withdrew his words, and the missing pages are still argued about.",
+   "id": "Penuduhnya sudah menarik ucapannya, dan soal halaman yang hilang masih diperdebatkan."
+  },
+  {
+   "n": 160,
+   "shot": "s59",
+   "t": 577.833,
+   "d": 2.477,
+   "en": "So here is what we can reasonably say.",
+   "id": "Jadi inilah yang bisa disimpulkan secara wajar."
+  },
+  {
+   "n": 161,
+   "shot": "s59",
+   "t": 580.63,
+   "d": 3.323,
+   "en": "She survived, and her accuser withdrew his words.",
+   "id": "Ia bertahan hidup, dan penuduhnya menarik ucapannya."
+  },
+  {
+   "n": 162,
+   "shot": "s59",
+   "t": 584.273,
+   "d": 5.022,
+   "en": "We cannot say what happened to the three men, or settle every mark in that diary.",
+   "id": "Kita tidak bisa memastikan apa yang menimpa tiga pria itu, atau menjelaskan setiap coretan di buku harian itu."
+  },
+  {
+   "n": 163,
+   "shot": "s60",
+   "t": 590.333,
+   "d": 1.649,
+   "en": "Ada returned to the north.",
+   "id": "Ada kembali ke utara."
+  },
+  {
+   "n": 164,
+   "shot": "s60",
+   "t": 592.303,
+   "d": 3.62,
+   "en": "She herded reindeer, trapped animals and raised two sons.",
+   "id": "Ia menggembala rusa kutub, memasang perangkap, dan membesarkan dua anak laki-laki."
+  },
+  {
+   "n": 165,
+   "shot": "s60",
+   "t": 596.243,
+   "d": 4.002,
+   "en": "She died in 1983, at the age of 85.",
+   "id": "Ia wafat pada 1983, di usia 85 tahun."
+  },
+  {
+   "n": 166,
+   "shot": "s61",
+   "t": 601.0,
+   "d": 9.016,
+   "en": "The words on her grave marker are short: \"Heroine, Wrangel Island Expedition.\" She went there for 50 dollars a month and her son.",
+   "id": "Kata-kata di penanda makamnya singkat: \"Pahlawan Wanita, Ekspedisi Pulau Wrangel.\" Ia pergi ke sana demi 50 dolar per bulan dan anaknya."
+  },
+  {
+   "n": 167,
+   "shot": "s62",
+   "t": 610.767,
+   "d": 5.105,
+   "en": "Next time: a boat found drifting in the Pacific with 25 people missing.",
+   "id": "Berikutnya: sebuah kapal ditemukan hanyut di Pasifik dengan 25 orang hilang."
+  },
+  {
+   "n": 168,
+   "shot": "s62",
+   "t": 616.192,
+   "d": 3.351,
+   "en": "Subscribe to see what the evidence says about the Joyita.",
+   "id": "Subscribe untuk melihat apa kata bukti tentang kapal Joyita."
+  }
+ ]
+}

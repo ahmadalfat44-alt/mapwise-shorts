@@ -43,7 +43,7 @@ def card(sid, k):
     _, rows, mark, src = CARDS[sid]
     d, s = D[sid], 1 if k % 2 else -1
     keys = [(0, .12 * s, -.28, 2.0, 34, 9 * s, 0), (d * .5, 0, -.02, 1.62, 27, 2 * s, 0), (d, -.05 * s, .06, 1.5, 24, -5 * s, 0)]
-    stamps = [{"tex": f"{mark}.png", "sheet": 0, "u": .74, "v": .84, "w": .42, "t": round(d * .55, 2)}] if mark else []
+    stamps = [{"tex": f"{mark}.png", "sheet": 0, "u": .74, "v": .68, "w": .42, "t": round(d * .55, 2)}] if mark else []
     return {"type": "desk", "sheets": [{"tex": f"{sid}.jpg", "w": 1.6, "x": 0, "z": 0, "rot": 1.6 * s, "curl": .02}],
             "cam": [dict(zip(("t", "x", "z", "d", "tilt", "az", "roll"), r)) for r in keys], "marks": [], "stamps": stamps,
             "light": {"follow": 1, "power": 90, "angle": .8}, "src": src}
@@ -56,7 +56,7 @@ def maps():
         "s05": planet("s05", [(0, -150, 55, 2.6, 0, 0), (-1, -165, 64, .7, 18, 0)], [pin(NOME, 2.5, "Nome, Alaska", "Born 1898 or 1899", dx=60, dy=-70)]),
         "s11": planet("s11", [(0, -105, 62, 2.6, 0, 0), (-1, -170, 70, 1.4, 10, 0)], [pin((-97, 60), 1.0, "Canada"), pin(WM, L["s11"][1], "Wrangel Island", "Stefansson's plan", dx=-60, dy=-70)]),
         "s12": planet("s12", [(0, 178, 66, 1.5, 0, 0), (-1, 180.6, 71, .8, 20, 0)], [pin(WM, .8, "Wrangel Island", "To be claimed", dx=60, dy=-70)], src="SCHEMATIC"),
-        "s13": planet("s13", [(0, 180.6, 70, .9, 0, 0), (-1, 180.6, 70, .42, 18, 0)], [pin(WM, .5, "Wrangel", dx=60, dy=-50), pin(SIBERIA, 1.2, "Siberia", "Russia", dx=-60, dy=50), {**pin((-176, 70.1), L["s13"][1] + .8, "ABOUT 140 KM", color="#ffcf87", bare=True, dx=0, dy=0, size=46)}], [arc([WM, SIBERIA], L["s13"][1], L["s13"][1] + 1.5)]),
+        "s13": planet("s13", [(0, 180.6, 70, .9, 0, 0), (-1, 180.6, 70, .42, 18, 0)], [pin(WM, .5, "Wrangel", dx=60, dy=-50), pin(SIBERIA, 1.2, "Siberia", "Russia", dx=-60, dy=50), {**pin((-176, 70.1), L["s13"][1] + .8, "ABOUT 140 KM", color="#ffcf87", bare=True, dx=190, dy=0, size=46)}], [arc([WM, SIBERIA], L["s13"][1], L["s13"][1] + 1.5)]),
         "s14": planet("s14", [(0, 184, 72, .5, 10, 0), (-1, 178, 70.6, .28, 36, 8)], [pin(WM, 1.0, "Wrangel Island", "About 7,600 sq km", dx=60, dy=-80)]),
         "s16": planet("s16", [(0, -165, 62, 1.8, 0, 0), (-1, 182, 71, .6, 18, 0)], [pin(NOME, .5, "Nome", dx=60, dy=-40), pin(WM, 5.5, "15 September 1921", "Five people and a cat", dx=-60, dy=-80)], [arc([E(NOME), (190, 68), W], 1.0, 6.0, BLUE)], src="APPROXIMATE ROUTE"),
         "s17": planet("s17", [(0, 180.6, 71.2, .55, 24, 0), (-1, 188, 68, 1.0, 14, 0)], [pin(WM, .3, "Wrangel Island", "British flag raised", dx=-60, dy=-70)], [arc([W, (189, 68.5), E(NOME)], L["s17"][1], D["s17"], BLUE)], src="APPROXIMATE ROUTE"),

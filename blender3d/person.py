@@ -73,7 +73,7 @@ def body_y(t):
 
 
 class Person:
-    def __init__(self, ground, mats):
+    def __init__(self, ground, mats, gear=True):
         """ground(x, y) = tinggi salju; mats = bahan: suit, dark, boot, mask."""
         self.ground = ground
         d = body_files()
@@ -108,7 +108,9 @@ class Person:
         w[w.sum(1) == 0, self.idx["root"]] = 1
         self.w = w / w.sum(1, keepdims=True)
         self.rest = self.dress(co[:nv], faces, mats)
-        self.gear(mats)
+        self.parts, self.poles = [], []
+        if gear:
+            self.gear(mats)
 
     def head_of(self, b):
         return self.bones[b][1]
@@ -201,17 +203,20 @@ class Person:
         self.part("kacamata", box(.165, .07, .085), mats["lens"], "head", (0, f - .012, eye[2] + .005), .03)
         self.poles = [self.part("tongkat", tube(.0085, 1.0), mats["metal"], None, (0, 0, 0)) for _ in "LR"]
 
-    def pose(self, t):
+    def pose(self, t, action="climb"):
+        """action: climb (tongkat), walk, carry, stand, aim, wave. Selain climb dipakai adegan arctic."""
         g = self.ground
-        by = body_y(t)
-        ph = 2 * math.pi * t / (2 * STEP_T)
+        moving = action in ("climb", "walk", "carry")
+        feet = foot_path if moving else lambda t, s: (.07 if s == "L" else -.07, 0.0, None)
+        by = body_y(t) if moving else 0.0
+        ph = 2 * math.pi * t / (2 * STEP_T) if moving else math.pi / 2
         gz = g(0, by)
-        sway = .022 * math.cos(ph - .9)                       # berat badan pindah ke kaki yang menapak
+        sway = .022 * math.cos(ph - .9) if moving else 0                       # berat badan pindah ke kaki yang menapak
         pelvis = self.head_of("root")
         W, G = {}, {}                                         # rotasi dunia dan matriks 4x4 tiap tulang
-        spin = {"root": rot("Z", 5 * math.sin(ph)) @ rot("X", -9)}
+        spin = {"root": rot("Z", 5 * math.sin(ph) if moving else 0) @ rot("X", -9 if action == "climb" else -2)}
         for i, b in enumerate(("spine05", "spine04", "spine03", "spine02", "spine01")):
-            spin[b] = rot("X", -3.2) @ rot("Z", -2 * math.sin(ph))
+            spin[b] = rot("X", -3.2 if action == "climb" else -.6) @ rot("Z", -2 * math.sin(ph) if moving else .3 * math.sin(1.3 * t))
         spin["neck01"], spin["head"] = rot("X", 9), rot("X", 6) @ rot("Z", 7 * math.sin(t * .8 + .4))
         self.at = np.array([-sway, by + .05, gz + pelvis[2] - .04 + .018 * math.cos(2 * ph)])
         ik = {}
@@ -230,7 +235,7 @@ class Person:
             R = W[par]
             s = b[-1]
             if b in ("upperleg01.L", "upperleg01.R"):
-                y, lift, u = foot_path(t, s)
+                y, lift, u = feet(t, s)
                 x = SIDE[s] * .125
                 foot = "foot." + s
                 sole = self.head_of(foot)[2]
@@ -246,13 +251,22 @@ class Person:
                 R = ik[b]
             elif b in ("upperarm01.L", "upperarm01.R"):
                 o = "R" if s == "L" else "L"                    # tongkat maju bersama kaki seberang
-                y, lift, _ = foot_path(t, o)
+                y, lift, _ = feet(t, o)
                 x = SIDE[s] * .40
                 tip = np.array([x, y + .30, g(x, y + .30) + lift * .55 - .03])
                 swing = (y - by) * .40
                 hand = np.array([SIDE[s] * .33 + self.at[0], by + .33 + swing, gz + 1.03 + lift * .25])
+                pole = np.array([.55 * SIDE[s], -.6, -.7])
+                if action != "climb":
+                    hand = np.array([SIDE[s] * .31, by + .03 + swing * .7, gz + .80])
+                    if action == "carry":
+                        hand = np.array([SIDE[s] * .20, by + .34, gz + 1.02])
+                    elif action == "aim":
+                        hand = np.array([.10, .16, gz + 1.36] if s == "R" else [.06, .50, gz + 1.33])
+                    elif action == "wave" and s == "R":
+                        hand = np.array([.46 + .13 * math.sin(5.5 * t), .05, gz + 1.82])
                 tips[s] = (tip, hand)
-                ik["a" + s] = self.limb(h, hand, ("upperarm01." + s, "lowerarm01." + s, "wrist." + s), np.array([.55 * SIDE[s], -.6, -.7]))
+                ik["a" + s] = self.limb(h, hand, ("upperarm01." + s, "lowerarm01." + s, "wrist." + s), pole)
                 R = ik["a" + s][0]
             elif b in ("lowerarm01.L", "lowerarm01.R"):
                 R = ik["a" + s][1]
@@ -269,12 +283,12 @@ class Person:
         self.obj.data.update()
         for o, b, base in self.parts:
             if b:
-                o.matrix_world = Matrix(G[b].tolist()) @ base
+                o.matrix_basis = Matrix(G[b].tolist()) @ base
         for o, s in zip(self.poles, "LR"):
             tip, wrist = tips[s]
             palm = G["metacarpal3." + s] @ np.append(self.bones["metacarpal3." + s][2], 1)
             a = palm[:3] + unit(palm[:3] - tip) * .09
-            o.matrix_world = Matrix.LocRotScale(((a + tip) / 2).tolist(), Matrix(frame(a - tip, np.array([0, 1., 0]))[:, [1, 2, 0]].tolist()).to_quaternion(),
+            o.matrix_basis = Matrix.LocRotScale(((a + tip) / 2).tolist(), Matrix(frame(a - tip, np.array([0, 1., 0]))[:, [1, 2, 0]].tolist()).to_quaternion(),
                                                 (1, 1, float(np.linalg.norm(a - tip))))
 
     def curl(self, s, deg):

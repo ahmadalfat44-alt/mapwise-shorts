@@ -86,6 +86,12 @@ class Sea:
             self.water(calm=True)
             self.floes()
             self.bergs()
+        elif kind in ("schooner", "drifter"):               # kapal layar 1920-an; kapal motor kecil terombang-ambing
+            self.L = 34 if kind == "schooner" else 21
+            self.ship(ships.schooner() if kind == "schooner" else ships.drifter(), 0)
+            self.water(calm=True)
+            if s.get("ice", kind == "schooner"):
+                self.floes()
         else:
             self.L = 67
             self.ship(ships.submarine(), 0, z=s.get("depth", 0) * -1)
@@ -105,13 +111,14 @@ class Sea:
 
     @property
     def span(self):
-        return (4, 95) if self.under else (400, 9000)
+        return tuple(self.s.get("clear", (4, 95) if self.under else (400, 9000)))
 
     def paints(self):
         out = {}
         for name, col, rough in (("hull", (.20, .225, .245), .5), ("paint", (.30, .33, .35), .5), ("deck", (.10, .11, .115), .8),
                                  ("glass", (.01, .013, .016), .1), ("black", (.015, .015, .016), .6), ("canvas", (.17, .165, .13), .9),
-                                 ("sub", (.085, .10, .105), .48), ("slats", (.035, .037, .037), .75)):
+                                 ("sub", (.085, .10, .105), .48), ("slats", (.035, .037, .037), .75),
+                                 ("wood", (.085, .045, .022), .7), ("sail", (.46, .40, .28), .85)):
             m, k = material(name)
             co = k("ShaderNodeTexCoord").outputs["Object"]
             big = k("ShaderNodeTexNoise", ("Vector", co), ("Scale", .35), ("Detail", 6)).outputs[0]
@@ -455,13 +462,13 @@ class Sea:
                 o.location, o.rotation_euler = (x, y + at, z), (.004 * math.sin(.5 * t), .01 * math.sin(.4 * t), 0)
             elif hasattr(self, "ice"):                          # es menahan kapal: hanya anggukan kecil
                 w = .9 * t + i * 2
-                o.location, o.rotation_euler = (x, y + at, .12 * math.sin(w)), (.006 * math.sin(w), .008 * math.sin(.7 * w), 0)
+                o.location, o.rotation_euler = (x, y + at, .12 * math.sin(w)), (.006 * math.sin(w), .008 * math.sin(.7 * w) + self.s.get("list", 0), 0)
             else:                                               # rata-rata air di bawah lambung
                 q = np.linspace(-.42, .42, 9) * self.L
                 h = self.heights(np.zeros(9), q + y + at, t)[0]
                 side = [self.heights(np.full(5, k * 2.2), np.linspace(-15, 15, 5) + at, t)[0].mean() for k in (-1, 1)]
                 o.location = (x, y + at, float(h.mean()) * .8)
-                o.rotation_euler = (float(np.polyfit(q, h, 1)[0]) * .7, float(side[0] - side[1]) / 4.4 * .5, 0)
+                o.rotation_euler = (float(np.polyfit(q, h, 1)[0]) * .7, float(side[0] - side[1]) / 4.4 * .5 + self.s.get("list", 0), 0)
         if hasattr(self, "sea"):
             self.waves(t, at)
         if hasattr(self, "ice"):

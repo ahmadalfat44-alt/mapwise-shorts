@@ -1,0 +1,4 @@
+{"id": "L005_s62", "template": "sea", "scene": "drifter", "duration": 11.5, "samples": 14, "note": "3D reconstruction. The vessel and the sea are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -130, "elevation": 5, "energy": 2}, 
+ "camera": [
+  {"t": 0, "x": 44, "y": 64, "z": 8, "tx": 0, "ty": 0, "tz": 3},
+  {"t": 11.5, "x": 24, "y": 34, "z": 4.5, "tx": 0, "ty": 0, "tz": 3}], "speed": 0.5, "list": 0.2, "clear": [30, 230], "haze": [0.4, 0.43, 0.47], "glow": [0.2, 0.12, 0.08], "cloud": 0.55}

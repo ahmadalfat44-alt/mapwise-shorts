@@ -11,8 +11,9 @@ TEMPLATES = {
     "climber": {"bearing", "dist", "height", "shift", "tilt"},
     "sea": {"x", "y", "z", "tx", "ty", "tz"},
     "polar": {"x", "y", "z", "tx", "ty", "tz"},
+    "arctic": {"x", "y", "z", "tx", "ty", "tz"},
 }
-MADE = {"sea": {"icebreaker", "submarine", "under_ice"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
+MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter"}, "arctic": {"camp"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
 
@@ -76,6 +77,16 @@ def validate(s: dict) -> dict:
             err.append(f"{tpl}: 'note' wajib menyebut reconstruction, isinya buatan")
         if not {"azimuth", "elevation"} <= set(s.get("sun", {})):
             err.append("sun: butuh azimuth dan elevation")
+        if tpl == "arctic":
+            kinds = {"tent", "person", "child", "bear", "cub", "sled", "trap", "tracks", "cabin", "papers", "wood_pile"}
+            for i, it in enumerate(s.get("items") or [{}]):
+                if it.get("kind") not in kinds:
+                    err.append(f"items[{i}]: kind harus salah satu dari {sorted(kinds)}")
+                elif it["kind"] == "tracks":
+                    if not (len(it.get("from", [])) == 2 and len(it.get("to", [])) == 2):
+                        err.append(f"items[{i}]: tracks butuh from dan to [x, y]")
+                elif len(it.get("at", [])) != 2:
+                    err.append(f"items[{i}]: butuh at [x, y]")
         if s["markers"]:
             err.append(f"{tpl}: markers tidak didukung, adegannya bukan lokasi terukur")
     else:

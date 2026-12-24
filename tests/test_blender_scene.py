@@ -118,6 +118,13 @@ def test_made_up_scenes_must_say_reconstruction():
             sp.validate({**s, **bad})
 
 
+def test_arctic_items_are_checked():
+    s = sp.load(B / "scenes" / "L005_s03.json")
+    for bad in ([], [{"kind": "naga", "at": [0, 0]}], [{"kind": "tent"}], [{"kind": "tracks", "from": [0, 0]}]):
+        with pytest.raises(sp.SpecError):
+            sp.validate({**s, "items": bad})
+
+
 def test_flash_is_allowed_only_where_the_scene_has_a_burst():
     import qc
     rng = np.random.default_rng(1)
@@ -129,7 +136,9 @@ def test_flash_is_allowed_only_where_the_scene_has_a_burst():
 def test_models_are_finite_and_symmetric():
     import plane
     import ships
-    for co, faces, mats in (plane.whole().mesh(), ships.submarine()[0].mesh(), ships.icebreaker()[0].mesh()):
+    for co, faces, mats in (plane.whole().mesh(), ships.submarine()[0].mesh(), ships.icebreaker()[0].mesh(),
+                            ships.schooner()[0].mesh(), ships.drifter()[0].mesh(),
+                            ships.joyita()[0].mesh(), ships.joyita(True)[0].mesh(), ships.carley()[0].mesh()):
         assert np.isfinite(co).all() and len(faces) == len(mats) and max(map(max, faces)) < len(co)
         assert abs(co[:, 0].min() + co[:, 0].max()) < 1
 

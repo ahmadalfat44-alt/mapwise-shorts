@@ -15,7 +15,7 @@ film, src = json.loads(Path(sys.argv[1]).read_text()), Path(sys.argv[2])
 need = {}
 for s in film["shots"]:
     if s["type"] == "frames":
-        need[s["dir"]] = max(need.get(s["dir"], 0), round((s["from"] + s["b"] - s["a"]) * 30))
+        need[s["dir"]] = max(need.get(s["dir"], 0), round((s["from"] + (s["b"] - s["a"]) * s.get("rate", 1)) * 30))
 bad = []
 for name, frames in need.items():
     d = src / name

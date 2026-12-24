@@ -18,7 +18,7 @@ COLORS = {"parka": ((.21, .115, .052), .95), "parka2": ((.07, .13, .16), .9), "t
           "skin": ((.30, .14, .085), .6), "ruff": ((.42, .36, .29), 1.0), "bear": ((.72, .66, .50), .9), "dog": ((.09, .07, .055), .95),
           "dog2": ((.30, .26, .22), .95), "nose": ((.012, .01, .01), .4), "wood": ((.11, .062, .03), .75), "canvas": ((.36, .31, .22), .85),
           "rope": ((.045, .038, .028), .9), "steel": ((.09, .085, .08), .45), "roof": ((.028, .025, .024), .8), "window": ((.02, .022, .028), .1),
-          "paper": ((.66, .62, .52), .8), "ink": ((.035, .033, .03), .8)}
+          "paper": ((.84, .76, .57), .85), "ink": ((.10, .085, .065), .9)}
 
 
 def shape(name, parts, mat, voxel):
@@ -51,7 +51,7 @@ class Arctic(polar.Polar):
             m, k = material(name)
             co = k("ShaderNodeTexCoord").outputs["Object"]
             big = k("ShaderNodeTexNoise", ("Vector", co), ("Scale", 7), ("Detail", 6)).outputs[0]
-            lo, hi = (.93, 1.05) if name == "bear" else (.72, 1.22)
+            lo, hi = (.93, 1.05) if name in ("bear", "paper") else (.72, 1.22)
             c = k("ShaderNodeMix", (0, k.ramp(big, .3, .7)), (6, (*[x * lo for x in col], 1)), (7, (*[min(x * hi, 1) for x in col], 1)), data_type="RGBA").outputs[2]
             fur = name in ("parka", "ruff", "bear", "dog", "dog2")
             nz = k("ShaderNodeTexNoise", ("Vector", co), ("Scale", 55 if fur else 14), ("Detail", 4)).outputs[0]
@@ -333,17 +333,33 @@ class Arctic(polar.Polar):
     def newspapers(self, it):
         """Lembaran koran jatuh dan berputar di sekitar titik `at`. Tanpa tulisan asli, hanya garis."""
         r = np.random.default_rng(17)
-        p = ships.Parts()
-        p.put([[-.21, -.29, 0], [.21, -.29, 0], [.21, .29, 0], [-.21, .29, 0]], [[0, 1, 2, 3]], "paper")
-        p.box(0, .215, -.002, .34, .06, .004, "ink")
-        for y in np.arange(-.23, .15, .045):
-            for x in (-.095, .095):
-                p.box(x, y, -.0015, .15, .013, .003, "ink")
-        proto = self.solid(p)
+        sheets = [self.sheet(r, bend) for bend in (.9, -.6, 1.5)]              # tiga lengkungan berbeda
         for i in range(it.get("count", 46)):
-            o = proto if not i else add(proto.data.copy(), "koran")
+            o = sheets[i % 3] if i < 3 else add(sheets[i % 3].data.copy(), "koran")
             start = np.array([it["at"][0] + r.normal(0, 1.5), it["at"][1] + r.normal(0, 1.2), r.uniform(1.6, 7.0)])
             self.papers.append((o, start, r.uniform(.28, .6), r.uniform(0, 6.3, 3), r.uniform(.6, 2.2, 3) * r.choice([-1, 1], 3)))
+
+    def sheet(self, r, bend):
+        """Satu lembar koran melengkung: kertas krem, judul, lalu baris tulisan tipis yang panjangnya tidak rata."""
+        def z(x, y):
+            return bend * (x * x - .015) * .9 + .02 * math.sin(7 * y + bend)
+        p = ships.Parts()
+        x, y = np.meshgrid(np.linspace(-.21, .21, 13), np.linspace(-.29, .29, 9))
+        p.grid(np.stack([x, y, np.vectorize(z)(x, y)], -1), "paper")
+
+        def line(x0, x1, yy, h):
+            u = np.linspace(x0, x1, max(2, int((x1 - x0) / .03) + 1))
+            for side in (.0012, -.0012):                                       # terbaca dari dua sisi
+                p.grid(np.stack([np.stack([u, 0 * u + yy + k, [z(a, yy + k) + side for a in u]], -1) for k in (-h / 2, h / 2)]), "ink")
+        line(-.17, .17, .245, .022)
+        line(-.12, .12, .212, .008)
+        for x0 in (-.185, -.058, .069):                                        # tiga kolom
+            yy = .18
+            while yy > -.26:
+                end = r.uniform(.05, .075) if r.uniform() < .18 else r.uniform(.104, .116)
+                line(x0, x0 + end, yy, .0035)
+                yy -= .0125 if r.uniform() > .07 else .028
+        return self.solid(p)
 
     # --- per frame -----------------------------------------------------------------------------------------------------
     def update(self, t):

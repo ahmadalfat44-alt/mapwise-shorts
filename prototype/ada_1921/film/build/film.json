@@ -1315,11 +1315,10 @@
   {
    "type": "frames",
    "dir": "L005_s01",
-   "count": 225,
+   "count": 240,
    "fps": 30,
    "from": 0,
    "badge": "3D RECONSTRUCTION",
-   "rate": 0.9532,
    "id": "s01",
    "a": 0.0,
    "b": 7.8333,

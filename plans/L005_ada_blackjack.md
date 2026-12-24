@@ -449,7 +449,8 @@ Narasi Kokoro, subtitle Inggris di atas dan Indonesia di bawahnya menempel di ga
 2. **Tuduhan:** dibuka dengan tuduhan Noice dan halaman yang hilang, berhenti sebelum buktinya. Label CLAIM di layar.
 
 ## STEP 9 — QC
-Belum ada render.
+Film 16:9 dirender 24 Des (workflow film-ada, run 51587066741): 621,9 dtk, -14,0 LUFS, puncak -1,8 dBTP, tanpa layar hitam
+> 0,5 dtk, still dicek pada beberapa adegan. Narasi belum didengar telinga manusia. Dua Short belum dibuat.
 
 ## STEP 10 — Paket YouTube
 Judul cadangan: "She Was Left Alone With Polar Bears" · "The Woman Who Survived, Then Got Blamed" ·

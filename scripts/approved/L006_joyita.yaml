@@ -1417,16 +1417,10 @@ scenes:
     steps:
     - at: 0
       do: card
-      kicker: FIJI TIMES AND HERALD
+      kicker: 'CLAIM: FIJI TIMES AND HERALD'
       title: A secret source
       size: 92
       sub: She passed Japanese fishing boats
-    - at: 2.5
-      do: label
-      xy:
-      - 960
-      - 780
-      text: CLAIM
 - narration: The source claimed she had seen something the Japanese did not want her to see.
   visual:
     type: anim
@@ -2307,13 +2301,7 @@ scenes:
       kicker: NEXT ON MAPWISE
       title: The secret ship
       size: 100
-      sub: A Soviet submarine on the sea floor
-    - at: 4.0
-      do: label
-      xy:
-      - 960
-      - 780
-      text: Subscribe
+      sub: A Soviet submarine on the sea floor. Subscribe.
 lang_id:
   title: Kapalnya masih terapung. Semua {aboard} orangnya hilang.
   description: 'Tahun {voyage_year}, kapal Joyita ditemukan miring dan kosong di Pasifik. Semua {aboard} orangnya

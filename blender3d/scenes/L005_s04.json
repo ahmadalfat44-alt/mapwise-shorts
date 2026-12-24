@@ -1,0 +1,4 @@
+{"id": "L005_s04", "template": "globe", "duration": 6.5, "samples": 12, "note": "3D globe. Clouds are illustrative.", "sources": ["Natural Earth II (public domain)"], "sun": {"lon": -135, "lat": 18}, 
+ "camera": [
+  {"t": 0, "lon": -140, "lat": 42, "dist": 4.2, "look_lon": -165, "look_lat": 55, "look": 0.05},
+  {"t": 6.5, "lon": -179.4, "lat": 60, "dist": 1.45, "look_lon": -179.4, "look_lat": 71.2, "look": 1.0}], "markers": [[-179.4, 71.2]]}

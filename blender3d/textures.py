@@ -117,14 +117,18 @@ def copernicus_dem(s, x0, y0):
         for lon in range(int(np.floor(west)), int(np.floor(east)) + 1):
             name = f"Copernicus_DSM_COG_10_{'NS'[lat < 0]}{abs(lat):02d}_00_{'EW'[lon < 0]}{abs(lon):03d}_00_DEM"
             part = np.full((n, n), np.nan, np.float32)
-            with rasterio.open(f"{COP_DEM}/{name}/{name}.tif") as src:
-                reproject(rasterio.band(src, 1), part, dst_transform=from_bounds(*box, n, n), dst_crs="EPSG:3857",
-                          dst_nodata=np.nan, resampling=Resampling.cubic)
+            try:
+                with rasterio.open(f"{COP_DEM}/{name}/{name}.tif") as src:
+                    reproject(rasterio.band(src, 1), part, dst_transform=from_bounds(*box, n, n), dst_crs="EPSG:3857",
+                              dst_nodata=np.nan, resampling=Resampling.cubic)
+            except rasterio.errors.RasterioIOError:
+                if not s.get("sea_color"):                  # ubin laut memang tidak ada di arsip
+                    raise
             out = np.where(np.isnan(part), out, part)
     return out
 
 
-def terrain_albedo(h, m_px, snowline, path, up=3):
+def terrain_albedo(h, m_px, snowline, path, up=3, sea=None):
     """Warna dari ketinggian dan kemiringan, detail halus dari noise. Ini warna buatan, bukan citra satelit."""
     rng = np.random.default_rng(5)
     n = h.shape[0] * up
@@ -140,7 +144,11 @@ def terrain_albedo(h, m_px, snowline, path, up=3):
     tone = (.45 + .55 * d + .35 * fine + .22 * band)[..., None]
     rock = np.array([50, 43, 38]) * tone + np.clip((snowline - 500 - big) / 1500, 0, 1)[..., None] * np.array([12, 14, 3])
     white = np.array([226, 231, 240]) * (.9 + .1 * fine[..., None])
-    save(rock * (1 - snow) + white * snow, path, quality=94)
+    out = rock * (1 - snow) + white * snow
+    if sea:                                              # elevasi 0 = laut; `sea` = warnanya
+        w = np.clip((1.5 - np.maximum(big, 0)) / 1.0, 0, 1)[..., None]
+        out = out * (1 - w) + np.array(sea) * (.92 + .16 * a[..., None]) * w
+    save(out, path, quality=94)
 
 
 def satellite(s, x0, y0, path, n=8192):

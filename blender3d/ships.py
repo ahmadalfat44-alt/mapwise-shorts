@@ -247,3 +247,59 @@ def submarine():
             c = np.array([k * .95, -30.4, -2.5])
             p.rod(c, c + [math.sin(a) * .75, .1, math.cos(a) * .75], .17, "sub", .08, n=6)
     return p, h
+
+
+def sail(p, pts, belly, mat="sail", n=10):
+    """Layar empat sudut (a, b atas; c, d bawah), menggembung ke arah +X sebesar `belly` meter."""
+    a, b, c, d = (np.asarray(q, float) for q in pts)
+    u, v = np.meshgrid(np.linspace(0, 1, n), np.linspace(0, 1, n))
+    top, low = a + (b - a) * u[..., None], d + (c - d) * u[..., None]
+    co = top + (low - top) * v[..., None]
+    co[..., 0] += belly * np.sin(np.pi * u) * np.sin(np.pi * np.clip(v * .85 + .1, 0, 1))
+    p.grid(co, mat)
+
+
+def schooner():
+    """Sekunar dua tiang gaya 1920-an, sekitar 34 m."""
+    p, h = Parts(), Hull(34, 7.8, 3.2, 1.9, fwd=1.4, aft=.8, bow=.36, stern=.26, rake=3.6, over=2.6, rise=.25, full=.72)
+    h.build(p, "wood", "deck", bulwark=.7)
+    d = 1.4
+    p.box(0, -8.5, d, 3.8, 5, 1.7, "paint", top=(.9, .92))
+    windows(p, 1.9, -10.4, -6.4, d + .8, "glass", 1.3, (.5, .5))
+    p.box(0, 1, d, 2.6, 3, .6, "canvas")
+    for y, tall, boom in ((5.5, 23, 9.5), (-4.5, 26, 11.5)):
+        p.rod([0, y, d - .5], [0, y - .7, d + tall], .28, "wood", .1)
+        low, up = d + 2.6, d + tall * .62
+        p.rod([0, y - .2, low], [0, y - boom, low + .3], .14, "wood")
+        p.rod([0, y - .45, up], [0, y - boom * .68, up + 4.2], .11, "wood")
+        sail(p, ([0, y - .55, up - .2], [0, y - boom * .66, up + 4], [0, y - boom + .2, low + .5], [0, y - .3, low + .2]), 1.3)
+        for k in (-1, 1):
+            for off in (-.9, .9):
+                p.rod([0, y - .6, d + tall * .8], [k * 3.5, y + off, d + .3], .03, "black", n=4)
+    bow = np.array([0, 21.5, d + 2.3])
+    p.rod([0, 15, d + .6], bow, .16, "wood", .08)
+    for a, foot in ((19, (13.5, 1.7)), (15.5, (9.5, 1.9))):
+        head = np.array([0, 5.5 - .7 * a / 23, d + a])
+        sail(p, (head, head + [0, .05, -.1], [0, foot[0], d + foot[1] + 1], [0, 6.2, d + 2.4]), .9)
+        p.rod(head, [0, foot[0] + 2, d + 1.8], .03, "black", n=4)
+    p.rail([[-3.0, -13, d + .2], [-3.6, -4, d], [-3.6, 4, d], [-2.4, 11, d + .2]], "wood", .9, 2.4, .05)
+    p.rail([[3.0, -13, d + .2], [3.6, -4, d], [3.6, 4, d], [2.4, 11, d + .2]], "wood", .9, 2.4, .05)
+    return p, h
+
+
+def drifter():
+    """Kapal motor kecil kosong sekitar 21 m (bukan replika kapal tertentu)."""
+    p, h = Parts(), Hull(21, 6.2, 2.0, 1.5, fwd=1.1, aft=.3, bow=.38, stern=.2, rake=1.8, over=.8, rise=.3, full=.66)
+    h.build(p, "paint", "deck", bulwark=.6)
+    h.ports(p, "glass", .72, .25, .7, 2.2, .18)
+    d = 1.0
+    p.box(0, -3.5, d, 4.0, 7, 2.1, "paint", top=(.95, .96))
+    p.box(0, -1.8, d + 2.1, 3.0, 3, 1.8, "paint", top=(.9, .85))
+    windows(p, 2.0, -6.2, -.6, d + 1.0, "glass", 1.4, (.6, .55))
+    for x in (-1.0, 0, 1.0):
+        p.box(x, -.3, d + 2.9, .7, .1, .65, "glass")
+    p.rod([0, 2.5, d], [0, 2.2, d + 7.5], .16, "wood", .08)
+    p.rod([0, 2.3, d + 4.5], [0, 7.5, d + 3.2], .08, "wood")
+    p.rail([[-2.4, -9, d + .2], [-2.8, 0, d + .1], [-1.9, 6, d + .4]], "black", .8, 2, .04)
+    p.rail([[2.4, -9, d + .2], [2.8, 0, d + .1], [1.9, 6, d + .4]], "black", .8, 2, .04)
+    return p, h

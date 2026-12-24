@@ -1,0 +1,4 @@
+{"id": "L005_s17", "template": "sea", "scene": "schooner", "duration": 10.5, "samples": 14, "note": "3D reconstruction. The vessel and the sea are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -55, "elevation": 8}, 
+ "camera": [
+  {"t": 0, "x": 19, "y": -46, "z": 8, "tx": 0, "ty": 12, "tz": 9},
+  {"t": 10.5, "x": 40, "y": -150, "z": 24, "tx": 0, "ty": 30, "tz": 6}], "speed": 3}

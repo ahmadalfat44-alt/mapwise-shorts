@@ -1,0 +1,7 @@
+{"id": "L005_s25", "template": "arctic", "scene": "camp", "duration": 10.5, "samples": 14, "note": "3D reconstruction. People, animals and places are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -30, "elevation": 30, "energy": 0.18, "color": [0.45, 0.6, 1]}, 
+ "camera": [
+  {"t": 0, "x": 7.5, "y": -9.5, "z": 2.1, "tx": 0, "ty": 0, "tz": 1.0},
+  {"t": 10.5, "x": 5, "y": -6.4, "z": 1.6, "tx": 0, "ty": 0, "tz": 1.0}], 
+ "items": [
+  {"kind": "tent", "at": [0, 0], "heading": 150},
+  {"kind": "tracks", "from": [9, -3], "to": [1.4, -1.9]}], "lamp": 1.15, "lens": 38, "haze": [0.008, 0.017, 0.038], "sky_top": [0.001, 0.003, 0.01], "sky_mid": [0.008, 0.022, 0.05], "glow": [0, 0, 0], "cloud": 0.56, "cloud_dark": [0.012, 0.022, 0.042], "cloud_lit": [0.02, 0.035, 0.06], "clear": [60, 2500]}

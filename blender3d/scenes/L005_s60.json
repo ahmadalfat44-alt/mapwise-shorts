@@ -1,0 +1,6 @@
+{"id": "L005_s60", "template": "arctic", "scene": "camp", "duration": 11.0, "samples": 14, "note": "3D reconstruction. People, animals and places are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": -8, "elevation": 4, "color": [1, 0.55, 0.28], "energy": 3}, 
+ "camera": [
+  {"t": 0, "x": 1.7, "y": -6.5, "z": 1.35, "tx": -0.2, "ty": 6, "tz": 1.15},
+  {"t": 11.0, "x": 0.9, "y": -3.8, "z": 1.5, "tx": -0.2, "ty": 8, "tz": 1.2}], 
+ "items": [
+  {"kind": "person", "at": [0, 0], "heading": 0}], "shore": 5.5, "lens": 40, "calm": true}

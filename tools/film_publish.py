@@ -31,9 +31,10 @@ NOT_RUN = {
 }
 
 
-def whisper_scenes(mp4: Path, lines: list[dict]) -> list[dict]:
+def whisper_scenes(mp4: Path, lines: list[dict], hotwords: bool = True) -> list[dict]:
     """Transkrip per kalimat dari audio AKHIR (dengan musik), jadi yang dinilai sama dengan yang didengar penonton."""
-    hot = align.proper_nouns(" ".join(x["en"] for x in lines))
+    # daftar nama yang panjang membuat Whisper berhalusinasi (L005: WER 12,5% dengan hotwords, 4,7% tanpa)
+    hot = align.proper_nouns(" ".join(x["en"] for x in lines)) if hotwords else None
     out = []
     with tempfile.TemporaryDirectory() as d:
         for i, x in enumerate(lines):
@@ -73,7 +74,7 @@ def qc(vid: str) -> dict:
                         "severity": severity})
 
     build = {"id": vid, "format": meta["format"], "caption_bottom_max": meta["caption_bottom_max"],
-             "scenes": whisper_scenes(mp4, tl["lines"]),
+             "scenes": whisper_scenes(mp4, tl["lines"], meta.get("whisper_hotwords", True)),
              # peta film tidak menggambar garis batas negara, jadi tidak ada area sengketa yang ditampilkan
              "disputed_style_version": 1, "disputed": []}
     tech = technical.run(str(mp4), build, add)

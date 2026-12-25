@@ -44,7 +44,7 @@ def main():
                 pillar="mystery", format="long",
                 sources_used=[RES, WIKI, "natural_earth", "inter_font", "kokoro_tts", "copernicus_dem_glo30"],
                 narration_scenes=[x["en"] for x in tl["lines"]], screen_texts=list(dict.fromkeys(texts(film))),
-                voice="am_michael", caption_bottom_max=1062,
+                voice="am_michael", caption_bottom_max=1062, whisper_hotwords=False,
                 ai_disclosure={"altered_or_synthetic_realistic": True, "flag_for_review": False,
                                "reason": "Sosok, hewan, kapal, dan pulau adalah rekonstruksi 3D (berlabel di layar); suara narasi AI."},
                 status="draft - belum diupload")

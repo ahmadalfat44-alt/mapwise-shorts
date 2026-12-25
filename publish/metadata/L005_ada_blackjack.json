@@ -238,6 +238,7 @@
   ],
   "voice": "am_michael",
   "caption_bottom_max": 1062,
+  "whisper_hotwords": false,
   "ai_disclosure": {
     "altered_or_synthetic_realistic": true,
     "flag_for_review": false,

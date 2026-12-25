@@ -31,7 +31,8 @@ jobs:
         run: |
           D=renders/draft; mkdir -p $D; B=prototype/ada_1921/film/build
           gh run download "$(jq -r .run ops/ada_publish.json)" -n film-L005 -D /tmp/a
-          mv /tmp/a/${ID}_uji.mp4 $D/$ID.mp4
+          # gambar dari run yang ditonton, suara dari build/audio.m4a (musik dikeraskan 25 Des)
+          ffmpeg -v error -i /tmp/a/${ID}_uji.mp4 -i $B/audio.m4a -map 0:v -map 1:a -c copy -movflags +faststart $D/$ID.mp4
           cp $B/timeline.json $D/$ID.timeline.json; cp $B/thumbnail.jpg $D/${ID}_thumb.jpg
           python prototype/ada_1921/film/meta.py $D
           python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"

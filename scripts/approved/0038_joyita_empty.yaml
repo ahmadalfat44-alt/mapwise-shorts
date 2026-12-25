@@ -83,6 +83,15 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: Badly tilted
+- narration: The ship's logbook was missing too.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_night_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: No logbook
 - narration: So why would anyone leave a boat that did not sink?
   visual:
     type: footage

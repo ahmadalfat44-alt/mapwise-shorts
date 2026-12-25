@@ -1,0 +1,98 @@
+# Short potongan L006. Di drafts sampai klip vertikal blender3d/scenes/L006_*_v.json ada.
+id: 0039_joyita_clocks
+derived_from: L006_joyita
+title: The clocks stopped on an empty boat
+youtube_title: 'The clocks stopped on an empty boat #mystery #history'
+pillar: mystery
+voice: af_heart
+speed: 1.0
+sources_used:
+- wikipedia
+- own_media
+- inter_font
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: voyage_year
+    value: '1955'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 3 October 1955
+  - key: clock
+    value: '10:25'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: had stopped at 10:25 p.m.
+  - key: range_km
+    value: 3
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 2 miles (3.2 km)
+description: 'Stopped clocks, mattresses on an engine and a broken radio cable: clues found on the Joyita in {voyage_year}.
+  The full story is on our channel.'
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.'
+- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#mystery'
+- '#history'
+- '#joyita'
+scenes:
+- narration: The clocks on this empty boat had stopped at {clock}.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_deck_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: '{clock} p.m.'
+- narration: Mattresses were stuffed over one of the engines.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_engine_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: In the engine room
+- narration: A doctor's bag on deck held used bandages.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_deck_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: A doctor's bag
+- narration: The radio cable was broken, so a call could travel only about {range_km} kilometers.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_night_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Who could hear?
+- narration: It was {voyage_year}. What happened on board that night?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_drift_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: What happened?
+lang_id:
+  title: 'Jam berhenti di kapal yang kosong #misteri #sejarah'
+  description: 'Jam berhenti, matras di atas mesin, dan kabel radio putus: petunjuk di kapal Joyita tahun {voyage_year}.
+    Cerita lengkapnya ada di channel kami.'
+  narration:
+  - Jam di kapal kosong ini berhenti di pukul {clock}.
+  - Matras ditumpuk menutupi salah satu mesin.
+  - Tas dokter di dek berisi perban bekas.
+  - Kabel radionya putus, jadi panggilan hanya sampai sekitar {range_km} kilometer.
+  - Saat itu tahun {voyage_year}. Apa yang terjadi di kapal malam itu?
+motion: true

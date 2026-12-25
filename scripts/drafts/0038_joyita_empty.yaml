@@ -1,0 +1,93 @@
+# Short potongan L006. Di drafts sampai klip vertikal blender3d/scenes/L006_*_v.json ada.
+id: 0038_joyita_empty
+derived_from: L006_joyita
+title: Still floating. So where did everyone go?
+youtube_title: 'Still floating. So where did everyone go? #mystery #history'
+pillar: mystery
+voice: af_heart
+speed: 1.0
+sources_used:
+- wikipedia
+- own_media
+- inter_font
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: aboard
+    value: 25
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: She was carrying sixteen crew members and nine passengers
+  - key: voyage_year
+    value: '1955'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 3 October 1955
+description: In {voyage_year} the Joyita was found drifting in the Pacific with all {aboard} people missing. The
+  full story is on our channel.
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.'
+- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#mystery'
+- '#history'
+- '#joyita'
+scenes:
+- narration: This boat was found drifting in the Pacific, still afloat.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_drift_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Still afloat
+- narration: But all {aboard} people on board were gone.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_deck_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Nobody on board
+- narration: The lights were switched on. The radio was set for emergencies.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_night_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Lights on
+- narration: The life rafts and the small boat were missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_rafts_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Where are the rafts?
+- narration: So why would anyone leave a boat that did not sink?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_drift_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Why leave it?
+lang_id:
+  title: 'Masih terapung. Lalu ke mana semua orang? #misteri #sejarah'
+  description: Tahun {voyage_year}, kapal Joyita ditemukan hanyut di Pasifik, dan {aboard} orangnya hilang. Cerita
+    lengkapnya ada di channel kami.
+  narration:
+  - Kapal ini ditemukan hanyut di Pasifik, masih terapung.
+  - Tapi {aboard} orang di atasnya sudah hilang.
+  - Lampunya dalam posisi menyala. Radionya disetel untuk keadaan darurat.
+  - Rakit penyelamat dan sekoci kecil tidak ada.
+  - Jadi kenapa orang meninggalkan kapal yang tidak tenggelam?
+motion: true

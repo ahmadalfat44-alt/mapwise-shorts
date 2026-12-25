@@ -3,7 +3,7 @@
  "template": "arctic",
  "scene": "camp",
  "duration": 3.5,
- "samples": 14,
+ "samples": 11,
  "note": "3D reconstruction. People, animals and places are illustrative.",
  "sources": [
   "Procedural 3D model by Mapwise"

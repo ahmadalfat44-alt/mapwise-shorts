@@ -37,7 +37,7 @@ facts:
     source: wikipedia
     url: https://en.wikipedia.org/wiki/MV_Joyita
     phrase: four tons of cargo were also missing
-description: 'Stopped clocks, mattresses on an engine and a broken radio cable: clues found on the Joyita in {voyage_year}.
+description: 'Stopped clocks, a broken pipe and a broken radio cable: clues found on the Joyita in {voyage_year}.
   The full story is on our channel.'
 sources:
 - 'Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.'
@@ -57,7 +57,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: '{clock} p.m.'
-- narration: Mattresses were stuffed over one of the engines.
+- narration: A broken pipe was letting water into the engine room.
   visual:
     type: footage
     media:
@@ -65,7 +65,7 @@ scenes:
       path: blender3d/out/L006_engine_v.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
-    headline: In the engine room
+    headline: A broken pipe
 - narration: A doctor's bag on deck held used bandages.
   visual:
     type: footage
@@ -104,11 +104,11 @@ scenes:
     headline: What happened?
 lang_id:
   title: 'Jam berhenti di kapal yang kosong #misteri #sejarah'
-  description: 'Jam berhenti, matras di atas mesin, dan kabel radio putus: petunjuk di kapal Joyita tahun {voyage_year}.
+  description: 'Jam berhenti, pipa yang rusak, dan kabel radio putus: petunjuk di kapal Joyita tahun {voyage_year}.
     Cerita lengkapnya ada di channel kami.'
   narration:
   - Jam di kapal kosong ini berhenti di pukul {clock}.
-  - Matras ditumpuk menutupi salah satu mesin.
+  - Pipa yang rusak membuat air masuk ke ruang mesin.
   - Tas dokter di dek berisi perban bekas.
   - Kabel radionya putus, jadi panggilan hanya sampai sekitar {range_km} kilometer.
   - Sekitar {cargo_t} ton muatan juga hilang.

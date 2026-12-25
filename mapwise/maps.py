@@ -743,6 +743,9 @@ def _footage_overlay(v: dict, dur: float, ctx=None):
     if (v.get("media") or {}).get("ai_generated"):   # wajib: adegan buatan AI diberi label di layar
         d = ImageDraw.Draw(img)
         _pill(d, 170, L["sub_y"] + 110, "AI recreation", font("Bold", 34), "#ffffff", bg="#b4232a")
+    elif str((v.get("media") or {}).get("credit", "")).startswith("3D reconstruction"):   # ilustrasi, bukan rekaman asli
+        d = ImageDraw.Draw(img)
+        _pill(d, W / 2, L["sub_y"] + 40, "3D reconstruction", font("Bold", 30), "#ffffff", bg="#0b1220")
     if v.get("callouts"):
         d = ImageDraw.Draw(img)
         for i, co in enumerate(v["callouts"]):

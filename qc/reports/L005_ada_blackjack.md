@@ -1,8 +1,8 @@
-# QC L005_ada_blackjack: GAGAL (1 cek)
+# QC L005_ada_blackjack: LOLOS
 
 Judul: They Left Her on an Arctic Island. Then They Blamed Her.  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L005_ada_blackjack.mp4`  
-Durasi 621.933 dtk · -14.0 LUFS · true peak -1.8 dB · WER 4.6% · kemiripan teks 0.462 · jarak pHash min 20
+Durasi 621.933 dtk · -14.0 LUFS · true peak -1.8 dB · WER 4.5% · kemiripan teks 0.462 · jarak pHash min 20
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -18,8 +18,8 @@ Durasi 621.933 dtk · -14.0 LUFS · true peak -1.8 dB · WER 4.6% · kemiripan t
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.0 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -1.8 | <= -1.5 |
 | teknis | subtitle di dalam frame | OK | 1062 | <= 1072px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0456 | <= 0.1 |
-| ucapan | nama tempat terucap benar | **GAGAL** | ada was born near nome -> ∅ (… the day she left home ada was born near nome alaska in one thousand eight …); inupiaq -> in upac (… hundred ninety nine she was inupiaq one of the native peoples …); allan -> alan (… travel with four young men allan crawford lorne knight fred maurer …); lorne -> lauren (… four young men allan crawford lorne knight fred maurer and milton …); maurer -> mora (… allan crawford lorne knight fred maurer and milton galle but why …); galle -> gala (… knight fred maurer and milton galle but why did anyone want …); vilhjalmur stefansson -> wilhy almer stefensen (… island the plan came from vilhjalmur stefansson a famous arctic explorer he …); wrangel -> rangel (… living there they would claim wrangel island for britain and canada …); wrangel -> rangel (… refused to help the expedition wrangel is about the size of …); stefansson -> stephenson (… winter locks it in ice stefansson knew the island could trap …); knight -> night (… siberia with five dogs but knight became ill and after fourteen …); maurer -> mora (… the end of january crawford maurer and galle set out across …); galle -> gala (… of january crawford maurer and galle set out across the frozen …); knight -> night (… left two people in camp knight had scurvy a sickness caused …); ada -> aid of (… quick guess what animal frightened ada the most it was the …); knight -> night (… with her eye swollen and knight very weak she wrote a …); donaldson -> don elson (… three a schooner called the donaldson appeared on board was harold …); noice -> noyce (… appeared on board was harold noice a man who had worked …); noice -> nois (… nine hundred twenty four harold noice the man who rescued her …); lorne -> lauren (… claimed that she had let lorne knight starve his case sounded …); knight -> night (… her fat and healthy while knight was terribly thin he added …); knights -> nights (… the last ten pages of knights diary he said why would …); noice -> noise (… the pages and why did noice say it in her report …); knight -> night (… after the rescue she says knight could hardly eat she mentions …); knight -> night (… him she also wrote that knight was often weak and fainted …); noice -> noyce (… missing pages some accounts say noice himself removed pages then blamed …); noice -> noise (… himself then came the twist noice took his accusation back in …); stefansson forced -> stephens enforced (… tell the truth another says stefansson forced him why did he accuse …); lornes -> laurens (… oregon and tried to return lornes bible they insisted that she …); stefansson -> stephanson (… men turned their anger on stefansson he published a book about …); wrangel -> rangel (… ship took them away today wrangel belongs to russia think back …); heroine wrangel -> heroin ranger (… her grave marker are short heroine wrangel island expedition she went there …); joyita -> joryita (… the evidence says about the joyita …) | tidak ada |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.045 | <= 0.1 |
+| ucapan | nama tempat terucap benar | OK | DIKECUALIKAN pemilik (qc/approvals/L005_ada_blackjack.waive): ['ada was born near nome -> ∅ (… the day she left home ada was born near nome alaska in one thousand eight …)', 'inupiaq -> in upac (… hundred ninety nine she was inupiaq one of the native peoples …)', 'allan -> alan (… travel with four young men allan crawford lorne knight fred maurer …)', 'lorne -> lauren (… four young men allan crawford lorne knight fred maurer and milton …)', 'maurer -> mora (… allan crawford lorne knight fred maurer and milton galle but why …)', 'galle -> gala (… knight fred maurer and milton galle but why did anyone want …)', 'vilhjalmur stefansson -> vilhayal mer stephinson (… island the plan came from vilhjalmur stefansson a famous arctic explorer he …)', 'wrangel -> rangel (… living there they would claim wrangel island for britain and canada …)', 'wrangel -> rangel (… refused to help the expedition wrangel is about the size of …)', 'stefansson -> stephenson (… winter locks it in ice stefansson knew the island could trap …)', 'knight -> night (… siberia with five dogs but knight became ill and after fourteen …)', 'maurer -> mora (… the end of january crawford maurer and galle set out across …)', 'galle -> gala (… of january crawford maurer and galle set out across the frozen …)', 'knight -> night (… left two people in camp knight had scurvy a sickness caused …)', 'ada -> aid of (… quick guess what animal frightened ada the most it was the …)', 'knight -> night (… with her eye swollen and knight very weak she wrote a …)', 'donaldson -> don elson (… three a schooner called the donaldson appeared on board was harold …)', 'noice -> noyce (… appeared on board was harold noice a man who had worked …)', 'noice -> noise (… nine hundred twenty four harold noice the man who rescued her …)', 'knight -> night (… her fat and healthy while knight was terribly thin he added …)', 'knights -> nights (… the last ten pages of knights diary he said why would …)', 'noice -> noise (… the pages and why did noice say it in her report …)', 'knight -> night (… after the rescue she says knight could hardly eat she mentions …)', 'knight -> night (… him she also wrote that knight was often weak and fainted …)', 'noice -> noyce (… missing pages some accounts say noice himself removed pages then blamed …)', 'noice -> noise (… himself then came the twist noice took his accusation back in …)', 'stefansson forced -> stephens enforced (… tell the truth another says stefansson forced him why did he accuse …)', 'lornes -> laurens (… oregon and tried to return lornes bible they insisted that she …)', 'stefansson -> stephanson (… men turned their anger on stefansson he published a book about …)', 'wrangel -> rangel (… ship took them away today wrangel belongs to russia think back …)', 'heroine wrangel -> heroin ranger (… her grave marker are short heroine wrangel island expedition she went there …)'] | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 9 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | keunikan | kemiripan teks (TF-IDF cosine) < 0.5 | OK | 0.462 (vs L006_joyita) | < 0.5 |
@@ -49,7 +49,7 @@ Selisih transkrip Whisper vs naskah:
 - replace: naskah 'lorne' / terdengar 'lauren'
 - replace: naskah 'maurer' / terdengar 'mora'
 - replace: naskah 'galle' / terdengar 'gala'
-- replace: naskah 'vilhjalmur stefansson' / terdengar 'wilhy almer stefensen'
+- replace: naskah 'vilhjalmur stefansson' / terdengar 'vilhayal mer stephinson'
 - replace: naskah 'wrangel' / terdengar 'rangel'
 - replace: naskah 'kilometres' / terdengar 'kilometers'
 - replace: naskah 'wrangel' / terdengar 'rangel'
@@ -70,12 +70,11 @@ Selisih transkrip Whisper vs naskah:
 - replace: naskah 'happen' / terdengar 'happened'
 - replace: naskah 'boat' / terdengar 'bolt'
 - replace: naskah 'misses too' / terdengar 'mrs two'
+- replace: naskah 'wrote' / terdengar 'rode'
 - replace: naskah 'writing' / terdengar 'riding'
 - replace: naskah 'donaldson' / terdengar 'don elson'
 - replace: naskah 'noice' / terdengar 'noyce'
-- replace: naskah 'noice' / terdengar 'nois'
-- replace: naskah 'lorne' / terdengar 'lauren'
-- replace: naskah 'starve' / terdengar 'stop'
+- replace: naskah 'noice' / terdengar 'noise'
 - replace: naskah 'knight' / terdengar 'night'
 - replace: naskah 'knights' / terdengar 'nights'
 - replace: naskah 'noice' / terdengar 'noise'
@@ -85,6 +84,7 @@ Selisih transkrip Whisper vs naskah:
 - replace: naskah 'sewing' / terdengar 'sowing'
 - replace: naskah 'noice' / terdengar 'noyce'
 - replace: naskah 'noice' / terdengar 'noise'
+- replace: naskah 'writing' / terdengar 'riding'
 - replace: naskah 'stefansson forced' / terdengar 'stephens enforced'
 - replace: naskah 'lornes' / terdengar 'laurens'
 - replace: naskah 'stefansson' / terdengar 'stephanson'
@@ -96,7 +96,6 @@ Selisih transkrip Whisper vs naskah:
 - replace: naskah 'heroine wrangel' / terdengar 'heroin ranger'
 - delete: naskah 'dollars' / terdengar ''
 - replace: naskah 'and' / terdengar 'in'
-- replace: naskah 'joyita' / terdengar 'joryita'
 
 ## Review manual pemilik
 

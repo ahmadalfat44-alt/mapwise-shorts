@@ -1,3 +1,32 @@
 {
- "pilar berbeda dari video sebelumnya": ["mystery"]
+ "pilar berbeda dari video sebelumnya": [
+  "mystery"
+ ],
+ "nama tempat terucap benar": [
+  "ada",
+  "allan",
+  "crete",
+  "did",
+  "donaldson",
+  "forced",
+  "galle",
+  "heroine",
+  "inupiaq",
+  "joyita",
+  "karluk",
+  "knight",
+  "knights",
+  "lorne",
+  "lornes",
+  "maurer",
+  "noice",
+  "stefansson",
+  "vilhjalmur",
+  "wrangel"
+ ],
+ "bahasa netral (kata opini/berpihak)": [
+  "narasi",
+  "106:",
+  "'should'"
+ ]
 }

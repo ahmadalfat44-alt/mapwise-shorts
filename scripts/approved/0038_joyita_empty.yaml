@@ -74,7 +74,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: Where are the rafts?
-- narration: She was leaning heavily to one side.
+- narration: And the boat was leaning heavily to one side.
   visual:
     type: footage
     media:
@@ -110,7 +110,7 @@ lang_id:
   - Tapi {aboard} orang di atasnya sudah hilang.
   - Lampunya dalam posisi menyala. Radionya disetel untuk keadaan darurat.
   - Rakit penyelamat dan sekoci kecil tidak ada.
-  - Kapalnya miring parah ke satu sisi.
+  - Dan kapalnya miring parah ke satu sisi.
   - Buku catatan kapalnya juga hilang.
   - Jadi kenapa orang meninggalkan kapal yang tidak tenggelam?
 motion: true

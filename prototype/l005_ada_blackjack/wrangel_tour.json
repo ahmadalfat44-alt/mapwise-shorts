@@ -1,0 +1,20 @@
+{
+  "duration": 12,
+  "fps": 30,
+  "terrain": 2.6,
+  "camera": [
+    { "t": 0.0,  "lng": 193.0,  "lat": 63.0,  "zoom": 2.7,  "pitch": 0,  "bearing": 0 },
+    { "t": 1.2,  "lng": 189.5,  "lat": 66.5,  "zoom": 4.3,  "pitch": 18, "bearing": -4 },
+    { "t": 3.4,  "lng": 180.6,  "lat": 71.1,  "zoom": 8.6,  "pitch": 8,  "bearing": 0 },
+    { "t": 4.6,  "lng": 180.55, "lat": 71.2,  "zoom": 8.95, "pitch": 0,  "bearing": 0 },
+    { "t": 7.4,  "lng": 180.6,  "lat": 71.2,  "zoom": 9.08, "pitch": 6,  "bearing": 2 },
+    { "t": 9.6,  "lng": 180.4,  "lat": 71.14, "zoom": 10.0, "pitch": 62, "bearing": 22 },
+    { "t": 12.0, "lng": 179.75, "lat": 71.12, "zoom": 10.35, "pitch": 70, "bearing": 58 }
+  ],
+  "from": { "lng": 194.6, "lat": 64.5, "text": "NOME, ALASKA", "sub": "The expedition sails, 1921", "show": [0.5, 2.7] },
+  "title": { "text": "WRANGEL ISLAND", "sub": "about 7,600 km²", "show": [3.5, 12.5] },
+  "outline": [2.9, 4.1],
+  "satellite": [3.2, 4.4],
+  "compare": { "in": [4.9, 6.2], "out": [7.3, 7.9], "offset": [3.6, -1.35], "text": "CRETE, GREECE", "sub": "same scale · about 8,300 km²" },
+  "note": "Satellite: contains modified Copernicus Sentinel data 2019–2024 · Natural Earth · Terrain Tiles"
+}

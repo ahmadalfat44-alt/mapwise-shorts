@@ -1,0 +1,327 @@
+{
+  "id": "L006_joyita",
+  "generated_at": "2026-12-24T23:54:57+00:00",
+  "facts": {
+    "aboard": {
+      "kind": "number",
+      "raw": 25,
+      "scale": 1,
+      "decimals": 0,
+      "display": "25",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"She was carrying sixteen crew members and nine passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "others": {
+      "kind": "number",
+      "raw": 24,
+      "scale": 1,
+      "decimals": 0,
+      "display": "24",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"She was carrying sixteen crew members and nine passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "crew": {
+      "kind": "number",
+      "raw": 16,
+      "scale": 1,
+      "decimals": 0,
+      "display": "16",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"She was carrying sixteen crew members and nine passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "passengers": {
+      "kind": "number",
+      "raw": 9,
+      "scale": 1,
+      "decimals": 0,
+      "display": "9",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"She was carrying sixteen crew members and nine passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "built": {
+      "kind": "text",
+      "raw": "1931",
+      "display": "1931",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"1931\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "length_m": {
+      "kind": "number",
+      "raw": 21,
+      "scale": 1,
+      "decimals": 0,
+      "display": "21",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"21 m\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "voyage_year": {
+      "kind": "text",
+      "raw": "1955",
+      "display": "1955",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"3 October 1955\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "dep_date": {
+      "kind": "text",
+      "raw": "3",
+      "display": "3",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"About 5:00 AM on 3 October 1955, Joyita left Samoa's\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "dep_hour": {
+      "kind": "text",
+      "raw": "5",
+      "display": "5",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"About 5:00 AM on 3 October 1955, Joyita left Samoa's\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "miller_age": {
+      "kind": "number",
+      "raw": 41,
+      "scale": 1,
+      "decimals": 0,
+      "display": "41",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"Miller\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "dist_km": {
+      "kind": "number",
+      "raw": 430,
+      "scale": 1,
+      "decimals": 0,
+      "display": "430",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"Tokelau Islands, about 270 miles (430 km) away.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "days": {
+      "kind": "number",
+      "raw": 2,
+      "scale": 1,
+      "decimals": 0,
+      "display": "2",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"41\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "drums": {
+      "kind": "number",
+      "raw": 80,
+      "scale": 1,
+      "decimals": 0,
+      "display": "80",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"80 empty 45-gallon (200 L) oil drums\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "due_date": {
+      "kind": "text",
+      "raw": "5",
+      "display": "5",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"5 October\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "overdue_date": {
+      "kind": "text",
+      "raw": "6",
+      "display": "6",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"6 October\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "search_end": {
+      "kind": "text",
+      "raw": "12",
+      "display": "12",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"12 October\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "search_km2": {
+      "kind": "text",
+      "raw": "260,000",
+      "display": "260,000",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"nearly 100,000 square miles\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "found_date": {
+      "kind": "text",
+      "raw": "10",
+      "display": "10",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"10 November\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "off_km": {
+      "kind": "number",
+      "raw": 970,
+      "scale": 1,
+      "decimals": 0,
+      "display": "970",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"more than 600 miles (970 km) west\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "cargo_t": {
+      "kind": "number",
+      "raw": 4,
+      "scale": 1,
+      "decimals": 0,
+      "display": "4",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"four tons of cargo were also missing\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "clock": {
+      "kind": "text",
+      "raw": "10:25",
+      "display": "10:25",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"had stopped at 10:25 p.m.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "range_km": {
+      "kind": "number",
+      "raw": 3,
+      "scale": 1,
+      "decimals": 0,
+      "display": "3",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"2 miles (3.2 km)\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "fuel_km": {
+      "kind": "number",
+      "raw": 390,
+      "scale": 1,
+      "decimals": 0,
+      "display": "390",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"243 miles (391 km)\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "war_years": {
+      "kind": "number",
+      "raw": 10,
+      "scale": 1,
+      "decimals": 0,
+      "display": "10",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/World_War_II (diverifikasi 2026-12-24): \"1945\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/World_War_II"
+    },
+    "inq_year": {
+      "kind": "text",
+      "raw": "1956",
+      "display": "1956",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"inexplicable on the evidence submitted at the inquiry.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "leak_hour": {
+      "kind": "text",
+      "raw": "9",
+      "display": "9",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"after 9 p.m.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "book_year": {
+      "kind": "text",
+      "raw": "1962",
+      "display": "1962",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"1962\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "sold_year": {
+      "kind": "text",
+      "raw": "1956",
+      "display": "1956",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"July 1956\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "aground_year": {
+      "kind": "text",
+      "raw": "1957",
+      "display": "1957",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"January 1957\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "stamp_year": {
+      "kind": "text",
+      "raw": "1975",
+      "display": "1975",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"1975\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "memorial_year": {
+      "kind": "text",
+      "raw": "2012",
+      "display": "2012",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-24): \"2012\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-24",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    }
+  }
+}

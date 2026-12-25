@@ -1,0 +1,30 @@
+{
+  "id": "L006_joyita",
+  "youtube_video_id": "Z9K5VqwpiGI",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": false,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-01T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/Z9K5VqwpiGI/edit",
+  "requested_privacy": "private",
+  "thumbnail": "set",
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2027-01-01T00:00:00Z",
+  "requested_publish_at": "2027-01-01T00:00:00Z",
+  "uploaded_at": "2026-12-25T00:20:41+00:00",
+  "sha256": "2af83402f2a888719b10afc58f45cd862d117609099d27aab3e72e995921a24b"
+}

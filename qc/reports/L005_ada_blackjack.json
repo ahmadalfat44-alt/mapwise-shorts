@@ -1,10 +1,10 @@
 {
   "id": "L005_ada_blackjack",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L005_ada_blackjack.mp4",
-  "checked_at": "2026-12-25T01:42:34+00:00",
+  "checked_at": "2026-12-25T02:34:57+00:00",
   "passed_automatic": false,
   "n_checks": 30,
-  "n_failed": 3,
+  "n_failed": 2,
   "n_warnings": 1,
   "n_info": 0,
   "checks": [
@@ -107,8 +107,8 @@
     {
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
-      "ok": false,
-      "value": 0.1251,
+      "ok": true,
+      "value": 0.0437,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -117,14 +117,39 @@
       "check": "nama tempat terucap benar",
       "ok": false,
       "value": [
-        "the plan came from vilhjalmur stefansson -> wisconsin (… live on such an island the plan came from vilhjalmur stefansson a famous arctic explorer he …)",
+        "inupiaq -> in upac (… hundred ninety nine she was inupiaq one of the native peoples …)",
+        "allan -> alan (… travel with four young men allan crawford lorne knight fred maurer …)",
+        "lorne -> lauren (… four young men allan crawford lorne knight fred maurer and milton …)",
+        "maurer -> mora (… allan crawford lorne knight fred maurer and milton galle but why …)",
+        "galle -> gala (… knight fred maurer and milton galle but why did anyone want …)",
+        "vilhjalmur stefansson -> wilhelm mersteffensen (… island the plan came from vilhjalmur stefansson a famous arctic explorer he …)",
         "wrangel -> rangel (… living there they would claim wrangel island for britain and canada …)",
-        "crete -> creed the u s (… is about the size of crete it has mountains long gravel …)",
+        "wrangel -> rangel (… refused to help the expedition wrangel is about the size of …)",
+        "crete -> creed (… is about the size of crete it has mountains long gravel …)",
+        "stefansson -> stephenson (… winter locks it in ice stefansson knew the island could trap …)",
+        "karluk -> karlok (… fourteen survivors of the ship karluk from his own earlier expedition …)",
+        "knight -> night (… siberia with five dogs but knight became ill and after fourteen …)",
         "maurer -> mora (… the end of january crawford maurer and galle set out across …)",
+        "galle -> gala (… of january crawford maurer and galle set out across the frozen …)",
+        "knight -> night (… left two people in camp knight had scurvy a sickness caused …)",
         "ada -> aid of (… quick guess what animal frightened ada the most it was the …)",
         "knight -> night (… with her eye swollen and knight very weak she wrote a …)",
+        "donaldson -> don elson (… three a schooner called the donaldson appeared on board was harold …)",
+        "noice -> noyce (… appeared on board was harold noice a man who had worked …)",
+        "noice -> noise (… nine hundred twenty four harold noice the man who rescued her …)",
+        "knight -> night (… her fat and healthy while knight was terribly thin he added …)",
+        "knights -> nights (… the last ten pages of knights diary he said why would …)",
+        "did noice -> didnt i (… remove the pages and why did noice say it in her report …)",
+        "knight -> night (… after the rescue she says knight could hardly eat she mentions …)",
+        "knight -> night (… him she also wrote that knight was often weak and fainted …)",
+        "noice -> noyce (… missing pages some accounts say noice himself removed pages then blamed …)",
+        "noice -> noyce (… himself then came the twist noice took his accusation back in …)",
+        "stefansson forced -> stefans enforced (… tell the truth another says stefansson forced him why did he accuse …)",
+        "lornes -> laurens (… oregon and tried to return lornes bible they insisted that she …)",
+        "stefansson -> steffanson (… men turned their anger on stefansson he published a book about …)",
         "wrangel -> rangel (… ship took them away today wrangel belongs to russia think back …)",
-        "wrangel -> rangel (… grave marker are short heroine wrangel island expedition she went there …)"
+        "heroine wrangel -> heroin ranger (… her grave marker are short heroine wrangel island expedition she went there …)",
+        "joyita -> joryita (… the evidence says about the joyita …)"
       ],
       "expected": "tidak ada",
       "severity": "error"
@@ -142,23 +167,7 @@
       "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
       "ok": false,
       "value": [
-        "deskripsi: '3'",
-        "deskripsi: '0'",
-        "deskripsi: '00'",
-        "deskripsi: '0'",
-        "deskripsi: '1'",
-        "deskripsi: '34'",
-        "deskripsi: '57'",
-        "deskripsi: '4'",
-        "deskripsi: '03'",
-        "deskripsi: '5'",
-        "deskripsi: '06'",
-        "deskripsi: '30'",
-        "deskripsi: '7'",
-        "deskripsi: '8'",
-        "deskripsi: '37'",
-        "deskripsi: '9'",
-        "deskripsi: '49'"
+        "deskripsi: '3'"
       ],
       "expected": "0 angka tanpa sumber",
       "severity": "error"
@@ -300,16 +309,8 @@
     "bit_rate": 4682843
   },
   "speech": {
-    "wer": 0.1251,
+    "wer": 0.0437,
     "errors": [
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "the day she left home ada was born near nome",
-        "proper_noun": false
-      },
       {
         "type": "delete",
         "script": "thousand",
@@ -331,45 +332,31 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "enter the u s",
-        "script_words": [],
-        "context": "grow up as a hunter missionaries raised her and she",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "very afraid of polar bears at sixteen she married jack",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s army",
-        "script_words": [],
-        "context": "unhappy and he left her of their three children only",
-        "proper_noun": false
+        "type": "replace",
+        "script": "inupiaq",
+        "heard": "in upac",
+        "script_words": [
+          "Inupiaq,"
+        ],
+        "context": "hundred ninety nine she was inupiaq one of the native peoples",
+        "proper_noun": true
       },
       {
         "type": "replace",
-        "script": "lungs",
-        "heard": "longs",
+        "script": "sew",
+        "heard": "sow",
         "script_words": [
-          "lungs."
+          "sew"
         ],
-        "context": "tuberculosis a disease of the lungs ada could not pay for",
+        "context": "that needed a woman to sew fur clothing and cook the",
         "proper_noun": false
       },
       {
         "type": "insert",
         "script": "",
-        "heard": "the u s",
+        "heard": "or",
         "script_words": [],
-        "context": "place him in an orphanage then she heard about an",
+        "context": "a woman to sew fur clothing and cook the pay",
         "proper_noun": false
       },
       {
@@ -383,51 +370,55 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "nasa jet",
-        "script_words": [],
-        "context": "fred maurer and milton galle but why did anyone want",
-        "proper_noun": false
-      },
-      {
         "type": "replace",
-        "script": "the plan came from vilhjalmur stefansson",
-        "heard": "wisconsin",
+        "script": "allan",
+        "heard": "alan",
         "script_words": [
-          "Stefansson,",
-          "The",
-          "Vilhjalmur",
-          "came",
-          "from",
-          "plan"
+          "Allan"
         ],
-        "context": "live on such an island the plan came from vilhjalmur stefansson a famous arctic explorer he",
+        "context": "travel with four young men allan crawford lorne knight fred maurer",
         "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "biela subs by www zeoranger",
-        "script_words": [],
-        "context": "stefansson a famous arctic explorer he believed the far north",
-        "proper_noun": false
+        "type": "replace",
+        "script": "lorne",
+        "heard": "lauren",
+        "script_words": [
+          "Lorne"
+        ],
+        "context": "four young men allan crawford lorne knight fred maurer and milton",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "inupiaq",
-        "script_words": [],
-        "context": "did not go with them their real job was bigger",
-        "proper_noun": false
+        "type": "replace",
+        "script": "maurer",
+        "heard": "mora",
+        "script_words": [
+          "Maurer"
+        ],
+        "context": "allan crawford lorne knight fred maurer and milton galle but why",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "ting",
-        "script_words": [],
-        "context": "bigger than sewing and hunting by living there they would",
-        "proper_noun": false
+        "type": "replace",
+        "script": "galle",
+        "heard": "gala",
+        "script_words": [
+          "Galle."
+        ],
+        "context": "knight fred maurer and milton galle but why did anyone want",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "vilhjalmur stefansson",
+        "heard": "wilhelm mersteffensen",
+        "script_words": [
+          "Stefansson,",
+          "Vilhjalmur"
+        ],
+        "context": "island the plan came from vilhjalmur stefansson a famous arctic explorer he",
+        "proper_noun": true
       },
       {
         "type": "replace",
@@ -451,8 +442,18 @@
       },
       {
         "type": "replace",
+        "script": "wrangel",
+        "heard": "rangel",
+        "script_words": [
+          "Wrangel"
+        ],
+        "context": "refused to help the expedition wrangel is about the size of",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
         "script": "crete",
-        "heard": "creed the u s",
+        "heard": "creed",
         "script_words": [
           "Crete."
         ],
@@ -460,12 +461,24 @@
         "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "were stuck there for months quick question before we land",
-        "proper_noun": false
+        "type": "replace",
+        "script": "stefansson",
+        "heard": "stephenson",
+        "script_words": [
+          "Stefansson"
+        ],
+        "context": "winter locks it in ice stefansson knew the island could trap",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "karluk",
+        "heard": "karlok",
+        "script_words": [
+          "Karluk,"
+        ],
+        "context": "fourteen survivors of the ship karluk from his own earlier expedition",
+        "proper_noun": true
       },
       {
         "type": "replace",
@@ -478,27 +491,13 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "and their cat went ashore they raised the british flag",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "for only about six months stefansson had told them they",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "nine hundred twenty two came they watched the sea no",
+        "type": "replace",
+        "script": "15th",
+        "heard": "fifteen",
+        "script_words": [
+          "15th,"
+        ],
+        "context": "year maybe none on september 15th one thousand nine hundred twenty",
         "proper_noun": false
       },
       {
@@ -512,36 +511,24 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "came they watched the sea no ship got through then",
+        "type": "replace",
+        "script": "sea",
+        "heard": "scene",
+        "script_words": [
+          "sea."
+        ],
+        "context": "two came they watched the sea no ship got through then",
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "u s",
-        "script_words": [],
-        "context": "sea no ship got through then the ice closed again",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "then the ice closed again another winter began the food",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "united states of",
-        "script_words": [],
-        "context": "game became harder to find in january one thousand nine",
-        "proper_noun": false
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "siberia with five dogs but knight became ill and after fourteen",
+        "proper_noun": true
       },
       {
         "type": "replace",
@@ -554,20 +541,14 @@
         "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "united states",
-        "script_words": [],
-        "context": "knows where their journey ended the ice between the island",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "nasa jet",
-        "script_words": [],
-        "context": "cracks and opens into water they may have fallen through",
-        "proper_noun": false
+        "type": "replace",
+        "script": "galle",
+        "heard": "gala",
+        "script_words": [
+          "Galle"
+        ],
+        "context": "of january crawford maurer and galle set out across the frozen",
+        "proper_noun": true
       },
       {
         "type": "replace",
@@ -580,36 +561,14 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "and",
-        "script_words": [],
-        "context": "c he could barely stand ada had to do everything",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "u s",
-        "script_words": [],
-        "context": "she set traps for foxes but one person cannot live",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "eiffel inupiaq",
-        "script_words": [],
-        "context": "more she needed the rifle she also collected eggs and",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "eggs and gathered sweet roots she sewed warm clothes the",
-        "proper_noun": false
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "left two people in camp knight had scurvy a sickness caused",
+        "proper_noun": true
       },
       {
         "type": "replace",
@@ -619,14 +578,6 @@
           "sewed"
         ],
         "context": "and gathered sweet roots she sewed warm clothes the job she",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "thing kept two people going quick guess what animal frightened",
         "proper_noun": false
       },
       {
@@ -660,14 +611,6 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "bills united",
-        "script_words": [],
-        "context": "hunt birds and later seals on april 2nd with her",
-        "proper_noun": false
-      },
-      {
         "type": "replace",
         "script": "knight",
         "heard": "night",
@@ -676,14 +619,6 @@
         ],
         "context": "with her eye swollen and knight very weak she wrote a",
         "proper_noun": true
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "weak she wrote a note if anything happen to me",
-        "proper_noun": false
       },
       {
         "type": "replace",
@@ -697,52 +632,13 @@
       },
       {
         "type": "replace",
-        "script": "bag",
-        "heard": "back",
+        "script": "book bag",
+        "heard": "bookback",
         "script_words": [
-          "bag,"
+          "bag,",
+          "book"
         ],
-        "context": "stirp for bennett school book bag for my only son she",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the",
-        "script_words": [],
-        "context": "owned be given to him she did not know if",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "would ever read those words in june lorne knight died",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "united states",
-        "script_words": [],
-        "context": "in june lorne knight died ada wrote it down in",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "he died on june 23d now she was the only",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "either so she kept building she made a boat from",
+        "context": "black stirp for bennett school book bag for my only son she",
         "proper_noun": false
       },
       {
@@ -756,27 +652,13 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s department of education",
-        "script_words": [],
-        "context": "made a boat from skins she made a rack to",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "cheers",
-        "script_words": [],
-        "context": "platform to watch for bears she went after seals along",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s department",
-        "script_words": [],
-        "context": "the shore some got away each one she caught meant",
+        "type": "replace",
+        "script": "skins",
+        "heard": "skin",
+        "script_words": [
+          "skins."
+        ],
+        "context": "she made a boat from skins she made a rack to",
         "proper_noun": false
       },
       {
@@ -791,49 +673,19 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "accident",
-        "script_words": [],
-        "context": "she fired the rifle by accident on another she wrote",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the",
-        "script_words": [],
-        "context": "she went down on me then came the afternoon with",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "afternoon with the noise outside a bear and her cub",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "united states",
-        "script_words": [],
-        "context": "she fired over their heads the bears came back in",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "bye",
-        "script_words": [],
-        "context": "bears came back in july she kept watching kept hunting",
+        "type": "replace",
+        "script": "wrote",
+        "heard": "rode",
+        "script_words": [
+          "wrote"
+        ],
+        "context": "by accident on another she wrote about a seal i was",
         "proper_noun": false
       },
       {
         "type": "replace",
         "script": "writing",
-        "heard": "riding united states",
+        "heard": "riding",
         "script_words": [
           "writing."
         ],
@@ -841,60 +693,75 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "nasa jet",
-        "script_words": [],
-        "context": "cat vic stayed with her in august one thousand nine",
-        "proper_noun": false
+        "type": "replace",
+        "script": "donaldson",
+        "heard": "don elson",
+        "script_words": [
+          "Donaldson"
+        ],
+        "context": "three a schooner called the donaldson appeared on board was harold",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "she had been completely alone her story should have ended",
-        "proper_noun": false
+        "type": "replace",
+        "script": "noice",
+        "heard": "noyce",
+        "script_words": [
+          "Noice,"
+        ],
+        "context": "appeared on board was harold noice a man who had worked",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "had let lorne knight starve his case sounded simple she",
-        "proper_noun": false
+        "type": "replace",
+        "script": "noice",
+        "heard": "noise",
+        "script_words": [
+          "Noice,"
+        ],
+        "context": "nine hundred twenty four harold noice the man who rescued her",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "united states",
-        "script_words": [],
-        "context": "not hunt to save him he called her fat and",
-        "proper_noun": false
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "her fat and healthy while knight was terribly thin he added",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "thin he added something darker she had torn out the",
-        "proper_noun": false
+        "type": "replace",
+        "script": "knights",
+        "heard": "nights",
+        "script_words": [
+          "Knight's"
+        ],
+        "context": "the last ten pages of knights diary he said why would",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "decide united",
-        "script_words": [],
-        "context": "there was something to hide let us test it did",
-        "proper_noun": false
+        "type": "replace",
+        "script": "did noice",
+        "heard": "didnt i",
+        "script_words": [
+          "Noice",
+          "did"
+        ],
+        "context": "remove the pages and why did noice say it in her report",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "united",
-        "script_words": [],
-        "context": "hide let us test it did she try to feed",
-        "proper_noun": false
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "after the rescue she says knight could hardly eat she mentions",
+        "proper_noun": true
       },
       {
         "type": "replace",
@@ -907,127 +774,74 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "a gull egg for him she also wrote that knight",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "good the u s",
-        "script_words": [],
-        "context": "he tried to chop wood by february he was staying",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "nasa",
-        "script_words": [],
-        "context": "the camp fell to her knights own diary is not",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "subs by www zeoranger",
-        "script_words": [],
-        "context": "not all kind to her early on he complained that",
-        "proper_noun": false
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "him she also wrote that knight was often weak and fainted",
+        "proper_noun": true
       },
       {
         "type": "replace",
-        "script": "sewing",
-        "heard": "sowing",
+        "script": "noice",
+        "heard": "noyce",
         "script_words": [
-          "sewing"
+          "Noice"
         ],
-        "context": "wrote that she was now sewing industriously his diary also has",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "inupiaq",
-        "script_words": [],
-        "context": "she was now sewing industriously his diary also has crossed",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "out passages and missing pages some accounts say noice himself",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "eda nasa jet propulsion laboratory",
-        "script_words": [],
-        "context": "removed pages then blamed ada a student study at dartmouth",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "u s",
-        "script_words": [],
-        "context": "crossed out some lines himself then came the twist noice",
-        "proper_noun": false
+        "context": "missing pages some accounts say noice himself removed pages then blamed",
+        "proper_noun": true
       },
       {
         "type": "replace",
-        "script": "writing",
-        "heard": "riding nighting the u",
+        "script": "noice",
+        "heard": "noyce",
         "script_words": [
-          "writing."
+          "Noice"
         ],
-        "context": "took his accusation back in writing one account says his wife",
-        "proper_noun": false
+        "context": "himself then came the twist noice took his accusation back in",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "know his reason for sure but an accusation in a",
-        "proper_noun": false
+        "type": "replace",
+        "script": "stefansson forced",
+        "heard": "stefans enforced",
+        "script_words": [
+          "Stefansson",
+          "forced"
+        ],
+        "context": "tell the truth another says stefansson forced him why did he accuse",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "used it until she died look again at the start",
-        "proper_noun": false
+        "type": "replace",
+        "script": "lornes",
+        "heard": "laurens",
+        "script_words": [
+          "Lorne's"
+        ],
+        "context": "oregon and tried to return lornes bible they insisted that she",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the",
-        "script_words": [],
-        "context": "men with little arctic experience supplies for six months a",
-        "proper_noun": false
+        "type": "replace",
+        "script": "stefansson",
+        "heard": "steffanson",
+        "script_words": [
+          "Stefansson."
+        ],
+        "context": "men turned their anger on stefansson he published a book about",
+        "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "u the",
-        "script_words": [],
-        "context": "ship might not come the evidence supports that both played",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u s",
-        "script_words": [],
-        "context": "that both played a part and the island by one",
+        "type": "replace",
+        "script": "ice",
+        "heard": "eyes",
+        "script_words": [
+          "ice."
+        ],
+        "context": "is bad luck with the ice another is poor planning with",
         "proper_noun": false
       },
       {
@@ -1041,22 +855,6 @@
         "proper_noun": true
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "russia canada",
-        "script_words": [],
-        "context": "today wrangel belongs to russia think back to the three",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "nasa",
-        "script_words": [],
-        "context": "back to the three questions her report and her diary",
-        "proper_noun": false
-      },
-      {
         "type": "replace",
         "script": "writing",
         "heard": "riding",
@@ -1067,63 +865,24 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "pages are still argued about so here is what we",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "her accuser withdrew his words we cannot say what happened",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "irene the u",
-        "script_words": [],
-        "context": "every mark in that diary ada returned to the north",
-        "proper_noun": false
-      },
-      {
         "type": "replace",
-        "script": "returned",
-        "heard": "return",
+        "script": "herded",
+        "heard": "heard it",
         "script_words": [
-          "returned"
+          "herded"
         ],
-        "context": "mark in that diary ada returned to the north she herded",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "the u",
-        "script_words": [],
-        "context": "animals and raised two sons she died in one thousand",
-        "proper_noun": false
-      },
-      {
-        "type": "insert",
-        "script": "",
-        "heard": "five united",
-        "script_words": [],
-        "context": "the age of eighty five the words on her grave",
+        "context": "returned to the north she herded reindeer trapped animals and raised",
         "proper_noun": false
       },
       {
         "type": "replace",
-        "script": "wrangel",
-        "heard": "rangel",
+        "script": "heroine wrangel",
+        "heard": "heroin ranger",
         "script_words": [
+          "\"Heroine,",
           "Wrangel"
         ],
-        "context": "grave marker are short heroine wrangel island expedition she went there",
+        "context": "her grave marker are short heroine wrangel island expedition she went there",
         "proper_noun": true
       },
       {
@@ -1147,35 +906,21 @@
         "proper_noun": false
       },
       {
-        "type": "insert",
-        "script": "",
-        "heard": "the",
-        "script_words": [],
-        "context": "with twenty five people missing subscribe to see what the",
-        "proper_noun": false
+        "type": "replace",
+        "script": "joyita",
+        "heard": "joryita",
+        "script_words": [
+          "Joyita."
+        ],
+        "context": "the evidence says about the joyita",
+        "proper_noun": true
       }
     ]
   },
   "facts": {
     "n_facts": 9,
     "unsourced": [
-      "deskripsi: '3'",
-      "deskripsi: '0'",
-      "deskripsi: '00'",
-      "deskripsi: '0'",
-      "deskripsi: '1'",
-      "deskripsi: '34'",
-      "deskripsi: '57'",
-      "deskripsi: '4'",
-      "deskripsi: '03'",
-      "deskripsi: '5'",
-      "deskripsi: '06'",
-      "deskripsi: '30'",
-      "deskripsi: '7'",
-      "deskripsi: '8'",
-      "deskripsi: '37'",
-      "deskripsi: '9'",
-      "deskripsi: '49'"
+      "deskripsi: '3'"
     ]
   },
   "uniqueness": {

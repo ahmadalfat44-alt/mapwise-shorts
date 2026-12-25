@@ -1,0 +1,447 @@
+{
+ "fps": 30,
+ "duration": 27.366666666666667,
+ "capY": 0.7,
+ "caps": [
+  {
+   "t0": 0.15,
+   "t1": 1.421,
+   "s": "THIS WOMAN\nSURVIVED",
+   "hot": false
+  },
+  {
+   "t0": 1.421,
+   "t1": 2.207,
+   "s": "THE ARCTIC",
+   "hot": false
+  },
+  {
+   "t0": 2.207,
+   "t1": 3.539,
+   "s": "THEN SHE\nWAS ACCUSED",
+   "hot": true
+  },
+  {
+   "t0": 3.539,
+   "t1": 4.265,
+   "s": "OF LETTING",
+   "hot": false
+  },
+  {
+   "t0": 4.265,
+   "t1": 4.991,
+   "s": "A MAN DIE",
+   "hot": false
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.39,
+   "s": "THE ACCUSER",
+   "hot": false
+  },
+  {
+   "t0": 6.39,
+   "t1": 7.545,
+   "s": "WAS HAROLD\nNOICE,",
+   "hot": false
+  },
+  {
+   "t0": 7.545,
+   "t1": 8.336,
+   "s": "THE MAN WHO",
+   "hot": false
+  },
+  {
+   "t0": 8.336,
+   "t1": 9.187,
+   "s": "RESCUED HER",
+   "hot": false
+  },
+  {
+   "t0": 9.9,
+   "t1": 10.52,
+   "s": "HE CLAIMED",
+   "hot": true
+  },
+  {
+   "t0": 10.52,
+   "t1": 11.451,
+   "s": "SHE COULD\nSHOOT,",
+   "hot": false
+  },
+  {
+   "t0": 11.451,
+   "t1": 12.381,
+   "s": "BUT DID\nNOT HUNT",
+   "hot": false
+  },
+  {
+   "t0": 12.381,
+   "t1": 13.57,
+   "s": "TO SAVE\nLORNE KNIGHT.",
+   "hot": false
+  },
+  {
+   "t0": 13.82,
+   "t1": 15.073,
+   "s": "HE CALLED\nHER HEALTHY,",
+   "hot": false
+  },
+  {
+   "t0": 15.073,
+   "t1": 15.805,
+   "s": "WHILE KNIGHT",
+   "hot": false
+  },
+  {
+   "t0": 15.805,
+   "t1": 16.849,
+   "s": "WAS TERRIBLY\nTHIN.",
+   "hot": false
+  },
+  {
+   "t0": 17.533,
+   "t1": 18.801,
+   "s": "AND HE SAID\nSHE TORE",
+   "hot": true
+  },
+  {
+   "t0": 18.801,
+   "t1": 20.472,
+   "s": "PAGES FROM THE\nMAN'S DIARY.",
+   "hot": true
+  },
+  {
+   "t0": 21.167,
+   "t1": 22.482,
+   "s": "BUT ADA\nKEPT A DIARY",
+   "hot": true
+  },
+  {
+   "t0": 22.482,
+   "t1": 23.259,
+   "s": "OF HER OWN",
+   "hot": false
+  },
+  {
+   "t0": 23.559,
+   "t1": 24.334,
+   "s": "SO WHAT DID",
+   "hot": false
+  },
+  {
+   "t0": 24.334,
+   "t1": 24.87,
+   "s": "IT SAY?",
+   "hot": false
+  }
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 2.206,
+   "en": "This woman survived the Arctic.",
+   "id": "Perempuan ini selamat dari Arktik."
+  },
+  {
+   "t0": 2.206,
+   "t1": 5.091,
+   "en": "Then she was accused of letting a man die.",
+   "id": "Lalu ia dituduh membiarkan seorang pria meninggal."
+  },
+  {
+   "t0": 5.6,
+   "t1": 9.287,
+   "en": "The accuser was Harold Noice, the man who rescued her.",
+   "id": "Penuduhnya Harold Noice, orang yang menyelamatkannya."
+  },
+  {
+   "t0": 9.9,
+   "t1": 11.424,
+   "en": "He claimed she could shoot,",
+   "id": "Ia menuduh Ada bisa menembak, tapi tidak"
+  },
+  {
+   "t0": 11.424,
+   "t1": 13.67,
+   "en": "but did not hunt to save Lorne Knight.",
+   "id": "berburu untuk menyelamatkan Lorne Knight."
+  },
+  {
+   "t0": 13.82,
+   "t1": 16.949,
+   "en": "He called her healthy, while Knight was terribly thin.",
+   "id": "Ia menyebut Ada sehat, sementara Knight sangat kurus."
+  },
+  {
+   "t0": 17.533,
+   "t1": 20.572,
+   "en": "And he said she tore pages from the man's diary.",
+   "id": "Dan katanya, Ada merobek halaman dari buku harian pria itu."
+  },
+  {
+   "t0": 21.167,
+   "t1": 23.359,
+   "en": "But Ada kept a diary of her own.",
+   "id": "Tapi Ada punya buku harian sendiri."
+  },
+  {
+   "t0": 23.559,
+   "t1": 24.97,
+   "en": "So what did it say?",
+   "id": "Jadi apa isinya?"
+  }
+ ],
+ "shots": [
+  {
+   "type": "frames",
+   "dir": "L005_s01_v",
+   "count": 165,
+   "fps": 30,
+   "from": 0,
+   "badge": "3D RECONSTRUCTION",
+   "xf": 0,
+   "texts": [
+    {
+     "s": "CLAIM",
+     "t": [
+      1.0,
+      5.4
+     ],
+     "size": 92,
+     "color": "#ff5a43",
+     "bar": "#ff5a43",
+     "sub": "She let a man die",
+     "x": 0.5,
+     "y": 0.16,
+     "ty": 0.16,
+     "align": "center"
+    }
+   ],
+   "id": "papers",
+   "a": 0.0,
+   "b": 5.4
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s43.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": 1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 0.06,
+     "z": -0.1,
+     "d": 2.5,
+     "tilt": 30,
+     "az": 8,
+     "roll": 0
+    },
+    {
+     "t": 4.299999999999999,
+     "x": 0,
+     "z": 0.12,
+     "d": 2.1,
+     "tilt": 22,
+     "az": -4,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [
+    {
+     "tex": "claim.png",
+     "sheet": 0,
+     "u": 0.72,
+     "v": 0.84,
+     "w": 0.42,
+     "t": 1.4
+    }
+   ],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "SUMMARY CARD BY MAPWISE, NOT AN ORIGINAL PAGE",
+   "id": "accuser",
+   "a": 5.4,
+   "b": 9.7
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s44.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": -1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": -0.06,
+     "z": -0.1,
+     "d": 2.5,
+     "tilt": 30,
+     "az": -8,
+     "roll": 0
+    },
+    {
+     "t": 7.633300000000002,
+     "x": 0,
+     "z": 0.12,
+     "d": 2.1,
+     "tilt": 22,
+     "az": 4,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [
+    {
+     "tex": "claim.png",
+     "sheet": 0,
+     "u": 0.72,
+     "v": 0.84,
+     "w": 0.42,
+     "t": 2.0
+    }
+   ],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
+   "id": "gun",
+   "a": 9.7,
+   "b": 17.3333
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s45.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": 1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 0.06,
+     "z": -0.1,
+     "d": 2.5,
+     "tilt": 30,
+     "az": 8,
+     "roll": 0
+    },
+    {
+     "t": 3.633399999999998,
+     "x": 0,
+     "z": 0.12,
+     "d": 2.1,
+     "tilt": 22,
+     "az": -4,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [
+    {
+     "tex": "claim.png",
+     "sheet": 0,
+     "u": 0.72,
+     "v": 0.84,
+     "w": 0.42,
+     "t": 1.0
+    }
+   ],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
+   "id": "pages",
+   "a": 17.3333,
+   "b": 20.9667
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s04.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": -1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": -0.06,
+     "z": -0.1,
+     "d": 2.5,
+     "tilt": 30,
+     "az": -8,
+     "roll": 0
+    },
+    {
+     "t": 6.400000000000002,
+     "x": 0,
+     "z": 0.12,
+     "d": 2.1,
+     "tilt": 22,
+     "az": 4,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "SUMMARY CARD BY MAPWISE, NOT AN ORIGINAL PAGE",
+   "texts": [
+    {
+     "s": "FULL STORY",
+     "sub": "on Mapwise",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.12,
+     "ty": 0.12,
+     "align": "center",
+     "color": "#ffc24a",
+     "subsize": 46,
+     "tk": 0.85,
+     "t": [
+      4.200000000000002,
+      7.400000000000002
+     ]
+    }
+   ],
+   "id": "diary",
+   "a": 20.9667,
+   "b": 27.3667
+  }
+ ]
+}

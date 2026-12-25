@@ -1,0 +1,391 @@
+{
+ "fps": 30,
+ "duration": 28.833333333333332,
+ "capY": 0.7,
+ "caps": [
+  {
+   "t0": 0.15,
+   "t1": 0.952,
+   "s": "A POLAR BEAR",
+   "hot": true
+  },
+  {
+   "t0": 0.952,
+   "t1": 1.697,
+   "s": "AND HER CUB",
+   "hot": true
+  },
+  {
+   "t0": 1.697,
+   "t1": 2.786,
+   "s": "ARE RIGHT\nOUTSIDE",
+   "hot": false
+  },
+  {
+   "t0": 2.786,
+   "t1": 3.474,
+   "s": "THIS CAMP",
+   "hot": false
+  },
+  {
+   "t0": 3.917,
+   "t1": 4.768,
+   "s": "AND THE WOMAN",
+   "hot": false
+  },
+  {
+   "t0": 4.768,
+   "t1": 5.958,
+   "s": "INSIDE IS\nTERRIFIED",
+   "hot": false
+  },
+  {
+   "t0": 5.958,
+   "t1": 6.582,
+   "s": "OF BEARS",
+   "hot": false
+  },
+  {
+   "t0": 7.167,
+   "t1": 7.8,
+   "s": "HER NAME",
+   "hot": false
+  },
+  {
+   "t0": 7.8,
+   "t1": 9.002,
+   "s": "IS ADA\nBLACKJACK.",
+   "hot": false
+  },
+  {
+   "t0": 9.002,
+   "t1": 10.078,
+   "s": "SHE IS STRANDED",
+   "hot": false
+  },
+  {
+   "t0": 10.078,
+   "t1": 11.47,
+   "s": "ON AN ARCTIC\nISLAND.",
+   "hot": false
+  },
+  {
+   "t0": 11.72,
+   "t1": 13.012,
+   "s": "THE MAN SHE\nWAS CARING",
+   "hot": false
+  },
+  {
+   "t0": 13.012,
+   "t1": 14.088,
+   "s": "FOR HAS\nJUST DIED.",
+   "hot": false
+  },
+  {
+   "t0": 14.7,
+   "t1": 15.91,
+   "s": "SHE NEVER\nCAME HERE",
+   "hot": false
+  },
+  {
+   "t0": 15.91,
+   "t1": 16.486,
+   "s": "TO HUNT",
+   "hot": false
+  },
+  {
+   "t0": 16.486,
+   "t1": 17.465,
+   "s": "SHE CAME TO SEW",
+   "hot": false
+  },
+  {
+   "t0": 17.465,
+   "t1": 18.099,
+   "s": "AND COOK",
+   "hot": false
+  },
+  {
+   "t0": 18.65,
+   "t1": 19.769,
+   "s": "BUT SHE\nTAUGHT HERSELF",
+   "hot": false
+  },
+  {
+   "t0": 19.769,
+   "t1": 20.282,
+   "s": "TO SHOOT",
+   "hot": false
+  },
+  {
+   "t0": 21.033,
+   "t1": 22.602,
+   "s": "SO SHE RAISES\nTHE RIFLE",
+   "hot": false
+  },
+  {
+   "t0": 22.602,
+   "t1": 23.606,
+   "s": "AND FIRES OVER",
+   "hot": false
+  },
+  {
+   "t0": 23.606,
+   "t1": 24.485,
+   "s": "THEIR HEADS",
+   "hot": false
+  },
+  {
+   "t0": 24.785,
+   "t1": 25.591,
+   "s": "WOULD SHE EVER",
+   "hot": false
+  },
+  {
+   "t0": 25.591,
+   "t1": 26.347,
+   "s": "MAKE IT HOME?",
+   "hot": false
+  }
+ ],
+ "subs": [
+  {
+   "t0": 0.15,
+   "t1": 3.574,
+   "en": "A polar bear and her cub are right outside this camp.",
+   "id": "Induk beruang kutub dan anaknya tepat di luar perkemahan ini."
+  },
+  {
+   "t0": 3.917,
+   "t1": 6.682,
+   "en": "And the woman inside is terrified of bears.",
+   "id": "Dan perempuan di dalamnya sangat takut pada beruang."
+  },
+  {
+   "t0": 7.167,
+   "t1": 11.57,
+   "en": "Her name is Ada Blackjack. She is stranded on an Arctic island.",
+   "id": "Namanya Ada Blackjack. Ia terjebak di sebuah pulau Arktik."
+  },
+  {
+   "t0": 11.72,
+   "t1": 14.188,
+   "en": "The man she was caring for has just died.",
+   "id": "Pria yang ia rawat baru saja meninggal."
+  },
+  {
+   "t0": 14.7,
+   "t1": 18.199,
+   "en": "She never came here to hunt. She came to sew and cook.",
+   "id": "Ia tidak datang untuk berburu. Ia datang untuk menjahit dan memasak."
+  },
+  {
+   "t0": 18.65,
+   "t1": 20.382,
+   "en": "But she taught herself to shoot.",
+   "id": "Tapi ia belajar sendiri menembak."
+  },
+  {
+   "t0": 21.033,
+   "t1": 24.585,
+   "en": "So she raises the rifle and fires over their heads.",
+   "id": "Lalu ia mengangkat senapan dan menembak ke atas kepala mereka."
+  },
+  {
+   "t0": 24.785,
+   "t1": 26.447,
+   "en": "Would she ever make it home?",
+   "id": "Apakah ia akan bisa pulang?"
+  }
+ ],
+ "shots": [
+  {
+   "type": "frames",
+   "dir": "L005_s38_v",
+   "count": 120,
+   "fps": 30,
+   "from": 0,
+   "badge": "3D RECONSTRUCTION",
+   "xf": 0,
+   "id": "bear",
+   "a": 0.0,
+   "b": 3.7667
+  },
+  {
+   "type": "frames",
+   "dir": "L005_s03_v",
+   "count": 105,
+   "fps": 30,
+   "from": 0,
+   "badge": "3D RECONSTRUCTION",
+   "id": "door",
+   "a": 3.7667,
+   "b": 6.9667
+  },
+  {
+   "type": "planet",
+   "cam": [
+    {
+     "t": 0,
+     "lon": -165,
+     "lat": 62,
+     "d": 2.2,
+     "tilt": 0,
+     "az": 0
+    },
+    {
+     "t": 7.5333,
+     "lon": -179.4,
+     "lat": 71.2,
+     "d": 0.9,
+     "tilt": 16,
+     "az": 0
+    }
+   ],
+   "arcs": [],
+   "note": "",
+   "pins": [
+    {
+     "lon": -179.4,
+     "lat": 71.2,
+     "t": 1.8,
+     "label": "Wrangel Island",
+     "sub": "June 1923",
+     "dx": -40,
+     "dy": -110,
+     "size": 52,
+     "subsize": 36
+    }
+   ],
+   "id": "map",
+   "a": 6.9667,
+   "b": 14.5
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s09.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": 1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 0.06,
+     "z": -0.1,
+     "d": 2.5,
+     "tilt": 30,
+     "az": 8,
+     "roll": 0
+    },
+    {
+     "t": 4.0,
+     "x": 0,
+     "z": 0.12,
+     "d": 2.1,
+     "tilt": 22,
+     "az": -4,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "SUMMARY CARD, NOT THE ORIGINAL NOTICE",
+   "id": "sew",
+   "a": 14.5,
+   "b": 18.5
+  },
+  {
+   "type": "frames",
+   "dir": "L005_s30_v",
+   "count": 75,
+   "fps": 30,
+   "from": 0,
+   "badge": "3D RECONSTRUCTION",
+   "id": "aim",
+   "a": 18.5,
+   "b": 20.8333
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s38.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": -1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": -0.06,
+     "z": -0.1,
+     "d": 2.5,
+     "tilt": 30,
+     "az": -8,
+     "roll": 0
+    },
+    {
+     "t": 8.0,
+     "x": 0,
+     "z": 0.12,
+     "d": 2.1,
+     "tilt": 22,
+     "az": 4,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [
+    {
+     "tex": "verified.png",
+     "sheet": 0,
+     "u": 0.72,
+     "v": 0.84,
+     "w": 0.42,
+     "t": 0.6
+    }
+   ],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "QUOTED FROM ADA BLACKJACK'S DIARY, DARTMOUTH COLLEGE LIBRARY",
+   "texts": [
+    {
+     "s": "FULL STORY",
+     "sub": "on Mapwise",
+     "size": 120,
+     "x": 0.5,
+     "y": 0.12,
+     "ty": 0.12,
+     "align": "center",
+     "color": "#ffc24a",
+     "subsize": 46,
+     "tk": 0.85,
+     "t": [
+      5.8,
+      9.0
+     ]
+    }
+   ],
+   "id": "diary",
+   "a": 20.8333,
+   "b": 28.8333
+  }
+ ]
+}

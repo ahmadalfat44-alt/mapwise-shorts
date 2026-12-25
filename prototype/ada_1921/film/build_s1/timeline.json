@@ -1,0 +1,108 @@
+{
+ "fps": 30,
+ "duration": 28.833333333333332,
+ "shots": [
+  {
+   "id": "bear",
+   "a": 0.0,
+   "b": 3.7667,
+   "chapter": null
+  },
+  {
+   "id": "door",
+   "a": 3.7667,
+   "b": 6.9667,
+   "chapter": null
+  },
+  {
+   "id": "map",
+   "a": 6.9667,
+   "b": 14.5,
+   "chapter": null
+  },
+  {
+   "id": "sew",
+   "a": 14.5,
+   "b": 18.5,
+   "chapter": null
+  },
+  {
+   "id": "aim",
+   "a": 18.5,
+   "b": 20.8333,
+   "chapter": null
+  },
+  {
+   "id": "diary",
+   "a": 20.8333,
+   "b": 28.8333,
+   "chapter": null
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "shot": "bear",
+   "t": 0.15,
+   "d": 3.324,
+   "en": "A polar bear and her cub are right outside this camp.",
+   "id": "Induk beruang kutub dan anaknya tepat di luar perkemahan ini."
+  },
+  {
+   "n": 1,
+   "shot": "door",
+   "t": 3.917,
+   "d": 2.665,
+   "en": "And the woman inside is terrified of bears.",
+   "id": "Dan perempuan di dalamnya sangat takut pada beruang."
+  },
+  {
+   "n": 2,
+   "shot": "map",
+   "t": 7.167,
+   "d": 4.303,
+   "en": "Her name is Ada Blackjack. She is stranded on an Arctic island.",
+   "id": "Namanya Ada Blackjack. Ia terjebak di sebuah pulau Arktik."
+  },
+  {
+   "n": 3,
+   "shot": "map",
+   "t": 11.72,
+   "d": 2.368,
+   "en": "The man she was caring for has just died.",
+   "id": "Pria yang ia rawat baru saja meninggal."
+  },
+  {
+   "n": 4,
+   "shot": "sew",
+   "t": 14.7,
+   "d": 3.399,
+   "en": "She never came here to hunt. She came to sew and cook.",
+   "id": "Ia tidak datang untuk berburu. Ia datang untuk menjahit dan memasak."
+  },
+  {
+   "n": 5,
+   "shot": "aim",
+   "t": 18.65,
+   "d": 1.632,
+   "en": "But she taught herself to shoot.",
+   "id": "Tapi ia belajar sendiri menembak."
+  },
+  {
+   "n": 6,
+   "shot": "diary",
+   "t": 21.033,
+   "d": 3.452,
+   "en": "So she raises the rifle and fires over their heads.",
+   "id": "Lalu ia mengangkat senapan dan menembak ke atas kepala mereka."
+  },
+  {
+   "n": 7,
+   "shot": "diary",
+   "t": 24.785,
+   "d": 1.562,
+   "en": "Would she ever make it home?",
+   "id": "Apakah ia akan bisa pulang?"
+  }
+ ]
+}

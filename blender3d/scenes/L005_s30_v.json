@@ -1,0 +1,60 @@
+{
+ "id": "L005_s30_v",
+ "template": "arctic",
+ "scene": "camp",
+ "duration": 2.5,
+ "samples": 14,
+ "note": "3D reconstruction. People, animals and places are illustrative.",
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "sun": {
+  "azimuth": -35,
+  "elevation": 9
+ },
+ "camera": [
+  {
+   "t": 0,
+   "x": -4.2,
+   "y": -0.3,
+   "z": 1.6,
+   "tx": 0.3,
+   "ty": 0.55,
+   "tz": 1.15
+  },
+  {
+   "t": 2.5,
+   "x": -3.4,
+   "y": -0.05,
+   "z": 1.5,
+   "tx": 0.3,
+   "ty": 0.55,
+   "tz": 1.2
+  }
+ ],
+ "items": [
+  {
+   "kind": "person",
+   "at": [
+    0,
+    0
+   ],
+   "heading": 30,
+   "action": "aim"
+  },
+  {
+   "kind": "tent",
+   "at": [
+    -9,
+    7
+   ],
+   "heading": 140
+  }
+ ],
+ "fstop": 3.5,
+ "lens": 38,
+ "size": [
+  1080,
+  1920
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "L005_s38_v",
+ "template": "arctic",
+ "scene": "camp",
+ "duration": 4.0,
+ "samples": 14,
+ "note": "3D reconstruction. People, animals and places are illustrative.",
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "sun": {
+  "azimuth": -60,
+  "elevation": 7
+ },
+ "camera": [
+  {
+   "t": 0,
+   "x": 5.8,
+   "y": -12.6,
+   "z": 1.5,
+   "tx": -2.0,
+   "ty": 0.4,
+   "tz": 0.8
+  },
+  {
+   "t": 4.0,
+   "x": 4.6,
+   "y": -10.6,
+   "z": 1.4,
+   "tx": -1.7,
+   "ty": 0.3,
+   "tz": 0.8
+  }
+ ],
+ "items": [
+  {
+   "kind": "bear",
+   "at": [
+    -1,
+    0
+   ],
+   "heading": 100,
+   "walk": 0.35
+  },
+  {
+   "kind": "cub",
+   "at": [
+    -3.4,
+    0.9
+   ],
+   "heading": 100,
+   "walk": 0.55
+  },
+  {
+   "kind": "tent",
+   "at": [
+    14,
+    30
+   ],
+   "heading": 200
+  },
+  {
+   "kind": "tracks",
+   "from": [
+    -14,
+    2.4
+   ],
+   "to": [
+    -4,
+    0.9
+   ]
+  }
+ ],
+ "lens": 40,
+ "size": [
+  1080,
+  1920
+ ]
+}

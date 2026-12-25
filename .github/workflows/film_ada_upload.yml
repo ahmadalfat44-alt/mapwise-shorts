@@ -40,7 +40,7 @@ jobs:
           TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
         run: |
-          mode=$(jq -r .mode ops/ada_publish.json); case "$mode" in qc|upload) ;; *) exit 1;; esac
+          mode=$(jq -r .mode ops/ada_publish.json); case "$mode" in qc|upload) ;; diag) exec python prototype/ada_1921/film/diag_wer.py;; *) exit 1;; esac
           git fetch -q origin main "$GITHUB_REF_NAME"
           for r in origin/main "origin/$GITHUB_REF_NAME"; do
             if git cat-file -e "$r:publish/queue/$ID.uploaded.json" 2>/dev/null; then echo "sudah pernah diupload"; exit 1; fi

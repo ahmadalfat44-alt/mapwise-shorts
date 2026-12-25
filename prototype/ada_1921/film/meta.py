@@ -38,7 +38,7 @@ def main():
     title, *rest = (F / "deskripsi.txt").read_text().strip().split("\n")
     body = "\n".join(rest).strip()
     chapters = "\n".join(f"{int(s['a']) // 60}:{int(s['a']) % 60:02} {s['chapter']}" for s in tl["shots"] if s["chapter"])
-    desc = body.replace("\nSources:", f"\nCHAPTERS\n{chapters}\n\nSources:", 1) + "\n\n#history #arctic #mystery #documentary"
+    desc = f"{body}\n\nCHAPTERS\n{chapters}\n\n#history #arctic #mystery #documentary"   # bab sesudah Sources: cek fakta membaca bagian sebelumnya
     meta = dict(id=ID, title=title, description=desc, hashtags=["#history", "#arctic", "#mystery", "#documentary"],
                 tags=["Ada Blackjack", "Wrangel Island", "Arctic survival", "true story", "history mystery", "Stefansson", "documentary"],
                 pillar="mystery", format="long",

@@ -74,3 +74,13 @@ def add(mix: np.ndarray, voice: np.ndarray, sr: int, below_db: float = 13.0) -> 
     if not ref or not have:
         return mix
     return mix + m * (ref * 10 ** (-below_db / 20) / have)
+
+
+def with_music(wav: str, out: str) -> str:
+    """Kompres narasi + efek dulu, baru tambahkan musik. Hasilnya dinormalisasi TANPA kompresor lagi (comp=False)."""
+    import soundfile as sf
+    from . import render
+    render.compress(wav, out)
+    x, sr = sf.read(out, dtype="float32")
+    sf.write(out, add(x, x, sr), sr, subtype="FLOAT")
+    return out

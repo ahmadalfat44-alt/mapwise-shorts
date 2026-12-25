@@ -2,6 +2,7 @@
 
     python -m mapwise.build D:\\ShortsFactory\\scripts\\approved\\0001_greenland.yaml [--voice af_heart] [--encoder qsv|x264]
 """
+from pathlib import Path
 import argparse
 import json
 import os
@@ -219,9 +220,9 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     if use_motion:   # whoosh di setiap pergantian scene, dicampur sebelum normalisasi loudness
         mix_wav = work / "mix.wav"
         mixed = motion.mix_sfx(voice_track, sr, [f0 / FPS for f0 in starts[1:]])
-        if spec.get("music"):
-            mixed = music.add(mixed, voice_track, sr)
         sf.write(str(mix_wav), mixed, sr, subtype="PCM_16")
+        if spec.get("music"):
+            mix_wav = Path(music.with_music(str(mix_wav), str(work / "mix_music.wav")))
     log.info("total durasi: %.2f dtk (%d frame)", total_frames / FPS, total_frames)
 
     chapters = [{"start_sec": round(f0 / FPS, 2), "start": fmt_ts(f0 / FPS), "title": sc["chapter"]}
@@ -308,7 +309,7 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     t = time.perf_counter()
     RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
     out = RENDERS_DRAFT / f"{vid}.mp4"
-    enc = render.encode(str(lst), str(mix_wav), str(out), encoder=encoder,
+    enc = render.encode(str(lst), str(mix_wav), str(out), encoder=encoder, comp=not spec.get("music"),
                         motion_plan=(plan, sum(x[1] for x in plan)) if use_motion else None)
     timings["encode"] = time.perf_counter() - t
     log.info("encode: %s -> %s", enc["encoder"], out)
@@ -381,15 +382,16 @@ def _build_anim(spec, vid, voice, scenes, fs, fx, whisper, speech, starts, durs,
             for st in sc["visual"].get("steps", []) if st.get("do") in ("count", "pin", "year", "card")]
     mix_wav = work / "mix.wav"
     mixed = anim.mix_events(voice_track, sr, cut_secs, pops)
-    if spec.get("music"):
-        mixed = music.add(mixed, voice_track, sr)
     sf.write(str(mix_wav), mixed, sr, subtype="PCM_16")
+    comp = not spec.get("music")
+    if not comp:   # musik dicampur sesudah kompresor narasi
+        mix_wav = Path(music.with_music(str(mix_wav), str(work / "mix_music.wav")))
     mon.mark("encode")
     t = time.perf_counter()
     RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
     out = RENDERS_DRAFT / f"{vid}.mp4"
-    m = render.fit_gain(str(mix_wav))
-    af = render.chain(m["gain_db"])
+    m = render.fit_gain(str(mix_wav), comp)
+    af = render.chain(m["gain_db"], comp)
     anim.mux(video_only, mix_wav, out, af)
     enc = {"encoder": "x264", "loudness_pre": m, "gain_db": m["gain_db"], "audio_chain": af, "fallback_used": False,
            "anim": True}

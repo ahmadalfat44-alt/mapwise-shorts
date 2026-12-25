@@ -73,6 +73,15 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: Where are the rafts?
+- narration: Her holds were lined with cork, so she was very hard to sink.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_engine_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Lined with cork
 - narration: So why would anyone leave a boat that did not sink?
   visual:
     type: footage
@@ -91,5 +100,6 @@ lang_id:
   - Tapi {aboard} orang di atasnya sudah hilang.
   - Lampunya dalam posisi menyala. Radionya disetel untuk keadaan darurat.
   - Rakit penyelamat dan sekoci kecil tidak ada.
+  - Ruang muatnya dilapisi gabus, jadi kapal ini sangat sulit tenggelam.
   - Jadi kenapa orang meninggalkan kapal yang tidak tenggelam?
 motion: true

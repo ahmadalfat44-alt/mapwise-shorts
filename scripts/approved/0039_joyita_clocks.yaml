@@ -31,6 +31,11 @@ facts:
     source: wikipedia
     url: https://en.wikipedia.org/wiki/MV_Joyita
     phrase: 2 miles (3.2 km)
+  - key: cargo_t
+    value: 4
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: four tons of cargo were also missing
 description: 'Stopped clocks, mattresses on an engine and a broken radio cable: clues found on the Joyita in {voyage_year}.
   The full story is on our channel.'
 sources:
@@ -78,6 +83,15 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: Who could hear?
+- narration: About {cargo_t} tons of cargo were also missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_rafts_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Missing cargo
 - narration: It was {voyage_year}. What happened on board that night?
   visual:
     type: footage
@@ -96,5 +110,6 @@ lang_id:
   - Matras ditumpuk menutupi salah satu mesin.
   - Tas dokter di dek berisi perban bekas.
   - Kabel radionya putus, jadi panggilan hanya sampai sekitar {range_km} kilometer.
+  - Sekitar {cargo_t} ton muatan juga hilang.
   - Saat itu tahun {voyage_year}. Apa yang terjadi di kapal malam itu?
 motion: true

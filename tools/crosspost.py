@@ -32,7 +32,7 @@ import subprocess
 import sys
 import time
 import zipfile
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -84,6 +84,7 @@ def load_cfg() -> dict:
         "max_per_run": int(c.get("max_per_run", 2)),
         "since": str(c.get("since") or ""),
         "require_footage": bool(c.get("require_footage", False)),
+        "daily_fill": bool(c.get("daily_fill", False)),
     }
 
 
@@ -157,6 +158,26 @@ def candidates(cfg: dict, only_id: str, platforms: list[str], check_youtube: boo
         if status.get(vid) != "public":
             print(f"lewati {vid}: status YouTube {status.get(vid, 'tidak ditemukan')}")
     return [v for v in ups if status.get(v) == "public"]
+
+
+def sent_today() -> bool:
+    """Sudah ada draf/tayang TikTok hari ini (hari WIB)?"""
+    wib = timezone(timedelta(hours=7))
+    today = datetime.now(wib).date()
+    for p in RECORDS.glob("*.json"):
+        t = json.loads(p.read_text(encoding="utf-8")).get("tiktok") or {}
+        if t.get("status") in ("inbox", "published") and datetime.fromisoformat(t["at"]).astimezone(wib).date() == today:
+            return True
+    return False
+
+
+def old_candidates(cfg: dict, platforms: list[str], check_youtube: bool = True) -> list[str]:
+    """Pengisi hari tanpa Short baru: Short lama yang masih publik, views tertinggi dulu (repost_priority.json)."""
+    old = candidates({**cfg, "require_footage": False, "since": ""}, "", platforms, check_youtube)
+    f = ROOT / "publish" / "repost_priority.json"
+    order = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+    rank = {v: i for i, v in enumerate(order)}
+    return sorted((v for v in old if not uses_footage(v)), key=lambda v: rank.get(v, len(rank)))
 
 
 # ---------------------------------------------------------------- file video
@@ -505,6 +526,9 @@ def main() -> int:
             return 0
     yt_ok = (ROOT / "config" / "token.json").exists() or not a.dry_run
     vids = candidates(cfg, a.id, platforms, check_youtube=yt_ok)[: (1 if a.id else cfg["max_per_run"])]
+    if not vids and not a.id and cfg["daily_fill"] and "tiktok" in platforms and not sent_today():
+        platforms = ["tiktok"]
+        vids = old_candidates(cfg, platforms, check_youtube=yt_ok)[:1]
     if not vids:
         say("Tidak ada video publik di YouTube yang belum direpost.")
         return 0

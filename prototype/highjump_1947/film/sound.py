@@ -14,6 +14,26 @@ spec = importlib.util.spec_from_file_location("u2_sound", ROOT / "prototype/u2_1
 S = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(S)
 SR = S.SR
+UNDER = 13          # musik sekian dB di bawah narasi (25 Des: dulu ~21 dB dan nada rendah saja, tak terdengar di HP; sama dengan L005)
+
+
+def up(n, k=1):
+    return n[:-1] + str(int(n[-1]) + k)
+
+
+def score(mus, a, chord, d, vol, cutoff):
+    """Pad satu akor, lapisan satu oktaf di atasnya, dan petikan pelan supaya terdengar di speaker kecil."""
+    mus.put(a - .8, S.pad(CH[chord], d + 2.6, cutoff), vol)
+    mus.put(a - .8, S.pad([up(n) for n in CH[chord][2:]], d + 2.6, 2600), .7 * vol)
+    notes = [up(n) for n in CH[chord][2:]]
+    for i, t in enumerate(np.arange(a, a + d - .1, 1.2)):
+        mus.put(t, S.keys(notes[(0, 1, 2, 1)[i % 4]], 3.0), .22 * vol, .3 * (-1) ** i)
+
+
+def level(mus, voice_rms=.13, under=UNDER):
+    """Samakan kekerasan musik (di atas 200 Hz, rata-rata kedua kanal) terhadap narasi."""
+    hi = S.filt(mus.x.mean(0), "high", 200)
+    mus.x *= voice_rms * 10 ** (-under / 20) / np.sqrt(np.mean(hi[np.abs(hi) > 1e-5] ** 2))
 CH = {"Am": ["A1", "E2", "A2", "C3", "E3"], "F": ["F1", "C2", "A2", "C3", "F3"], "Dm": ["D1", "D2", "A2", "D3", "F3"], "E": ["E1", "B1", "E2", "G#2", "B2"], "C": ["C2", "G2", "C3", "E3", "G3"],
       "G": ["G1", "D2", "G2", "B2", "D3"], "x": ["D1", "D#2", "A2", "D3", "D#3"]}
 
@@ -28,7 +48,7 @@ def main():
         n = max(1, round((b - a) / step))
         d = (b - a) / n
         for i in range(n):
-            mus.put(a + i * d - .8, S.pad(CH[chords.split()[i % len(chords.split())]], d + 2.6, cutoff), vol)
+            score(mus, a + i * d, chords.split()[i % len(chords.split())], d, vol, cutoff)
 
     def motif(a, seq, gap, v=.05):
         for i, n in enumerate(seq.split()):
@@ -109,7 +129,8 @@ def main():
             big = x.get("size", 60) >= 90
             fx.put(v["a"] + x["t"][0], S.boom(2.5) if big else S.beat(), .26 if big else .15)
 
-    bed = mus.x + amb.x + fx.x + .30 * S.reverb(fx.x + .55 * mus.x)
+    level(mus)
+    bed = amb.x + fx.x + .30 * S.reverb(fx.x)          # angin dan efek: sama seperti versi yang sudah disetujui
     voice, duck = np.zeros(bed.shape[1], np.float32), np.ones(bed.shape[1], np.float32)
     grid = np.arange(bed.shape[1]) / SR
     for ln in T["lines"]:
@@ -120,7 +141,8 @@ def main():
         voice[a:a + len(x)] += x
         i, j = max(0, a - SR // 3), min(len(duck), a + len(x) + int(.6 * SR))
         duck[i:j] = np.minimum(duck[i:j], np.interp(grid[i:j], [ln["t"] - .28, ln["t"], ln["t"] + len(x) / SR, ln["t"] + len(x) / SR + .55], [1, .36, .36, 1]))
-    bed *= .7 * duck * np.interp(grid, [0, .6, dur - 1.8, dur], [0, 1, 1, 0]).astype(np.float32)
+    fade = np.interp(grid, [0, .6, dur - 1.8, dur], [0, 1, 1, 0]).astype(np.float32)
+    bed = (.7 * duck * bed + (1 - .3 * (1 - duck) / .64) * mus.x) * fade      # musik hanya diturunkan ke 0,7 saat narasi
     v2 = np.stack([voice, voice])
     mix = np.tanh((bed + v2 + .045 * S.reverb(v2, 1.1)) * 1.1) / 1.1
     sf.write(OUT / "mix.wav", mix.T, SR, subtype="PCM_24")

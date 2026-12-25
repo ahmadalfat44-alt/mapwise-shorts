@@ -104,7 +104,7 @@ def mix(name, out, F, L):
     dur, A = F["duration"], {s["id"]: s for s in F["shots"]}
     mus, fx, amb = M.Track(dur), M.Track(dur), M.Track(dur)
     for i, c in enumerate(("Am", "F", "Dm", "E")):
-        mus.put(i * dur / 4 - .6, M.pad(sound.CH[c], dur / 4 + 2, 950, 1.0, 1.6), .115)
+        sound.score(mus, i * dur / 4, c, dur / 4, .115, 950)
     last, t = F["shots"][-1], .3
     while t < last["a"] - .3:
         k = t / last["a"]
@@ -126,7 +126,8 @@ def mix(name, out, F, L):
     else:
         for at in (0, 2.4, 4.9):
             fx.put(A["argus"]["a"] + at, M.boom(4), .36)
-    bed = mus.x + amb.x + fx.x + .3 * M.reverb(fx.x + .5 * mus.x, 2.2)
+    sound.level(mus)
+    bed = amb.x + fx.x + .3 * M.reverb(fx.x, 2.2)
     v, duck, grid = np.zeros(bed.shape[1], np.float32), np.ones(bed.shape[1], np.float32), np.arange(bed.shape[1]) / M.SR
     for x in L:
         w, sr = sf.read(out / "voice" / f"{x['n']:03d}.wav", dtype="float32")
@@ -135,7 +136,7 @@ def mix(name, out, F, L):
         a = int(x["t"] * M.SR)
         v[a:a + len(w)] += w
         duck = np.minimum(duck, np.interp(grid, [x["t"] - .2, x["t"], x["t"] + x["d"], x["t"] + x["d"] + .4], [1, .5, .5, 1])).astype(np.float32)
-    bed *= .8 * duck * np.interp(grid, [0, .1, dur - .5, dur], [0, 1, 1, 0]).astype(np.float32)
+    bed = (.8 * duck * bed + (1 - .25 * (1 - duck) / .5) * mus.x) * np.interp(grid, [0, .1, dur - .5, dur], [0, 1, 1, 0]).astype(np.float32)
     sf.write(out / "mix.wav", (np.tanh((bed + v) * 1.1) / 1.1).T, M.SR, subtype="PCM_24")
 
 

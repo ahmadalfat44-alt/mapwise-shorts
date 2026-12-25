@@ -32,7 +32,10 @@ jobs:
         run: |
           id=${{ matrix.id }}; D=renders/draft; mkdir -p $D
           gh run download "$(jq -r .run ops/film_highjump_qc.json)" -n ${{ matrix.art }} -D /tmp/a
-          mv /tmp/a/$id.mp4 $D/; cp /tmp/a/timeline.json $D/$id.timeline.json
+          # gambar dari render yang disetujui, suara dari build*/audio.m4a (musik dikeraskan 25 Des)
+          B=prototype/highjump_1947/film/build; [ $id = 0036_highjump_13_days ] && B=${B}_s1; [ $id = 0037_highjump_bombs ] && B=${B}_s2
+          ffmpeg -v error -i /tmp/a/$id.mp4 -i $B/audio.m4a -map 0:v -map 1:a -c copy -movflags +faststart $D/$id.mp4
+          cp /tmp/a/timeline.json $D/$id.timeline.json
           cp /tmp/a/hj_en.srt $D/$id.en.srt; cp /tmp/a/hj_id.srt $D/$id.id.srt
           cp /tmp/a/${id}_thumb.jpg $D/ 2>/dev/null || true
           if [ $id = L004_highjump_1947 ]; then python prototype/highjump_1947/film/thumb.py $D/${id}_thumb.jpg; fi
@@ -41,4 +44,4 @@ jobs:
         run: python tools/film_publish.py ${{ matrix.id }} --qc
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: "qc-${{ matrix.id }}", path: "qc/reports/${{ matrix.id }}.*\nrenders/draft/00*.mp4", retention-days: 30, if-no-files-found: ignore}
+        with: {name: "qc-${{ matrix.id }}", path: "qc/reports/${{ matrix.id }}.*\nrenders/draft/*.mp4", retention-days: 30, if-no-files-found: ignore}

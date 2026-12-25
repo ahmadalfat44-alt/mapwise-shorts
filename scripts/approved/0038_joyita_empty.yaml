@@ -3,7 +3,7 @@ id: 0038_joyita_empty
 derived_from: L006_joyita
 title: Still floating. So where did everyone go?
 youtube_title: 'Still floating. So where did everyone go? #mystery #history'
-pillar: mystery
+pillar: borders_records
 music: true
 synthetic_realistic: true
 voice: af_heart
@@ -12,6 +12,7 @@ sources_used:
 - wikipedia
 - own_media
 - inter_font
+- natural_earth
 - kokoro_tts
 facts:
   type: cited_only
@@ -82,6 +83,15 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: Lined with cork
+- narration: The ship's logbook was missing too.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_night_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: No logbook
 - narration: So why would anyone leave a boat that did not sink?
   visual:
     type: footage
@@ -101,5 +111,6 @@ lang_id:
   - Lampunya dalam posisi menyala. Radionya disetel untuk keadaan darurat.
   - Rakit penyelamat dan sekoci kecil tidak ada.
   - Ruang muatnya dilapisi gabus, jadi kapal ini sangat sulit tenggelam.
+  - Buku catatan kapalnya juga hilang.
   - Jadi kenapa orang meninggalkan kapal yang tidak tenggelam?
 motion: true

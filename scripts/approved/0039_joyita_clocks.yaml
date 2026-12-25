@@ -3,7 +3,7 @@ id: 0039_joyita_clocks
 derived_from: L006_joyita
 title: The clocks stopped on an empty boat
 youtube_title: 'The clocks stopped on an empty boat #mystery #history'
-pillar: mystery
+pillar: history_maps
 music: true
 synthetic_realistic: true
 voice: af_heart
@@ -12,6 +12,7 @@ sources_used:
 - wikipedia
 - own_media
 - inter_font
+- natural_earth
 - kokoro_tts
 facts:
   type: cited_only

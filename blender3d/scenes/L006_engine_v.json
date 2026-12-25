@@ -1,0 +1,4 @@
+{"id": "L006_engine_v", "template": "engine", "scene": "leak", "duration": 8, "samples": 14, "note": "3D reconstruction. The vessel, sea and surroundings are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": 0, "elevation": 30}, 
+ "camera": [
+  {"t": 0.0, "x": 1.7, "y": -3.3, "z": 1.9, "tx": -0.6, "ty": 0.5, "tz": 0.35},
+  {"t": 8.0, "x": 0.9, "y": -2.7, "z": 1.5, "tx": -0.8, "ty": 0.5, "tz": 0.3}], "water": [-0.3, 0.24], "size": [1080, 1920], "lens": 24}

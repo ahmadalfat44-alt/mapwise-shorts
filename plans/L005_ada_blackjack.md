@@ -1,6 +1,7 @@
 # Rencana produksi L005: Ada Blackjack, sendirian di Pulau Wrangel
 Status: SIAP PRODUKSI
-Izin tayang: BELUM
+Izin tayang: 2026-12-25   <!-- Alfath: "Boleh tayang", menjawab pertanyaan soal film Ada Blackjack di project chat, 25 Des 08:28 WIB -->
+Jadwal tayang: 2026-12-29T00:00:00Z   <!-- 29 Des 07:00 WIB, slot tim/README.md -->
 Siklus: 2026-12-23
 Riwayat: IDEA 2026-12-23 14:13 WIB -> RESEARCH -> SCRIPT READY -> REVIEW 2026-12-23 -> SIAP PRODUKSI 2026-12-23 14:20 WIB (Alfath: "Gas")
 

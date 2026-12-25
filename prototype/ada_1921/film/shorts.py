@@ -83,11 +83,11 @@ def clip(name, d, badge="3D RECONSTRUCTION", **kw):
 
 def card(sid, d, stamp_at=None, turn=1, **kw):
     _, _, mark, src = CARDS[sid]
-    keys = [(0, .06 * turn, -.1, 2.5, 30, 8 * turn, 0), (d, 0, .12, 2.1, 22, -4 * turn, 0)]
+    keys = [(0, .03 * turn, -.1, 3.05, 30, 7 * turn, 0), (d, 0, .1, 2.65, 22, -3 * turn, 0)]
     stamps = [{"tex": f"{mark}.png", "sheet": 0, "u": .72, "v": .84, "w": .42, "t": round(stamp_at, 2)}] if mark and stamp_at is not None else []
     return {"type": "desk", "sheets": [{"tex": f"{sid}.jpg", "w": 1.2, "x": 0, "z": 0, "rot": 1.6 * turn, "curl": .02}],
             "cam": [dict(zip(("t", "x", "z", "d", "tilt", "az", "roll"), r)) for r in keys], "marks": [], "stamps": stamps,
-            "light": {"follow": 1, "power": 90, "angle": .8}, "src": src, **kw}
+            "light": {"follow": 1, "power": 90, "angle": .8}, "src": kw.pop("source", src), **kw}
 
 
 def end(d):
@@ -95,7 +95,7 @@ def end(d):
 
 
 def claim(a, b, sub):
-    return {"s": "CLAIM", "t": [a, b], "size": 92, "color": RED, "bar": RED, "sub": sub, "x": .5, "y": .16, "ty": .16, "align": "center"}
+    return {"s": "CLAIM", "t": [a, b], "size": 140, "subsize": 52, "color": RED, "bar": RED, "sub": sub, "x": .5, "y": .16, "ty": .16, "align": "center"}
 
 
 def visuals(name, d, ln):
@@ -105,7 +105,7 @@ def visuals(name, d, ln):
                 "map": {"type": "planet", "cam": [dict(zip(("t", "lon", "lat", "d", "tilt", "az"), r)) for r in keys], "arcs": [], "note": "",
                         "pins": [{"lon": -179.4, "lat": 71.2, "t": round(ln["map"][0] + 1.6, 2), "label": "Wrangel Island", "sub": "June 1923", "dx": -40, "dy": -110, "size": 52, "subsize": 36}]},
                 "sew": card("s09", d["sew"]), "aim": clip("L005_s30_v", d["aim"]),
-                "diary": card("s38", d["diary"], .6, -1, texts=[end(d["diary"])])}
+                "diary": card("s38", d["diary"], .6, -1, source="ADA'S DIARY, DARTMOUTH COLLEGE", texts=[end(d["diary"])])}
     return {"papers": clip("L005_s01_v", d["papers"], xf=0, texts=[claim(1.0, d["papers"], "She let a man die")]),
             "accuser": card("s43", d["accuser"], 1.4), "gun": card("s44", d["gun"], 2.0, -1), "pages": card("s45", d["pages"], 1.0),
             "diary": card("s04", d["diary"], None, -1, texts=[end(d["diary"])])}

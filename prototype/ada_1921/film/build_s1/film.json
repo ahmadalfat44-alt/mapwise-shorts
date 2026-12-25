@@ -276,20 +276,20 @@
    "cam": [
     {
      "t": 0,
-     "x": 0.06,
+     "x": 0.03,
      "z": -0.1,
-     "d": 2.5,
+     "d": 3.05,
      "tilt": 30,
-     "az": 8,
+     "az": 7,
      "roll": 0
     },
     {
      "t": 4.0,
      "x": 0,
-     "z": 0.12,
-     "d": 2.1,
+     "z": 0.1,
+     "d": 2.65,
      "tilt": 22,
-     "az": -4,
+     "az": -3,
      "roll": 0
     }
    ],
@@ -331,20 +331,20 @@
    "cam": [
     {
      "t": 0,
-     "x": -0.06,
+     "x": -0.03,
      "z": -0.1,
-     "d": 2.5,
+     "d": 3.05,
      "tilt": 30,
-     "az": -8,
+     "az": -7,
      "roll": 0
     },
     {
      "t": 8.0,
      "x": 0,
-     "z": 0.12,
-     "d": 2.1,
+     "z": 0.1,
+     "d": 2.65,
      "tilt": 22,
-     "az": 4,
+     "az": 3,
      "roll": 0
     }
    ],
@@ -364,7 +364,7 @@
     "power": 90,
     "angle": 0.8
    },
-   "src": "QUOTED FROM ADA BLACKJACK'S DIARY, DARTMOUTH COLLEGE LIBRARY",
+   "src": "ADA'S DIARY, DARTMOUTH COLLEGE",
    "texts": [
     {
      "s": "FULL STORY",

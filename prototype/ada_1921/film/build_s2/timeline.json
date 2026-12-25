@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 27.333333333333332,
+ "duration": 27.366666666666667,
  "shots": [
   {
    "id": "papers",
@@ -11,25 +11,25 @@
   {
    "id": "accuser",
    "a": 5.4,
-   "b": 9.6667,
+   "b": 9.7,
    "chapter": null
   },
   {
    "id": "gun",
-   "a": 9.6667,
-   "b": 17.3,
+   "a": 9.7,
+   "b": 17.3333,
    "chapter": null
   },
   {
    "id": "pages",
-   "a": 17.3,
-   "b": 20.9333,
+   "a": 17.3333,
+   "b": 20.9667,
    "chapter": null
   },
   {
    "id": "diary",
-   "a": 20.9333,
-   "b": 27.3333,
+   "a": 20.9667,
+   "b": 27.3667,
    "chapter": null
   }
  ],
@@ -46,14 +46,14 @@
    "n": 1,
    "shot": "accuser",
    "t": 5.6,
-   "d": 3.581,
+   "d": 3.587,
    "en": "The accuser was Harold Noice, the man who rescued her.",
    "id": "Penuduhnya Harold Noice, orang yang menyelamatkannya."
   },
   {
    "n": 2,
    "shot": "gun",
-   "t": 9.867,
+   "t": 9.9,
    "d": 3.67,
    "en": "He claimed she could shoot, but did not hunt to save Lorne Knight.",
    "id": "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight."
@@ -61,7 +61,7 @@
   {
    "n": 3,
    "shot": "gun",
-   "t": 13.786,
+   "t": 13.82,
    "d": 3.029,
    "en": "He called her healthy, while Knight was terribly thin.",
    "id": "Ia menyebut Ada sehat, sementara Knight sangat kurus."
@@ -69,7 +69,7 @@
   {
    "n": 4,
    "shot": "pages",
-   "t": 17.5,
+   "t": 17.533,
    "d": 2.939,
    "en": "And he said she tore pages from the man's diary.",
    "id": "Dan katanya, Ada merobek halaman dari buku harian pria itu."
@@ -77,7 +77,7 @@
   {
    "n": 5,
    "shot": "diary",
-   "t": 21.133,
+   "t": 21.167,
    "d": 2.092,
    "en": "But Ada kept a diary of her own.",
    "id": "Tapi Ada punya buku harian sendiri."
@@ -85,7 +85,7 @@
   {
    "n": 6,
    "shot": "diary",
-   "t": 23.525,
+   "t": 23.559,
    "d": 1.311,
    "en": "So what did it say?",
    "id": "Jadi apa isinya?"

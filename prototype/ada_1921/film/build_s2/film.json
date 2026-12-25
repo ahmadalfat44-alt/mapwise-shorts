@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 27.333333333333332,
+ "duration": 27.366666666666667,
  "capY": 0.7,
  "caps": [
   {
@@ -35,103 +35,103 @@
   },
   {
    "t0": 5.6,
-   "t1": 6.389,
+   "t1": 6.39,
    "s": "THE ACCUSER",
    "hot": false
   },
   {
-   "t0": 6.389,
-   "t1": 7.542,
+   "t0": 6.39,
+   "t1": 7.545,
    "s": "WAS HAROLD\nNOICE,",
    "hot": false
   },
   {
-   "t0": 7.542,
-   "t1": 8.331,
+   "t0": 7.545,
+   "t1": 8.336,
    "s": "THE MAN WHO",
    "hot": false
   },
   {
-   "t0": 8.331,
-   "t1": 9.181,
+   "t0": 8.336,
+   "t1": 9.187,
    "s": "RESCUED HER",
    "hot": false
   },
   {
-   "t0": 9.867,
-   "t1": 10.487,
+   "t0": 9.9,
+   "t1": 10.52,
    "s": "HE CLAIMED",
    "hot": true
   },
   {
-   "t0": 10.487,
-   "t1": 11.418,
+   "t0": 10.52,
+   "t1": 11.451,
    "s": "SHE COULD\nSHOOT,",
    "hot": false
   },
   {
-   "t0": 11.418,
-   "t1": 12.348,
+   "t0": 11.451,
+   "t1": 12.381,
    "s": "BUT DID\nNOT HUNT",
    "hot": false
   },
   {
-   "t0": 12.348,
-   "t1": 13.537,
+   "t0": 12.381,
+   "t1": 13.57,
    "s": "TO SAVE\nLORNE KNIGHT.",
    "hot": false
   },
   {
-   "t0": 13.786,
-   "t1": 15.039,
+   "t0": 13.82,
+   "t1": 15.073,
    "s": "HE CALLED\nHER HEALTHY,",
    "hot": false
   },
   {
-   "t0": 15.039,
-   "t1": 15.771,
+   "t0": 15.073,
+   "t1": 15.805,
    "s": "WHILE KNIGHT",
    "hot": false
   },
   {
-   "t0": 15.771,
-   "t1": 16.815,
+   "t0": 15.805,
+   "t1": 16.849,
    "s": "WAS TERRIBLY\nTHIN.",
    "hot": false
   },
   {
-   "t0": 17.5,
-   "t1": 18.768,
+   "t0": 17.533,
+   "t1": 18.801,
    "s": "AND HE SAID\nSHE TORE",
    "hot": true
   },
   {
-   "t0": 18.768,
-   "t1": 20.439,
+   "t0": 18.801,
+   "t1": 20.472,
    "s": "PAGES FROM THE\nMAN'S DIARY.",
    "hot": true
   },
   {
-   "t0": 21.133,
-   "t1": 22.448,
+   "t0": 21.167,
+   "t1": 22.482,
    "s": "BUT ADA\nKEPT A DIARY",
    "hot": true
   },
   {
-   "t0": 22.448,
-   "t1": 23.225,
+   "t0": 22.482,
+   "t1": 23.259,
    "s": "OF HER OWN",
    "hot": false
   },
   {
-   "t0": 23.525,
-   "t1": 24.3,
+   "t0": 23.559,
+   "t1": 24.334,
    "s": "SO WHAT DID",
    "hot": false
   },
   {
-   "t0": 24.3,
-   "t1": 24.836,
+   "t0": 24.334,
+   "t1": 24.87,
    "s": "IT SAY?",
    "hot": false
   }
@@ -151,43 +151,43 @@
   },
   {
    "t0": 5.6,
-   "t1": 9.281,
+   "t1": 9.287,
    "en": "The accuser was Harold Noice, the man who rescued her.",
    "id": "Penuduhnya Harold Noice, orang yang menyelamatkannya."
   },
   {
-   "t0": 9.867,
-   "t1": 11.391,
+   "t0": 9.9,
+   "t1": 11.424,
    "en": "He claimed she could shoot,",
    "id": "Ia menuduh Ada bisa menembak, tapi tidak"
   },
   {
-   "t0": 11.391,
-   "t1": 13.637,
+   "t0": 11.424,
+   "t1": 13.67,
    "en": "but did not hunt to save Lorne Knight.",
    "id": "berburu untuk menyelamatkan Lorne Knight."
   },
   {
-   "t0": 13.786,
-   "t1": 16.915,
+   "t0": 13.82,
+   "t1": 16.949,
    "en": "He called her healthy, while Knight was terribly thin.",
    "id": "Ia menyebut Ada sehat, sementara Knight sangat kurus."
   },
   {
-   "t0": 17.5,
-   "t1": 20.539,
+   "t0": 17.533,
+   "t1": 20.572,
    "en": "And he said she tore pages from the man's diary.",
    "id": "Dan katanya, Ada merobek halaman dari buku harian pria itu."
   },
   {
-   "t0": 21.133,
-   "t1": 23.325,
+   "t0": 21.167,
+   "t1": 23.359,
    "en": "But Ada kept a diary of her own.",
    "id": "Tapi Ada punya buku harian sendiri."
   },
   {
-   "t0": 23.525,
-   "t1": 24.936,
+   "t0": 23.559,
+   "t1": 24.97,
    "en": "So what did it say?",
    "id": "Jadi apa isinya?"
   }
@@ -208,7 +208,8 @@
       1.0,
       5.4
      ],
-     "size": 92,
+     "size": 140,
+     "subsize": 52,
      "color": "#ff5a43",
      "bar": "#ff5a43",
      "sub": "She let a man die",
@@ -237,20 +238,20 @@
    "cam": [
     {
      "t": 0,
-     "x": 0.06,
+     "x": 0.03,
      "z": -0.1,
-     "d": 2.5,
+     "d": 3.05,
      "tilt": 30,
-     "az": 8,
+     "az": 7,
      "roll": 0
     },
     {
-     "t": 4.2667,
+     "t": 4.299999999999999,
      "x": 0,
-     "z": 0.12,
-     "d": 2.1,
+     "z": 0.1,
+     "d": 2.65,
      "tilt": 22,
-     "az": -4,
+     "az": -3,
      "roll": 0
     }
    ],
@@ -273,7 +274,7 @@
    "src": "SUMMARY CARD BY MAPWISE, NOT AN ORIGINAL PAGE",
    "id": "accuser",
    "a": 5.4,
-   "b": 9.6667
+   "b": 9.7
   },
   {
    "type": "desk",
@@ -290,20 +291,20 @@
    "cam": [
     {
      "t": 0,
-     "x": -0.06,
+     "x": -0.03,
      "z": -0.1,
-     "d": 2.5,
+     "d": 3.05,
      "tilt": 30,
-     "az": -8,
+     "az": -7,
      "roll": 0
     },
     {
-     "t": 7.6333,
+     "t": 7.633300000000002,
      "x": 0,
-     "z": 0.12,
-     "d": 2.1,
+     "z": 0.1,
+     "d": 2.65,
      "tilt": 22,
-     "az": 4,
+     "az": 3,
      "roll": 0
     }
    ],
@@ -325,8 +326,8 @@
    },
    "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
    "id": "gun",
-   "a": 9.6667,
-   "b": 17.3
+   "a": 9.7,
+   "b": 17.3333
   },
   {
    "type": "desk",
@@ -343,20 +344,20 @@
    "cam": [
     {
      "t": 0,
-     "x": 0.06,
+     "x": 0.03,
      "z": -0.1,
-     "d": 2.5,
+     "d": 3.05,
      "tilt": 30,
-     "az": 8,
+     "az": 7,
      "roll": 0
     },
     {
-     "t": 3.6332999999999984,
+     "t": 3.633399999999998,
      "x": 0,
-     "z": 0.12,
-     "d": 2.1,
+     "z": 0.1,
+     "d": 2.65,
      "tilt": 22,
-     "az": -4,
+     "az": -3,
      "roll": 0
     }
    ],
@@ -378,8 +379,8 @@
    },
    "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
    "id": "pages",
-   "a": 17.3,
-   "b": 20.9333
+   "a": 17.3333,
+   "b": 20.9667
   },
   {
    "type": "desk",
@@ -396,20 +397,20 @@
    "cam": [
     {
      "t": 0,
-     "x": -0.06,
+     "x": -0.03,
      "z": -0.1,
-     "d": 2.5,
+     "d": 3.05,
      "tilt": 30,
-     "az": -8,
+     "az": -7,
      "roll": 0
     },
     {
      "t": 6.400000000000002,
      "x": 0,
-     "z": 0.12,
-     "d": 2.1,
+     "z": 0.1,
+     "d": 2.65,
      "tilt": 22,
-     "az": 4,
+     "az": 3,
      "roll": 0
     }
    ],
@@ -440,8 +441,8 @@
     }
    ],
    "id": "diary",
-   "a": 20.9333,
-   "b": 27.3333
+   "a": 20.9667,
+   "b": 27.3667
   }
  ]
 }

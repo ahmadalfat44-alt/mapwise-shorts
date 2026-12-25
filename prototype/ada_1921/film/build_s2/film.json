@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 27.366666666666667,
+ "duration": 33.56666666666667,
  "capY": 0.7,
  "caps": [
   {
@@ -35,103 +35,133 @@
   },
   {
    "t0": 5.6,
-   "t1": 6.39,
+   "t1": 6.388,
    "s": "THE ACCUSER",
    "hot": false
   },
   {
-   "t0": 6.39,
-   "t1": 7.545,
+   "t0": 6.388,
+   "t1": 7.541,
    "s": "WAS HAROLD\nNOICE,",
    "hot": false
   },
   {
-   "t0": 7.545,
-   "t1": 8.336,
+   "t0": 7.541,
+   "t1": 8.329,
    "s": "THE MAN WHO",
    "hot": false
   },
   {
-   "t0": 8.336,
-   "t1": 9.187,
+   "t0": 8.329,
+   "t1": 9.178,
    "s": "RESCUED HER",
    "hot": false
   },
   {
-   "t0": 9.9,
-   "t1": 10.52,
+   "t0": 9.867,
+   "t1": 10.487,
    "s": "HE CLAIMED",
    "hot": true
   },
   {
-   "t0": 10.52,
-   "t1": 11.451,
+   "t0": 10.487,
+   "t1": 11.418,
    "s": "SHE COULD\nSHOOT,",
    "hot": false
   },
   {
-   "t0": 11.451,
-   "t1": 12.381,
+   "t0": 11.418,
+   "t1": 12.348,
    "s": "BUT DID\nNOT HUNT",
    "hot": false
   },
   {
-   "t0": 12.381,
-   "t1": 13.57,
+   "t0": 12.348,
+   "t1": 13.537,
    "s": "TO SAVE\nLORNE KNIGHT.",
    "hot": false
   },
   {
-   "t0": 13.82,
-   "t1": 15.073,
+   "t0": 13.786,
+   "t1": 15.039,
    "s": "HE CALLED\nHER HEALTHY,",
    "hot": false
   },
   {
-   "t0": 15.073,
-   "t1": 15.805,
+   "t0": 15.039,
+   "t1": 15.771,
    "s": "WHILE KNIGHT",
    "hot": false
   },
   {
-   "t0": 15.805,
-   "t1": 16.849,
+   "t0": 15.771,
+   "t1": 16.815,
    "s": "WAS TERRIBLY\nTHIN.",
    "hot": false
   },
   {
-   "t0": 17.533,
-   "t1": 18.801,
+   "t0": 17.5,
+   "t1": 18.768,
    "s": "AND HE SAID\nSHE TORE",
    "hot": true
   },
   {
-   "t0": 18.801,
-   "t1": 20.472,
+   "t0": 18.768,
+   "t1": 20.439,
    "s": "PAGES FROM THE\nMAN'S DIARY.",
    "hot": true
   },
   {
-   "t0": 21.167,
-   "t1": 22.482,
-   "s": "BUT ADA\nKEPT A DIARY",
+   "t0": 21.133,
+   "t1": 22.418,
+   "s": "BUT HIS\nACCUSATION",
+   "hot": false
+  },
+  {
+   "t0": 22.418,
+   "t1": 23.767,
+   "s": "IS NOT\nPROVEN FACT.",
+   "hot": false
+  },
+  {
+   "t0": 23.968,
+   "t1": 24.941,
+   "s": "NOICE\nLATER TOOK",
+   "hot": false
+  },
+  {
+   "t0": 24.941,
+   "t1": 25.481,
+   "s": "IT BACK",
+   "hot": false
+  },
+  {
+   "t0": 25.481,
+   "t1": 26.184,
+   "s": "IN WRITING",
+   "hot": false
+  },
+  {
+   "t0": 26.967,
+   "t1": 28.567,
+   "s": "ADA ALSO\nKEPT A DIARY",
    "hot": true
   },
   {
-   "t0": 22.482,
-   "t1": 23.259,
+   "t0": 28.567,
+   "t1": 29.472,
    "s": "OF HER OWN",
    "hot": false
   },
   {
-   "t0": 23.559,
-   "t1": 24.334,
+   "t0": 29.771,
+   "t1": 30.544,
    "s": "SO WHAT DID",
    "hot": false
   },
   {
-   "t0": 24.334,
-   "t1": 24.87,
+   "t0": 30.544,
+   "t1": 31.079,
    "s": "IT SAY?",
    "hot": false
   }
@@ -151,43 +181,55 @@
   },
   {
    "t0": 5.6,
-   "t1": 9.287,
+   "t1": 9.278,
    "en": "The accuser was Harold Noice, the man who rescued her.",
    "id": "Penuduhnya Harold Noice, orang yang menyelamatkannya."
   },
   {
-   "t0": 9.9,
-   "t1": 11.424,
+   "t0": 9.867,
+   "t1": 11.391,
    "en": "He claimed she could shoot,",
    "id": "Ia menuduh Ada bisa menembak, tapi tidak"
   },
   {
-   "t0": 11.424,
-   "t1": 13.67,
+   "t0": 11.391,
+   "t1": 13.637,
    "en": "but did not hunt to save Lorne Knight.",
    "id": "berburu untuk menyelamatkan Lorne Knight."
   },
   {
-   "t0": 13.82,
-   "t1": 16.949,
+   "t0": 13.786,
+   "t1": 16.915,
    "en": "He called her healthy, while Knight was terribly thin.",
    "id": "Ia menyebut Ada sehat, sementara Knight sangat kurus."
   },
   {
-   "t0": 17.533,
-   "t1": 20.572,
+   "t0": 17.5,
+   "t1": 20.539,
    "en": "And he said she tore pages from the man's diary.",
    "id": "Dan katanya, Ada merobek halaman dari buku harian pria itu."
   },
   {
-   "t0": 21.167,
-   "t1": 23.359,
-   "en": "But Ada kept a diary of her own.",
-   "id": "Tapi Ada punya buku harian sendiri."
+   "t0": 21.133,
+   "t1": 23.867,
+   "en": "But his accusation is not proven fact.",
+   "id": "Tapi tuduhannya bukan fakta yang terbukti."
   },
   {
-   "t0": 23.559,
-   "t1": 24.97,
+   "t0": 23.968,
+   "t1": 26.284,
+   "en": "Noice later took it back, in writing.",
+   "id": "Belakangan Noice menariknya secara tertulis."
+  },
+  {
+   "t0": 26.967,
+   "t1": 29.572,
+   "en": "Ada also kept a diary of her own.",
+   "id": "Ada juga punya buku harian sendiri."
+  },
+  {
+   "t0": 29.771,
+   "t1": 31.179,
    "en": "So what did it say?",
    "id": "Jadi apa isinya?"
   }
@@ -246,7 +288,7 @@
      "roll": 0
     },
     {
-     "t": 4.299999999999999,
+     "t": 4.2667,
      "x": 0,
      "z": 0.1,
      "d": 2.65,
@@ -274,7 +316,7 @@
    "src": "SUMMARY CARD BY MAPWISE, NOT AN ORIGINAL PAGE",
    "id": "accuser",
    "a": 5.4,
-   "b": 9.7
+   "b": 9.6667
   },
   {
    "type": "desk",
@@ -299,7 +341,7 @@
      "roll": 0
     },
     {
-     "t": 7.633300000000002,
+     "t": 7.6333,
      "x": 0,
      "z": 0.1,
      "d": 2.65,
@@ -326,8 +368,8 @@
    },
    "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
    "id": "gun",
-   "a": 9.7,
-   "b": 17.3333
+   "a": 9.6667,
+   "b": 17.3
   },
   {
    "type": "desk",
@@ -352,7 +394,7 @@
      "roll": 0
     },
     {
-     "t": 3.633399999999998,
+     "t": 3.6332999999999984,
      "x": 0,
      "z": 0.1,
      "d": 2.65,
@@ -379,8 +421,70 @@
    },
    "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
    "id": "pages",
-   "a": 17.3333,
-   "b": 20.9667
+   "a": 17.3,
+   "b": 20.9333
+  },
+  {
+   "type": "desk",
+   "sheets": [
+    {
+     "tex": "s43.jpg",
+     "w": 1.2,
+     "x": 0,
+     "z": 0,
+     "rot": 1.6,
+     "curl": 0.02
+    }
+   ],
+   "cam": [
+    {
+     "t": 0,
+     "x": 0.03,
+     "z": -0.1,
+     "d": 3.05,
+     "tilt": 30,
+     "az": 7,
+     "roll": 0
+    },
+    {
+     "t": 5.833400000000001,
+     "x": 0,
+     "z": 0.1,
+     "d": 2.65,
+     "tilt": 22,
+     "az": -3,
+     "roll": 0
+    }
+   ],
+   "marks": [],
+   "stamps": [],
+   "light": {
+    "follow": 1,
+    "power": 90,
+    "angle": 0.8
+   },
+   "src": "SOURCE: ALASKA WOMEN'S HALL OF FAME",
+   "texts": [
+    {
+     "s": "WITHDRAWN",
+     "t": [
+      3.03,
+      5.833400000000001
+     ],
+     "size": 120,
+     "color": "#7fe0a0",
+     "bar": "#7fe0a0",
+     "sub": "Noice took it back",
+     "subsize": 52,
+     "x": 0.5,
+     "y": 0.16,
+     "ty": 0.16,
+     "align": "center"
+    }
+   ],
+   "id": "retract",
+   "a": 20.9333,
+   "b": 26.7667
   },
   {
    "type": "desk",
@@ -405,7 +509,7 @@
      "roll": 0
     },
     {
-     "t": 6.400000000000002,
+     "t": 6.799999999999997,
      "x": 0,
      "z": 0.1,
      "d": 2.65,
@@ -435,14 +539,14 @@
      "subsize": 46,
      "tk": 0.85,
      "t": [
-      4.200000000000002,
-      7.400000000000002
+      4.599999999999997,
+      7.799999999999997
      ]
     }
    ],
    "id": "diary",
-   "a": 20.9667,
-   "b": 27.3667
+   "a": 26.7667,
+   "b": 33.5667
   }
  ]
 }

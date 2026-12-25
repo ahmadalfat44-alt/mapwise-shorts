@@ -41,7 +41,9 @@ S2 = [
     ("gun", .2, [("He claimed she could shoot, but did not hunt to save Lorne Knight.", "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight.", .25),
                  ("He called her healthy, while Knight was terribly thin.", "Ia menyebut Ada sehat, sementara Knight sangat kurus.", .2)], .3),
     ("pages", .2, [("And he said she tore pages from the man's diary.", "Dan katanya, Ada merobek halaman dari buku harian pria itu.", .2)], .3),
-    ("diary", .2, [("But Ada kept a diary of her own.", "Tapi Ada punya buku harian sendiri.", .3),
+    ("retract", .2, [("But his accusation is not proven fact.", "Tapi tuduhannya bukan fakta yang terbukti.", .2),
+                     ("Noice later took it back, in writing.", "Belakangan Noice menariknya secara tertulis.", .2)], .4),
+    ("diary", .2, [("Ada also kept a diary of her own.", "Ada juga punya buku harian sendiri.", .3),
                    ("So what did it say?", "Jadi apa isinya?", .2)], 2.3),
 ]
 
@@ -108,6 +110,8 @@ def visuals(name, d, ln):
                 "diary": card("s38", d["diary"], .6, -1, source="ADA'S DIARY, DARTMOUTH COLLEGE", texts=[end(d["diary"])])}
     return {"papers": clip("L005_s01_v", d["papers"], xf=0, texts=[claim(1.0, d["papers"], "She let a man die")]),
             "accuser": card("s43", d["accuser"], 1.4), "gun": card("s44", d["gun"], 2.0, -1), "pages": card("s45", d["pages"], 1.0),
+            "retract": card("s43", d["retract"], None, 1, source="SOURCE: ALASKA WOMEN'S HALL OF FAME",
+                            texts=[{"s": "WITHDRAWN", "t": [round(ln["retract"][1], 2), d["retract"]], "size": 120, "color": "#7fe0a0", "bar": "#7fe0a0", "sub": "Noice took it back", "subsize": 52, "x": .5, "y": .16, "ty": .16, "align": "center"}]),
             "diary": card("s04", d["diary"], None, -1, texts=[end(d["diary"])])}
 
 

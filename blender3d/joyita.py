@@ -299,6 +299,7 @@ class Engine:
         a, b = self.s.get("water", [-.35, .28])
         level = a + (b - a) * sp.smooth(t / self.s["duration"])
         self.flood.location.z = level
+        self.flood.rotation_euler = (*self.s.get("tilt", [0, 0]), 0)     # kapal miring: lantai tergenang bertahap, bukan sekaligus
         self.phase.default_value = t * .9
         tau = np.mod(self.phase0 * .8 + t, .8)[:, None]
         p = self.leak + self.vel * tau + np.array([0, 0, -4.9]) * tau ** 2

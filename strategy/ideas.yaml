@@ -115,3 +115,4 @@ ideas:
   - {id: 78, pillar: geopolitics, priority: 2, question: "Borneo vs Kalimantan: same island?", sources: [natural_earth, wikipedia], status: used, video: 0031_borneo_kalimantan, note: "pulau dibagi 3 negara; sudut Indonesia"}
   # --- Misteri & sejarah tersembunyi (strategy/editorial.md, 2026-12-22) ---
   - {id: 79, pillar: mystery, priority: 1, question: "What exploded over Siberia in 1908?", sources: [wikipedia, wikimedia_commons], status: used, video: 0033_tunguska, note: "Tunguska; konsensus asteroid vs komet, tanpa kawah; plans/0033_tunguska.md"}
+  - {id: 80, pillar: mystery, priority: 1, question: "How did a fake mining ship lift part of a lost Soviet submarine in 1974?", sources: [wikipedia], status: used, video: L007_glomar, note: "Glomar Explorer / K-129; plans/L007_glomar.md"}

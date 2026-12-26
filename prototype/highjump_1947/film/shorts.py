@@ -65,6 +65,23 @@ def end(d, **kw):
     return dict(END, t=[d - 2.2, d + 1], **kw)
 
 
+HITS = (1.8, 2.6, 3.4)      # detik (dalam shot) saat tiap garis "bom" tiba di pangkalan yang diklaim
+
+
+def claim(d):
+    """Isi klaim sebagai gambar bergerak: tiga garis dari lokasi ledakan 1958 menghantam titik yang diklaim. Label CLAIM selalu terlihat."""
+    base = (2.0, -70.5)
+    arcs = [{"pts": [list(a), list(base)], "t": [t - 1.6, t], "color": B.RED, "h": h, "w": .0035} for a, t, h in zip(((-14, -46), (-6, -49), (-11, -52)), HITS, (.22, .16, .10))]
+    cam = [(0, -10, -52, 1.45, 8, 0), (HITS[0], -3, -63, 1.0, 26, -10)]
+    for i, t in enumerate(HITS):                                   # sentakan kamera tiap hantaman
+        cam += [(t + .12, -1 + 1.5 * i, -68 - i, .86 - .1 * i, 34 + 4 * i, -4 + 9 * i)]
+    cam += [(d, 3, -71, .5, 46, 26)]
+    pins = [B.pin(base, t, "", color=B.RED, size=1, dx=0, dy=0) for t in HITS[:2]]
+    pins.append(B.pin(base, HITS[2], "Secret Nazi base?", "Claimed, never found", color=B.RED, bare=True, dx=0, dy=130, size=56, subsize=38))
+    return B.planet(cam, pins, arcs, badge="ILLUSTRATION OF A CLAIM", src="NO EVIDENCE OFFERED · POLAR RECORD, 2007",
+                    texts=[B.text("CLAIM", .15, d + 1, size=150, x=.5, y=.17, ty=.19, align="center", color=B.RED)])
+
+
 def visuals(name, d, ln):
     if name == "s1":
         return {"cold": B.clip("L004_wreck_v", 3.0, xf=0),
@@ -72,7 +89,7 @@ def visuals(name, d, ln):
                 "wreck": B.clip("L004_wreck_v", xf=.25),
                 "globe": B.planet([(0, -96, -66, 1.5, -8, 0), (d["globe"], B.THURSTON[0], B.THURSTON[1] - 1, .72, -20, 0)], [B.pin(B.THURSTON, .6, "Thurston Island", "Six survivors", dx=-40, dy=-110, size=52, subsize=36)], fadeOut=.3, texts=[end(d["globe"])])}
     return {"argus": B.clip("L004_argus_v", .1, badge="3D RECONSTRUCTION", xf=0, src="U.S. DEFENSE NUCLEAR AGENCY REPORT DNA 6039F", texts=[B.text("1958", 1.0, 3.6, size=130, x=.5, y=.17, align="center")]),
-            "claims": B.desk([B.sheet("k3", 0, 0, -2, 1.0)], [(0, .05, .1, 2.2, 26, -8, 0), (d["claims"], 0, .2, 1.75, 20, 3, 0)], stamps=[B.st("claim", 0, ln["claims"][0] + 2.4, v=.72)], src="NO EVIDENCE OFFERED · POLAR RECORD, 2007"),
+            "claims": claim(d["claims"]),
             "pieces": B.desk([B.sheet("r3", 0, 0, 2, 1.0)], [(0, -.05, .12, 2.1, 25, 6, 0), (d["pieces"], .02, .2, 1.72, 20, -3, 0)], stamps=[B.st("real", 0, ln["pieces"][0] + .7, v=.82, w=.4)], xf=.25),
             "map": B.planet([(0, -8, -63, 1.15, -6, 0), (d["map"], -4, -66, 1.3, -14, 0)], [B.pin((-8, -50), .3, "Closest blast", "30 August 1958", dx=50, dy=-80, size=50, subsize=36), B.pin((2, -70.5), 1.5, "Supposed base", "Claim", color=B.RED, dx=-50, dy=-90, size=50, subsize=36)], fadeOut=.3, texts=[end(d["map"])])}
 
@@ -126,6 +143,8 @@ def mix(name, out, F, L):
     else:
         for at in (0, 2.4, 4.9):
             fx.put(A["argus"]["a"] + at, M.boom(4), .36)
+        for k, at in enumerate(HITS):
+            fx.put(A["claims"]["a"] + at, M.boom(3), .3 + .1 * k)
     sound.level(mus)
     bed = amb.x + fx.x + .3 * M.reverb(fx.x, 2.2)
     v, duck, grid = np.zeros(bed.shape[1], np.float32), np.ones(bed.shape[1], np.float32), np.arange(bed.shape[1]) / M.SR

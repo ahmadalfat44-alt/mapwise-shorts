@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 33.56666666666667,
+ "duration": 32.166666666666664,
  "shots": [
   {
    "id": "papers",
@@ -9,33 +9,33 @@
    "chapter": null
   },
   {
-   "id": "accuser",
+   "id": "retract",
    "a": 5.4,
-   "b": 9.6667,
+   "b": 10.3667,
+   "chapter": null
+  },
+  {
+   "id": "accuser",
+   "a": 10.3667,
+   "b": 13.8667,
    "chapter": null
   },
   {
    "id": "gun",
-   "a": 9.6667,
-   "b": 17.3,
+   "a": 13.8667,
+   "b": 21.7333,
    "chapter": null
   },
   {
    "id": "pages",
-   "a": 17.3,
-   "b": 20.9333,
-   "chapter": null
-  },
-  {
-   "id": "retract",
-   "a": 20.9333,
-   "b": 26.7667,
+   "a": 21.7333,
+   "b": 25.3667,
    "chapter": null
   },
   {
    "id": "diary",
-   "a": 26.7667,
-   "b": 33.5667,
+   "a": 25.3667,
+   "b": 32.1667,
    "chapter": null
   }
  ],
@@ -50,56 +50,56 @@
   },
   {
    "n": 1,
-   "shot": "accuser",
-   "t": 5.6,
-   "d": 3.578,
-   "en": "The accuser was Harold Noice, the man who rescued her.",
-   "id": "Penuduhnya Harold Noice, orang yang menyelamatkannya."
+   "shot": "retract",
+   "t": 5.55,
+   "d": 1.912,
+   "en": "That claim is not proven fact.",
+   "id": "Tuduhan itu bukan fakta yang terbukti."
   },
   {
    "n": 2,
-   "shot": "gun",
-   "t": 9.867,
-   "d": 3.67,
-   "en": "He claimed she could shoot, but did not hunt to save Lorne Knight.",
-   "id": "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight."
+   "shot": "retract",
+   "t": 7.662,
+   "d": 2.153,
+   "en": "The man who made it later took it back.",
+   "id": "Orang yang menuduh belakangan menariknya."
   },
   {
    "n": 3,
+   "shot": "accuser",
+   "t": 10.567,
+   "d": 2.804,
+   "en": "He was Harold Noice, the man who rescued her.",
+   "id": "Ia Harold Noice, orang yang menyelamatkannya."
+  },
+  {
+   "n": 4,
    "shot": "gun",
-   "t": 13.786,
+   "t": 14.067,
+   "d": 3.874,
+   "en": "He had claimed she could shoot, but did not hunt to save Lorne Knight.",
+   "id": "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight."
+  },
+  {
+   "n": 5,
+   "shot": "gun",
+   "t": 18.191,
    "d": 3.029,
    "en": "He called her healthy, while Knight was terribly thin.",
    "id": "Ia menyebut Ada sehat, sementara Knight sangat kurus."
   },
   {
-   "n": 4,
+   "n": 6,
    "shot": "pages",
-   "t": 17.5,
+   "t": 21.933,
    "d": 2.939,
    "en": "And he said she tore pages from the man's diary.",
    "id": "Dan katanya, Ada merobek halaman dari buku harian pria itu."
   },
   {
-   "n": 5,
-   "shot": "retract",
-   "t": 21.133,
-   "d": 2.634,
-   "en": "But his accusation is not proven fact.",
-   "id": "Tapi tuduhannya bukan fakta yang terbukti."
-  },
-  {
-   "n": 6,
-   "shot": "retract",
-   "t": 23.968,
-   "d": 2.216,
-   "en": "Noice later took it back, in writing.",
-   "id": "Belakangan Noice menariknya secara tertulis."
-  },
-  {
    "n": 7,
    "shot": "diary",
-   "t": 26.967,
+   "t": 25.567,
    "d": 2.505,
    "en": "Ada also kept a diary of her own.",
    "id": "Ada juga punya buku harian sendiri."
@@ -107,7 +107,7 @@
   {
    "n": 8,
    "shot": "diary",
-   "t": 29.771,
+   "t": 28.372,
    "d": 1.308,
    "en": "So what did it say?",
    "id": "Jadi apa isinya?"

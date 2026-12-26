@@ -1,0 +1,30 @@
+{
+  "id": "0039_joyita_clocks",
+  "youtube_video_id": "wzGfl1HmSXk",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-03T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/wzGfl1HmSXk/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2027-01-03T00:00:00Z",
+  "requested_publish_at": "2027-01-03T00:00:00Z",
+  "uploaded_at": "2026-12-26T05:33:54+00:00",
+  "sha256": "3fdb3415b8b38ba6f12ead3ae694e2ba3ee935c28f9bf5b0ed755525a00f3dd7"
+}

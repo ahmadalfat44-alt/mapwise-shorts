@@ -126,9 +126,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **10.** Blender `L007_departure`: kapal selam di permukaan meninggalkan pelabuhan bersalju, haluan memecah ombak. Label: 3D RECONSTRUCTION (bentuk umum)
 
-> EN: On February 24, 1968, the Soviet submarine K-129 left its base on the Kamchatka Peninsula.
+> EN: On February 24, 1968, Soviet submarine K-129 left its base in Kamchatka.
 >
-> ID: Pada 24 Februari 1968, kapal selam Soviet K-129 meninggalkan pangkalannya di Semenanjung Kamchatka.
+> ID: Pada 24 Februari 1968, kapal selam Soviet K-129 meninggalkan pangkalannya di Kamchatka.
 
 **11.** anim: peta Kamchatka ke Pasifik tengah. Label: VERIFIED
 
@@ -156,7 +156,7 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **15.** anim: sinyal radio berhenti, kalender. Label: VERIFIED
 
-> EN: On March 8, the submarine sank. By the third week of March, Soviet commanders declared it missing.
+> EN: The submarine sank on March 8. By the third week of March, Soviet commanders declared it missing.
 >
 > ID: Pada 8 Maret, kapal itu tenggelam. Pada minggu ketiga Maret, komando Soviet menyatakannya hilang.
 
@@ -174,9 +174,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **18.** kutipan Polmar. Label: QUOTE
 
-> EN: Historian Norman Polmar put it simply: "they could pinpoint the noise to a certain area." The Soviets could not.
+> EN: The clue was noise. Historian Norman Polmar put it simply: "they could pinpoint the noise to a certain area." The Soviets could not.
 >
-> ID: Sejarawan Norman Polmar mengatakannya sederhana: "mereka bisa menentukan asal suara itu ke area tertentu." Soviet tidak bisa.
+> ID: Petunjuknya adalah suara. Sejarawan Norman Polmar mengatakannya sederhana: "mereka bisa menentukan asal suara itu ke area tertentu." Soviet tidak bisa.
 
 **19.** anim kuis 1: hitung mundur 3 detik. Label: -
 
@@ -270,9 +270,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **33.** kutipan Norman Polmar. Label: QUOTE
 
-> EN: Naval historian Norman Polmar explained why it worked: "no one could believe it was a cover story."
+> EN: The same historian explained why the cover worked: "no one could believe it was a cover story."
 >
-> ID: Sejarawan laut Norman Polmar menjelaskan kenapa ini berhasil: "tak seorang pun percaya bahwa itu cerita samaran."
+> ID: Sejarawan yang sama menjelaskan kenapa ini berhasil: "tak seorang pun percaya bahwa itu cerita samaran."
 
 **34.** Blender `L007_ship`: kapal raksasa bermenara di galangan lalu di laut, kamera mengitari. Label: 3D RECONSTRUCTION
 
@@ -321,9 +321,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **41.** Blender `L007_route`: rute Long Beach ke titik lokasi. Label: 3D RECONSTRUCTION; Clouds illustrative
 
-> EN: Glomar left Long Beach, California, and reached the site on July 4, 1974. The crew began to work.
+> EN: The mining ship left Long Beach, California, and reached the site on July 4, 1974. The crew began to work.
 >
-> ID: Glomar berangkat dari Long Beach, California, dan tiba di lokasi pada 4 Juli 1974. Awaknya mulai bekerja.
+> ID: Kapal tambang itu berangkat dari Long Beach, California, dan tiba di lokasi pada 4 Juli 1974. Awaknya mulai bekerja.
 
 **42.** kartu: kehidupan di kapal. Label: VERIFIED
 
@@ -357,9 +357,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **47.** anim: lapisan permukaan vs bawah air. Label: VERIFIED
 
-> EN: What could they see? A mining ship. The real work was happening below the waterline, out of sight.
+> EN: From above, what could they see? Only a mining ship. The real work was happening below the waterline, out of sight.
 >
-> ID: Apa yang mereka lihat? Kapal tambang. Pekerjaan sebenarnya terjadi di bawah garis air, tak terlihat.
+> ID: Dari atas, apa yang mereka lihat? Hanya kapal tambang. Pekerjaan sebenarnya terjadi di bawah garis air, tak terlihat.
 
 **48.** kartu rencana darurat (kutipan CIA journal). Label: HISTORIANS (Polmar & White)
 
@@ -408,9 +408,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **55.** kutipan Wetmore. Label: QUOTE
 
-> EN: Wetmore remembered it: "If you've ever been in a little earthquake in California, it felt like that..."
+> EN: The engineer remembered it: "If you've ever been in a little earthquake in California, it felt like that..."
 >
-> ID: Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu..."
+> ID: Insinyur itu mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu..."
 
 **56.** anim kuis 2: tebak yang terangkat. Label: -
 

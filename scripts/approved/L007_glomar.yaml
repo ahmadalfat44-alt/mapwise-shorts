@@ -6,7 +6,7 @@ title: A Sub Vanished With 98 Men. Then a Strange Ship Came.
 youtube_title: A Sub Vanished With 98 Men. Then a Strange Ship Came.
 pillar: mystery
 voice: af_heart
-speed: 1.0
+speed: 0.98
 sources_used:
 - natural_earth
 - own_media
@@ -530,7 +530,7 @@ scenes:
       text: people who were there
       size: 48
 - chapter: The men who did not come home
-  narration: On February 24, 1968, the Soviet submarine K-129 left its base on the Kamchatka Peninsula.
+  narration: On February 24, 1968, Soviet submarine K-129 left its base in Kamchatka.
   visual:
     type: footage
     media:
@@ -667,7 +667,7 @@ scenes:
       - -179.9
       - 40.1
       label: Already on the bottom
-- narration: On March 8, the submarine sank. By the third week of March, Soviet commanders declared it missing.
+- narration: The submarine sank on March 8. By the third week of March, Soviet commanders declared it missing.
   visual:
     type: anim
     proj: npac_laea
@@ -757,8 +757,8 @@ scenes:
       text: spot narrowed down
       dy: 170
       size: 44
-- narration: 'Historian Norman Polmar put it simply: "they could pinpoint the noise to a certain area." The Soviets
-    could not.'
+- narration: 'The clue was noise. Historian Norman Polmar put it simply: "they could pinpoint the noise to a certain
+    area." The Soviets could not.'
   visual:
     type: anim
     proj: npac_laea
@@ -778,7 +778,7 @@ scenes:
       - -179.9
       - 40.1
       label: The spot
-    - at: 2.8
+    - at: 3.5999999999999996
       do: card
       kicker: NORMAN POLMAR
       title: '"Pinpoint the noise"'
@@ -1133,7 +1133,7 @@ scenes:
       - 290
       text: few people asked
       size: 48
-- narration: 'Naval historian Norman Polmar explained why it worked: "no one could believe it was a cover story."'
+- narration: 'The same historian explained why the cover worked: "no one could believe it was a cover story."'
   visual:
     type: footage
     media:
@@ -1331,7 +1331,8 @@ scenes:
       - 33.75
       label: Long Beach
 - chapter: Above the wreck
-  narration: Glomar left Long Beach, California, and reached the site on July 4, 1974. The crew began to work.
+  narration: The mining ship left Long Beach, California, and reached the site on July 4, 1974. The crew began to
+    work.
   visual:
     type: footage
     media:
@@ -1348,7 +1349,7 @@ scenes:
       - 190
       text: 4 JULY 1974
       size: 48
-    - at: 4.1
+    - at: 4.5
       do: label
       xy:
       - 960
@@ -1476,7 +1477,8 @@ scenes:
       - 290
       text: cameras pointed down
       size: 48
-- narration: What could they see? A mining ship. The real work was happening below the waterline, out of sight.
+- narration: From above, what could they see? Only a mining ship. The real work was happening below the waterline,
+    out of sight.
   visual:
     type: footage
     media:
@@ -1493,7 +1495,7 @@ scenes:
       - 190
       text: 'above: a mining ship'
       size: 48
-    - at: 3.6
+    - at: 4.2
       do: label
       xy:
       - 960
@@ -1655,7 +1657,8 @@ scenes:
       - 290
       text: 'most of the prize: gone'
       size: 48
-- narration: 'Wetmore remembered it: "If you''ve ever been in a little earthquake in California, it felt like that..."'
+- narration: 'The engineer remembered it: "If you''ve ever been in a little earthquake in California, it felt like
+    that..."'
   visual:
     type: footage
     media:
@@ -1671,7 +1674,7 @@ scenes:
       title: '"Like a little'
       size: 76
       sub: earthquake in California"
-    - at: 4.9
+    - at: 5.1
       do: label
       xy:
       - 960
@@ -2622,7 +2625,7 @@ lang_id:
   - Untuk memahaminya, kita mundur 6 tahun, ke suatu pagi di bulan Februari dan kapal selam yang meninggalkan rumah.
   - Setiap petunjuk kita tandai terverifikasi, klaim, atau belum terbukti. Perhatikan labelnya.
   - Bukti kita dari dokumen CIA, sejarawan, dan orang yang ada di sana. Sebagian saling bertentangan.
-  - Pada 24 Februari 1968, kapal selam Soviet K-129 meninggalkan pangkalannya di Semenanjung Kamchatka.
+  - Pada 24 Februari 1968, kapal selam Soviet K-129 meninggalkan pangkalannya di Kamchatka.
   - Ia membawa 3 rudal balistik berhulu ledak nuklir, dan seharusnya pulang pada bulan Mei.
   - Ada 98 orang di dalamnya. Sebanyak 40 di antaranya mungkin baru di kapal ini.
   - Awak normal kapal selam ini sekitar 83 orang. Kelebihan orangnya adalah salah satu benang yang belum terurai.
@@ -2631,8 +2634,8 @@ lang_id:
   - Angkatan laut Soviet mencari lewat udara, laut, dan bawah air. Bangkainya tidak ditemukan.
   - Tetapi alat dengar Amerika menangkap sesuatu. Tim Angkatan Laut dan Udara mencocokkan catatan dan mempersempit
     lokasinya.
-  - 'Sejarawan Norman Polmar mengatakannya sederhana: "mereka bisa menentukan asal suara itu ke area tertentu."
-    Soviet tidak bisa.'
+  - 'Petunjuknya adalah suara. Sejarawan Norman Polmar mengatakannya sederhana: "mereka bisa menentukan asal suara
+    itu ke area tertentu." Soviet tidak bisa.'
   - 'Tebak cepat: sedalam apa titik itu? Cukup dangkal untuk penyelam, atau beberapa kilometer di bawah? Simpan
     jawabanmu.'
   - Pada Agustus 1968, kapal selam Amerika bernama Halibut menemukan bangkainya, sekitar 4.900 meter di bawah.
@@ -2650,7 +2653,7 @@ lang_id:
   - 'Maka CIA meminjam nama terkenal: Howard Hughes, miliarder yang dikenal suka hal aneh dan tertutup.'
   - 'Ceritanya: Hughes membangun kapal untuk mengumpulkan nodul mangan, bongkahan logam di dasar laut.'
   - Menambang laut dalam saat itu ide baru, dan Hughes kaya serta tertutup. Sedikit orang yang bertanya.
-  - 'Sejarawan laut Norman Polmar menjelaskan kenapa ini berhasil: "tak seorang pun percaya bahwa itu cerita samaran."'
+  - 'Sejarawan yang sama menjelaskan kenapa ini berhasil: "tak seorang pun percaya bahwa itu cerita samaran."'
   - 'Kapal itu bernama Hughes Glomar Explorer: panjang 189 meter, dengan menara derek tinggi di tengahnya.'
   - Di perutnya ada moon pool, dok tersembunyi raksasa yang terbuka ke laut dari bawah.
   - Capit raksasanya panjang 55 meter dan lebar 9 meter. Julukannya Clementine.
@@ -2658,14 +2661,16 @@ lang_id:
   - Pekerja di Pennsylvania memasang lunasnya tahun 1971, dan kapalnya diluncurkan tahun 1972.
   - Lalu pada Juni 1974, pencuri membobol kantor perusahaan Hughes dan mencuri dokumen tentang Glomar.
   - Tak ada yang tahu siapa yang memegangnya. Kapal tetap akan berlayar.
-  - Glomar berangkat dari Long Beach, California, dan tiba di lokasi pada 4 Juli 1974. Awaknya mulai bekerja.
+  - Kapal tambang itu berangkat dari Long Beach, California, dan tiba di lokasi pada 4 Juli 1974. Awaknya mulai
+    bekerja.
   - Kehidupan di kapal tampak biasa. Ada ruang santai, koran harian, dan makan 4 kali sehari.
   - Tim berisi sekitar 10 insinyur bekerja dalam shift 12 jam, dengan ancaman terus-menerus bahwa Soviet akan tahu.
   - Lalu kapal Soviet datang. Sebuah kapal tunda bertahan hampir 2 minggu dan mendekat sampai sekitar 180 meter.
   - Mereka mulai datang sekitar 2 minggu setelah Glomar tiba. Apakah ada yang membocorkan? Tak ada bacaan kami yang
     menunjukkannya.
   - Kapal pemantau rudal Soviet mengirim helikopter berputar di atas, dengan kamera mengarah ke bawah.
-  - Apa yang mereka lihat? Kapal tambang. Pekerjaan sebenarnya terjadi di bawah garis air, tak terlihat.
+  - Dari atas, apa yang mereka lihat? Hanya kapal tambang. Pekerjaan sebenarnya terjadi di bawah garis air, tak
+    terlihat.
   - Sejarawan mengatakan ada rencana cadangan. Jika Soviet mencoba merebut kapal, bantuan sangat jauh.
   - Sejarawan menulis bahwa bagi kapal selam yang dikirim, "satu-satunya pilihan" adalah "menenggelamkan kapal pengangkat".
     Awak kapal tidak tahu.
@@ -2675,7 +2680,7 @@ lang_id:
   - Sebagian besar potongan itu lepas, hampir 30 meter, dan jatuh kembali ke dasar laut.
   - Setelah bertahun-tahun rencana dan pembuatan rahasia, sebagian besar hadiahnya lepas. Tim hanya bisa mengangkat
     sisanya.
-  - 'Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu..."'
+  - 'Insinyur itu mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu..."'
   - 'Tebak cepat: setelah itu, capit naik kosong, membawa sepotong kecil, atau seluruh hadiahnya?'
   - 'Ada yang berhasil naik: potongan haluan yang lebih kecil, masuk ke moon pool, tersembunyi dari semua kamera.'
   - Apa persisnya yang naik masih belum jelas. Laporan yang terbit menyebut potongannya sekitar 11 meter.

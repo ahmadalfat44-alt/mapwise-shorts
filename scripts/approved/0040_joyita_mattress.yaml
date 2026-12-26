@@ -33,8 +33,7 @@ facts:
     source: wikipedia
     url: https://en.wikipedia.org/wiki/MV_Joyita
     phrase: 2 miles (3.2 km)
-description: 'Stopped clocks, mattresses on an engine and a broken radio cable: clues found on the Joyita in {voyage_year}.
-  The full story is on our channel.'
+description: 'Mattresses around an engine, a medical kit and a damaged radio wire. Which clue explains the {voyage_year} mystery of the Joyita?'
 sources:
 - 'Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.'
 - 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.
@@ -44,7 +43,7 @@ hashtags:
 - '#history'
 - '#joyita'
 scenes:
-- narration: The clocks on this empty boat had stopped at {clock}.
+- narration: Every clock here froze at {clock}. So where was the crew?
   visual:
     type: footage
     media:
@@ -53,7 +52,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: '{clock} p.m.'
-- narration: Below deck, mattresses were stuffed over one of the engines.
+- narration: Down below, someone had wrapped an engine in mattresses.
   visual:
     type: footage
     media:
@@ -62,7 +61,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: 'Mattresses?'
-- narration: On deck, a doctor's bag held used bandages.
+- narration: Upstairs, a medical kit lay open, and bandages showed signs of use.
   visual:
     type: footage
     media:
@@ -71,7 +70,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: 'A doctor''s bag'
-- narration: The radio cable was broken, so a call could travel only about {range_km} kilometers.
+- narration: A damaged wire meant any SOS reached barely {range_km} kilometers.
   visual:
     type: footage
     media:
@@ -80,7 +79,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: 'Who could hear?'
-- narration: Nobody was left to explain it. What happened on board in {voyage_year}?
+- narration: Was someone hurt, or did water scare them off?
   visual:
     type: footage
     media:
@@ -94,9 +93,9 @@ lang_id:
   description: 'Jam berhenti, matras di atas mesin, dan kabel radio putus: petunjuk di kapal Joyita tahun {voyage_year}.
     Cerita lengkapnya ada di channel kami.'
   narration:
-  - Jam di kapal kosong ini berhenti di pukul {clock}.
-  - Di bawah dek, matras ditumpuk menutupi salah satu mesin.
-  - Di dek, tas dokter berisi perban bekas.
-  - Kabel radionya putus, jadi panggilan hanya sampai sekitar {range_km} kilometer.
-  - Tidak ada seorang pun untuk menjelaskannya. Apa yang terjadi di kapal tahun {voyage_year}?
+  - Semua jam di sini berhenti di {clock}. Lalu di mana awaknya?
+  - Di bawah, seseorang membungkus mesin dengan matras.
+  - Di atas, tas medis terbuka, dengan perban yang sudah dipakai.
+  - Kabel yang rusak membuat panggilan darurat hanya sampai {range_km} kilometer.
+  - Ada yang terluka, atau air yang membuat mereka pergi?
 motion: true

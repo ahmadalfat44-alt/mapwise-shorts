@@ -242,6 +242,8 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
                     return {**x, "orient": "landscape", **({"fallback": _land(x["fallback"])} if x.get("fallback") else {})}
                 mspec = _land(mspec)
             info = media.fetch(mspec)
+            if mspec.get("start"):   # video panjang: scene meneruskan klip yang sama dari detik ini, tidak diulang dari awal
+                info = {**info, "start": float(mspec["start"])}
             media_info[i] = info
             sc["visual"]["_media"] = info   # untuk mesin anim (video panjang)
             if info["credit"] not in spec["sources"]:

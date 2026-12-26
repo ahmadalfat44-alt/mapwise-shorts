@@ -587,7 +587,7 @@ class SceneAnim:
                 if src:
                     src["p"].kill()
                 vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}"
-                pr = subprocess.Popen([FFMPEG, "-v", "error", "-stream_loop", "-1", "-ss", f"{t:.3f}", "-i", m["path"],
+                pr = subprocess.Popen([FFMPEG, "-v", "error", "-stream_loop", "-1", "-ss", f"{t + m.get('start', 0):.3f}", "-i", m["path"],
                                        "-vf", vf, "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                                       stdout=subprocess.PIPE)
                 src = self._fsrc = {"p": pr, "next": k, "last": None}

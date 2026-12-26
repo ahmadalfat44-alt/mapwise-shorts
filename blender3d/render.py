@@ -557,6 +557,9 @@ def setup(s, scale):
     if s["template"] == "engine" or s.get("scene") == "joyita":
         import joyita
         return (joyita.Engine if s["template"] == "engine" else joyita.Joyita)(s, cam, sun, sc.world), cam
+    if s["template"] == "sea" and s.get("scene") in ("glomar", "moonpool", "claw", "wreck", "subs"):
+        import deep
+        return deep.build(s, cam, sun, sc.world), cam
     if s["template"] in ("sea", "polar", "arctic"):
         import arctic
         return {"sea": arctic.polar.Sea, "polar": arctic.polar.Polar, "arctic": arctic.Arctic}[s["template"]](s, cam, sun, sc.world), cam

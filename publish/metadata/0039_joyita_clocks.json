@@ -1,0 +1,51 @@
+{
+  "id": "0039_joyita_clocks",
+  "title": "The clocks stopped on an empty boat #mystery #history",
+  "description": "Stopped clocks, a broken pipe and a broken radio cable: clues found on the Joyita in 1955. The full story is on our channel.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.\n- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #joyita",
+  "hashtags": [
+    "#Shorts",
+    "#mystery",
+    "#history",
+    "#joyita"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Jam berhenti di kapal yang kosong #misteri #sejarah",
+      "description": "Jam berhenti, pipa yang rusak, dan kabel radio putus: petunjuk di kapal Joyita tahun 1955. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.\n- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #joyita"
+    }
+  },
+  "pillar": "history_maps",
+  "format": "short",
+  "derived_from": "L006_joyita",
+  "sources_used": [
+    "wikipedia",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "The clocks on this empty boat had stopped at 10:25.",
+    "A broken pipe was letting water into the engine room.",
+    "A doctor's bag on deck held used bandages.",
+    "The radio cable was broken, so a call could travel only about 3 kilometers.",
+    "And all of the life rafts were gone.",
+    "It was 1955. What happened on board that night?"
+  ],
+  "screen_texts": [
+    "10:25 p.m.",
+    "A broken pipe",
+    "A doctor's bag",
+    "Who could hear?",
+    "No life rafts",
+    "What happened?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

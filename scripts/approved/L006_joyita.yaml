@@ -6,6 +6,8 @@ anim: true
 title: Their Boat Stayed Afloat. All {aboard} People Were Gone.
 youtube_title: Their Boat Stayed Afloat. All {aboard} People Were Gone.
 pillar: borders_records
+music: true
+synthetic_realistic: true
 voice: af_heart
 speed: 1.0
 sources_used:

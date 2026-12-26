@@ -2,6 +2,7 @@
 
     python -m mapwise.build D:\\ShortsFactory\\scripts\\approved\\0001_greenland.yaml [--voice af_heart] [--encoder qsv|x264]
 """
+from pathlib import Path
 import argparse
 import json
 import os
@@ -14,7 +15,7 @@ import time
 import numpy as np
 import soundfile as sf
 
-from . import align, captions, dual_subs, facts as facts_mod, maps, media, metadata, monitor, motion, qc, render, tts
+from . import align, captions, dual_subs, facts as facts_mod, maps, media, metadata, monitor, motion, qc, render, tts, music
 from .paths import AUDIO_VOICE, BUILD_CACHE, LOGS, RENDERS_DRAFT, ROOT
 from .spec import fill, load_spec
 
@@ -218,7 +219,10 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     mix_wav = narration_wav
     if use_motion:   # whoosh di setiap pergantian scene, dicampur sebelum normalisasi loudness
         mix_wav = work / "mix.wav"
-        sf.write(str(mix_wav), motion.mix_sfx(voice_track, sr, [f0 / FPS for f0 in starts[1:]]), sr, subtype="PCM_16")
+        mixed = motion.mix_sfx(voice_track, sr, [f0 / FPS for f0 in starts[1:]])
+        sf.write(str(mix_wav), mixed, sr, subtype="PCM_16")
+        if spec.get("music"):
+            mix_wav = Path(music.with_music(str(mix_wav), str(work / "mix_music.wav")))
     log.info("total durasi: %.2f dtk (%d frame)", total_frames / FPS, total_frames)
 
     chapters = [{"start_sec": round(f0 / FPS, 2), "start": fmt_ts(f0 / FPS), "title": sc["chapter"]}
@@ -246,6 +250,9 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
                 spec["_ai_generated"] = True   # -> containsSyntheticMedia saat upload
             if info["source"] not in spec.setdefault("sources_used", []):
                 spec["sources_used"].append(info["source"])
+    if spec.get("synthetic_realistic"):   # rekonstruksi 3D yang tampak nyata -> label konten sintetis YouTube menyala
+        spec["_ai_generated"] = True
+        spec["_synthetic_reason"] = "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar."
     if media_info and long_form and not spec.get("anim"):
         raise ValueError("scene footage di video panjang butuh anim: true")
     if media_info and not use_motion and not (long_form and spec.get("anim")):
@@ -302,7 +309,7 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     t = time.perf_counter()
     RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
     out = RENDERS_DRAFT / f"{vid}.mp4"
-    enc = render.encode(str(lst), str(mix_wav), str(out), encoder=encoder,
+    enc = render.encode(str(lst), str(mix_wav), str(out), encoder=encoder, comp=not spec.get("music"),
                         motion_plan=(plan, sum(x[1] for x in plan)) if use_motion else None)
     timings["encode"] = time.perf_counter() - t
     log.info("encode: %s -> %s", enc["encoder"], out)
@@ -374,13 +381,17 @@ def _build_anim(spec, vid, voice, scenes, fs, fx, whisper, speech, starts, durs,
     pops = [f0 / FPS + float(st.get("at", 0)) for sc, f0 in zip(scenes, starts)
             for st in sc["visual"].get("steps", []) if st.get("do") in ("count", "pin", "year", "card")]
     mix_wav = work / "mix.wav"
-    sf.write(str(mix_wav), anim.mix_events(voice_track, sr, cut_secs, pops), sr, subtype="PCM_16")
+    mixed = anim.mix_events(voice_track, sr, cut_secs, pops)
+    sf.write(str(mix_wav), mixed, sr, subtype="PCM_16")
+    comp = not spec.get("music")
+    if not comp:   # musik dicampur sesudah kompresor narasi
+        mix_wav = Path(music.with_music(str(mix_wav), str(work / "mix_music.wav")))
     mon.mark("encode")
     t = time.perf_counter()
     RENDERS_DRAFT.mkdir(parents=True, exist_ok=True)
     out = RENDERS_DRAFT / f"{vid}.mp4"
-    m = render.fit_gain(str(mix_wav))
-    af = render.chain(m["gain_db"])
+    m = render.fit_gain(str(mix_wav), comp)
+    af = render.chain(m["gain_db"], comp)
     anim.mux(video_only, mix_wav, out, af)
     enc = {"encoder": "x264", "loudness_pre": m, "gain_db": m["gain_db"], "audio_chain": af, "fallback_used": False,
            "anim": True}

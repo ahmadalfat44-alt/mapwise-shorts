@@ -30,4 +30,5 @@ crosspost:
   instagram: off              # true | off  (nyalakan setelah secret INSTAGRAM_ACCESS_TOKEN diisi)
   max_per_run: 1              # ikut jadwal Shorts: 2 putaran/hari x 1 video (permintaan pemilik 2026-12-21)
   require_footage: true       # hanya format baru (footage realistis + subtitle Indonesia); video lama tidak di-repost
+  daily_fill: true            # hari tanpa Short baru diisi 1 Short lama yang masih publik, views tertinggi dulu (pemilik 2026-12-25)
   since: ""                   # kosong = termasuk video lama yang sudah publik; isi "2026-12-20" untuk mulai dari video baru saja

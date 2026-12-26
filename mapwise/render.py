@@ -29,23 +29,30 @@ LIMIT = "aresample=192000,alimiter=limit=0.75:attack=1:release=60:level=false,ar
 TOL = 0.2
 
 
-def chain(gain: float) -> str:
-    return f"{COMP},volume={gain:.2f}dB,{LIMIT}"
+def chain(gain: float, comp: bool = True) -> str:
+    return (f"{COMP}," if comp else "") + f"volume={gain:.2f}dB,{LIMIT}"
 
 
-def measure_chain(wav: str, gain: float) -> tuple[float, float]:
-    p = run([FFMPEG, "-hide_banner", "-nostats", "-i", wav, "-af", f"{chain(gain)},ebur128=peak=true",
+def compress(wav: str, out: str) -> None:
+    """Kompresor narasi saja. Dipakai sebelum musik dicampur, supaya musik tidak ikut terangkat di jeda bicara."""
+    r = run([FFMPEG, "-y", "-hide_banner", "-loglevel", "error", "-i", wav, "-af", COMP, "-c:a", "pcm_f32le", out])
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr[-2000:])
+
+
+def measure_chain(wav: str, gain: float, comp: bool = True) -> tuple[float, float]:
+    p = run([FFMPEG, "-hide_banner", "-nostats", "-i", wav, "-af", f"{chain(gain, comp)},ebur128=peak=true",
              "-f", "null", "-"])
     s = p.stderr[p.stderr.rfind("Summary:"):]
     return (float(re.search(r"I:\s+(-?[\d.]+) LUFS", s).group(1)),
             float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", s).group(1)))
 
 
-def fit_gain(wav: str) -> dict:
+def fit_gain(wav: str, comp: bool = True) -> dict:
     """Cari gain agar keluaran rantai = -14 LUFS (limiter non-linear -> iterasi)."""
     gain, hist = 10.0, []
     for _ in range(6):
-        i, tp = measure_chain(wav, gain)
+        i, tp = measure_chain(wav, gain, comp)
         hist.append((round(gain, 2), i, tp))
         if abs(i - TARGET_I) <= TOL:
             break
@@ -63,11 +70,11 @@ def measure_loudness(wav: str, pre: str = "") -> dict:
     return json.loads(m[-1])
 
 
-def encode(concat_list: str, audio_wav: str, out_mp4: str, encoder: str = "qsv", motion_plan=None) -> dict:
+def encode(concat_list: str, audio_wav: str, out_mp4: str, encoder: str = "qsv", motion_plan=None, comp: bool = True) -> dict:
     """motion_plan=(plan, total_frames): frame dialirkan lewat mapwise.motion (zoom, progress bar)."""
-    m = fit_gain(audio_wav)
+    m = fit_gain(audio_wav, comp)
     gain = m["gain_db"]
-    af = chain(gain)
+    af = chain(gain, comp)
     venc = {
         "qsv": ["-vf", "fps=30,format=nv12", "-c:v", "h264_qsv", "-b:v", "8M", "-maxrate", "8M", "-bufsize", "16M"],
         "x264": ["-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",

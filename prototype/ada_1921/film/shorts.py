@@ -37,12 +37,13 @@ S1 = [
 ]
 S2 = [
     ("papers", .15, [("This woman survived the Arctic. Then she was accused of letting a man die.", "Perempuan ini selamat dari Arktik. Lalu ia dituduh membiarkan seorang pria meninggal.", .2)], .2),
-    ("accuser", .2, [("The accuser was Harold Noice, the man who rescued her.", "Penuduhnya Harold Noice, orang yang menyelamatkannya.", .2)], .3),
-    ("gun", .2, [("He claimed she could shoot, but did not hunt to save Lorne Knight.", "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight.", .25),
+    # jawaban muncul di detik 5-10 (cek retensi 26 Des: penonton paling banyak pergi di detik 4-9)
+    ("retract", .15, [("That claim is not proven fact.", "Tuduhan itu bukan fakta yang terbukti.", .2),
+                      ("The man who made it later took it back.", "Orang yang menuduh belakangan menariknya.", .2)], .35),
+    ("accuser", .2, [("He was Harold Noice, the man who rescued her.", "Ia Harold Noice, orang yang menyelamatkannya.", .2)], .3),
+    ("gun", .2, [("He had claimed she could shoot, but did not hunt to save Lorne Knight.", "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight.", .25),
                  ("He called her healthy, while Knight was terribly thin.", "Ia menyebut Ada sehat, sementara Knight sangat kurus.", .2)], .3),
     ("pages", .2, [("And he said she tore pages from the man's diary.", "Dan katanya, Ada merobek halaman dari buku harian pria itu.", .2)], .3),
-    ("retract", .2, [("But his accusation is not proven fact.", "Tapi tuduhannya bukan fakta yang terbukti.", .2),
-                     ("Noice later took it back, in writing.", "Belakangan Noice menariknya secara tertulis.", .2)], .4),
     ("diary", .2, [("Ada also kept a diary of her own.", "Ada juga punya buku harian sendiri.", .3),
                    ("So what did it say?", "Jadi apa isinya?", .2)], 2.3),
 ]
@@ -113,7 +114,7 @@ def visuals(name, d, ln):
             "accuser": clip("L005_s40_v", d["accuser"], texts=[claim(1.2, d["accuser"], "Harold Noice, 1924")]),
             "gun": clip("L005_s25_v", d["gun"], texts=[claim(1.0, d["gun"], "She did not hunt for him")]),
             "pages": card("s45", d["pages"], 1.0),
-            "retract": clip("L005_s41_v", d["retract"], texts=[{"s": "WITHDRAWN", "t": [round(ln["retract"][1], 2), d["retract"]], "size": 120, "color": "#7fe0a0", "bar": "#7fe0a0", "sub": "Noice took it back", "subsize": 52, "x": .5, "y": .16, "ty": .16, "align": "center"}]),
+            "retract": clip("L005_s41_v", d["retract"], texts=[{"s": "WITHDRAWN", "t": [.4, d["retract"]], "size": 120, "color": "#7fe0a0", "bar": "#7fe0a0", "sub": "Later taken back", "subsize": 52, "x": .5, "y": .16, "ty": .16, "align": "center"}]),
             "diary": clip("L005_s34_v", d["diary"], texts=[{"s": "HER OWN DIARY", "sub": "Watch the full story on Mapwise", "size": 92, "x": .5, "y": .14, "ty": .14, "align": "center", "color": "#8fc7ff", "subsize": 44, "t": [d["diary"] - 2.6, d["diary"] + 1]}])}
 
 

@@ -79,7 +79,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: 'Who could hear?'
-- narration: Was someone hurt, or did water scare them off?
+- narration: Was someone badly hurt, or did rising water scare everyone away?
   visual:
     type: footage
     media:
@@ -97,5 +97,5 @@ lang_id:
   - Di bawah, seseorang membungkus mesin dengan matras.
   - Di atas, tas medis terbuka, dengan perban yang sudah dipakai.
   - Kabel yang rusak membuat panggilan darurat hanya sampai {range_km} kilometer.
-  - Ada yang terluka, atau air yang membuat mereka pergi?
+  - Ada yang terluka parah, atau air naik yang membuat semua orang pergi?
 motion: true

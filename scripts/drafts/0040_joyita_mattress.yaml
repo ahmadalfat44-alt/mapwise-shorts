@@ -1,0 +1,102 @@
+# Pengganti 0039: semua klip baru (tidak ada yang dipakai 0038).
+# Short potongan L006.
+id: 0040_joyita_mattress
+derived_from: L006_joyita
+title: Why were mattresses on the engine?
+youtube_title: 'Why were mattresses stuffed on the engine? #mystery #history'
+pillar: mystery
+music: true
+synthetic_realistic: true
+voice: af_heart
+speed: 1.0
+sources_used:
+- wikipedia
+- own_media
+- inter_font
+- natural_earth
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: voyage_year
+    value: '1955'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 3 October 1955
+  - key: clock
+    value: '10:25'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: had stopped at 10:25 p.m.
+  - key: range_km
+    value: 3
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/MV_Joyita
+    phrase: 2 miles (3.2 km)
+description: 'Stopped clocks, mattresses on an engine and a broken radio cable: clues found on the Joyita in {voyage_year}.
+  The full story is on our channel.'
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.'
+- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#mystery'
+- '#history'
+- '#joyita'
+scenes:
+- narration: The clocks on this empty boat had stopped at {clock}.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_clock_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: '{clock} p.m.'
+- narration: Below deck, mattresses were stuffed over one of the engines.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_mattress_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: 'Mattresses?'
+- narration: On deck, a doctor's bag held used bandages.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_bag_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: 'A doctor''s bag'
+- narration: The radio cable was broken, so a call could travel only about {range_km} kilometers.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_radio_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: 'Who could hear?'
+- narration: Nobody was left to explain it. What happened on board in {voyage_year}?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L006_bridge_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: 'What happened?'
+lang_id:
+  title: 'Kenapa ada matras di atas mesin? #misteri #sejarah'
+  description: 'Jam berhenti, matras di atas mesin, dan kabel radio putus: petunjuk di kapal Joyita tahun {voyage_year}.
+    Cerita lengkapnya ada di channel kami.'
+  narration:
+  - Jam di kapal kosong ini berhenti di pukul {clock}.
+  - Di bawah dek, matras ditumpuk menutupi salah satu mesin.
+  - Di dek, tas dokter berisi perban bekas.
+  - Kabel radionya putus, jadi panggilan hanya sampai sekitar {range_km} kilometer.
+  - Tidak ada seorang pun untuk menjelaskannya. Apa yang terjadi di kapal tahun {voyage_year}?
+motion: true

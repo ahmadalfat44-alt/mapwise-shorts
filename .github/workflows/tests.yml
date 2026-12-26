@@ -20,6 +20,6 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.lock.txt
       - name: Pasang FFmpeg dan paket
-        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt pytest
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt -r visual/requirements.txt pytest
       - name: Jalankan tes
         run: python -m pytest -q

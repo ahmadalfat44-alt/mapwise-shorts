@@ -144,6 +144,20 @@ def move(yt, vid: str, t: datetime, now: datetime | None = None) -> str:
     return f"{vid}: {fmt(parse(st['publishAt']))} -> {fmt(t)} (dibaca ulang dari YouTube); {label}"
 
 
+def unschedule(yt, vid: str, yid: str) -> str:
+    """Cabut jadwal tayang video lama yang diganti versi baru: tetap privat, tidak dihapus. Dibaca ulang dari YouTube."""
+    st = live_status(yt, [yid]).get(yid) or {}
+    if st.get("privacyStatus") != "private":
+        raise SystemExit(f"{vid}: video lama {yid} bukan privat, tidak diubah ({st})")
+    label = send(yt, status_body(vid, yid, st, privacyStatus="private"))
+    for wait in (0, 5, 15, 30, 60):
+        time.sleep(wait)
+        got = live_status(yt, [yid]).get(yid) or {}
+        if got.get("privacyStatus") == "private" and not got.get("publishAt"):
+            return f"{vid}: jadwal video lama {yid} dicabut (privat, tidak dihapus); {label}"
+    raise SystemExit(f"{vid}: video lama {yid} MASIH terjadwal ({got})")
+
+
 def publish_now(yt, vid: str, now: datetime | None = None) -> str:
     """Video yang sudah terjadwal dibuat publik sekarang. Status dibaca ulang dari YouTube sebelum dicatat."""
     now = now or datetime.now(timezone.utc)

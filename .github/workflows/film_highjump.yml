@@ -14,7 +14,17 @@ concurrency:
 env:
   B: prototype/highjump_1947/film/build
 jobs:
+  pilih:      # ops/film_highjump.json "long": false = hanya render Short (hemat menit Actions)
+    runs-on: ubuntu-24.04
+    outputs:
+      long: ${{ steps.p.outputs.long }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: echo "long=$(jq -r 'if .long == false then "false" else "true" end' ops/film_highjump.json)" >> "$GITHUB_OUTPUT"
   frames:
+    needs: pilih
+    if: needs.pilih.outputs.long == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     strategy:

@@ -237,6 +237,9 @@ def get_video(vid: str) -> tuple[Path, str]:
     p = RENDERS / f"{vid}.mp4"
     if p.exists():
         return p, "file lokal" + ("" if sha256(p) == want else " (beda sha dengan upload YouTube)")
+    m = ROOT / "publish" / "media" / f"{vid}.mp4"   # salinan untuk Short yang MP4-nya tidak tersimpan di artifact
+    if m.exists():
+        return m, "salinan di publish/media"
     p = from_artifact(vid)
     if p:
         return p, "artifact run produce" + ("" if sha256(p) == want else " (beda sha)")

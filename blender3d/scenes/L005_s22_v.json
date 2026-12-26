@@ -1,0 +1,93 @@
+{
+ "id": "L005_s22_v",
+ "template": "arctic",
+ "scene": "camp",
+ "duration": 4.5,
+ "samples": 10,
+ "note": "3D reconstruction. People, animals and places are illustrative.",
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "sun": {
+  "azimuth": 10,
+  "elevation": 7
+ },
+ "camera": [
+  {
+   "t": 0,
+   "x": 1.8,
+   "y": -4.5,
+   "z": 1.9,
+   "tx": 0,
+   "ty": 8,
+   "tz": 1.0
+  },
+  {
+   "t": 4.5,
+   "x": 1.2,
+   "y": -2.5,
+   "z": 2.6,
+   "tx": 0,
+   "ty": 12,
+   "tz": 0.8
+  }
+ ],
+ "items": [
+  {
+   "kind": "sled",
+   "at": [
+    0,
+    5
+   ],
+   "heading": 0,
+   "walk": 0.4,
+   "dogs": 5
+  },
+  {
+   "kind": "person",
+   "at": [
+    -1.1,
+    4.2
+   ],
+   "heading": 0,
+   "action": "walk"
+  },
+  {
+   "kind": "person",
+   "at": [
+    1.2,
+    3.4
+   ],
+   "heading": 0,
+   "action": "walk",
+   "coat": 2,
+   "start": 0.5
+  },
+  {
+   "kind": "person",
+   "at": [
+    -0.1,
+    2.4
+   ],
+   "heading": 0,
+   "action": "walk",
+   "start": 1.1
+  },
+  {
+   "kind": "tracks",
+   "from": [
+    0,
+    -16
+   ],
+   "to": [
+    0,
+    1.6
+   ]
+  }
+ ],
+ "size": [
+  1080,
+  1920
+ ],
+ "lens": 32
+}

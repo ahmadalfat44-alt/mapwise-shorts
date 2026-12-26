@@ -2000,7 +2000,7 @@ scenes:
       label: Now public
     - at: 5.0
       do: card
-      kicker: NATIONAL RADIO
+      kicker: NATIONAL BROADCAST
       title: The mining ship
       size: 84
       sub: was never mining
@@ -2293,15 +2293,15 @@ scenes:
     - at: 0.3
       do: card
       kicker: ADMIRAL DYGALO
-      title: '"The truth'
-      size: 92
-      sub: will be told"
+      title: '"Overlook this matter"'
+      size: 84
+      sub: and hope the truth is told one day
     - at: 7.5
       do: label
       xy:
       - 960
       - 180
-      text: one day, he hoped
+      text: to a researcher
       size: 48
 - narration: One more puzzle. US scientist John Craven argued the submarine was far south of its expected patrol
     track.

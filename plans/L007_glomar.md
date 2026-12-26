@@ -710,7 +710,7 @@ Durasi scene non-Blender = panjang narasinya (kata / 2,5 dtk). Durasi klip Blend
 | 75 | 6 | kartu: bent periscope | A BENT PERISCOPE |
 | 76 | 8 | anim: dua titik di peta, jarak jauh | HUNDREDS OF MILES APART |
 | 77 | 8 | kutipan Malcolm Toon | 1993 |
-| 78 | 8 | kutipan Dygalo | "THE TRUTH WILL BE TOLD" |
+| 78 | 8 | kutipan Dygalo | "OVERLOOK THIS MATTER" |
 | 79 | 7 | anim: peta jalur yang diperkirakan vs posisi 40°N | WHY WAS IT THERE? |
 | 80 | 8 | kartu: buku Red Star Rogue, label CLAIM | A ROGUE LAUNCH? |
 | 81 | 12 | **Blender L007_wreck** (BARU(seabed)+alt sea/under_ice) | STILL DOWN THERE |

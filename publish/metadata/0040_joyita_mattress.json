@@ -1,0 +1,49 @@
+{
+  "id": "0040_joyita_mattress",
+  "title": "Why were mattresses stuffed on the engine? #mystery #history",
+  "description": "Mattresses around an engine, a medical kit and a damaged radio wire. Which clue explains the 1955 mystery of the Joyita?\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.\n- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #joyita",
+  "hashtags": [
+    "#Shorts",
+    "#mystery",
+    "#history",
+    "#joyita"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Kenapa ada matras di atas mesin? #misteri #sejarah",
+      "description": "Jam berhenti, matras di atas mesin, dan kabel radio putus: petunjuk di kapal Joyita tahun 1955. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.\n- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #joyita"
+    }
+  },
+  "pillar": "mystery",
+  "format": "short",
+  "derived_from": "L006_joyita",
+  "sources_used": [
+    "wikipedia",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Every clock here froze at 10:25. So where was the crew?",
+    "Down below, someone had wrapped an engine in mattresses.",
+    "Upstairs, a medical kit lay open, and bandages showed signs of use.",
+    "A damaged wire meant any SOS reached barely 3 kilometers.",
+    "Was someone badly hurt, or did rising water scare everyone away?"
+  ],
+  "screen_texts": [
+    "10:25 p.m.",
+    "Mattresses?",
+    "A doctor's bag",
+    "Who could hear?",
+    "What happened?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

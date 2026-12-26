@@ -1,0 +1,29 @@
+{
+  "id": "0040_joyita_mattress",
+  "youtube_video_id": "_eQ1g5zKqlE",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-03T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/_eQ1g5zKqlE/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2027-01-03T00:00:00Z",
+  "requested_publish_at": "2027-01-03T00:00:00Z",
+  "uploaded_at": "2026-12-26T14:22:19+00:00",
+  "sha256": "e1be6ca02d650dcf1459d4d89758d92bc66e72c530bc01a93878cc1b48a8af37"
+}

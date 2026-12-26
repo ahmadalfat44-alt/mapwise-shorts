@@ -108,11 +108,13 @@ def visuals(name, d, ln):
                         "pins": [{"lon": -179.4, "lat": 71.2, "t": round(ln["map"][0] + 1.6, 2), "label": "Wrangel Island", "sub": "June 1923", "dx": -40, "dy": -110, "size": 52, "subsize": 36}]},
                 "sew": card("s09", d["sew"]), "aim": clip("L005_s30_v", d["aim"]),
                 "diary": card("s38", d["diary"], .6, -1, source="ADA'S DIARY, DARTMOUTH COLLEGE", texts=[end(d["diary"])])}
+    # Short kedua memakai adegan dan penutup sendiri (Alfath, 26 Des: jangan ada yang sama dengan Short lain)
     return {"papers": clip("L005_s01_v", d["papers"], xf=0, texts=[claim(1.0, d["papers"], "She let a man die")]),
-            "accuser": card("s43", d["accuser"], 1.4), "gun": card("s44", d["gun"], 2.0, -1), "pages": card("s45", d["pages"], 1.0),
-            "retract": card("s43", d["retract"], None, 1, source="SOURCE: ALASKA WOMEN'S HALL OF FAME",
-                            texts=[{"s": "WITHDRAWN", "t": [round(ln["retract"][1], 2), d["retract"]], "size": 120, "color": "#7fe0a0", "bar": "#7fe0a0", "sub": "Noice took it back", "subsize": 52, "x": .5, "y": .16, "ty": .16, "align": "center"}]),
-            "diary": card("s04", d["diary"], None, -1, texts=[end(d["diary"])])}
+            "accuser": clip("L005_s40_v", d["accuser"], texts=[claim(1.2, d["accuser"], "Harold Noice, 1924")]),
+            "gun": clip("L005_s25_v", d["gun"], texts=[claim(1.0, d["gun"], "She did not hunt for him")]),
+            "pages": card("s45", d["pages"], 1.0),
+            "retract": clip("L005_s41_v", d["retract"], texts=[{"s": "WITHDRAWN", "t": [round(ln["retract"][1], 2), d["retract"]], "size": 120, "color": "#7fe0a0", "bar": "#7fe0a0", "sub": "Noice took it back", "subsize": 52, "x": .5, "y": .16, "ty": .16, "align": "center"}]),
+            "diary": clip("L005_s34_v", d["diary"], texts=[{"s": "HER OWN DIARY", "sub": "Watch the full story on Mapwise", "size": 92, "x": .5, "y": .14, "ty": .14, "align": "center", "color": "#8fc7ff", "subsize": 44, "t": [d["diary"] - 2.6, d["diary"] + 1]}])}
 
 
 def mix(out, shots, lines, dur):

@@ -1,0 +1,27 @@
+{
+  "id": "0038_joyita_empty",
+  "generated_at": "2026-12-26T05:26:33+00:00",
+  "facts": {
+    "aboard": {
+      "kind": "number",
+      "raw": 25,
+      "scale": 1,
+      "decimals": 0,
+      "display": "25",
+      "unit": "",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-26): \"She was carrying sixteen crew members and nine passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-26",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    },
+    "voyage_year": {
+      "kind": "text",
+      "raw": "1955",
+      "display": "1955",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/MV_Joyita (diverifikasi 2026-12-26): \"3 October 1955\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-26",
+      "url": "https://en.wikipedia.org/wiki/MV_Joyita"
+    }
+  }
+}

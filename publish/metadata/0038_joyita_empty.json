@@ -1,0 +1,53 @@
+{
+  "id": "0038_joyita_empty",
+  "title": "Still floating. So where did everyone go? #mystery #history",
+  "description": "In 1955 the Joyita was found drifting in the Pacific with all 25 people missing. The full story is on our channel.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.\n- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #joyita",
+  "hashtags": [
+    "#Shorts",
+    "#mystery",
+    "#history",
+    "#joyita"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Masih terapung. Lalu ke mana semua orang? #misteri #sejarah",
+      "description": "Tahun 1955, kapal Joyita ditemukan hanyut di Pasifik, dan 25 orangnya hilang. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), MV Joyita - en.wikipedia.org/wiki/MV_Joyita.\n- 3D scenes made by Mapwise with Blender. Illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Map data: Natural Earth (public domain).\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #joyita"
+    }
+  },
+  "pillar": "borders_records",
+  "format": "short",
+  "derived_from": "L006_joyita",
+  "sources_used": [
+    "wikipedia",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "This boat was found drifting in the Pacific, still afloat.",
+    "But all 25 people on board were gone.",
+    "The lights were switched on. The radio was set for emergencies.",
+    "The life rafts and the small boat were missing.",
+    "And the boat was leaning heavily to one side.",
+    "The ship's logbook was missing too.",
+    "So why would anyone leave a boat that did not sink?"
+  ],
+  "screen_texts": [
+    "Still afloat",
+    "Nobody on board",
+    "Lights on",
+    "Where are the rafts?",
+    "Badly tilted",
+    "No logbook",
+    "Why leave it?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

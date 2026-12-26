@@ -1,0 +1,883 @@
+{
+  "id": "L005_ada_blackjack",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L005_ada_blackjack.mp4",
+  "checked_at": "2026-12-25T02:57:06+00:00",
+  "passed_automatic": true,
+  "n_checks": 30,
+  "n_failed": 0,
+  "n_warnings": 0,
+  "n_info": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1920x1080",
+      "ok": true,
+      "value": "1920x1080",
+      "expected": "1920x1080",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 600-720 dtk",
+      "ok": true,
+      "value": 621.93,
+      "expected": "600-720",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 8 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 8 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -1.8,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.0,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -1.8,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "subtitle di dalam frame",
+      "ok": true,
+      "value": 1062,
+      "expected": "<= 1072px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.045,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": true,
+      "value": "DIKECUALIKAN pemilik (qc/approvals/L005_ada_blackjack.waive): ['ada was born near nome -> ∅ (… the day she left home ada was born near nome alaska in one thousand eight …)', 'inupiaq -> in upac (… hundred ninety nine she was inupiaq one of the native peoples …)', 'allan -> alan (… travel with four young men allan crawford lorne knight fred maurer …)', 'lorne -> lauren (… four young men allan crawford lorne knight fred maurer and milton …)', 'maurer -> mora (… allan crawford lorne knight fred maurer and milton galle but why …)', 'galle -> gala (… knight fred maurer and milton galle but why did anyone want …)', 'vilhjalmur stefansson -> vilhayal mer stephinson (… island the plan came from vilhjalmur stefansson a famous arctic explorer he …)', 'wrangel -> rangel (… living there they would claim wrangel island for britain and canada …)', 'wrangel -> rangel (… refused to help the expedition wrangel is about the size of …)', 'stefansson -> stephenson (… winter locks it in ice stefansson knew the island could trap …)', 'knight -> night (… siberia with five dogs but knight became ill and after fourteen …)', 'maurer -> mora (… the end of january crawford maurer and galle set out across …)', 'galle -> gala (… of january crawford maurer and galle set out across the frozen …)', 'knight -> night (… left two people in camp knight had scurvy a sickness caused …)', 'ada -> aid of (… quick guess what animal frightened ada the most it was the …)', 'knight -> night (… with her eye swollen and knight very weak she wrote a …)', 'donaldson -> don elson (… three a schooner called the donaldson appeared on board was harold …)', 'noice -> noyce (… appeared on board was harold noice a man who had worked …)', 'noice -> noise (… nine hundred twenty four harold noice the man who rescued her …)', 'knight -> night (… her fat and healthy while knight was terribly thin he added …)', 'knights -> nights (… the last ten pages of knights diary he said why would …)', 'noice -> noise (… the pages and why did noice say it in her report …)', 'knight -> night (… after the rescue she says knight could hardly eat she mentions …)', 'knight -> night (… him she also wrote that knight was often weak and fainted …)', 'noice -> noyce (… missing pages some accounts say noice himself removed pages then blamed …)', 'noice -> noise (… himself then came the twist noice took his accusation back in …)', 'stefansson forced -> stephens enforced (… tell the truth another says stefansson forced him why did he accuse …)', 'lornes -> laurens (… oregon and tried to return lornes bible they insisted that she …)', 'stefansson -> stephanson (… men turned their anger on stefansson he published a book about …)', 'wrangel -> rangel (… ship took them away today wrangel belongs to russia think back …)', 'heroine wrangel -> heroin ranger (… her grave marker are short heroine wrangel island expedition she went there …)']",
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 9,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5",
+      "ok": true,
+      "value": "0.462 (vs L006_joyita)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 20 bit (vs 0019_indonesia_usa)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "pilar berbeda dari video sebelumnya",
+      "ok": true,
+      "value": "DIKECUALIKAN pemilik (qc/approvals/L005_ada_blackjack.waive): mystery (sebelumnya L004_highjump_1947: mystery)",
+      "expected": "berbeda",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "ada_research",
+        "wikipedia",
+        "natural_earth",
+        "inter_font",
+        "kokoro_tts",
+        "copernicus_dem_glo30"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 56,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 4,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": true,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": "tidak ada yang terlihat",
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "DIKECUALIKAN pemilik (qc/approvals/L005_ada_blackjack.waive): [\"narasi 106: 'should'\"]",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    }
+  ],
+  "not_run": {
+    "angka dalam bentuk kata": "narasi sejarah memakai angka dalam kata; tiap klaim ditelusuri di tabel fakta plans/<id>.md",
+    "retensi & longform": "mengukur struktur spec mapwise.build, yang tidak dipakai film ini",
+    "pilar berbeda (hanya Short turunan)": "keputusan pemilik 2026-12-22: tiap video panjang dipotong jadi 2 Short",
+    "rotasi/kesegaran econ_geo": "bukan econ_geo"
+  },
+  "technical": {
+    "duration": 621.933,
+    "lufs": -14.0,
+    "true_peak": -1.8,
+    "max_volume": -1.8,
+    "size_bytes": 364149339,
+    "bit_rate": 4684094
+  },
+  "speech": {
+    "wer": 0.045,
+    "errors": [
+      {
+        "type": "delete",
+        "script": "ada was born near nome",
+        "heard": "",
+        "script_words": [
+          "Ada",
+          "Nome,",
+          "born",
+          "near",
+          "was"
+        ],
+        "context": "the day she left home ada was born near nome alaska in one thousand eight",
+        "proper_noun": true
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1898"
+        ],
+        "context": "near nome alaska in one thousand eight hundred ninety eight or",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1899."
+        ],
+        "context": "hundred ninety eight or one thousand eight hundred ninety nine she",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "inupiaq",
+        "heard": "in upac",
+        "script_words": [
+          "Inupiaq,"
+        ],
+        "context": "hundred ninety nine she was inupiaq one of the native peoples",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "sew",
+        "heard": "sow",
+        "script_words": [
+          "sew"
+        ],
+        "context": "that needed a woman to sew fur clothing and cook the",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "or",
+        "script_words": [],
+        "context": "a woman to sew fur clothing and cook the pay",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "dollars",
+        "heard": "",
+        "script_words": [
+          "dollars"
+        ],
+        "context": "cook the pay was fifty dollars a month it was a",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "allan",
+        "heard": "alan",
+        "script_words": [
+          "Allan"
+        ],
+        "context": "travel with four young men allan crawford lorne knight fred maurer",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "lorne",
+        "heard": "lauren",
+        "script_words": [
+          "Lorne"
+        ],
+        "context": "four young men allan crawford lorne knight fred maurer and milton",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "maurer",
+        "heard": "mora",
+        "script_words": [
+          "Maurer"
+        ],
+        "context": "allan crawford lorne knight fred maurer and milton galle but why",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "galle",
+        "heard": "gala",
+        "script_words": [
+          "Galle."
+        ],
+        "context": "knight fred maurer and milton galle but why did anyone want",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "vilhjalmur stefansson",
+        "heard": "vilhayal mer stephinson",
+        "script_words": [
+          "Stefansson,",
+          "Vilhjalmur"
+        ],
+        "context": "island the plan came from vilhjalmur stefansson a famous arctic explorer he",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "wrangel",
+        "heard": "rangel",
+        "script_words": [
+          "Wrangel"
+        ],
+        "context": "living there they would claim wrangel island for britain and canada",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "kilometres",
+        "heard": "kilometers",
+        "script_words": [
+          "kilometres"
+        ],
+        "context": "only about one hundred forty kilometres from siberia and the canadian",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "wrangel",
+        "heard": "rangel",
+        "script_words": [
+          "Wrangel"
+        ],
+        "context": "refused to help the expedition wrangel is about the size of",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "stefansson",
+        "heard": "stephenson",
+        "script_words": [
+          "Stefansson"
+        ],
+        "context": "winter locks it in ice stefansson knew the island could trap",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "maybe",
+        "heard": "may be",
+        "script_words": [
+          "maybe"
+        ],
+        "context": "and in a bad year maybe none on september 15th one",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "15th",
+        "heard": "fifteen",
+        "script_words": [
+          "15th,"
+        ],
+        "context": "year maybe none on september 15th one thousand nine hundred twenty",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "watched",
+        "heard": "watch",
+        "script_words": [
+          "watched"
+        ],
+        "context": "hundred twenty two came they watched the sea no ship got",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "sea",
+        "heard": "scene",
+        "script_words": [
+          "sea."
+        ],
+        "context": "two came they watched the sea no ship got through then",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "siberia with five dogs but knight became ill and after fourteen",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "maurer",
+        "heard": "mora",
+        "script_words": [
+          "Maurer"
+        ],
+        "context": "the end of january crawford maurer and galle set out across",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "galle",
+        "heard": "gala",
+        "script_words": [
+          "Galle"
+        ],
+        "context": "of january crawford maurer and galle set out across the frozen",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "ice",
+        "heard": "eyes",
+        "script_words": [
+          "ice."
+        ],
+        "context": "may have fallen through thin ice they may have been caught",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "left two people in camp knight had scurvy a sickness caused",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "ada",
+        "heard": "aid of",
+        "script_words": [
+          "Ada"
+        ],
+        "context": "quick guess what animal frightened ada the most it was the",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "practised",
+        "heard": "practiced",
+        "script_words": [
+          "practised"
+        ],
+        "context": "taught herself to shoot she practised until she could hunt birds",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "birds",
+        "heard": "byrds",
+        "script_words": [
+          "birds,"
+        ],
+        "context": "practised until she could hunt birds and later seals on april",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "with her eye swollen and knight very weak she wrote a",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "happen",
+        "heard": "happened",
+        "script_words": [
+          "happen"
+        ],
+        "context": "wrote a note if anything happen to me and my death",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "boat",
+        "heard": "bolt",
+        "script_words": [
+          "boat"
+        ],
+        "context": "kept building she made a boat from skins she made a",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "misses too",
+        "heard": "mrs two",
+        "script_words": [
+          "misses",
+          "too."
+        ],
+        "context": "days her diary shows the misses too on one day she fired",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "wrote",
+        "heard": "rode",
+        "script_words": [
+          "wrote"
+        ],
+        "context": "by accident on another she wrote about a seal i was",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "writing",
+        "heard": "riding",
+        "script_words": [
+          "writing."
+        ],
+        "context": "watching kept hunting and kept writing her cat vic stayed with",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "donaldson",
+        "heard": "don elson",
+        "script_words": [
+          "Donaldson"
+        ],
+        "context": "three a schooner called the donaldson appeared on board was harold",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "noice",
+        "heard": "noyce",
+        "script_words": [
+          "Noice,"
+        ],
+        "context": "appeared on board was harold noice a man who had worked",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "noice",
+        "heard": "noise",
+        "script_words": [
+          "Noice,"
+        ],
+        "context": "nine hundred twenty four harold noice the man who rescued her",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "her fat and healthy while knight was terribly thin he added",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "knights",
+        "heard": "nights",
+        "script_words": [
+          "Knight's"
+        ],
+        "context": "the last ten pages of knights diary he said why would",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "noice",
+        "heard": "noise",
+        "script_words": [
+          "Noice"
+        ],
+        "context": "the pages and why did noice say it in her report",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "after the rescue she says knight could hardly eat she mentions",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "gull",
+        "heard": "gall",
+        "script_words": [
+          "gull"
+        ],
+        "context": "a goose and finding a gull egg for him she also",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "knight",
+        "heard": "night",
+        "script_words": [
+          "Knight"
+        ],
+        "context": "him she also wrote that knight was often weak and fainted",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "sewing",
+        "heard": "sowing",
+        "script_words": [
+          "sewing"
+        ],
+        "context": "wrote that she was now sewing industriously his diary also has",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "noice",
+        "heard": "noyce",
+        "script_words": [
+          "Noice"
+        ],
+        "context": "missing pages some accounts say noice himself removed pages then blamed",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "noice",
+        "heard": "noise",
+        "script_words": [
+          "Noice"
+        ],
+        "context": "himself then came the twist noice took his accusation back in",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "writing",
+        "heard": "riding",
+        "script_words": [
+          "writing."
+        ],
+        "context": "took his accusation back in writing one account says his wife",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "stefansson forced",
+        "heard": "stephens enforced",
+        "script_words": [
+          "Stefansson",
+          "forced"
+        ],
+        "context": "tell the truth another says stefansson forced him why did he accuse",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "lornes",
+        "heard": "laurens",
+        "script_words": [
+          "Lorne's"
+        ],
+        "context": "oregon and tried to return lornes bible they insisted that she",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "stefansson",
+        "heard": "stephanson",
+        "script_words": [
+          "Stefansson."
+        ],
+        "context": "men turned their anger on stefansson he published a book about",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "ice",
+        "heard": "eyes",
+        "script_words": [
+          "ice."
+        ],
+        "context": "is bad luck with the ice another is poor planning with",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "a part",
+        "heard": "apart",
+        "script_words": [
+          "a",
+          "part."
+        ],
+        "context": "evidence supports that both played a part and the island by one",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "wrangel",
+        "heard": "rangel",
+        "script_words": [
+          "Wrangel"
+        ],
+        "context": "ship took them away today wrangel belongs to russia think back",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "writing",
+        "heard": "riding",
+        "script_words": [
+          "writing."
+        ],
+        "context": "a woman hunting nursing and writing her accuser withdrew his words",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "herded",
+        "heard": "heard it",
+        "script_words": [
+          "herded"
+        ],
+        "context": "returned to the north she herded reindeer trapped animals and raised",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "heroine wrangel",
+        "heard": "heroin ranger",
+        "script_words": [
+          "\"Heroine,",
+          "Wrangel"
+        ],
+        "context": "her grave marker are short heroine wrangel island expedition she went there",
+        "proper_noun": true
+      },
+      {
+        "type": "delete",
+        "script": "dollars",
+        "heard": "",
+        "script_words": [
+          "dollars"
+        ],
+        "context": "she went there for fifty dollars a month and her son",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "and",
+        "heard": "in",
+        "script_words": [
+          "and"
+        ],
+        "context": "for fifty dollars a month and her son next time a",
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 9,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.462,
+    "text_sim_vs": "L006_joyita",
+    "phash_min_dist": 20
+  },
+  "keyframe_phash": [
+    "54956e883fe02d78",
+    "55422ae86aad6a3d",
+    "506b2df634d689c1"
+  ],
+  "manual_review": [
+    "Ditonton dan disetujui pemilik (lihat qc/approvals)"
+  ],
+  "format": "long"
+}

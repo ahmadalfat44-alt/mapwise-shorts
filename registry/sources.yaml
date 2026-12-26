@@ -126,3 +126,9 @@ highjump_research:
   license: Facts and one short quotation, cited with links; no other text reused
   attribution_required: true
   must_contain: ["Polar Record", "Smithsonian", "DNA 6039F"]
+ada_research:
+  name: Ada Blackjack diary and papers (Dartmouth College Library); U.S. National Park Service; Alaska Women's Hall of Fame; JSTOR Daily; Infinite Women
+  url: https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html
+  license: Facts and short quotations from the diary, cited with links; no other text or images reused
+  attribution_required: true
+  must_contain: ["Dartmouth", "National Park Service"]

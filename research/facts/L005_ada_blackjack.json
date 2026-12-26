@@ -1,0 +1,68 @@
+{
+  "id": "L005_ada_blackjack",
+  "facts": {
+    "lahir": {
+      "kind": "text",
+      "display": "born near Nome in 1898 or 1899; died 29 May 1983, age 85",
+      "source": "wikipedia",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "keluarga": {
+      "kind": "text",
+      "display": "married at 16; three children",
+      "source": "wikipedia",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "upah": {
+      "kind": "text",
+      "display": "50 dollars a month; supplies for 6 months",
+      "source": "ada_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "tiba": {
+      "kind": "text",
+      "display": "landed 15 September 1921; no ship in 1922",
+      "source": "ada_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "keberangkatan": {
+      "kind": "text",
+      "display": "three men left 28 January 1923",
+      "source": "ada_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "catatan": {
+      "kind": "text",
+      "display": "diary entries 2 April, 23 June, 28 June 1923",
+      "source": "ada_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "tuduhan": {
+      "kind": "text",
+      "display": "Noice accusation, 11 February 1924; 10 torn pages; 2 sources for the retraction",
+      "source": "ada_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "pulau": {
+      "kind": "text",
+      "display": "about 140 km from Siberia; Karluk survivors 1914; Soviet removal 1924",
+      "source": "wikipedia",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    },
+    "harian": {
+      "kind": "text",
+      "display": "14 days; 25 people missing from the Joyita in 1955",
+      "source": "ada_research",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md",
+      "accessed": "2026-12-23"
+    }
+  }
+}

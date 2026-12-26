@@ -1523,8 +1523,8 @@ scenes:
       title: Help was far
       size: 96
       sub: too far to arrive in time
-- narration: 'Submarines sent to respond would have had one "only option": to "sink the lift ship." The crew knew
-    nothing.'
+- narration: Historians write that for submarines sent to respond, the "only option" would be to "sink the lift
+    ship." The crew knew nothing.
   visual:
     type: footage
     media:
@@ -1540,7 +1540,7 @@ scenes:
       title: '"Sink the lift ship"'
       size: 84
       sub: the only option for submarines sent to respond
-    - at: 5.3
+    - at: 5.9
       do: label
       xy:
       - 960
@@ -1655,7 +1655,7 @@ scenes:
       - 290
       text: 'most of the prize: gone'
       size: 48
-- narration: 'Wetmore remembered it: "If you''ve ever been in a little earthquake in California, it felt like that."'
+- narration: 'Wetmore remembered it: "If you''ve ever been in a little earthquake in California, it felt like that..."'
   visual:
     type: footage
     media:
@@ -1970,8 +1970,8 @@ scenes:
       title: He refused
       size: 96
       sub: a syndicated columnist
-- narration: On March 18, 1975, Anderson told the story on national radio. The world learned what the mining ship
-    was.
+- narration: On March 18, 1975, Anderson told the story in a national broadcast. The world learned what the mining
+    ship was.
   visual:
     type: anim
     proj: npac_laea
@@ -1995,7 +1995,7 @@ scenes:
       - -179.9
       - 40.1
       label: Now public
-    - at: 4.8
+    - at: 5.0
       do: card
       kicker: NATIONAL RADIO
       title: The mining ship
@@ -2276,8 +2276,8 @@ scenes:
       - 180
       text: US position
       size: 48
-- narration: A Soviet admiral, Viktor Dygalo, told a researcher to "hope that the time will come when the truth
-    will be told."
+- narration: Russian admiral Viktor Dygalo asked a researcher to "overlook this matter, and hope that the time will
+    come when the truth will be told to the families of the victims."
   visual:
     type: footage
     media:
@@ -2293,7 +2293,7 @@ scenes:
       title: '"The truth'
       size: 92
       sub: will be told"
-    - at: 5.7
+    - at: 7.5
       do: label
       xy:
       - 960
@@ -2553,7 +2553,7 @@ scenes:
       do: year
       value: '2015'
       sub: to be scrapped
-- narration: 'The biggest lie here was true: a mining ship really was built to steal from the bottom of the ocean.'
+- narration: 'The strangest part is true: a mining ship really was built to steal from the bottom of the ocean.'
   visual:
     type: footage
     media:
@@ -2570,7 +2570,7 @@ scenes:
       - 190
       text: ONE SPOT IN THE PACIFIC
       size: 48
-    - at: 4.5
+    - at: 4.3
       do: label
       xy:
       - 960
@@ -2667,14 +2667,15 @@ lang_id:
   - Kapal pemantau rudal Soviet mengirim helikopter berputar di atas, dengan kamera mengarah ke bawah.
   - Apa yang mereka lihat? Kapal tambang. Pekerjaan sebenarnya terjadi di bawah garis air, tak terlihat.
   - Sejarawan mengatakan ada rencana cadangan. Jika Soviet mencoba merebut kapal, bantuan sangat jauh.
-  - 'Kapal selam yang dikirim hanya punya satu "pilihan": "menenggelamkan kapal pengangkat". Awak kapal tidak tahu.'
+  - Sejarawan menulis bahwa bagi kapal selam yang dikirim, "satu-satunya pilihan" adalah "menenggelamkan kapal pengangkat".
+    Awak kapal tidak tahu.
   - Jadi mereka terus bekerja, pipa demi pipa, sementara Soviet datang melihat dan hadiah besar menunggu di bawah.
   - Di dasar, Clementine mencengkeram bangkai itu. Pada bulan Agustus, pengangkatan dimulai.
   - Capit sudah naik lebih dari 2.000 meter. Lalu 2 lengan pencengkeramnya patah.
   - Sebagian besar potongan itu lepas, hampir 30 meter, dan jatuh kembali ke dasar laut.
   - Setelah bertahun-tahun rencana dan pembuatan rahasia, sebagian besar hadiahnya lepas. Tim hanya bisa mengangkat
     sisanya.
-  - 'Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu."'
+  - 'Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu..."'
   - 'Tebak cepat: setelah itu, capit naik kosong, membawa sepotong kecil, atau seluruh hadiahnya?'
   - 'Ada yang berhasil naik: potongan haluan yang lebih kecil, masuk ke moon pool, tersembunyi dari semua kamera.'
   - Apa persisnya yang naik masih belum jelas. Laporan yang terbit menyebut potongannya sekitar 11 meter.
@@ -2687,7 +2688,7 @@ lang_id:
   - Tetapi rahasianya tidak bertahan selama itu. Bahkan tidak sampai setahun.
   - Pada Februari 1975, Los Angeles Times mengaitkan pencurian itu dengan Hughes dan CIA. Sebagian rinciannya salah.
   - Direktur CIA William Colby berbulan-bulan membujuk wartawan agar menahan berita. Lalu Jack Anderson menolak.
-  - Pada 18 Maret 1975, Anderson membeberkannya lewat radio nasional. Dunia tahu apa sebenarnya kapal tambang itu.
+  - Pada 18 Maret 1975, Anderson membeberkannya lewat siaran nasional. Dunia tahu apa sebenarnya kapal tambang itu.
   - 'Anderson membela keputusannya: "Para ahli Angkatan Laut mengatakan kapal selam yang tenggelam itu tak menyimpan
     rahasia berarti."'
   - 'Pemerintah menjawab dengan kalimat yang masih dipakai sampai kini: "tidak membenarkan, tidak pula membantah".'
@@ -2702,7 +2703,8 @@ lang_id:
     ratusan mil jauhnya, di lepas Vladivostok.
   - 'Tahun 1993, Duta Besar Malcolm Toon berkata kepada pihak Rusia: "Amerika sama sekali tidak terkait dengan hilangnya
     kapal selam itu."'
-  - Laksamana Soviet Viktor Dygalo meminta seorang peneliti "berharap akan tiba saatnya kebenaran diceritakan."
+  - Laksamana Rusia Viktor Dygalo meminta seorang peneliti melupakan soal ini, dan berharap akan tiba saatnya kebenaran
+    diceritakan kepada keluarga korban.
   - Satu teka-teki lagi. Ilmuwan Amerika John Craven berpendapat kapal itu jauh di selatan jalur patroli yang diperkirakan.
   - 'Seorang penulis, Kenneth Sewell, lebih jauh: ia mengklaim ada rudal ditembakkan tanpa perintah. Tak ada dokumen
     terbuka yang membuktikannya.'
@@ -2715,6 +2717,6 @@ lang_id:
   - Cerita tabrakan dan peluncuran liar tetap klaim. Klaim tidak jadi fakta hanya karena berkas tertutup.
   - Lalu Glomar Explorer? Bertahun-tahun kemudian ia jadi kapal bor minyak, dan tahun 2015 pemiliknya mengumumkan
     akan memotongnya.
-  - 'Kebohongan terbesar di sini ternyata nyata: kapal tambang dibangun untuk mengambil sesuatu dari dasar samudra.'
+  - 'Bagian paling aneh justru benar: kapal tambang dibangun untuk mengambil sesuatu dari dasar samudra.'
   - Untuk kapal lain tanpa jawaban mudah, tonton Joyita, ditemukan terapung tanpa siapa pun. Subscribe kalau mau
     lagi.

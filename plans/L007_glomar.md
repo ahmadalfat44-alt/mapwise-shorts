@@ -53,7 +53,7 @@ Kode sumber:
 | Penyebab (bersaing) | resmi Soviet: terlalu dalam saat snorkel; ledakan baterai/rudal; tabrakan Swordfish; scuttling | WK |
 | Tabrakan | Swordfish tiba di Yokosuka 17 Mar 1968 periskop bengkok (AL: es); USNI: Swordfish "several hundreds miles away", lepas Vladivostok; Toon 1993: "the U.S. had nothing to do with the loss of the submarine" dan "we do not know why the submarine was lost" | WK, U |
 | Jalur | John Craven: K-129 jauh di selatan jalur patroli yang diperkirakan | WK |
-| Dygalo | "hope that the time will come when the truth will be told" | WK |
+| Dygalo | laksamana AL Rusia, wawancara 1995: "overlook this matter, and hope that the time will come when the truth will be told to the families of the victims" | WK |
 | Rudal liar | klaim buku Kenneth Sewell, Red Star Rogue; tidak ada dokumen resmi yang kami baca yang membuktikannya | WK |
 | Deklasifikasi | sejarah CIA dibuka 2010, sebagian dipotong | MT, N |
 | Nasib kapal | jadi kapal bor akhir 1990-an; Transocean April 2015: akan dipotong | C2, WG |
@@ -369,9 +369,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **49.** kartu kutipan "only option". Label: HISTORIANS
 
-> EN: Submarines sent to respond would have had one "only option": to "sink the lift ship." The crew knew nothing.
+> EN: Historians write that for submarines sent to respond, the "only option" would be to "sink the lift ship." The crew knew nothing.
 >
-> ID: Kapal selam yang dikirim hanya punya satu "pilihan": "menenggelamkan kapal pengangkat". Awak kapal tidak tahu.
+> ID: Sejarawan menulis bahwa bagi kapal selam yang dikirim, "satu-satunya pilihan" adalah "menenggelamkan kapal pengangkat". Awak kapal tidak tahu.
 
 **50.** anim: angka pipa dan berat. Label: -
 
@@ -408,9 +408,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **55.** kutipan Wetmore. Label: QUOTE
 
-> EN: Wetmore remembered it: "If you've ever been in a little earthquake in California, it felt like that."
+> EN: Wetmore remembered it: "If you've ever been in a little earthquake in California, it felt like that..."
 >
-> ID: Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu."
+> ID: Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu..."
 
 **56.** anim kuis 2: tebak yang terangkat. Label: -
 
@@ -483,9 +483,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **67.** anim: siaran radio. Label: VERIFIED
 
-> EN: On March 18, 1975, Anderson told the story on national radio. The world learned what the mining ship was.
+> EN: On March 18, 1975, Anderson told the story in a national broadcast. The world learned what the mining ship was.
 >
-> ID: Pada 18 Maret 1975, Anderson membeberkannya lewat radio nasional. Dunia tahu apa sebenarnya kapal tambang itu.
+> ID: Pada 18 Maret 1975, Anderson membeberkannya lewat siaran nasional. Dunia tahu apa sebenarnya kapal tambang itu.
 
 **68.** kutipan Anderson. Label: QUOTE
 
@@ -552,9 +552,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **78.** kutipan Dygalo. Label: QUOTE
 
-> EN: A Soviet admiral, Viktor Dygalo, told a researcher to "hope that the time will come when the truth will be told."
+> EN: Russian admiral Viktor Dygalo asked a researcher to "overlook this matter, and hope that the time will come when the truth will be told to the families of the victims."
 >
-> ID: Laksamana Soviet Viktor Dygalo meminta seorang peneliti "berharap akan tiba saatnya kebenaran diceritakan."
+> ID: Laksamana Rusia Viktor Dygalo meminta seorang peneliti melupakan soal ini, dan berharap akan tiba saatnya kebenaran diceritakan kepada keluarga korban.
 
 **79.** anim: peta jalur yang diperkirakan vs posisi 40°N. Label: UNPROVEN
 
@@ -615,9 +615,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **88.** Blender `L007_ending`: globe menjauh, satu titik tetap menyala di Pasifik. Label: 3D RECONSTRUCTION; Clouds illustrative
 
-> EN: The biggest lie here was true: a mining ship really was built to steal from the bottom of the ocean.
+> EN: The strangest part is true: a mining ship really was built to steal from the bottom of the ocean.
 >
-> ID: Kebohongan terbesar di sini ternyata nyata: kapal tambang dibangun untuk mengambil sesuatu dari dasar samudra.
+> ID: Bagian paling aneh justru benar: kapal tambang dibangun untuk mengambil sesuatu dari dasar samudra.
 
 **89.** anim: ajakan, sambung ke Joyita. Label: -
 
@@ -757,17 +757,19 @@ BELUM DIKERJAKAN. Rencana: Kokoro af_heart, sekitar 150 kata/menit; subtitle EN 
 BELUM DIKERJAKAN. Rencana: ambient laut dalam dan sonar buatan sendiri, musik pelan di bawah narasi, hening singkat pada adegan 6 pelaut.
 
 ## STEP 8 — Render
-BELUM DIKERJAKAN. Panjang 16:9 1080p; dua Short 9:16 (20-27 dtk), dibuat setelah video panjang lolos QC, memakai klip yang sama. Tanpa ajakan di narasi Short (arahan 23 Des); tautan video panjang di deskripsi.
+BELUM DIKERJAKAN. Panjang 16:9 1080p; dua Short 9:16 (20-27 dtk), dibuat setelah video panjang lolos QC, memakai adegan video panjang yang dirender ulang tegak. Tanpa ajakan di narasi Short (arahan 23 Des); tautan video panjang di deskripsi.
 
-**Short 1: capit patah** (0-1 dtk: capit bergerak; 4-9 dtk: lengan patah)
-> EN: A giant claw is lifting a Soviet submarine from 5 kilometers down. That summer, Soviet ships came to look. Then 2 of its arms snap. A huge piece drops back into the dark. So what was left inside the claw?
->
-> ID: Capit raksasa mengangkat kapal selam Soviet dari kedalaman 5 kilometer. Musim panas itu, kapal Soviet datang melihat. Lalu 2 lengannya patah. Potongan besar jatuh ke gelap. Jadi apa yang tersisa di dalam capit?
+Aturan (Alfath, 26 Des): tidak ada adegan atau sampul yang sama antar Short. Klip dibagi habis, tiap Short 20-27 dtk, ganti gambar tiap 2-4 dtk.
 
-**Short 2: periskop bengkok** (penutup menyambung ke gambar dua siluet)
-> EN: Did an American submarine ram this Soviet one? In March 1968, USS Swordfish reached Japan with a bent periscope. The same month, K-129 sank with 98 men. Some Russians saw a link. But where was Swordfish that day?
+**Short 1: capit patah** (klip: claw_grab, breakup, soviet_ship, wreck; sampul: capit dari dekat; 0-1 dtk: capit bergerak; 4-9 dtk: lengan patah)
+> EN: A giant claw is lifting a Soviet submarine from 5 kilometers down. Can it hold? Then 2 of its arms snap, and a huge piece drops back into the dark. Weeks earlier, Soviet sailors had photographed the ship, and the cover story still held. The CIA history came out in 2010 with parts cut out. So what was left inside the claw?
 >
-> ID: Apakah kapal selam Amerika menabrak kapal selam Soviet ini? Maret 1968, USS Swordfish tiba di Jepang dengan periskop bengkok. Bulan itu juga, K-129 tenggelam bersama 98 orang. Sebagian orang Rusia melihat kaitan. Tapi di mana Swordfish hari itu?
+> ID: Capit raksasa mengangkat kapal selam Soviet dari kedalaman 5 kilometer. Kuatkah? Lalu 2 lengannya patah, dan potongan besar jatuh ke gelap. Beberapa minggu sebelumnya, pelaut Soviet sudah memotret kapal itu, dan penyamaran tetap bertahan. Sejarah CIA dibuka 2010 dengan bagian yang dipotong. Jadi apa yang tersisa di dalam capit?
+
+**Short 2: periskop bengkok** (klip: collision, departure, descent, search; sampul: periskop bengkok dan dua siluet; penutup menyambung ke awal)
+> EN: Did an American submarine ram this Soviet one? In March 1968, USS Swordfish reached Japan with a bent periscope. The Navy blamed ice. The same month, K-129 sank with 98 men. Some Russians saw a link. A US Naval Institute account puts Swordfish far away, off Vladivostok. In 1993, a US ambassador said America did not know why the submarine was lost. So who hit what?
+>
+> ID: Apakah kapal selam Amerika menabrak kapal selam Soviet ini? Maret 1968, USS Swordfish tiba di Jepang dengan periskop bengkok. Angkatan Laut menyebut es. Bulan itu juga, K-129 tenggelam bersama 98 orang. Sebagian orang Rusia melihat kaitan. Catatan US Naval Institute menempatkan Swordfish jauh, di lepas Vladivostok. Pada 1993, duta besar AS berkata Amerika tidak tahu mengapa kapal selam itu hilang. Jadi siapa menabrak apa?
 
 ## STEP 9 — QC
 BELUM DIKERJAKAN. QC otomatis (0 gagal, 0 peringatan), cek frame per adegan, cek ulang kutipan ke halaman asli (terutama baris rencana darurat), cek registry/sensitive_terms.yaml (naskah tidak memakai "war" dan sejenisnya).

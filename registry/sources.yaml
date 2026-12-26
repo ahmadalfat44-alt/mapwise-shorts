@@ -48,6 +48,11 @@ wikipedia:
   license: CC BY-SA 4.0 (facts cited with links; no text reused)
   attribution_required: true
   must_contain: ["Wikipedia"]
+cited_reference:
+  name: Official and journalistic pages cited for single facts (no text or media reused)
+  url: https://www.cia.gov/
+  license: Facts only, cited with links
+  attribution_required: false
 pexels:
   name: Pexels (stock video/photo via Pexels API)
   url: https://www.pexels.com/license/

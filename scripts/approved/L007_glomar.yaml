@@ -1,0 +1,2720 @@
+# Video panjang L007: Glomar Explorer. Rencana: plans/L007_glomar.md (disetujui Alfath 2026-12-26).
+id: L007_glomar
+format: long
+anim: true
+title: A Sub Vanished With 98 Men. Then a Strange Ship Came.
+youtube_title: A Sub Vanished With 98 Men. Then a Strange Ship Came.
+pillar: mystery
+voice: af_heart
+speed: 1.0
+sources_used:
+- natural_earth
+- own_media
+- wikipedia
+- cited_reference
+- inter_font
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: sub
+    value: K-129
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: K-129 reached deep water
+    verified: '2026-12-26'
+  - key: lost_date
+    value: 8 March 1968
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: during which she sank on 8 March 1968
+    verified: '2026-12-26'
+  - key: crew
+    value: '98'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: with all 98 hands
+    verified: '2026-12-26'
+  - key: dep
+    value: 24 February 1968
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: Upon departure on 24 February
+    verified: '2026-12-26'
+  - key: due
+    value: 5 May 1968
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: with an expected completion date of 5 May 1968
+    verified: '2026-12-26'
+  - key: complement
+    value: '83'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: was about 83
+    verified: '2026-12-26'
+  - key: new_men
+    value: '40'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: as many as 40 of the complement of 98 were new
+    verified: '2026-12-26'
+  - key: missiles
+    value: '3'
+    source: cited_reference
+    url: https://cia.gov/legacy/museum/exhibit/project-azorian
+    phrase: carrying three SS-N-4 nuclear-armed ballistic missiles
+    verified: '2026-12-26'
+  - key: years_later
+    value: '6'
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/the-exposing-of-project-azorian
+    phrase: disappeared in 1968; Glomar Explorer arrived 4 July 1974
+    verified: '2026-12-26'
+  - key: found
+    value: August 1968
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: on 20 August 1968
+    verified: '2026-12-26'
+  - key: depth_m
+    value: 4,900
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: an approximate depth of 4,900 m
+    verified: '2026-12-26'
+  - key: depth_km
+    value: '5'
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/the-exposing-of-project-azorian
+    phrase: more than three miles below the surface
+    verified: '2026-12-26'
+  - key: photos
+    value: 20,000
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: reportedly with over 20,000 close-up photos
+    verified: '2026-12-26'
+  - key: hawaii_km
+    value: 2,400
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/the-exposing-of-project-azorian
+    phrase: about 1,500 miles northwest of Hawaii
+    verified: '2026-12-26'
+  - key: decide
+    value: '1970'
+    source: cited_reference
+    url: https://cia.gov/legacy/museum/exhibit/project-azorian
+    phrase: In 1970, after careful study
+    verified: '2026-12-26'
+  - key: tons
+    value: 1,750
+    source: cited_reference
+    url: https://cia.gov/legacy/museum/exhibit/project-azorian
+    phrase: lift the huge 1,750-ton, 132-foot-long portion
+    verified: '2026-12-26'
+  - key: target_m
+    value: '40'
+    source: cited_reference
+    url: https://cia.gov/legacy/museum/exhibit/project-azorian
+    phrase: 132-foot-long portion
+    verified: '2026-12-26'
+  - key: ship_len
+    value: '189'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Azorian
+    phrase: 619-foot-long (189 m) Hughes Glomar Explorer
+    verified: '2026-12-26'
+  - key: ship_ft
+    value: '619'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Azorian
+    phrase: 619-foot-long (189 m)
+    verified: '2026-12-26'
+  - key: claw_size
+    value: 55 x 9
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: the 179-foot-by-31-foot claw
+    verified: '2026-12-26'
+  - key: pipe_m
+    value: '18'
+    source: cited_reference
+    url: https://cia.gov/legacy/museum/exhibit/project-azorian
+    phrase: adding 60-foot sections of supporting steel pipe
+    verified: '2026-12-26'
+  - key: keel
+    value: '1971'
+    source: cited_reference
+    url: https://nsarchive2.gwu.edu/nukevault/ebb305/
+    phrase: keel was laid in November 1971
+    verified: '2026-12-26'
+  - key: launch
+    value: 4 November 1972
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Glomar_Explorer
+    phrase: 'Launched: 4 November 1972'
+    verified: '2026-12-26'
+  - key: burglary
+    value: June 1974
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/the-exposing-of-project-azorian
+    phrase: 'June 1974: thieves broke into the Summa Corporation''s offices'
+    verified: '2026-12-26'
+  - key: arrive
+    value: 4 July 1974
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Azorian
+    phrase: arrived at the recovery site on July 4, 1974
+    verified: '2026-12-26'
+  - key: meals
+    value: '4'
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: meals served four times a day
+    verified: '2026-12-26'
+  - key: engineers
+    value: 10, 12-hour shifts
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/honoring-the-mission-of-project-azorian
+    phrase: a team of roughly ten engineers, all working 12-hour shifts
+    verified: '2026-12-26'
+  - key: tug_m
+    value: '180'
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: coming as close as 200 yards
+    verified: '2026-12-26'
+  - key: tug_weeks
+    value: '2'
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: Soviet ships started coming to the search area two weeks after
+    verified: '2026-12-26'
+  - key: lift_h
+    value: 2,000
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: had been pulled up over 6,700 feet when two of its grabber arms snapped
+    verified: '2026-12-26'
+  - key: lost_m
+    value: '30'
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: nearly 100 feet of the retrieved front section
+    verified: '2026-12-26'
+  - key: piece_m
+    value: '11'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Azorian
+    phrase: only the 38-foot (12 m) bow section was raised
+    verified: '2026-12-26'
+  - key: panel
+    value: 1993, at least 2
+    source: cited_reference
+    url: https://nsarchive2.gwu.edu/nukevault/ebb305/
+    phrase: at least two nuclear torpedoes
+    verified: '2026-12-26'
+  - key: nyt
+    value: '1975'
+    source: cited_reference
+    url: https://nsarchive2.gwu.edu/nukevault/ebb305/
+    phrase: March 19, 1975 New York Times article
+    verified: '2026-12-26'
+  - key: film
+    value: '1992'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Azorian
+    phrase: was given to the Russian government in 1992
+    verified: '2026-12-26'
+  - key: film_wait
+    value: '18'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Azorian
+    phrase: was given to the Russian government in 1992
+    verified: '2026-12-26'
+  - key: lat
+    value: 7 February 1975
+    source: cited_reference
+    url: https://cia.gov/legacy/museum/exhibit/project-azorian
+    phrase: on 7 February 1975 the Los Angeles Times published an account
+    verified: '2026-12-26'
+  - key: anderson
+    value: 18 March 1975
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/the-exposing-of-project-azorian
+    phrase: March 18, 1975
+    verified: '2026-12-26'
+  - key: court
+    value: '1976'
+    source: cited_reference
+    url: https://nsarchive2.gwu.edu/nukevault/ebb305/
+    phrase: Phillippi v. CIA
+    verified: '2026-12-26'
+  - key: swordfish
+    value: 17 March 1968
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: received emergency repairs to a bent periscope
+    verified: '2026-12-26'
+  - key: toon
+    value: '1993'
+    source: cited_reference
+    url: https://www.usni.org/magazines/proceedings/2010/december/wake-sunken-soviet-submarine
+    phrase: the U.S. had nothing to do with the loss of the submarine
+    verified: '2026-12-26'
+  - key: history
+    value: '2010'
+    source: cited_reference
+    url: https://nsarchive2.gwu.edu/nukevault/ebb305/
+    phrase: National Security Archive posting, February 2010
+    verified: '2026-12-26'
+  - key: scrap
+    value: '2015'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Glomar_Explorer
+    phrase: Scrapped, 2015
+    verified: '2026-12-26'
+description: 'In 1968 the Soviet submarine K-129 vanished with 98 men. In 1974 a ship posing as a deep sea mining
+  vessel arrived above the wreck. What did it bring up, what stayed behind, and why did the submarine sink? We separate
+  what is verified from what is only claimed.
+
+  '
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.'
+- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+- 'Animation and the Pip mascot: original work by Mapwise.'
+hashtags:
+- '#submarine'
+- '#mystery'
+- '#history'
+thumbnail:
+  file: assets/thumbnails/L007_glomar.jpg
+scenes:
+- chapter: Intro
+  narration: A giant steel claw is hauling a Soviet submarine off the ocean floor. Then part of the claw snaps.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_opening.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1974 · PACIFIC
+      size: 48
+    - at: 4.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: then part of it snaps
+      size: 44
+- narration: 'That summer, Soviet sailors came to take photos. Engineer Sherman Wetmore later said: "They watched
+    everything we did."'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_watched.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: Summer 1974
+      size: 48
+    - at: 4.1
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Soviet ships nearby
+      size: 44
+- narration: To the world, this ship was mining metal for a billionaire. It was not.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '"A MINING SHIP"'
+      size: 48
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: or so it said
+      size: 48
+- narration: Under it lay a lost submarine with nuclear weapons aboard. Its own country had not found it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_descent.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 6 YEARS UNDER THE SEA
+      size: 48
+    - at: 3.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: never found by its own navy
+      size: 48
+- narration: Wetmore was a mechanical engineer for Global Marine, one of the people who had to make this machine
+    work.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: SHERMAN WETMORE
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: mechanical engineer
+      size: 48
+- narration: So why did a submarine vanish with 98 men? What did the Americans bring up? And what stayed hidden?
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.5
+      dur: 5
+    steps:
+    - at: 0.2
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: 98 men
+    - at: 3.8
+      do: card
+      kicker: 3 QUESTIONS
+      title: What happened?
+      size: 96
+      sub: Why did it vanish? What came up?
+    pip: think
+- narration: To understand it, we have to go back 6 years, to a February morning and a submarine that left home.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 175
+      - 46
+      zoom: 1.0
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: '1968'
+    - at: 1.2
+      do: pin
+      lonlat:
+      - 158.4
+      - 52.9
+      label: Home base
+    - at: 5.0
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: '6 years later: the ship'
+- narration: We will mark every clue as verified, claimed, or unproven. Watch the labels.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.2
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: OUR LABELS
+      title: VERIFIED
+      size: 96
+      sub: CLAIM · UNPROVEN
+    - at: 3.1
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: Check every clue
+- narration: Our evidence comes from CIA papers, historians and people who were there. Some of them disagree.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: CIA papers
+      size: 48
+    - at: 2.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: historians
+      size: 48
+    - at: 4.7
+      do: label
+      xy:
+      - 960
+      - 390
+      text: people who were there
+      size: 48
+- chapter: The men who did not come home
+  narration: On February 24, 1968, the Soviet submarine K-129 left its base on the Kamchatka Peninsula.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_departure.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 24 FEB 1968
+      size: 48
+- narration: It carried 3 ballistic missiles with nuclear warheads, and it was supposed to be back in May.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 175
+      - 46
+      zoom: 1.1
+      dur: 5
+    steps:
+    - at: 0.3
+      do: route
+      points:
+      - - 158.4
+        - 52.9
+      - - 170
+        - 46
+      - - -179.9
+        - 40.1
+      dur: 4
+    - at: 0.3
+      do: pin
+      lonlat:
+      - 158.4
+      - 52.9
+      label: Kamchatka
+    - at: 3.4
+      do: label
+      lonlat:
+      - 175
+      - 46
+      text: 3 ballistic missiles
+      dy: 170
+      size: 44
+    headline: Due back in May
+- narration: There were 98 men on board. As many as 40 of them may have been new to this boat.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_departure.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '98'
+      sub: men on board
+      dur: 1.6
+      pos: left
+    - at: 3.8
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: up to 40 were new
+      size: 48
+- narration: A normal crew for this submarine was about 83. The extra men are one of the loose threads.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.3
+      dur: 5
+    steps:
+    - at: 0.2
+      do: bars
+      items:
+      - label: Normal crew
+        value: 83
+      - label: On board
+        value: 98
+        color: '#e5484d'
+    - at: 4.6
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: Why the extra men?
+- narration: It was expected home on May 5. Families had no reason to worry yet. The boat was already on the bottom.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 175
+      - 46
+      zoom: 1.0
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: 5 May
+      sub: due home
+    - at: 0.6
+      do: pin
+      lonlat:
+      - 158.4
+      - 52.9
+      label: Families waiting
+    - at: 4.2
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: Already on the bottom
+- narration: On March 8, the submarine sank. By the third week of March, Soviet commanders declared it missing.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.5
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: 8 March
+      sub: '1968'
+    - at: 0.8
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: K-129 sinks
+    - at: 4.4
+      do: card
+      kicker: MOSCOW
+      title: Missing
+      size: 96
+      sub: by the third week of March
+- narration: The Soviet navy searched by air, by sea and under the water. It found no wreck.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_search.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: THE SEARCH
+      size: 48
+- narration: But American listening devices had picked up something. Navy and Air Force teams compared notes and
+    narrowed down the spot.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -170
+      - 34
+      zoom: 1.3
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: A sound
+    - at: 1.5
+      do: label
+      lonlat:
+      - -157.86
+      - 21.31
+      text: US listening stations
+    - at: 3.0
+      do: route
+      points:
+      - - -157.86
+        - 21.31
+      - - -179.9
+        - 40.1
+      dur: 3
+    - at: 6.5
+      do: label
+      lonlat:
+      - -170
+      - 34
+      text: spot narrowed down
+      dy: 170
+      size: 44
+- narration: 'Historian Norman Polmar put it simply: "they could pinpoint the noise to a certain area." The Soviets
+    could not.'
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 2.0
+      dur: 5
+    steps:
+    - at: 0.2
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: The spot
+    - at: 2.8
+      do: card
+      kicker: NORMAN POLMAR
+      title: '"Pinpoint the noise"'
+      size: 80
+      sub: to a certain area
+- narration: 'Quick guess: how deep was that spot? Shallow enough for a diver, or several kilometers down? Hold
+    your answer.'
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 2.0
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: QUICK GUESS
+      title: How deep?
+      size: 96
+      sub: Shallow, or several kilometers down?
+    - at: 4.8
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: Hold your answer
+    pip: think
+- chapter: Photos from the bottom
+  narration: In August 1968, an American submarine called Halibut found the wreck, about 4,900 meters down.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_descent.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'DEPTH: 4,900 m'
+      size: 48
+- narration: That is almost 5 kilometers of water, far beyond the reach of any diver.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_descent.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '5'
+      sub: kilometers of water
+      dur: 1.6
+      pos: left
+      suffix: ' km'
+    - at: 3.3
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: beyond any diver
+      size: 48
+- narration: Halibut stayed over the site for weeks and reportedly took more than 20,000 close-up photos.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: 20,000
+      sub: photos, reportedly
+      dur: 1.6
+      pos: left
+    - at: 3.5
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: weeks on site
+      size: 48
+- narration: The photos showed a broken wreck on the seabed. For the Americans, a lost enemy boat had become a map.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: WHAT THE CAMERAS SAW
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a map of the wreck
+      size: 48
+- narration: The wreck lay more than 2,400 kilometers northwest of Hawaii. The Soviets still did not have it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_location.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: NORTHWEST OF HAWAII
+      size: 48
+- narration: Think about that. The Soviet navy had lost its boat, and the Americans quietly knew where it was.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 175
+      - 46
+      zoom: 1.0
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - 158.4
+      - 52.9
+      label: 'Soviets: lost'
+    - at: 2.6
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: 'Americans: found'
+    - at: 5.1
+      do: label
+      lonlat:
+      - 175
+      - 46
+      text: only one side knew
+      dy: 170
+      size: 44
+- narration: Down there might be nuclear missiles, torpedoes and secret code material. That was the prize.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: missiles?
+      size: 48
+    - at: 2.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: torpedoes?
+      size: 48
+    - at: 4.5
+      do: label
+      xy:
+      - 960
+      - 390
+      text: code material?
+      size: 48
+- narration: 'In 1970, engineers working for the CIA made a choice that sounded close to impossible: lift part of
+    it.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_descent.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.2
+      do: year
+      value: '1970'
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: lift part of it
+      size: 48
+- narration: The target piece was about 40 meters long and weighed about 1,750 tons. It was almost 5 kilometers
+    down.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '40'
+      sub: meters long
+      dur: 1.6
+      pos: left
+      suffix: ' m'
+    - at: 3.8
+      do: count
+      value: 1,750
+      sub: tons
+      dur: 1.6
+      pos: right
+      suffix: ' t'
+- narration: But you cannot build a machine that big in secret. Unless everyone can see it, and nobody understands
+    it.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.4
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: THE PROBLEM
+      title: Too big to hide
+      size: 96
+      sub: so hide it in plain sight
+    - at: 4.8
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: Who could build it?
+    pip: think
+- chapter: The cover story
+  narration: 'So the CIA borrowed a famous name: Howard Hughes, a billionaire known for doing strange and secret
+    things.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: HOWARD HUGHES
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: billionaire
+      size: 48
+- narration: 'The story: Hughes was building a ship to collect manganese nodules, lumps of metal on the seafloor.'
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.4
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: '"Mining site"'
+    - at: 3.4
+      do: card
+      kicker: THE STORY
+      title: Manganese nodules
+      size: 84
+      sub: lumps of metal on the seafloor
+- narration: Deep sea mining was a new idea then, and Hughes was rich and private. Few people asked questions.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_watched.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'deep sea mining: a new idea'
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: few people asked
+      size: 48
+- narration: 'Naval historian Norman Polmar explained why it worked: "no one could believe it was a cover story."'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: NORMAN POLMAR
+      title: '"No one could believe'
+      size: 72
+      sub: it was a cover story"
+      until: 4.4
+    - at: 4.4
+      do: card
+      kicker: THE TRICK
+      title: Hide in plain sight
+      size: 80
+      sub: a famous name, a big ship
+- narration: 'The ship was the Hughes Glomar Explorer: 189 meters long, with a tall derrick in the middle.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 619 ft · 189 m
+      size: 48
+    - at: 3.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a derrick in the middle
+      size: 48
+- narration: Inside its belly was the moon pool, a huge hidden dock that opened to the sea from underneath.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: THE MOON POOL
+      size: 48
+    - at: 4.1
+      do: label
+      xy:
+      - 960
+      - 290
+      text: open to the sea below
+      size: 44
+- narration: The giant claw was 55 meters long and 9 meters wide. Its nickname was Clementine.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_claw_grab.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '55'
+      sub: meters long
+      dur: 1.6
+      pos: left
+      suffix: ' m'
+    - at: 3.0
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: 'nickname: Clementine'
+      size: 48
+- narration: It would be lowered on steel pipe, added in 18 meter sections, one at a time, for about 5 kilometers.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_claw_grab.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 18 m of pipe at a time
+      size: 48
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: one by one
+      size: 48
+    - at: 6.0
+      do: label
+      xy:
+      - 960
+      - 390
+      text: about 5 km down
+      size: 48
+- narration: Workers in Pennsylvania laid the keel in 1971, and the ship was launched in 1972.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.2
+      do: year
+      value: '1971'
+      sub: keel laid
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: launched 1972
+      size: 48
+- narration: Then, in June 1974, thieves broke into a Hughes company office and stole a document about the Glomar.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -140
+      - 35
+      zoom: 1.1
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: '1974'
+      sub: June
+    - at: 3.6
+      do: card
+      kicker: BREAK-IN
+      title: A document is gone
+      size: 84
+      sub: about the Glomar
+- narration: Nobody knew who held it. The ship was about to sail anyway.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -140
+      - 35
+      zoom: 1.3
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: THE SECRET IS LOOSE
+      title: Who has it?
+      size: 96
+      sub: the ship sails anyway
+    - at: 2.4
+      do: pin
+      lonlat:
+      - -118.2
+      - 33.75
+      label: Long Beach
+- chapter: Above the wreck
+  narration: Glomar left Long Beach, California, and reached the site on July 4, 1974. The crew began to work.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_route.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 4 JULY 1974
+      size: 48
+    - at: 4.1
+      do: label
+      xy:
+      - 960
+      - 290
+      text: from Long Beach
+      size: 44
+- narration: Life on board looked normal. There were lounges, a daily newspaper and 4 meals a day.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: lounges
+      size: 48
+    - at: 2.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a daily newspaper
+      size: 48
+    - at: 4.7
+      do: label
+      xy:
+      - 960
+      - 390
+      text: 4 meals a day
+      size: 48
+- narration: A team of about 10 engineers worked 12-hour shifts, under a constant threat that the Soviets would
+    find out.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '12'
+      sub: hour shifts
+      dur: 1.6
+      pos: left
+    - at: 3.8
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: about 10 engineers
+      size: 48
+- narration: Then Soviet ships arrived. A tugboat stayed for almost 2 weeks and came within about 180 meters.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_soviet_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 180 m AWAY
+      size: 48
+- narration: They began arriving about 2 weeks after Glomar reached the area. Was someone tipped off? Nothing we
+    read shows that.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_watched.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 2 weeks after arrival
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: tipped off? no sign
+      size: 48
+- narration: A Soviet missile range ship sent a helicopter circling overhead, with cameras pointed down.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_soviet_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a helicopter overhead
+      size: 48
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: cameras pointed down
+      size: 48
+- narration: What could they see? A mining ship. The real work was happening below the waterline, out of sight.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'above: a mining ship'
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'below: the real work'
+      size: 48
+- narration: Historians say there was a backup plan. If the Soviets moved to seize the ship, help was far away.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_soviet_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: HISTORIANS
+      title: A backup plan
+      size: 96
+      sub: the crew was not told
+      until: 4.8
+    - at: 4.8
+      do: card
+      kicker: IF SOVIETS MOVED
+      title: Help was far
+      size: 96
+      sub: too far to arrive in time
+- narration: 'Submarines sent to respond would have had one "only option": to "sink the lift ship." The crew knew
+    nothing.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_watched.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: POLMAR AND WHITE
+      title: '"Sink the lift ship"'
+      size: 84
+      sub: the only option for submarines sent to respond
+    - at: 5.3
+      do: label
+      xy:
+      - 960
+      - 180
+      text: the crew knew nothing
+      size: 48
+- narration: So they kept working, pipe by pipe, with the Soviets coming to look and a huge prize waiting below.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_claw_grab.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: pipe by pipe
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: the Soviets came and went
+      size: 48
+- chapter: The claw snaps
+  narration: At the bottom, Clementine closed around the wreck. In August, the lifting began.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_claw_grab.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: AUGUST 1974
+      size: 48
+- narration: The claw climbed more than 2,000 meters. Then 2 of its grabber arms snapped.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_breakup.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: 2,000
+      sub: meters climbed
+      dur: 1.6
+      pos: left
+      suffix: ' m'
+    - at: 3.8
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: 2 arms snap
+      size: 48
+- narration: Most of the section broke away, nearly 30 meters of it, and fell back toward the seabed.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_breakup.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: BREAK
+      size: 48
+- narration: After years of planning and secret building, most of the prize was gone. The team could lift only what
+    remained.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_breakup.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: years of planning
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'most of the prize: gone'
+      size: 48
+- narration: 'Wetmore remembered it: "If you''ve ever been in a little earthquake in California, it felt like that."'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: SHERMAN WETMORE
+      title: '"Like a little'
+      size: 76
+      sub: earthquake in California"
+    - at: 4.9
+      do: label
+      xy:
+      - 960
+      - 180
+      text: felt for seconds
+      size: 48
+- narration: 'Quick guess: after that, did the claw come up empty, with a small piece, or with the whole prize?'
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 2.0
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: QUICK GUESS
+      title: What survived?
+      size: 96
+      sub: Nothing, a small piece, or the whole prize?
+    - at: 4.8
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: Hold your answer
+    pip: think
+- narration: 'Something did come up: a smaller front piece, into the moon pool, hidden from every camera outside.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a smaller front piece
+      size: 48
+    - at: 3.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: hidden from cameras
+      size: 48
+- narration: Exactly what came up is still unclear. Published accounts put the piece at about 11 meters.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '11'
+      sub: meters, published accounts
+      dur: 1.6
+      pos: left
+      suffix: ' m'
+    - at: 3.7
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: full list unclear
+      size: 48
+- narration: A Russian expert panel said in 1993 that at least 2 nuclear torpedoes came up. Plutonium contamination
+    was confirmed.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_moonpool.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: 1993 Russian panel'
+      size: 48
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: at least 2 torpedoes
+      size: 48
+    - at: 5.8
+      do: label
+      xy:
+      - 960
+      - 390
+      text: 'plutonium: confirmed'
+      size: 48
+- narration: The biggest goal, the missiles, was not met. A 1975 newspaper report said senior Navy officials saw
+    a failure.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'missiles: not recovered'
+      size: 48
+    - at: 3.8
+      do: card
+      kicker: 1975 NEWSPAPER REPORT
+      title: A failure?
+      size: 96
+      sub: the view of senior Navy officials
+- chapter: Six sailors
+  narration: Among the wreckage were the bodies of 6 Soviet sailors, 6 men from a lost crew of 98.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.8
+      dur: 5
+    steps:
+    - at: 0.3
+      do: count
+      value: '6'
+      sub: sailors
+      dur: 1.6
+      pos: left
+    - at: 3.6
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: From a crew of 98
+- narration: The Americans held a burial at sea, with a metal casket, and filmed the ceremony.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_watched.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: burial at sea
+      size: 48
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: filmed
+      size: 48
+- narration: In 1992, a film of that ceremony was presented to Russian President Boris Yeltsin. It had taken 18
+    years.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 170
+      - 48
+      zoom: 0.9
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: '1992'
+    - at: 1
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: 1974 ceremony
+    - at: 4.8
+      do: card
+      kicker: THE FILM
+      title: Sent to Russia
+      size: 96
+      sub: 18 years later
+- narration: But the secret did not last that long. It did not even last a year.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.3
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: '1974'
+    - at: 0.6
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: Secret
+    - at: 3.0
+      do: year
+      value: '1975'
+- narration: In February 1975, the Los Angeles Times linked the burglary to Hughes and the CIA. Some details were
+    wrong.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -140
+      - 35
+      zoom: 1.2
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: LOS ANGELES TIMES
+      title: 7 February 1975
+      size: 80
+      sub: burglary, Hughes, CIA
+    - at: 4.8
+      do: pin
+      lonlat:
+      - -118.2
+      - 33.75
+      label: Some details wrong
+- narration: CIA Director William Colby spent months persuading journalists to hold back. Then Jack Anderson refused.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.0
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: CIA DIRECTOR
+      title: '"Please hold'
+      size: 90
+      sub: the story"
+      until: 3.0
+    - at: 3.0
+      do: card
+      kicker: JACK ANDERSON
+      title: He refused
+      size: 96
+      sub: a syndicated columnist
+- narration: On March 18, 1975, Anderson told the story on national radio. The world learned what the mining ship
+    was.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.4
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: 18 March
+      sub: '1975'
+    - at: 1
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: Now public
+    - at: 4.8
+      do: card
+      kicker: NATIONAL RADIO
+      title: The mining ship
+      size: 84
+      sub: was never mining
+- narration: 'Anderson defended his choice: "Navy experts have told us that the sunken sub contains no real secrets."'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: JACK ANDERSON
+      title: '"No real secrets"'
+      size: 84
+      sub: Navy experts told us, he said
+    - at: 4.9
+      do: label
+      xy:
+      - 960
+      - 180
+      text: his defense
+      size: 48
+- narration: 'The government answered with words still used today: it would "neither confirm nor deny".'
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.2
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: THE ANSWER
+      title: Neither confirm
+      size: 100
+      sub: nor deny
+    - at: 3.8
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: Still used today
+- narration: A court case in 1976 upheld that answer. Lawyers still call this kind of reply a Glomar response.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.2
+      dur: 5
+    steps:
+    - at: 0.2
+      do: year
+      value: '1976'
+      sub: court
+    - at: 2.6
+      do: card
+      kicker: IN COURT
+      title: '"Glomar response"'
+      size: 88
+      sub: the answer was upheld
+- chapter: Why did it sink?
+  narration: Now the biggest question. Why did K-129 sink in the first place? There are several explanations, and
+    none is proven.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: why did it sink?
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: nothing is proven
+      size: 48
+- narration: 'The official Soviet account: it slipped too deep while running its snorkel, and water poured in.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_departure.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: Soviet account'
+      size: 48
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: too deep on snorkel
+      size: 48
+- narration: Another idea is an explosion, from the batteries or from a missile. Photos showed heavy damage near
+    the missile tubes.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'UNPROVEN: explosion?'
+      size: 48
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: batteries or missile
+      size: 48
+    - at: 6.0
+      do: label
+      xy:
+      - 960
+      - 390
+      text: damage near missile tubes
+      size: 48
+- narration: Then comes the darkest claim. Some Russian officials said an American submarine rammed it. Many point
+    at USS Swordfish.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_collision.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: CLAIM, not proven
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Some Russian officials say
+      size: 48
+- narration: 'The fuel for that claim: Swordfish reached Japan on March 17, 1968, with a bent periscope.'
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 150
+      - 38
+      zoom: 1.6
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - 139.67
+      - 35.28
+      label: Yokosuka, 17 March
+    - at: 3.2
+      do: label
+      lonlat:
+      - 139.67
+      - 35.28
+      text: bent periscope
+- narration: But US Navy sources blamed ice. A naval journal article says Swordfish was hundreds of miles away,
+    off Vladivostok.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 160
+      - 44
+      zoom: 1.0
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - 131.9
+      - 43.1
+      label: Vladivostok
+    - at: 2
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: K-129
+    - at: 2.8
+      do: route
+      points:
+      - - 131.9
+        - 43.1
+      - - 165
+        - 45
+      - - -179.9
+        - 40.1
+      dur: 3
+    - at: 5.8
+      do: label
+      lonlat:
+      - 160
+      - 44
+      text: EVIDENCE AGAINST
+      dy: 170
+      size: 44
+- narration: 'In 1993, US Ambassador Malcolm Toon told Russians: "the U.S. had nothing to do with the loss of the
+    submarine."'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_collision.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: AMBASSADOR TOON, 1993
+      title: '"Nothing to do'
+      size: 88
+      sub: with the loss"
+    - at: 5.5
+      do: label
+      xy:
+      - 960
+      - 180
+      text: US position
+      size: 48
+- narration: A Soviet admiral, Viktor Dygalo, told a researcher to "hope that the time will come when the truth
+    will be told."
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_collision.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: ADMIRAL DYGALO
+      title: '"The truth'
+      size: 92
+      sub: will be told"
+    - at: 5.7
+      do: label
+      xy:
+      - 960
+      - 180
+      text: one day, he hoped
+      size: 48
+- narration: One more puzzle. US scientist John Craven argued the submarine was far south of its expected patrol
+    track.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - 172
+      - 44
+      zoom: 1.2
+      dur: 5
+    steps:
+    - at: 0.3
+      do: pin
+      lonlat:
+      - -179.9
+      - 40.1
+      label: Wreck
+    - at: 1.5
+      do: route
+      points:
+      - - 158.4
+        - 52.9
+      - - 165
+        - 48
+      - - 172
+        - 44
+      - - -179.9
+        - 40.1
+      dur: 3.5
+    - at: 4.6
+      do: label
+      lonlat:
+      - 172
+      - 44
+      text: far south of expected track?
+      dy: 170
+      size: 44
+    headline: Why was it there?
+- narration: 'One author, Kenneth Sewell, went further: he claimed a missile was being fired without orders. No
+    released document proves it.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_departure.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: card
+      kicker: CLAIM · KENNETH SEWELL
+      title: A rogue launch?
+      size: 84
+      sub: a missile fired without orders
+    - at: 5.5
+      do: label
+      xy:
+      - 960
+      - 180
+      text: no released document proves it
+      size: 48
+- chapter: What we can prove
+  narration: Plans for a second attempt ended after the secret came out. Much of K-129 still lies on the seabed.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: STILL DOWN THERE
+      size: 48
+    - at: 4.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: on the Pacific seabed
+      size: 44
+- narration: 'Verified: a submarine sank with 98 men, America found it, and a disguised ship lifted part of it.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'VERIFIED: sank with 98'
+      size: 48
+    - at: 2.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'VERIFIED: found'
+      size: 48
+    - at: 5.1
+      do: label
+      xy:
+      - 960
+      - 390
+      text: 'VERIFIED: part lifted'
+      size: 48
+- narration: 'Unproven: why it sank, why it was there, and exactly what came up in that claw.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_descent.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'UNPROVEN: why it sank'
+      size: 48
+    - at: 2.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: why it was there
+      size: 48
+    - at: 4.7
+      do: label
+      xy:
+      - 960
+      - 390
+      text: what came up
+      size: 48
+- narration: A CIA history was released in 2010, but parts were cut out. The gaps are where the rumors live.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.2
+      do: year
+      value: '2010'
+      sub: released
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: with parts cut out
+      size: 48
+- narration: Some writers suggest the CIA recovered far more than it admitted. That would change the story, but
+    proof is missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_claw_grab.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: recovered far more?'
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: proof is missing
+      size: 48
+- narration: The collision story and the rogue launch remain claims. A claim is not a fact just because files stay
+    closed.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_collision.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'collision: CLAIM'
+      size: 48
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'rogue launch: CLAIM'
+      size: 48
+    - at: 5.5
+      do: label
+      xy:
+      - 960
+      - 390
+      text: closed files are not proof
+      size: 48
+- narration: And the Glomar Explorer? Years later it became an oil drilling ship, and in 2015 its owner announced
+    it would be scrapped.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ship.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'later: an oil drilling ship'
+      size: 48
+    - at: 4.4
+      do: year
+      value: '2015'
+      sub: to be scrapped
+- narration: 'The biggest lie here was true: a mining ship really was built to steal from the bottom of the ocean.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_ending.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: ONE SPOT IN THE PACIFIC
+      size: 48
+    - at: 4.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a true story
+      size: 44
+- narration: For another ship with no easy answer, watch the Joyita, found floating with nobody aboard. Subscribe
+    if you want more.
+  visual:
+    type: anim
+    proj: npac_laea
+    camera:
+    - at: 0
+      view: npac
+    - at: 0.5
+      lonlat:
+      - -179.9
+      - 40.1
+      zoom: 1.0
+      dur: 5
+    steps:
+    - at: 0
+      do: card
+      kicker: NEXT STORY
+      title: The Joyita
+      size: 110
+      sub: found floating, nobody aboard
+      until: 4.0
+    - at: 4.0
+      do: card
+      kicker: SUBSCRIBE
+      title: More mysteries
+      size: 96
+      sub: checked against the evidence
+lang_id:
+  title: Kapal selam hilang bersama 98 orang. Lalu datang kapal aneh.
+  description: 'Tahun 1968 kapal selam Soviet K-129 hilang bersama 98 orang. Tahun 1974 sebuah kapal yang menyamar
+    sebagai kapal tambang datang ke atas bangkainya. Kami pisahkan yang terbukti dari yang hanya klaim.
+
+    '
+  narration:
+  - Capit baja raksasa sedang mengangkat kapal selam Soviet dari dasar laut. Lalu sebagian capitnya patah.
+  - 'Musim panas itu, pelaut Soviet datang memotret. Insinyur Sherman Wetmore kemudian berkata: "Mereka mengawasi
+    semua yang kami lakukan."'
+  - Di mata dunia, kapal ini menambang logam untuk seorang miliarder. Ternyata bukan.
+  - Di bawahnya terbaring kapal selam hilang dengan senjata nuklir di dalamnya. Negaranya sendiri tak menemukannya.
+  - Wetmore adalah insinyur mesin di Global Marine, salah satu orang yang harus membuat mesin ini bekerja.
+  - Jadi kenapa sebuah kapal selam hilang bersama 98 orang? Apa yang diangkat Amerika? Dan apa yang masih disembunyikan?
+  - Untuk memahaminya, kita mundur 6 tahun, ke suatu pagi di bulan Februari dan kapal selam yang meninggalkan rumah.
+  - Setiap petunjuk kita tandai terverifikasi, klaim, atau belum terbukti. Perhatikan labelnya.
+  - Bukti kita dari dokumen CIA, sejarawan, dan orang yang ada di sana. Sebagian saling bertentangan.
+  - Pada 24 Februari 1968, kapal selam Soviet K-129 meninggalkan pangkalannya di Semenanjung Kamchatka.
+  - Ia membawa 3 rudal balistik berhulu ledak nuklir, dan seharusnya pulang pada bulan Mei.
+  - Ada 98 orang di dalamnya. Sebanyak 40 di antaranya mungkin baru di kapal ini.
+  - Awak normal kapal selam ini sekitar 83 orang. Kelebihan orangnya adalah salah satu benang yang belum terurai.
+  - Ia dijadwalkan pulang 5 Mei. Keluarga belum punya alasan cemas. Padahal kapalnya sudah di dasar laut.
+  - Pada 8 Maret, kapal itu tenggelam. Pada minggu ketiga Maret, komando Soviet menyatakannya hilang.
+  - Angkatan laut Soviet mencari lewat udara, laut, dan bawah air. Bangkainya tidak ditemukan.
+  - Tetapi alat dengar Amerika menangkap sesuatu. Tim Angkatan Laut dan Udara mencocokkan catatan dan mempersempit
+    lokasinya.
+  - 'Sejarawan Norman Polmar mengatakannya sederhana: "mereka bisa menentukan asal suara itu ke area tertentu."
+    Soviet tidak bisa.'
+  - 'Tebak cepat: sedalam apa titik itu? Cukup dangkal untuk penyelam, atau beberapa kilometer di bawah? Simpan
+    jawabanmu.'
+  - Pada Agustus 1968, kapal selam Amerika bernama Halibut menemukan bangkainya, sekitar 4.900 meter di bawah.
+  - Itu hampir 5 kilometer air, jauh di luar jangkauan penyelam mana pun.
+  - Halibut bertahan di lokasi berminggu-minggu dan dilaporkan memotret lebih dari 20.000 foto jarak dekat.
+  - Foto-foto itu menunjukkan bangkai yang rusak di dasar laut. Bagi Amerika, kapal lawan yang hilang menjadi peta
+    harta.
+  - Bangkai itu berada lebih dari 2.400 kilometer di barat laut Hawaii. Soviet masih belum menemukannya.
+  - Bayangkan. Angkatan laut Soviet kehilangan kapalnya, dan Amerika diam-diam tahu letaknya.
+  - Di bawah sana mungkin ada rudal nuklir, torpedo, dan bahan sandi rahasia. Itulah hadiahnya.
+  - 'Tahun 1970, para insinyur CIA mengambil keputusan yang nyaris mustahil: angkat sebagian kapalnya.'
+  - Bagian sasarannya sekitar 40 meter panjangnya dan beratnya sekitar 1.750 ton. Letaknya hampir 5 kilometer di
+    bawah.
+  - Tetapi mesin sebesar itu tidak bisa dibuat diam-diam. Kecuali semua orang bisa melihatnya dan tak ada yang paham.
+  - 'Maka CIA meminjam nama terkenal: Howard Hughes, miliarder yang dikenal suka hal aneh dan tertutup.'
+  - 'Ceritanya: Hughes membangun kapal untuk mengumpulkan nodul mangan, bongkahan logam di dasar laut.'
+  - Menambang laut dalam saat itu ide baru, dan Hughes kaya serta tertutup. Sedikit orang yang bertanya.
+  - 'Sejarawan laut Norman Polmar menjelaskan kenapa ini berhasil: "tak seorang pun percaya bahwa itu cerita samaran."'
+  - 'Kapal itu bernama Hughes Glomar Explorer: panjang 189 meter, dengan menara derek tinggi di tengahnya.'
+  - Di perutnya ada moon pool, dok tersembunyi raksasa yang terbuka ke laut dari bawah.
+  - Capit raksasanya panjang 55 meter dan lebar 9 meter. Julukannya Clementine.
+  - Capit itu diturunkan pada pipa baja, disambung per 18 meter, satu per satu, sepanjang sekitar 5 kilometer.
+  - Pekerja di Pennsylvania memasang lunasnya tahun 1971, dan kapalnya diluncurkan tahun 1972.
+  - Lalu pada Juni 1974, pencuri membobol kantor perusahaan Hughes dan mencuri dokumen tentang Glomar.
+  - Tak ada yang tahu siapa yang memegangnya. Kapal tetap akan berlayar.
+  - Glomar berangkat dari Long Beach, California, dan tiba di lokasi pada 4 Juli 1974. Awaknya mulai bekerja.
+  - Kehidupan di kapal tampak biasa. Ada ruang santai, koran harian, dan makan 4 kali sehari.
+  - Tim berisi sekitar 10 insinyur bekerja dalam shift 12 jam, dengan ancaman terus-menerus bahwa Soviet akan tahu.
+  - Lalu kapal Soviet datang. Sebuah kapal tunda bertahan hampir 2 minggu dan mendekat sampai sekitar 180 meter.
+  - Mereka mulai datang sekitar 2 minggu setelah Glomar tiba. Apakah ada yang membocorkan? Tak ada bacaan kami yang
+    menunjukkannya.
+  - Kapal pemantau rudal Soviet mengirim helikopter berputar di atas, dengan kamera mengarah ke bawah.
+  - Apa yang mereka lihat? Kapal tambang. Pekerjaan sebenarnya terjadi di bawah garis air, tak terlihat.
+  - Sejarawan mengatakan ada rencana cadangan. Jika Soviet mencoba merebut kapal, bantuan sangat jauh.
+  - 'Kapal selam yang dikirim hanya punya satu "pilihan": "menenggelamkan kapal pengangkat". Awak kapal tidak tahu.'
+  - Jadi mereka terus bekerja, pipa demi pipa, sementara Soviet datang melihat dan hadiah besar menunggu di bawah.
+  - Di dasar, Clementine mencengkeram bangkai itu. Pada bulan Agustus, pengangkatan dimulai.
+  - Capit sudah naik lebih dari 2.000 meter. Lalu 2 lengan pencengkeramnya patah.
+  - Sebagian besar potongan itu lepas, hampir 30 meter, dan jatuh kembali ke dasar laut.
+  - Setelah bertahun-tahun rencana dan pembuatan rahasia, sebagian besar hadiahnya lepas. Tim hanya bisa mengangkat
+    sisanya.
+  - 'Wetmore mengingatnya: "Kalau pernah merasakan gempa kecil di California, rasanya seperti itu."'
+  - 'Tebak cepat: setelah itu, capit naik kosong, membawa sepotong kecil, atau seluruh hadiahnya?'
+  - 'Ada yang berhasil naik: potongan haluan yang lebih kecil, masuk ke moon pool, tersembunyi dari semua kamera.'
+  - Apa persisnya yang naik masih belum jelas. Laporan yang terbit menyebut potongannya sekitar 11 meter.
+  - Panel ahli Rusia pada 1993 menyatakan sedikitnya 2 torpedo nuklir terangkat. Kontaminasi plutonium memang terkonfirmasi.
+  - Sasaran terbesar, yaitu rudal, tidak tercapai. Laporan koran 1975 menyebut perwira senior Angkatan Laut menilainya
+    gagal.
+  - Di antara puing ada jenazah 6 pelaut Soviet, 6 orang dari 98 awak yang hilang.
+  - Amerika menggelar pemakaman di laut, dengan peti logam, dan merekam upacaranya.
+  - Tahun 1992, film upacara itu diserahkan kepada Presiden Rusia Boris Yeltsin. Butuh 18 tahun.
+  - Tetapi rahasianya tidak bertahan selama itu. Bahkan tidak sampai setahun.
+  - Pada Februari 1975, Los Angeles Times mengaitkan pencurian itu dengan Hughes dan CIA. Sebagian rinciannya salah.
+  - Direktur CIA William Colby berbulan-bulan membujuk wartawan agar menahan berita. Lalu Jack Anderson menolak.
+  - Pada 18 Maret 1975, Anderson membeberkannya lewat radio nasional. Dunia tahu apa sebenarnya kapal tambang itu.
+  - 'Anderson membela keputusannya: "Para ahli Angkatan Laut mengatakan kapal selam yang tenggelam itu tak menyimpan
+    rahasia berarti."'
+  - 'Pemerintah menjawab dengan kalimat yang masih dipakai sampai kini: "tidak membenarkan, tidak pula membantah".'
+  - Perkara pengadilan tahun 1976 membenarkan jawaban itu. Para ahli hukum masih menyebutnya "Glomar response".
+  - Sekarang pertanyaan terbesar. Kenapa K-129 tenggelam? Ada beberapa penjelasan, dan belum ada yang terbukti.
+  - 'Versi resmi Soviet: kapal turun terlalu dalam saat memakai snorkel, lalu air masuk deras.'
+  - 'Penjelasan lain: ledakan dari baterai atau rudal. Foto menunjukkan kerusakan berat di dekat tabung rudal.'
+  - Lalu klaim paling gelap. Sebagian pejabat Rusia menyebut kapal selam Amerika menabraknya. Banyak yang menunjuk
+    USS Swordfish.
+  - 'Bahan bakar klaim itu: Swordfish tiba di Jepang pada 17 Maret 1968 dengan periskop bengkok.'
+  - Tetapi sumber Angkatan Laut Amerika menyebut es penyebabnya. Artikel jurnal angkatan laut menulis Swordfish
+    ratusan mil jauhnya, di lepas Vladivostok.
+  - 'Tahun 1993, Duta Besar Malcolm Toon berkata kepada pihak Rusia: "Amerika sama sekali tidak terkait dengan hilangnya
+    kapal selam itu."'
+  - Laksamana Soviet Viktor Dygalo meminta seorang peneliti "berharap akan tiba saatnya kebenaran diceritakan."
+  - Satu teka-teki lagi. Ilmuwan Amerika John Craven berpendapat kapal itu jauh di selatan jalur patroli yang diperkirakan.
+  - 'Seorang penulis, Kenneth Sewell, lebih jauh: ia mengklaim ada rudal ditembakkan tanpa perintah. Tak ada dokumen
+    terbuka yang membuktikannya.'
+  - Rencana percobaan kedua dibatalkan setelah rahasia terbongkar. Sebagian besar K-129 masih di dasar laut.
+  - 'Terverifikasi: kapal selam tenggelam bersama 98 orang, Amerika menemukannya, dan kapal samaran mengangkat sebagian.'
+  - 'Belum terbukti: kenapa tenggelam, kenapa ada di sana, dan apa persisnya yang naik di dalam capit.'
+  - Sejarah versi CIA dibuka tahun 2010, tetapi sebagian dipotong. Di celah itulah rumor hidup.
+  - Sebagian penulis menduga CIA mengangkat jauh lebih banyak daripada yang diakui. Itu mengubah cerita, tapi buktinya
+    belum ada.
+  - Cerita tabrakan dan peluncuran liar tetap klaim. Klaim tidak jadi fakta hanya karena berkas tertutup.
+  - Lalu Glomar Explorer? Bertahun-tahun kemudian ia jadi kapal bor minyak, dan tahun 2015 pemiliknya mengumumkan
+    akan memotongnya.
+  - 'Kebohongan terbesar di sini ternyata nyata: kapal tambang dibangun untuk mengambil sesuatu dari dasar samudra.'
+  - Untuk kapal lain tanpa jawaban mudah, tonton Joyita, ditemukan terapung tanpa siapa pun. Subscribe kalau mau
+    lagi.

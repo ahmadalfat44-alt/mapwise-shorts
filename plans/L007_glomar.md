@@ -1,8 +1,8 @@
 # Rencana produksi L007_glomar
-Status: REVIEW
+Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-26 12:21 WIB lewat kartu keputusan -->
 Izin tayang: BELUM
 Siklus: 2026-12-26
-Riwayat: IDEA 2026-12-26, RESEARCH 2026-12-26, SCRIPT READY 2026-12-26, REVIEW 2026-12-26 (WIB)
+Riwayat: IDEA 2026-12-26, RESEARCH 2026-12-26, SCRIPT READY 2026-12-26, REVIEW 2026-12-26 (WIB), SIAP PRODUKSI 2026-12-26 12:21 WIB
 
 Video ke-3 dari 3 video panjang yang diminta Alfath 23 Des. Durasi 10-12 menit (1570 kata Inggris, 9 bab). Target tayang 4 Jan 07:00 WIB (rencana paling lambat disetujui 28 Des, izin tayang 3 Jan 21:00), 2 Short 5 dan 6 Jan.
 
@@ -180,9 +180,9 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **19.** anim kuis 1: hitung mundur 3 detik. Label: -
 
-> EN: Quick guess: how deep do you think that spot was? A few hundred meters, or several kilometers? Hold your answer.
+> EN: Quick guess: how deep was that spot? Shallow enough for a diver, or several kilometers down? Hold your answer.
 >
-> ID: Tebak cepat: menurutmu sedalam apa titik itu? Beberapa ratus meter, atau beberapa kilometer? Simpan jawabanmu.
+> ID: Tebak cepat: sedalam apa titik itu? Cukup dangkal untuk penyelam, atau beberapa kilometer di bawah? Simpan jawabanmu.
 
 
 ### Bab 3. Foto dari dasar laut
@@ -724,7 +724,9 @@ Durasi scene non-Blender = panjang narasinya (kata / 2,5 dtk). Durasi klip Blend
 | 89 | 8 | anim: ajakan, sambung ke Joyita | NEXT: THE JOYITA |
 
 **BUTUH TEMPLATE BARU:** (1) `glomar`: kapal dengan menara derek tengah dan moon pool (adegan sea + potongan lambung); (2) `claw`: capit raksasa pada pipa di air dalam; (3) `seabed`: dasar laut gelap dengan bangkai. Dipakai oleh adegan bertanda "BARU".
-**Alternatif bila template baru tidak dibuat** (tetap 10+ adegan): `globe` (location, search, route, ending), `sea/submarine` bentuk umum (departure, collision, opening, claw_grab, breakup, watched), `sea/under_ice` tanpa es bila bisa (descent, wreck). `ship` dan `moonpool` diganti animasi diagram 2D. Kapal Glomar tidak boleh digantikan kapal lain yang mengesankan bentuk aslinya.
+**Sudah dibuat 26 Des** di `blender3d/deep.py`; spec di `scripts/approved/L007_glomar.yaml`. Alternatif di bawah tidak dipakai.
+
+~~Alternatif~~ **Alternatif bila template baru tidak dibuat** (tetap 10+ adegan): `globe` (location, search, route, ending), `sea/submarine` bentuk umum (departure, collision, opening, claw_grab, breakup, watched), `sea/under_ice` tanpa es bila bisa (descent, wreck). `ship` dan `moonpool` diganti animasi diagram 2D. Kapal Glomar tidak boleh digantikan kapal lain yang mengesankan bentuk aslinya.
 
 ## STEP 4 — Prompt visual sinematik
 Semua 3D berlabel "3D reconstruction" (globe: "Clouds illustrative"), tanpa lambang, tanpa jenazah. Sisanya peta/diagram animasi Mapwise dan kartu teks singkat. Tool: Blender + mesin Mapwise di GitHub Actions, gratis. Tanpa tool berbayar.

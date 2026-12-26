@@ -65,19 +65,19 @@
   },
   {
    "t0": 10.567,
-   "t1": 11.826,
+   "t1": 11.829,
    "s": "HE WAS\nHAROLD NOICE,",
    "hot": false
   },
   {
-   "t0": 11.826,
-   "t1": 12.57,
+   "t0": 11.829,
+   "t1": 12.574,
    "s": "THE MAN WHO",
    "hot": false
   },
   {
-   "t0": 12.57,
-   "t1": 13.371,
+   "t0": 12.574,
+   "t1": 13.377,
    "s": "RESCUED HER",
    "hot": false
   },
@@ -187,7 +187,7 @@
   },
   {
    "t0": 10.567,
-   "t1": 13.471,
+   "t1": 13.477,
    "en": "He was Harold Noice, the man who rescued her.",
    "id": "Ia Harold Noice, orang yang menyelamatkannya."
   },
@@ -411,12 +411,12 @@
     {
      "s": "HER OWN DIARY",
      "sub": "Watch the full story on Mapwise",
-     "size": 92,
+     "size": 104,
      "x": 0.5,
-     "y": 0.14,
-     "ty": 0.14,
+     "y": 0.2,
+     "ty": 0.2,
      "align": "center",
-     "color": "#8fc7ff",
+     "color": "#ffc24a",
      "subsize": 44,
      "t": [
       4.1999999999999975,

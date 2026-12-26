@@ -112,7 +112,7 @@ def visuals(name, d, ln):
             "gun": clip("L005_s25_v", d["gun"], texts=[claim(1.0, d["gun"], "She did not hunt for him")]),
             "pages": card("s45", d["pages"], 1.0),
             "retract": clip("L005_s41_v", d["retract"], texts=[{"s": "WITHDRAWN", "t": [.4, d["retract"]], "size": 120, "color": "#7fe0a0", "bar": "#7fe0a0", "sub": "Later taken back", "subsize": 52, "x": .5, "y": .16, "ty": .16, "align": "center"}]),
-            "diary": clip("L005_s34_v", d["diary"], texts=[{"s": "HER OWN DIARY", "sub": "Watch the full story on Mapwise", "size": 92, "x": .5, "y": .14, "ty": .14, "align": "center", "color": "#8fc7ff", "subsize": 44, "t": [d["diary"] - 2.6, d["diary"] + 1]}])}
+            "diary": clip("L005_s34_v", d["diary"], texts=[{"s": "HER OWN DIARY", "sub": "Watch the full story on Mapwise", "size": 104, "x": .5, "y": .2, "ty": .2, "align": "center", "color": "#ffc24a", "subsize": 44, "t": [d["diary"] - 2.6, d["diary"] + 1]}])}
 
 
 def mix(out, shots, lines, dur):

@@ -1,41 +1,41 @@
 {
  "fps": 30,
- "duration": 28.833333333333332,
+ "duration": 27.933333333333334,
  "shots": [
   {
    "id": "bear",
    "a": 0.0,
-   "b": 3.7667,
+   "b": 3.6333,
    "chapter": null
   },
   {
    "id": "door",
-   "a": 3.7667,
-   "b": 6.9667,
+   "a": 3.6333,
+   "b": 6.5,
    "chapter": null
   },
   {
-   "id": "map",
-   "a": 6.9667,
-   "b": 14.5,
+   "id": "left",
+   "a": 6.5,
+   "b": 10.9667,
    "chapter": null
   },
   {
-   "id": "sew",
-   "a": 14.5,
-   "b": 18.5,
+   "id": "died",
+   "a": 10.9667,
+   "b": 15.5333,
    "chapter": null
   },
   {
    "id": "aim",
-   "a": 18.5,
-   "b": 20.8333,
+   "a": 15.5333,
+   "b": 19.9,
    "chapter": null
   },
   {
    "id": "diary",
-   "a": 20.8333,
-   "b": 28.8333,
+   "a": 19.9,
+   "b": 27.9333,
    "chapter": null
   }
  ],
@@ -43,7 +43,7 @@
   {
    "n": 0,
    "shot": "bear",
-   "t": 0.15,
+   "t": 0.1,
    "d": 3.324,
    "en": "A polar bear and her cub are right outside this camp.",
    "id": "Induk beruang kutub dan anaknya tepat di luar perkemahan ini."
@@ -51,56 +51,48 @@
   {
    "n": 1,
    "shot": "door",
-   "t": 3.917,
-   "d": 2.665,
-   "en": "And the woman inside is terrified of bears.",
-   "id": "Dan perempuan di dalamnya sangat takut pada beruang."
+   "t": 3.733,
+   "d": 2.573,
+   "en": "The woman inside is terrified of bears.",
+   "id": "Perempuan di dalamnya sangat takut pada beruang."
   },
   {
    "n": 2,
-   "shot": "map",
-   "t": 7.167,
-   "d": 4.303,
-   "en": "Her name is Ada Blackjack. She is stranded on an Arctic island.",
-   "id": "Namanya Ada Blackjack. Ia terjebak di sebuah pulau Arktik."
+   "shot": "left",
+   "t": 6.6,
+   "d": 4.082,
+   "en": "And no one can help. Three men walked away and never came back.",
+   "id": "Dan tidak ada yang bisa menolong. Tiga pria pergi dan tidak pernah kembali."
   },
   {
    "n": 3,
-   "shot": "map",
-   "t": 11.72,
-   "d": 2.368,
-   "en": "The man she was caring for has just died.",
-   "id": "Pria yang ia rawat baru saja meninggal."
+   "shot": "died",
+   "t": 11.067,
+   "d": 4.164,
+   "en": "The fourth man, Ada Blackjack's last companion, has just died.",
+   "id": "Pria keempat, teman terakhir Ada Blackjack, baru saja meninggal."
   },
   {
    "n": 4,
-   "shot": "sew",
-   "t": 14.7,
-   "d": 3.399,
-   "en": "She never came here to hunt. She came to sew and cook.",
-   "id": "Ia tidak datang untuk berburu. Ia datang untuk menjahit dan memasak."
+   "shot": "aim",
+   "t": 15.633,
+   "d": 3.923,
+   "en": "She came to sew, not to hunt. But she taught herself to shoot.",
+   "id": "Ia datang untuk menjahit, bukan berburu. Tapi ia belajar sendiri menembak."
   },
   {
    "n": 5,
-   "shot": "aim",
-   "t": 18.65,
-   "d": 1.632,
-   "en": "But she taught herself to shoot.",
-   "id": "Tapi ia belajar sendiri menembak."
-  },
-  {
-   "n": 6,
    "shot": "diary",
-   "t": 21.033,
+   "t": 20.1,
    "d": 3.452,
    "en": "So she raises the rifle and fires over their heads.",
    "id": "Lalu ia mengangkat senapan dan menembak ke atas kepala mereka."
   },
   {
-   "n": 7,
+   "n": 6,
    "shot": "diary",
-   "t": 24.785,
-   "d": 1.562,
+   "t": 23.852,
+   "d": 1.566,
    "en": "Would she ever make it home?",
    "id": "Apakah ia akan bisa pulang?"
   }

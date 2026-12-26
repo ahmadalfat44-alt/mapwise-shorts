@@ -1,0 +1,64 @@
+# QC lalu upload terjadwal film L005 yang SUDAH disetujui pemilik: MP4 diambil dari run film-ada yang ditonton.
+# Jalan saat ops/ada_publish.json berubah: {"run": <id run film-ada>, "mode": "qc" | "upload"}
+name: film-ada-upload
+on:
+  push:
+    branches: ["claude/project-thread-paj5jr"]
+    paths: ["ops/ada_publish.json"]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: film
+  cancel-in-progress: false
+env:
+  ID: L005_ada_blackjack
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock.txt}
+      - name: Pasang FFmpeg dan paket
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt
+      - name: Ambil video yang disetujui dan Whisper
+        run: |
+          D=renders/draft; mkdir -p $D; B=prototype/ada_1921/film/build
+          gh run download "$(jq -r .run ops/ada_publish.json)" -n film-L005 -D /tmp/a
+          # gambar dari run yang ditonton, suara dari build/audio.m4a (musik dikeraskan 25 Des)
+          ffmpeg -v error -i /tmp/a/${ID}_uji.mp4 -i $B/audio.m4a -map 0:v -map 1:a -c copy -movflags +faststart $D/$ID.mp4
+          cp $B/timeline.json $D/$ID.timeline.json; cp $B/thumbnail.jpg $D/${ID}_thumb.jpg
+          python prototype/ada_1921/film/meta.py $D
+          python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"
+      - name: QC dan upload
+        env:
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+        run: |
+          mode=$(jq -r .mode ops/ada_publish.json); case "$mode" in qc|upload) ;; diag) exec python prototype/ada_1921/film/diag_wer.py;; *) exit 1;; esac
+          git fetch -q origin main "$GITHUB_REF_NAME"
+          for r in origin/main "origin/$GITHUB_REF_NAME"; do
+            if git cat-file -e "$r:publish/queue/$ID.uploaded.json" 2>/dev/null; then echo "sudah pernah diupload"; exit 1; fi
+          done
+          if [ "$mode" = upload ]; then
+            mkdir -p config && umask 077
+            printf '%s' "$TOKEN_JSON" > config/token.json; printf '%s' "$CLIENT_JSON" > config/client_secret.json
+          fi
+          python tools/film_publish.py "$ID" "--$mode"
+      - name: Hapus kredensial
+        if: always()
+        run: rm -rf config
+      - name: Commit catatan
+        if: always()
+        run: |
+          git config user.name "mapwise-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qc/reports publish/queue publish/metadata research/facts 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "film: catatan run ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

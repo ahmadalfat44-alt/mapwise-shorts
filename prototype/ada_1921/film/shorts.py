@@ -26,12 +26,12 @@ BREAK = set("of on in to and with from for at by that until".split())
 
 # (adegan, jeda awal, [(Inggris, Indonesia, jeda)], jeda akhir)
 S1 = [
-    ("bear", .15, [("A polar bear and her cub are right outside this camp.", "Induk beruang kutub dan anaknya tepat di luar perkemahan ini.", .2)], .1),
-    ("door", .15, [("And the woman inside is terrified of bears.", "Dan perempuan di dalamnya sangat takut pada beruang.", .2)], .2),
-    ("map", .2, [("Her name is Ada Blackjack. She is stranded on an Arctic island.", "Namanya Ada Blackjack. Ia terjebak di sebuah pulau Arktik.", .25),
-                 ("The man she was caring for has just died.", "Pria yang ia rawat baru saja meninggal.", .2)], .2),
-    ("sew", .2, [("She never came here to hunt. She came to sew and cook.", "Ia tidak datang untuk berburu. Ia datang untuk menjahit dan memasak.", .2)], .2),
-    ("aim", .15, [("But she taught herself to shoot.", "Tapi ia belajar sendiri menembak.", .3)], .25),
+    # detik 4-9 harus menaikkan taruhan, bukan latar belakang (tim/README.md "Perbaikan retensi", 26 Des)
+    ("bear", .1, [("A polar bear and her cub are right outside this camp.", "Induk beruang kutub dan anaknya tepat di luar perkemahan ini.", .15)], .05),
+    ("door", .1, [("The woman inside is terrified of bears.", "Perempuan di dalamnya sangat takut pada beruang.", .1)], .1),
+    ("left", .1, [("And no one can help. Three men walked away and never came back.", "Dan tidak ada yang bisa menolong. Tiga pria pergi dan tidak pernah kembali.", .15)], .15),
+    ("died", .1, [("The fourth man, Ada Blackjack's last companion, has just died.", "Pria keempat, teman terakhir Ada Blackjack, baru saja meninggal.", .15)], .15),
+    ("aim", .1, [("She came to sew, not to hunt. But she taught herself to shoot.", "Ia datang untuk menjahit, bukan berburu. Tapi ia belajar sendiri menembak.", .2)], .15),
     ("diary", .2, [("So she raises the rifle and fires over their heads.", "Lalu ia mengangkat senapan dan menembak ke atas kepala mereka.", .3),
                    ("Would she ever make it home?", "Apakah ia akan bisa pulang?", .2)], 2.3),
 ]
@@ -103,11 +103,8 @@ def claim(a, b, sub):
 
 def visuals(name, d, ln):
     if name == "s1":
-        keys = [(0, -165, 62, 2.2, 0, 0), (d["map"], -179.4, 71.2, .9, 16, 0)]
         return {"bear": clip("L005_s38_v", d["bear"], xf=0), "door": clip("L005_s03_v", d["door"]),
-                "map": {"type": "planet", "cam": [dict(zip(("t", "lon", "lat", "d", "tilt", "az"), r)) for r in keys], "arcs": [], "note": "",
-                        "pins": [{"lon": -179.4, "lat": 71.2, "t": round(ln["map"][0] + 1.6, 2), "label": "Wrangel Island", "sub": "June 1923", "dx": -40, "dy": -110, "size": 52, "subsize": 36}]},
-                "sew": card("s09", d["sew"]), "aim": clip("L005_s30_v", d["aim"]),
+                "left": clip("L005_s22_v", d["left"]), "died": clip("L005_s26_v", d["died"]), "aim": clip("L005_s30_v", d["aim"]),
                 "diary": card("s38", d["diary"], .6, -1, source="ADA'S DIARY, DARTMOUTH COLLEGE", texts=[end(d["diary"])])}
     # Short kedua memakai adegan dan penutup sendiri (Alfath, 26 Des: jangan ada yang sama dengan Short lain)
     return {"papers": clip("L005_s01_v", d["papers"], xf=0, texts=[claim(1.0, d["papers"], "She let a man die")]),
@@ -136,7 +133,7 @@ def mix(out, shots, lines, dur):
     for s in shots:
         for m in s.get("stamps", []):
             fx.put(s["a"] + m["t"] + .12, M.stamp(), .45)
-    for k in ("bear", "door", "aim", "papers"):
+    for k in ("bear", "door", "left", "died", "aim", "papers", "accuser", "gun", "retract"):
         if k in A:
             amb.put(A[k]["a"], M.air(A[k]["b"] - A[k]["a"] + .3, 250, 1800, gust=.6), .13)
     fx.put(.05, M.boom(4), .45)

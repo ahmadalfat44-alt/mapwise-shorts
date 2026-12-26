@@ -2,8 +2,8 @@
  "id": "L005_s30_v",
  "template": "arctic",
  "scene": "camp",
- "duration": 2.5,
- "samples": 14,
+ "duration": 4.5,
+ "samples": 10,
  "note": "3D reconstruction. People, animals and places are illustrative.",
  "sources": [
   "Procedural 3D model by Mapwise"
@@ -23,9 +23,9 @@
    "tz": 1.15
   },
   {
-   "t": 2.5,
-   "x": -3.4,
-   "y": -0.05,
+   "t": 4.5,
+   "x": -3.0,
+   "y": 0.1,
    "z": 1.5,
    "tx": 0.3,
    "ty": 0.55,

@@ -449,8 +449,8 @@
   "voice": "af_heart",
   "encoder": "x264",
   "ai_disclosure": {
-    "altered_or_synthetic_realistic": false,
-    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
     "flag_for_review": true
   },
   "status": "draft - belum diupload"

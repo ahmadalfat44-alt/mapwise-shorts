@@ -1,0 +1,4 @@
+{"id": "L006_mattress_v", "template": "engine", "scene": "leak", "duration": 8, "size": [1080, 1920], "samples": 14, "note": "3D reconstruction. The vessel and its interior are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": 0, "elevation": 30}, 
+ "camera": [
+  {"t": 0.0, "x": 2.0, "y": -2.3, "z": 2.35, "tx": -0.05, "ty": 0.95, "tz": 0.65},
+  {"t": 8.0, "x": 1.25, "y": -1.75, "z": 2.15, "tx": -0.05, "ty": 0.95, "tz": 0.7}], "mattress": true, "jet": false, "water": [-0.2, -0.12], "lens": 30}

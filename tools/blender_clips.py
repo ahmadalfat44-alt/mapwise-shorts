@@ -27,6 +27,9 @@ CLIP = re.compile(r"blender3d/out/([\w-]+)\.mp4")
 # (minimal adegan, maksimal adegan, maksimal detik). Pemilik 2026-12-23: "Gunakan blender lebih banyak lagi", "Ubah sekarang";
 # batas kedua untuk video 10-12 menit, dipakai bila narasinya diperkirakan 8 menit atau lebih.
 LIMITS, LONG_LIMITS, LONG_SECONDS = (6, 10, 90), (10, 20, 180), 480
+# Pengecualian per video, hanya atas persetujuan pemilik lewat kartu. L007: "Ya, khusus L007" (Alfath, 27 Des 2026),
+# agar tiap klip dipakai sekali. Batas untuk video lain tidak berubah.
+WAIVERS = {"L007_glomar": (54, 600)}   # (maksimal adegan, maksimal detik)
 SEC_PER_WORD = .4        # suara Kokoro sekitar 150 kata per menit
 
 
@@ -56,6 +59,7 @@ def problems(spec: dict) -> list[str]:
     names, out = scenes_of(spec), []
     talk = sum(len(str(s.get("narration", "")).split()) for s in sc) * SEC_PER_WORD
     low, high, most = LONG_LIMITS if talk >= LONG_SECONDS else LIMITS
+    high, most = WAIVERS.get(spec.get("id"), (high, most))
     if len(names) < low:
         out.append(f"butuh minimal {low} adegan Blender berbeda, baru ada {len(names)}")
     if len(names) > high:

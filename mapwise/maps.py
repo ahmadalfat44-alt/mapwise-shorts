@@ -73,6 +73,7 @@ PROJ = {
     "mollweide": "+proj=moll +lon_0=0 +datum=WGS84 +units=m +no_defs",
     "robinson": "+proj=robin +lon_0=0 +datum=WGS84 +units=m +no_defs",
     "winkel_tripel": "+proj=wintri +lon_0=0 +datum=WGS84 +units=m +no_defs",
+    "npac_laea": "+proj=laea +lat_0=40 +lon_0=-175 +datum=WGS84 +units=m +no_defs",   # equal-area, Pasifik utara
     "antarctic_laea": "+proj=laea +lat_0=-90 +lon_0=-70 +datum=WGS84 +units=m +no_defs",   # equal-area, kutub selatan
 }
 LAEA_MAX_DEG = 100   # LAEA meledakkan wilayah dekat titik antipode -> buang fitur yang jauh dari pusat proyeksi
@@ -92,7 +93,7 @@ VIEWS = {
     # video panjang animasi (mapwise.anim)
     "chile": (-80, -56.5, -60, -17), "chile_north": (-76, -27, -64, -16.5), "chile_central": (-77, -38, -66, -28),
     "andes_mid": (-78, -42, -60, -24), "bolivia_region": (-80, -28, -56, -8), "usa_wide": (-130, 18, -62, 55),
-    "joyita": (174, -20, 194, -6), "americas": (-130, -57, -30, 55), "pacific_chile": (-112, -42, -62, -14), "antarctic_chile": (-100, -90, -40, -52),
+    "joyita": (174, -20, 194, -6), "americas": (-130, -57, -30, 55), "pacific_chile": (-112, -42, -62, -14), "antarctic_chile": (-100, -90, -40, -52), "npac": (140, 15, 250, 65),
 }
 TINY_KM2 = 5000   # di bawah ini wilayah diberi penanda titik (tak terlihat di peta dunia 1080 px)
 SEQ_CMAP = LinearSegmentedColormap.from_list("mapwise_seq", ["#1f2d44", "#5b7fa8", "#f5a524"])

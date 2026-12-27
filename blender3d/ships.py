@@ -208,7 +208,7 @@ class SubHull(Hull):
         return w, self.L * (s - .5) + 1.6 * a ** 6 * f, z
 
 
-def submarine():
+def submarine(gun=True):
     p, h = Parts(), SubHull(67, 6.2, 4.7, 1.25)
     h.build(p, "sub", "slats", bulwark=.02, ns=120, nf=30)
     d = 1.23
@@ -231,9 +231,10 @@ def submarine():
     p.rod([0, 2.6, d + 2], [0, 2.6, d + 5.1], .13, "sub", .1)              # periskop
     p.rod([0, 1.7, d + 2], [0, 1.7, d + 4.5], .09, "sub", .06)
     p.rod([-.7, 1.2, d + 3], [-.7, 1.2, d + 6.4], .025, "sub", n=5)
-    p.rod([0, 8.6, d], [0, 8.6, d + .95], .42, "sub", .3, n=12)             # meriam geladak
-    p.box(0, 8.6, d + .9, .55, 1.3, .5, "sub")
-    p.rod([0, 9, d + 1.2], [0, 12.6, d + 1.45], .085, "sub", .055)
+    if gun:
+        p.rod([0, 8.6, d], [0, 8.6, d + .95], .42, "sub", .3, n=12)             # meriam geladak
+        p.box(0, 8.6, d + .9, .55, 1.3, .5, "sub")
+        p.rod([0, 9, d + 1.2], [0, 12.6, d + 1.45], .085, "sub", .055)
     bow, stern = [0, 33.6, d + 1.2], [0, -31, d + .1]
     p.rod([0, 32.6, d + .85], bow, .06, "sub")
     for k in (-1, 1):

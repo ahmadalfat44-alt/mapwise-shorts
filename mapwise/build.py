@@ -27,7 +27,7 @@ SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target",
              "log", "_chapter", "media", "inset", "step", "glow_at", "y", "size",
              # animasi video panjang (mapwise.anim): kunci teknis, bukan teks layar
              "do", "camera", "pip", "to", "points", "lonlat", "focus", "pos", "from_prev", "pad", "zoom", "text_color",
-             "until", "at", "dur", "rotate", "items_color", "_media", "locator", "xy"}
+             "until", "at", "dur", "rotate", "items_color", "_media", "locator", "xy", "bright"}
 log = logging.getLogger("mapwise")
 
 
@@ -242,6 +242,8 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
                     return {**x, "orient": "landscape", **({"fallback": _land(x["fallback"])} if x.get("fallback") else {})}
                 mspec = _land(mspec)
             info = media.fetch(mspec)
+            if mspec.get("start"):   # video panjang: scene meneruskan klip yang sama dari detik ini, tidak diulang dari awal
+                info = {**info, "start": float(mspec["start"])}
             media_info[i] = info
             sc["visual"]["_media"] = info   # untuk mesin anim (video panjang)
             if info["credit"] not in spec["sources"]:

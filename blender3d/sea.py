@@ -52,6 +52,7 @@ def cell(p, near):
 
 class Sea:
     KM = 1000
+    under_kinds = ()
 
     def __init__(self, s, cam, sun, world):
         self.s, self.cam = s, cam
@@ -63,7 +64,7 @@ class Sea:
         sun.rotation_quaternion = (-self.sun).to_track_quat("-Z", "Y")
         self.movers, self.surface = [], None
         kind = s["scene"]
-        self.under = kind == "under_ice"
+        self.under = kind == "under_ice" or kind in self.under_kinds
         self.haze = tuple(s.get("haze", (.004, .035, .05) if self.under else (.62, .60, .60)))
         self.paint = self.paints()
         if self.under:
@@ -94,7 +95,7 @@ class Sea:
                 self.floes()
         else:
             self.L = 67
-            self.ship(ships.submarine(), 0, z=s.get("depth", 0) * -1)
+            self.ship(ships.submarine(self.s.get("gun", True)), 0, z=s.get("depth", 0) * -1)
             if self.under:
                 self.ceiling()
                 self.motes()

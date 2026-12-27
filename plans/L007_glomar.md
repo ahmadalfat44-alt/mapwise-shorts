@@ -558,7 +558,7 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **79.** anim: peta jalur yang diperkirakan vs posisi 40°N. Label: UNPROVEN
 
-> EN: One more puzzle. US scientist John Craven argued the submarine was far south of its expected patrol track.
+> EN: One more puzzle. American scientist John Craven argued the submarine was far south of its expected patrol track.
 >
 > ID: Satu teka-teki lagi. Ilmuwan Amerika John Craven berpendapat kapal itu jauh di selatan jalur patroli yang diperkirakan.
 

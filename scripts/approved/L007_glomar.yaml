@@ -2525,8 +2525,8 @@ scenes:
       - 390
       text: to the families of the victims
       size: 40
-- narration: One more puzzle. US scientist John Craven argued the submarine was far south of its expected patrol
-    track.
+- narration: One more puzzle. American scientist John Craven argued the submarine was far south of its expected
+    patrol track.
   visual:
     type: anim
     proj: npac_laea

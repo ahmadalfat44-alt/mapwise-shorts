@@ -1,7 +1,7 @@
 {
   "id": "L006_joyita",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L006_joyita.mp4",
-  "checked_at": "2026-12-25T00:20:23+00:00",
+  "checked_at": "2026-12-27T16:20:28+00:00",
   "passed_automatic": true,
   "n_checks": 37,
   "n_failed": 0,
@@ -44,7 +44,7 @@
       "group": "teknis",
       "check": "durasi 600-720 dtk",
       "ok": true,
-      "value": 613.33,
+      "value": 613.5,
       "expected": "600-720",
       "severity": "error"
     },
@@ -84,7 +84,7 @@
       "group": "teknis",
       "check": "loudness -14 ±0,5 LUFS",
       "ok": true,
-      "value": -14.2,
+      "value": -14.1,
       "expected": "-14.5..-13.5",
       "severity": "error"
     },
@@ -108,7 +108,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0124,
+      "value": 0.0135,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -148,7 +148,7 @@
       "group": "keunikan",
       "check": "kemiripan teks (TF-IDF cosine) < 0.5",
       "ok": true,
-      "value": "0.216 (vs L004_highjump_1947)",
+      "value": "0.472 (vs L005_ada_blackjack)",
       "expected": "< 0.5",
       "severity": "error"
     },
@@ -164,7 +164,7 @@
       "group": "keunikan",
       "check": "pilar berbeda dari video sebelumnya",
       "ok": true,
-      "value": "borders_records (sebelumnya L004_highjump_1947: mystery)",
+      "value": "borders_records (sebelumnya L005_ada_blackjack: mystery)",
       "expected": "berbeda",
       "severity": "error"
     },
@@ -228,7 +228,7 @@
       "group": "metadata",
       "check": "status label konten AI tercatat",
       "ok": true,
-      "value": false,
+      "value": true,
       "expected": "tercatat",
       "severity": "error"
     },
@@ -334,15 +334,15 @@
     }
   ],
   "technical": {
-    "duration": 613.333,
-    "lufs": -14.2,
+    "duration": 613.5,
+    "lufs": -14.1,
     "true_peak": -2.4,
     "max_volume": -2.4,
-    "size_bytes": 253774586,
-    "bit_rate": 3310103
+    "size_bytes": 254078838,
+    "bit_rate": 3313171
   },
   "speech": {
-    "wer": 0.0124,
+    "wer": 0.0135,
     "errors": [
       {
         "type": "replace",
@@ -372,16 +372,6 @@
           "passed."
         ],
         "context": "had been covered thoroughly weeks passed then on november ten the",
-        "proper_noun": false
-      },
-      {
-        "type": "replace",
-        "script": "kilometers",
-        "heard": "km",
-        "script_words": [
-          "kilometers"
-        ],
-        "context": "more than nine hundred seventy kilometers from her planned route no",
         "proper_noun": false
       },
       {
@@ -446,12 +436,15 @@
       },
       {
         "type": "delete",
-        "script": "rafts",
+        "script": "rafts would have drifted",
         "heard": "",
         "script_words": [
-          "Rafts"
+          "Rafts",
+          "drifted.",
+          "have",
+          "would"
         ],
-        "context": "and tried to reach it rafts would have drifted no raft",
+        "context": "and tried to reach it rafts would have drifted no raft no body and",
         "proper_noun": false
       },
       {
@@ -485,14 +478,14 @@
     "unsourced": []
   },
   "uniqueness": {
-    "text_sim": 0.216,
-    "text_sim_vs": "L004_highjump_1947",
+    "text_sim": 0.472,
+    "text_sim_vs": "L005_ada_blackjack",
     "phash_min_dist": 16
   },
   "keyframe_phash": [
     "5d207723dccc2077",
     "5f207620df9b2076",
-    "7e825e100f6d217d"
+    "7e825e100d6d257d"
   ],
   "manual_review": [
     "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",

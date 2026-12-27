@@ -1,8 +1,8 @@
 # Rencana produksi L007_glomar
 Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-26 12:21 WIB lewat kartu keputusan -->
-Izin tayang: BELUM
+Izin tayang: 2026-12-27   <!-- Alfath, kartu "Tayangkan" untuk video versi 3, 27 Des 22:29 WIB -->
 Siklus: 2026-12-26
-Riwayat: IDEA 2026-12-26, RESEARCH 2026-12-26, SCRIPT READY 2026-12-26, REVIEW 2026-12-26 (WIB), SIAP PRODUKSI 2026-12-26 12:21 WIB
+Riwayat: IDEA 2026-12-26, RESEARCH 2026-12-26, SCRIPT READY 2026-12-26, REVIEW 2026-12-26 (WIB), SIAP PRODUKSI 2026-12-26 12:21 WIB, PRODUKSI 2026-12-27 22:29 WIB
 
 Video ke-3 dari 3 video panjang yang diminta Alfath 23 Des. Durasi 10-12 menit (1570 kata Inggris, 9 bab). Target tayang 4 Jan 07:00 WIB (rencana paling lambat disetujui 28 Des, izin tayang 3 Jan 21:00), 2 Short 5 dan 6 Jan.
 

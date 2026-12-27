@@ -629,6 +629,8 @@ Catatan akurasi: menurut [C3] kapal tunda Soviet berada di lokasi hampir 2 mingg
 
 ## STEP 3 — Storyboard per scene
 Blender: **15 adegan, total 180 dtk** (batas 10-20 adegan, 180 dtk). Pembuka scene 1, lokasi (`L007_location`), klimaks (`L007_breakup`, paruh kedua). Kamera selalu bergerak; teks = kolom "Teks layar"; potong langsung, fade hanya antar bab.
+
+Revisi 27 Des (Alfath memilih "Perbaiki", lalu "Ya, khusus L007"): 54 klip Blender, sekitar 585 dtk, tiap klip dipakai sekali; adegan yang berurutan boleh meneruskan klip yang sama. Kartu teks penuh tinggal sedikit. Batas 20 klip / 180 dtk tetap berlaku untuk video lain.
 Durasi scene non-Blender = panjang narasinya (kata / 2,5 dtk). Durasi klip Blender lebih panjang dari narasi.
 
 | Scene | Durasi (dtk) | Visual | Teks layar |

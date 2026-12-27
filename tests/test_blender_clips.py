@@ -63,6 +63,10 @@ def test_limits_match_the_render_workflow():
     assert bc.LONG_LIMITS[1] == plan.MAX_SCENES
 
 
+def test_waiver_is_only_for_the_named_video():
+    assert set(bc.WAIVERS) == {"L007_glomar"}
+
+
 def test_queued_long_specs_follow_the_rule():
     for p in (ROOT / "scripts" / "approved").glob("L*.yaml"):
         if not (ROOT / "publish" / "queue" / f"{p.stem}.uploaded.json").exists():

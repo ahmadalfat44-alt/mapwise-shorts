@@ -397,7 +397,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_hold.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -418,60 +418,56 @@ scenes:
       size: 48
 - narration: So why did a submarine vanish with 98 men? What did the Americans bring up? And what stayed hidden?
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_hold.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 6.233
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -179.9
-      - 40.1
-      zoom: 1.5
-      dur: 5
     steps:
-    - at: 0.2
-      do: pin
-      lonlat:
-      - -179.9
-      - 40.1
-      label: 98 men
     - at: 3.8
-      do: card
-      kicker: 3 QUESTIONS
-      title: What happened?
-      size: 96
-      sub: Why did it vanish? What came up?
-    pip: think
+      do: label
+      xy:
+      - 960
+      - 130
+      text: 3 QUESTIONS
+      size: 34
+    - at: 4.05
+      do: label
+      xy:
+      - 960
+      - 215
+      text: What happened?
+      size: 60
+    - at: 4.3
+      do: label
+      xy:
+      - 960
+      - 305
+      text: Why did it vanish? What came up?
+      size: 40
 - narration: To understand it, we have to go back 6 years, to a February morning and a submarine that left home.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_g_kamchatka.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - 175
-      - 46
-      zoom: 1.0
-      dur: 5
     steps:
     - at: 0.2
       do: year
       value: '1968'
-    - at: 1.2
-      do: pin
-      lonlat:
-      - 158.4
-      - 52.9
-      label: Home base
     - at: 5.0
       do: label
-      lonlat:
-      - -179.9
-      - 40.1
+      xy:
+      - 960
+      - 190
       text: '6 years later: the ship'
+      size: 44
 - narration: We will mark every clue as verified, claimed, or unproven. Watch the labels.
   visual:
     type: anim
@@ -503,7 +499,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_g_pacific.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -591,7 +587,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_departure.mp4
+      path: blender3d/out/L007_sub_top.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -669,34 +665,39 @@ scenes:
       label: Already on the bottom
 - narration: The submarine sank on March 8. By the third week of March, Soviet commanders declared it missing.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_sub_night.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -179.9
-      - 40.1
-      zoom: 1.5
-      dur: 5
     steps:
     - at: 0.2
       do: year
       value: 8 March
       sub: '1968'
-    - at: 0.8
-      do: pin
-      lonlat:
-      - -179.9
-      - 40.1
-      label: K-129 sinks
     - at: 4.4
-      do: card
-      kicker: MOSCOW
-      title: Missing
-      size: 96
-      sub: by the third week of March
+      do: label
+      xy:
+      - 960
+      - 130
+      text: MOSCOW
+      size: 34
+    - at: 4.65
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Missing
+      size: 60
+    - at: 4.9
+      do: label
+      xy:
+      - 960
+      - 305
+      text: by the third week of March
+      size: 40
 - narration: The Soviet navy searched by air, by sea and under the water. It found no wreck.
   visual:
     type: footage
@@ -717,45 +718,27 @@ scenes:
 - narration: But American listening devices had picked up something. Navy and Air Force teams compared notes and
     narrowed down the spot.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_g_listen.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -170
-      - 34
-      zoom: 1.3
-      dur: 5
     steps:
-    - at: 0.3
-      do: pin
-      lonlat:
-      - -179.9
-      - 40.1
-      label: A sound
     - at: 1.5
       do: label
-      lonlat:
-      - -157.86
-      - 21.31
+      xy:
+      - 960
+      - 190
       text: US listening stations
-    - at: 3.0
-      do: route
-      points:
-      - - -157.86
-        - 21.31
-      - - -179.9
-        - 40.1
-      dur: 3
+      size: 44
     - at: 6.5
       do: label
-      lonlat:
-      - -170
-      - 34
+      xy:
+      - 960
+      - 190
       text: spot narrowed down
-      dy: 170
       size: 44
 - narration: 'The clue was noise. Historian Norman Polmar put it simply: "they could pinpoint the noise to a certain
     area." The Soviets could not.'
@@ -779,46 +762,60 @@ scenes:
       - 40.1
       label: The spot
     - at: 3.5999999999999996
-      do: card
-      kicker: NORMAN POLMAR
-      title: '"Pinpoint the noise"'
-      size: 80
-      sub: to a certain area
-- narration: 'Quick guess: how deep was that spot? Shallow enough for a diver, or several kilometers down? Hold
-    your answer.'
-  visual:
-    type: anim
-    proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -179.9
-      - 40.1
-      zoom: 2.0
-      dur: 5
-    steps:
-    - at: 0
-      do: card
-      kicker: QUICK GUESS
-      title: How deep?
-      size: 96
-      sub: Shallow, or several kilometers down?
-    - at: 4.8
       do: label
       lonlat:
       - -179.9
       - 40.1
-      text: Hold your answer
-    pip: think
+      text: '"Pinpoint the noise"'
+      dy: 170
+      size: 52
+    - at: 3.8999999999999995
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: to a certain area
+      dy: 260
+      size: 40
+- narration: 'Quick guess: how deep was that spot? Shallow enough for a diver, or several kilometers down? Hold
+    your answer.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck_top.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
+    steps:
+    - at: 0.0
+      do: label
+      xy:
+      - 960
+      - 130
+      text: QUICK GUESS
+      size: 34
+    - at: 0.25
+      do: label
+      xy:
+      - 960
+      - 215
+      text: How deep?
+      size: 60
+    - at: 0.5
+      do: label
+      xy:
+      - 960
+      - 305
+      text: Shallow, or several kilometers down?
+      size: 40
 - chapter: Photos from the bottom
   narration: In August 1968, an American submarine called Halibut found the wreck, about 4,900 meters down.
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_descent.mp4
+      path: blender3d/out/L007_debris.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -835,9 +832,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_descent.mp4
+      path: blender3d/out/L007_debris.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 8.667
     proj: npac_laea
     steps:
     - at: 0.3
@@ -859,7 +857,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_torn.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -882,9 +880,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_torn.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 5.8
     proj: npac_laea
     steps:
     - at: 0.3
@@ -957,7 +956,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_tower.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -989,9 +988,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_descent.mp4
+      path: blender3d/out/L007_tower.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 5.767
     proj: npac_laea
     steps:
     - at: 0.2
@@ -1032,31 +1032,35 @@ scenes:
 - narration: But you cannot build a machine that big in secret. Unless everyone can see it, and nobody understands
     it.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_far.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -179.9
-      - 40.1
-      zoom: 1.4
-      dur: 5
     steps:
-    - at: 0
-      do: card
-      kicker: THE PROBLEM
-      title: Too big to hide
-      size: 96
-      sub: so hide it in plain sight
-    - at: 4.8
+    - at: 0.0
       do: label
-      lonlat:
-      - -179.9
-      - 40.1
-      text: Who could build it?
-    pip: think
+      xy:
+      - 960
+      - 130
+      text: THE PROBLEM
+      size: 34
+    - at: 0.25
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Too big to hide
+      size: 60
+    - at: 0.5
+      do: label
+      xy:
+      - 960
+      - 305
+      text: so hide it in plain sight
+      size: 40
 - chapter: The cover story
   narration: 'So the CIA borrowed a famous name: Howard Hughes, a billionaire known for doing strange and secret
     things.'
@@ -1064,9 +1068,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_ship.mp4
+      path: blender3d/out/L007_far.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 6.4
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1085,38 +1090,44 @@ scenes:
       size: 48
 - narration: 'The story: Hughes was building a ship to collect manganese nodules, lumps of metal on the seafloor.'
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_stern.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -179.9
-      - 40.1
-      zoom: 1.4
-      dur: 5
     steps:
-    - at: 0.3
-      do: pin
-      lonlat:
-      - -179.9
-      - 40.1
-      label: '"Mining site"'
     - at: 3.4
-      do: card
-      kicker: THE STORY
-      title: Manganese nodules
-      size: 84
-      sub: lumps of metal on the seafloor
+      do: label
+      xy:
+      - 960
+      - 130
+      text: THE STORY
+      size: 34
+    - at: 3.65
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Manganese nodules
+      size: 60
+    - at: 3.9
+      do: label
+      xy:
+      - 960
+      - 305
+      text: lumps of metal on the seafloor
+      size: 40
 - narration: Deep sea mining was a new idea then, and Hughes was rich and private. Few people asked questions.
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_watched.mp4
+      path: blender3d/out/L007_stern.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 6.467
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1138,32 +1149,65 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_ship.mp4
+      path: blender3d/out/L007_bow.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: NORMAN POLMAR
-      title: '"No one could believe'
-      size: 72
-      sub: it was a cover story"
+      do: label
+      xy:
+      - 960
+      - 130
+      text: NORMAN POLMAR
+      size: 34
+      until: 4.4
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: '"No one could believe'
+      size: 60
+      until: 4.4
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: it was a cover story"
+      size: 40
       until: 4.4
     - at: 4.4
-      do: card
-      kicker: THE TRICK
-      title: Hide in plain sight
-      size: 80
-      sub: a famous name, a big ship
+      do: label
+      xy:
+      - 960
+      - 130
+      text: THE TRICK
+      size: 34
+    - at: 4.65
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Hide in plain sight
+      size: 60
+    - at: 4.9
+      do: label
+      xy:
+      - 960
+      - 305
+      text: a famous name, a big ship
+      size: 40
 - narration: 'The ship was the Hughes Glomar Explorer: 189 meters long, with a tall derrick in the middle.'
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_ship.mp4
+      path: blender3d/out/L007_bow.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 5.7
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1233,7 +1277,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_claw_grab.mp4
+      path: blender3d/out/L007_arm.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1264,7 +1308,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_ship.mp4
+      path: blender3d/out/L007_above.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1282,54 +1326,71 @@ scenes:
       size: 48
 - narration: Then, in June 1974, thieves broke into a Hughes company office and stole a document about the Glomar.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_g_east.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -140
-      - 35
-      zoom: 1.1
-      dur: 5
     steps:
     - at: 0.2
       do: year
       value: '1974'
       sub: June
     - at: 3.6
-      do: card
-      kicker: BREAK-IN
-      title: A document is gone
-      size: 84
-      sub: about the Glomar
+      do: label
+      xy:
+      - 960
+      - 130
+      text: BREAK-IN
+      size: 34
+    - at: 3.85
+      do: label
+      xy:
+      - 960
+      - 215
+      text: A document is gone
+      size: 60
+    - at: 4.1
+      do: label
+      xy:
+      - 960
+      - 305
+      text: about the Glomar
+      size: 40
 - narration: Nobody knew who held it. The ship was about to sail anyway.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_g_east.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 7.667
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -140
-      - 35
-      zoom: 1.3
-      dur: 5
     steps:
-    - at: 0
-      do: card
-      kicker: THE SECRET IS LOOSE
-      title: Who has it?
-      size: 96
-      sub: the ship sails anyway
-    - at: 2.4
-      do: pin
-      lonlat:
-      - -118.2
-      - 33.75
-      label: Long Beach
+    - at: 0.0
+      do: label
+      xy:
+      - 960
+      - 130
+      text: THE SECRET IS LOOSE
+      size: 34
+    - at: 0.25
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Who has it?
+      size: 60
+    - at: 0.5
+      do: label
+      xy:
+      - 960
+      - 305
+      text: the ship sails anyway
+      size: 40
 - chapter: Above the wreck
   narration: The mining ship left Long Beach, California, and reached the site on July 4, 1974. The crew began to
     work.
@@ -1361,7 +1422,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_doors.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1393,9 +1454,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_doors.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 5.633
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1434,7 +1496,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_watched.mp4
+      path: blender3d/out/L007_tug.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1458,9 +1520,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_soviet_ship.mp4
+      path: blender3d/out/L007_tug.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 6.967
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1483,7 +1546,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_night.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1507,56 +1570,98 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_soviet_ship.mp4
+      path: blender3d/out/L007_night.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 6.933
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: HISTORIANS
-      title: A backup plan
-      size: 96
-      sub: the crew was not told
+      do: label
+      xy:
+      - 960
+      - 130
+      text: HISTORIANS
+      size: 34
+      until: 4.8
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: A backup plan
+      size: 60
+      until: 4.8
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: the crew was not told
+      size: 40
       until: 4.8
     - at: 4.8
-      do: card
-      kicker: IF SOVIETS MOVED
-      title: Help was far
-      size: 96
-      sub: too far to arrive in time
+      do: label
+      xy:
+      - 960
+      - 130
+      text: IF SOVIETS MOVED
+      size: 34
+    - at: 5.05
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Help was far
+      size: 60
+    - at: 5.3
+      do: label
+      xy:
+      - 960
+      - 305
+      text: too far to arrive in time
+      size: 40
 - narration: Historians write that for submarines sent to respond, the "only option" would be to "sink the lift
     ship." The crew knew nothing.
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_watched.mp4
+      path: blender3d/out/L007_derrick.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: POLMAR AND WHITE
-      title: '"Sink the lift ship"'
-      size: 84
-      sub: the only option for submarines sent to respond
-    - at: 5.9
       do: label
       xy:
       - 960
-      - 180
-      text: the crew knew nothing
-      size: 48
+      - 130
+      text: POLMAR AND WHITE
+      size: 34
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: '"Sink the lift ship"'
+      size: 60
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: the only option for submarines sent to respond
+      size: 40
 - narration: So they kept working, pipe by pipe, with the Soviets coming to look and a huge prize waiting below.
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_claw_grab.mp4
+      path: blender3d/out/L007_derrick.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 7.7
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1579,7 +1684,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_claw_grab.mp4
+      path: blender3d/out/L007_claw_low.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1623,6 +1728,7 @@ scenes:
       path: blender3d/out/L007_breakup.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 5.1
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1638,7 +1744,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_breakup.mp4
+      path: blender3d/out/L007_pipe.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1663,24 +1769,33 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_pipe.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 7.033
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: SHERMAN WETMORE
-      title: '"Like a little'
-      size: 76
-      sub: earthquake in California"
-    - at: 5.1
       do: label
       xy:
       - 960
-      - 180
-      text: felt for seconds
-      size: 48
+      - 130
+      text: SHERMAN WETMORE
+      size: 34
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: '"Like a little'
+      size: 60
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: earthquake in California"
+      size: 40
 - narration: 'Quick guess: after that, did the claw come up empty, with a small piece, or with the whole prize?'
   visual:
     type: anim
@@ -1713,7 +1828,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_catch.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1737,9 +1852,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_catch.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 6.167
     proj: npac_laea
     steps:
     - at: 0.3
@@ -1762,7 +1878,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_moonpool.mp4
+      path: blender3d/out/L007_panel.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1794,24 +1910,32 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_silo.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
-    - at: 0.3
+    - at: 3.8
       do: label
       xy:
       - 960
-      - 190
-      text: 'missiles: not recovered'
-      size: 48
-    - at: 3.8
-      do: card
-      kicker: 1975 NEWSPAPER REPORT
-      title: A failure?
-      size: 96
-      sub: the view of senior Navy officials
+      - 130
+      text: 1975 NEWSPAPER REPORT
+      size: 34
+    - at: 4.05
+      do: label
+      xy:
+      - 960
+      - 215
+      text: A failure?
+      size: 60
+    - at: 4.3
+      do: label
+      xy:
+      - 960
+      - 305
+      text: the view of senior Navy officials
+      size: 40
 - chapter: Six sailors
   narration: Among the wreckage were the bodies of 6 Soviet sailors, 6 men from a lost crew of 98.
   visual:
@@ -1844,7 +1968,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_watched.mp4
+      path: blender3d/out/L007_dusk.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -1866,33 +1990,39 @@ scenes:
 - narration: In 1992, a film of that ceremony was presented to Russian President Boris Yeltsin. It had taken 18
     years.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_dusk.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 5.133
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - 170
-      - 48
-      zoom: 0.9
-      dur: 5
     steps:
     - at: 0.2
       do: year
       value: '1992'
-    - at: 1
-      do: pin
-      lonlat:
-      - -179.9
-      - 40.1
-      label: 1974 ceremony
     - at: 4.8
-      do: card
-      kicker: THE FILM
-      title: Sent to Russia
-      size: 96
-      sub: 18 years later
+      do: label
+      xy:
+      - 960
+      - 130
+      text: THE FILM
+      size: 34
+    - at: 5.05
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Sent to Russia
+      size: 60
+    - at: 5.3
+      do: label
+      xy:
+      - 960
+      - 305
+      text: 18 years later
+      size: 40
 - narration: But the secret did not last that long. It did not even last a year.
   visual:
     type: anim
@@ -1922,30 +2052,35 @@ scenes:
 - narration: In February 1975, the Los Angeles Times linked the burglary to Hughes and the CIA. Some details were
     wrong.
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_g_la.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -140
-      - 35
-      zoom: 1.2
-      dur: 5
     steps:
-    - at: 0
-      do: card
-      kicker: LOS ANGELES TIMES
-      title: 7 February 1975
-      size: 80
-      sub: burglary, Hughes, CIA
-    - at: 4.8
-      do: pin
-      lonlat:
-      - -118.2
-      - 33.75
-      label: Some details wrong
+    - at: 0.0
+      do: label
+      xy:
+      - 960
+      - 130
+      text: LOS ANGELES TIMES
+      size: 34
+    - at: 0.25
+      do: label
+      xy:
+      - 960
+      - 215
+      text: 7 February 1975
+      size: 60
+    - at: 0.5
+      do: label
+      xy:
+      - 960
+      - 305
+      text: burglary, Hughes, CIA
+      size: 40
 - narration: CIA Director William Colby spent months persuading journalists to hold back. Then Jack Anderson refused.
   visual:
     type: anim
@@ -1960,99 +2095,137 @@ scenes:
       zoom: 1.0
       dur: 5
     steps:
-    - at: 0
-      do: card
-      kicker: CIA DIRECTOR
-      title: '"Please hold'
-      size: 90
-      sub: the story"
-      until: 3.0
-    - at: 3.0
-      do: card
-      kicker: JACK ANDERSON
-      title: He refused
-      size: 96
-      sub: a syndicated columnist
-- narration: On March 18, 1975, Anderson told the story in a national broadcast. The world learned what the mining
-    ship was.
-  visual:
-    type: anim
-    proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
+    - at: 0.0
+      do: label
       lonlat:
       - -179.9
       - 40.1
-      zoom: 1.4
-      dur: 5
+      text: '"Please hold'
+      dy: 170
+      size: 52
+    - at: 0.3
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: the story"
+      dy: 260
+      size: 40
+    - at: 3.0
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: He refused
+      dy: 170
+      size: 52
+    - at: 3.3
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: a syndicated columnist
+      dy: 260
+      size: 40
+- narration: On March 18, 1975, Anderson told the story in a national broadcast. The world learned what the mining
+    ship was.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_g_dc.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: npac_laea
     steps:
     - at: 0.2
       do: year
       value: 18 March
       sub: '1975'
-    - at: 1
-      do: pin
-      lonlat:
-      - -179.9
-      - 40.1
-      label: Now public
     - at: 5.0
-      do: card
-      kicker: NATIONAL BROADCAST
-      title: The mining ship
-      size: 84
-      sub: was never mining
+      do: label
+      xy:
+      - 960
+      - 130
+      text: NATIONAL BROADCAST
+      size: 34
+    - at: 5.25
+      do: label
+      xy:
+      - 960
+      - 215
+      text: The mining ship
+      size: 60
+    - at: 5.5
+      do: label
+      xy:
+      - 960
+      - 305
+      text: was never mining
+      size: 40
 - narration: 'Anderson defended his choice: "Navy experts have told us that the sunken sub contains no real secrets."'
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_quiet.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: JACK ANDERSON
-      title: '"No real secrets"'
-      size: 84
-      sub: Navy experts told us, he said
-    - at: 4.9
       do: label
       xy:
       - 960
-      - 180
-      text: his defense
-      size: 48
+      - 130
+      text: JACK ANDERSON
+      size: 34
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: '"No real secrets"'
+      size: 60
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: Navy experts told us, he said
+      size: 40
 - narration: 'The government answered with words still used today: it would "neither confirm nor deny".'
   visual:
-    type: anim
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_quiet.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 7.067
     proj: npac_laea
-    camera:
-    - at: 0
-      view: npac
-    - at: 0.5
-      lonlat:
-      - -179.9
-      - 40.1
-      zoom: 1.2
-      dur: 5
     steps:
-    - at: 0
-      do: card
-      kicker: THE ANSWER
-      title: Neither confirm
-      size: 100
-      sub: nor deny
-    - at: 3.8
+    - at: 0.0
       do: label
-      lonlat:
-      - -179.9
-      - 40.1
-      text: Still used today
+      xy:
+      - 960
+      - 130
+      text: THE ANSWER
+      size: 34
+    - at: 0.25
+      do: label
+      xy:
+      - 960
+      - 215
+      text: Neither confirm
+      size: 60
+    - at: 0.5
+      do: label
+      xy:
+      - 960
+      - 305
+      text: nor deny
+      size: 40
 - narration: A court case in 1976 upheld that answer. Lawyers still call this kind of reply a Glomar response.
   visual:
     type: anim
@@ -2072,11 +2245,21 @@ scenes:
       value: '1976'
       sub: court
     - at: 2.6
-      do: card
-      kicker: IN COURT
-      title: '"Glomar response"'
-      size: 88
-      sub: the answer was upheld
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: '"Glomar response"'
+      dy: 170
+      size: 52
+    - at: 2.9
+      do: label
+      lonlat:
+      - -179.9
+      - 40.1
+      text: the answer was upheld
+      dy: 260
+      size: 40
 - chapter: Why did it sink?
   narration: Now the biggest question. Why did K-129 sink in the first place? There are several explanations, and
     none is proven.
@@ -2084,7 +2267,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_approach.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -2108,7 +2291,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_departure.mp4
+      path: blender3d/out/L007_sub_bow.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -2133,9 +2316,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_sub_bow.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 5.6
     proj: npac_laea
     steps:
     - at: 0.3
@@ -2261,48 +2445,71 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_collision.mp4
+      path: blender3d/out/L007_subs_top.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: AMBASSADOR TOON, 1993
-      title: '"Nothing to do'
-      size: 88
-      sub: with the loss"
-    - at: 5.5
       do: label
       xy:
       - 960
-      - 180
-      text: US position
-      size: 48
+      - 130
+      text: AMBASSADOR TOON, 1993
+      size: 34
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: '"Nothing to do'
+      size: 60
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: with the loss"
+      size: 40
 - narration: Russian admiral Viktor Dygalo asked a researcher to "overlook this matter, and hope that the time will
     come when the truth will be told to the families of the victims."
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_collision.mp4
+      path: blender3d/out/L007_periscope.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: ADMIRAL DYGALO
-      title: '"Overlook this matter"'
-      size: 84
-      sub: and hope the truth is told one day
-    - at: 7.5
       do: label
       xy:
       - 960
-      - 180
-      text: to a researcher
-      size: 48
+      - 130
+      text: ADMIRAL DYGALO
+      size: 34
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: '"Overlook this matter"'
+      size: 60
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: and hope the truth is told one day
+      size: 40
+    - at: 5.6
+      do: label
+      xy:
+      - 960
+      - 390
+      text: to the families of the victims
+      size: 40
 - narration: One more puzzle. US scientist John Craven argued the submarine was far south of its expected patrol
     track.
   visual:
@@ -2351,24 +2558,32 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_departure.mp4
+      path: blender3d/out/L007_hatch.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
     steps:
     - at: 0.3
-      do: card
-      kicker: CLAIM · KENNETH SEWELL
-      title: A rogue launch?
-      size: 84
-      sub: a missile fired without orders
-    - at: 5.5
       do: label
       xy:
       - 960
-      - 180
-      text: no released document proves it
-      size: 48
+      - 130
+      text: CLAIM · KENNETH SEWELL
+      size: 34
+    - at: 0.55
+      do: label
+      xy:
+      - 960
+      - 215
+      text: A rogue launch?
+      size: 60
+    - at: 0.8
+      do: label
+      xy:
+      - 960
+      - 305
+      text: a missile fired without orders
+      size: 40
 - chapter: What we can prove
   narration: Plans for a second attempt ended after the secret came out. Much of K-129 still lies on the seabed.
   visual:
@@ -2399,7 +2614,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_ship.mp4
+      path: blender3d/out/L007_morning.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -2430,7 +2645,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_descent.mp4
+      path: blender3d/out/L007_rise.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -2461,9 +2676,10 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_wreck.mp4
+      path: blender3d/out/L007_rise.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
+      start: 4.867
     proj: npac_laea
     steps:
     - at: 0.2
@@ -2483,7 +2699,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_claw_grab.mp4
+      path: blender3d/out/L007_claw_far.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -2508,7 +2724,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_collision.mp4
+      path: blender3d/out/L007_subs_far.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea
@@ -2540,7 +2756,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_ship.mp4
+      path: blender3d/out/L007_leaving.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     proj: npac_laea

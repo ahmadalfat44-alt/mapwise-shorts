@@ -83,8 +83,7 @@ def load_cfg() -> dict:
         "instagram": _mode(c.get("instagram"), "on"),
         "max_per_run": int(c.get("max_per_run", 2)),
         "since": str(c.get("since") or ""),
-        "require_footage": bool(c.get("require_footage", False)),
-        "daily_fill": bool(c.get("daily_fill", False)),
+        "require_3d": bool(c.get("require_3d", False)),
     }
 
 
@@ -122,14 +121,14 @@ def youtube_public(ids: dict[str, str]) -> dict[str, str]:
     return out
 
 
-def uses_footage(vid: str) -> bool:
-    """Format baru (2026-12-21): video realistis dengan footage orang/tempat sungguhan, atau Short yang dipotong
-    dari film/video panjang (workflow film-short, mulai 2026-12-22)."""
+def uses_3d(vid: str) -> bool:
+    """Short ber-adegan 3D: dipotong dari film 3D (workflow film-short) atau spec-nya memakai render Blender."""
     spec = SPECS / f"{vid}.yaml"
     if not spec.exists():
         return source_run(vid)[0] == "film-short"
     scenes = (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("scenes") or []
-    return any(isinstance(sc, dict) and (sc.get("visual") or {}).get("type") == "footage" for sc in scenes)
+    return any(str(((sc.get("visual") or {}).get("media") or {}).get("path", "")).startswith("blender3d/")
+               for sc in scenes)
 
 
 def candidates(cfg: dict, only_id: str, platforms: list[str], check_youtube: bool = True) -> list[str]:
@@ -145,7 +144,7 @@ def candidates(cfg: dict, only_id: str, platforms: list[str], check_youtube: boo
             continue
         if all(done(record(vid), pl) for pl in platforms):
             continue
-        if cfg["require_footage"] and not only_id and not uses_footage(vid):
+        if cfg["require_3d"] and not only_id and not uses_3d(vid):
             continue
         ups[vid] = u["youtube_video_id"]
     if not ups:
@@ -169,15 +168,6 @@ def sent_today() -> bool:
         if t.get("status") in ("inbox", "published") and datetime.fromisoformat(t["at"]).astimezone(wib).date() == today:
             return True
     return False
-
-
-def old_candidates(cfg: dict, platforms: list[str], check_youtube: bool = True) -> list[str]:
-    """Pengisi hari tanpa Short baru: Short lama yang masih publik, views tertinggi dulu (repost_priority.json)."""
-    old = candidates({**cfg, "require_footage": False, "since": ""}, "", platforms, check_youtube)
-    f = ROOT / "publish" / "repost_priority.json"
-    order = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-    rank = {v: i for i, v in enumerate(order)}
-    return sorted((v for v in old if not uses_footage(v)), key=lambda v: rank.get(v, len(rank)))
 
 
 # ---------------------------------------------------------------- file video
@@ -247,6 +237,9 @@ def get_video(vid: str) -> tuple[Path, str]:
     p = RENDERS / f"{vid}.mp4"
     if p.exists():
         return p, "file lokal" + ("" if sha256(p) == want else " (beda sha dengan upload YouTube)")
+    m = ROOT / "publish" / "media" / f"{vid}.mp4"   # salinan untuk Short yang MP4-nya tidak tersimpan di artifact
+    if m.exists():
+        return m, "salinan di publish/media"
     p = from_artifact(vid)
     if p:
         return p, "artifact run produce" + ("" if sha256(p) == want else " (beda sha)")
@@ -526,9 +519,9 @@ def main() -> int:
             return 0
     yt_ok = (ROOT / "config" / "token.json").exists() or not a.dry_run
     vids = candidates(cfg, a.id, platforms, check_youtube=yt_ok)[: (1 if a.id else cfg["max_per_run"])]
-    if not vids and not a.id and cfg["daily_fill"] and "tiktok" in platforms and not sent_today():
-        platforms = ["tiktok"]
-        vids = old_candidates(cfg, platforms, check_youtube=yt_ok)[:1]
+    if not a.id and not a.dry_run and sent_today():
+        say("Sudah ada video TikTok hari ini; satu video per hari.")
+        return 0
     if not vids:
         say("Tidak ada video publik di YouTube yang belum direpost.")
         return 0

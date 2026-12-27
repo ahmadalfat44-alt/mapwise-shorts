@@ -2,7 +2,7 @@
 
 Judul: The secret bombs were real. But were they aimed at a base? #history #antarctica  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0037_highjump_bombs.mp4`  
-Durasi 23.267 dtk · -14.1 LUFS · true peak -2.1 dB · WER 0.0% · kemiripan teks 0.143 · jarak pHash min 20
+Durasi 23.267 dtk · -14.0 LUFS · true peak -2.1 dB · WER 0.0% · kemiripan teks 0.144 · jarak pHash min 18
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -15,15 +15,15 @@ Durasi 23.267 dtk · -14.1 LUFS · true peak -2.1 dB · WER 0.0% · kemiripan te
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
 | teknis | tanpa clipping | OK | -2.1 | < -0.1 dBFS |
-| teknis | loudness -14 ±0,5 LUFS | OK | -14.1 | -14.5..-13.5 |
+| teknis | loudness -14 ±0,5 LUFS | OK | -14.0 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.1 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1620 | < 1632px |
 | ucapan | WER transkrip vs naskah <= 10% | OK | 0.0 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 15 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
-| keunikan | kemiripan teks (TF-IDF cosine) < 0.5, di luar Short asal L004_highjump_1947 | OK | 0.143 (vs 0036_highjump_13_days) | < 0.5 |
-| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 20 bit (vs 0004_alaska) | >= 6 |
+| keunikan | kemiripan teks (TF-IDF cosine) < 0.5, di luar Short asal L004_highjump_1947 | OK | 0.144 (vs 0036_highjump_13_days) | < 0.5 |
+| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 18 bit (vs 0034_u2_cover_page) | >= 6 |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | highjump_research; wikipedia; natural_earth; inter_font; kokoro_tts | semua terdaftar |
 | lisensi | aset wajib tercatat (peta, font, suara) | OK | lengkap | lengkap |
 | lisensi | atribusi wajib ada di deskripsi | OK | lengkap | lengkap |

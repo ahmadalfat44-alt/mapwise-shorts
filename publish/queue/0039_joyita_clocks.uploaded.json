@@ -23,8 +23,12 @@
     "en",
     "id"
   ],
-  "publish_at": "2027-01-03T00:00:00Z",
+  "publish_at": "2027-12-31T00:00:00Z",
   "requested_publish_at": "2027-01-03T00:00:00Z",
   "uploaded_at": "2026-12-26T05:33:54+00:00",
-  "sha256": "3fdb3415b8b38ba6f12ead3ae694e2ba3ee935c28f9bf5b0ed755525a00f3dd7"
+  "sha256": "3fdb3415b8b38ba6f12ead3ae694e2ba3ee935c28f9bf5b0ed755525a00f3dd7",
+  "publish_at_history": [
+    "2027-01-03T00:00:00Z"
+  ],
+  "rescheduled_at": "2026-12-26T14:24:15+00:00"
 }

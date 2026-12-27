@@ -33,19 +33,18 @@ S1 = [
     ("died", .1, [("The fourth man, Ada Blackjack's last companion, has just died.", "Pria keempat, teman terakhir Ada Blackjack, baru saja meninggal.", .15)], .15),
     ("aim", .1, [("She came to sew, not to hunt. But she taught herself to shoot.", "Ia datang untuk menjahit, bukan berburu. Tapi ia belajar sendiri menembak.", .2)], .15),
     ("diary", .2, [("So she raises the rifle and fires over their heads.", "Lalu ia mengangkat senapan dan menembak ke atas kepala mereka.", .3),
-                   ("Would she ever make it home?", "Apakah ia akan bisa pulang?", .2)], 2.3),
+                   ("Would she ever make it home?", "Apakah ia akan bisa pulang?", .2)], 1.1),
 ]
 S2 = [
     ("papers", .15, [("This woman survived the Arctic. Then she was accused of letting a man die.", "Perempuan ini selamat dari Arktik. Lalu ia dituduh membiarkan seorang pria meninggal.", .2)], .2),
     # jawaban muncul di detik 5-10 (cek retensi 26 Des: penonton paling banyak pergi di detik 4-9)
     ("retract", .15, [("That claim is not proven fact.", "Tuduhan itu bukan fakta yang terbukti.", .2),
-                      ("The man who made it later took it back.", "Orang yang menuduh belakangan menariknya.", .2)], .35),
-    ("accuser", .2, [("He was Harold Noice, the man who rescued her.", "Ia Harold Noice, orang yang menyelamatkannya.", .2)], .3),
-    ("gun", .2, [("He had claimed she could shoot, but did not hunt to save Lorne Knight.", "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight.", .25),
-                 ("He called her healthy, while Knight was terribly thin.", "Ia menyebut Ada sehat, sementara Knight sangat kurus.", .2)], .3),
-    ("pages", .2, [("And he said she tore pages from the man's diary.", "Dan katanya, Ada merobek halaman dari buku harian pria itu.", .2)], .3),
-    ("diary", .2, [("Ada also kept a diary of her own.", "Ada juga punya buku harian sendiri.", .3),
-                   ("So what did it say?", "Jadi apa isinya?", .2)], 2.3),
+                      ("Later, he took it back.", "Belakangan, penuduhnya menariknya.", .15)], .2),
+    ("accuser", .2, [("He was Harold Noice, her rescuer.", "Ia Harold Noice, penyelamatnya.", .15)], .15),
+    ("gun", .1, [("He claimed she could shoot, but did not hunt to save Lorne Knight.", "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight.", .15)], .1),
+    ("pages", .2, [("And that she tore pages from his diary.", "Dan bahwa Ada merobek halaman buku hariannya.", .15)], .15),
+    ("diary", .2, [("But Ada kept a diary too.", "Tapi Ada juga punya buku harian.", .2),
+                   ("So what did it say?", "Jadi apa isinya?", .2)], 1.1),
 ]
 
 

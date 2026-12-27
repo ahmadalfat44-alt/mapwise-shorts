@@ -1,0 +1,31 @@
+{
+  "id": "0037_highjump_bombs",
+  "youtube_video_id": "kwGKtcqCwDo",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-28T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/kwGKtcqCwDo/edit",
+  "requested_privacy": "private",
+  "thumbnail": "set",
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2026-12-28T00:00:00Z",
+  "requested_publish_at": "2026-12-28T00:00:00Z",
+  "uploaded_at": "2026-12-24T08:19:08+00:00",
+  "sha256": "eb31d9e2232bc3b692802faa7c14350416ffdc5d4e59fdcca2451a14e5247ee6"
+}

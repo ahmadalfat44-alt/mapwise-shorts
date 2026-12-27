@@ -14,7 +14,7 @@ TEMPLATES = {
     "arctic": {"x", "y", "z", "tx", "ty", "tz"},
     "engine": {"x", "y", "z", "tx", "ty", "tz"},
 }
-MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter", "joyita"}, "arctic": {"camp"}, "engine": {"leak"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
+MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter", "joyita"}, "arctic": {"camp"}, "engine": {"leak", "bridge"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
 

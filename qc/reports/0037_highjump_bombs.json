@@ -1,7 +1,7 @@
 {
   "id": "0037_highjump_bombs",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0037_highjump_bombs.mp4",
-  "checked_at": "2026-12-24T08:19:02+00:00",
+  "checked_at": "2026-12-26T14:08:34+00:00",
   "passed_automatic": true,
   "n_checks": 29,
   "n_failed": 0,
@@ -84,7 +84,7 @@
       "group": "teknis",
       "check": "loudness -14 ±0,5 LUFS",
       "ok": true,
-      "value": -14.1,
+      "value": -14.0,
       "expected": "-14.5..-13.5",
       "severity": "error"
     },
@@ -140,7 +140,7 @@
       "group": "keunikan",
       "check": "kemiripan teks (TF-IDF cosine) < 0.5, di luar Short asal L004_highjump_1947",
       "ok": true,
-      "value": "0.143 (vs 0036_highjump_13_days)",
+      "value": "0.144 (vs 0036_highjump_13_days)",
       "expected": "< 0.5",
       "severity": "error"
     },
@@ -148,7 +148,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 20 bit (vs 0004_alaska)",
+      "value": "jarak min 18 bit (vs 0034_u2_cover_page)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -255,11 +255,11 @@
   },
   "technical": {
     "duration": 23.267,
-    "lufs": -14.1,
+    "lufs": -14.0,
     "true_peak": -2.1,
     "max_volume": -2.1,
-    "size_bytes": 20158388,
-    "bit_rate": 6931250
+    "size_bytes": 23966395,
+    "bit_rate": 8240594
   },
   "speech": {
     "wer": 0.0,
@@ -270,13 +270,13 @@
     "unsourced": []
   },
   "uniqueness": {
-    "text_sim": 0.143,
+    "text_sim": 0.144,
     "text_sim_vs": "0036_highjump_13_days",
-    "phash_min_dist": 20
+    "phash_min_dist": 18
   },
   "keyframe_phash": [
     "1d336a8c3d663299",
-    "46e11d52ea8b9595",
+    "0778798e38666783",
     "116f039c63e41fc3"
   ],
   "manual_review": [

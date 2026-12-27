@@ -1,0 +1,4 @@
+{"id": "L006_radio_v", "template": "engine", "scene": "bridge", "duration": 8, "size": [1080, 1920], "samples": 14, "note": "3D reconstruction. The vessel and its interior are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": 0, "elevation": 30}, 
+ "camera": [
+  {"t": 0.0, "x": 0.55, "y": -0.75, "z": 1.75, "tx": 0.86, "ty": 0.86, "tz": 1.45},
+  {"t": 8.0, "x": 0.72, "y": -0.3, "z": 1.72, "tx": 0.89, "ty": 0.86, "tz": 1.5}], "lens": 34}

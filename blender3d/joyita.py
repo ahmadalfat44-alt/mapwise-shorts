@@ -14,7 +14,7 @@ import ships
 from render import Nodes, add, aim, grid_mesh, material
 
 EXTRA = (("white", (.55, .57, .55), .5), ("raft", (.42, .24, .07), .85), ("leather", (.022, .014, .010), .35),
-         ("bandage", (.55, .53, .48), .9), ("coral", (.23, .16, .10), .9), ("sand", (.52, .43, .28), .95))
+         ("bandage", (.62, .60, .53), .9), ("stain", (.13, .05, .022), .9), ("tan", (.17, .075, .028), .5), ("coral", (.23, .16, .10), .9), ("sand", (.52, .43, .28), .95))
 
 
 class Joyita(sea.Sea):
@@ -98,23 +98,53 @@ class Joyita(sea.Sea):
         """Tas dokter, stetoskop, dan perban di geladak depan (tanpa darah terlihat)."""
         p, r = ships.Parts(), np.random.default_rng(3)
         d = .63
-        p.box(0, 0, d, .5, .28, .22, "leather", top=(.9, .55))
-        p.box(0, 0, d + .22, .44, .06, .03, "slats")
-        for k in (-1, 1):
-            p.rod([k * .08, 0, d + .24], [k * .05, 0, d + .33], .012, "leather", n=6)
-        p.rod([-.05, 0, d + .33], [.05, 0, d + .33], .012, "leather", n=6)
+        if self.s["bag"] == "open":
+            self.open_bag(p, r, d)
+        else:
+            p.box(0, 0, d, .5, .28, .22, "leather", top=(.9, .55))
+            p.box(0, 0, d + .22, .44, .06, .03, "slats")
+            for k in (-1, 1):
+                p.rod([k * .08, 0, d + .24], [k * .05, 0, d + .33], .012, "leather", n=6)
+            p.rod([-.05, 0, d + .33], [.05, 0, d + .33], .012, "leather", n=6)
         t = np.linspace(0, 1, 40)
-        line = np.stack([.45 + .22 * np.sin(t * 7), -.15 + .5 * t, d + .015 + 0 * t], -1)
+        near = .30 if self.s["bag"] == "open" else .45
+        line = np.stack([near + .10 * np.sin(t * 7), -.35 + .5 * t, d + .015 + 0 * t], -1)
         for a, b in zip(line, line[1:]):
             p.rod(a, b, .012, "black", n=6)
         p.rod(line[0], line[0] + [0, 0, .03], .045, "slats", n=12)
-        for _ in range(9):
+        for _ in range(0 if self.s["bag"] == "open" else 9):
             a = np.array([-.55 + r.uniform(-.2, .2), r.uniform(-.25, .25), d + .012])
             v = np.array([r.uniform(-.2, .2), r.uniform(-.2, .2), 0])
             p.rod(a, a + v, .022, "bandage", n=4)
         o = self.body(p, "tas")
         y = 8.0                                               # geladak depan lebih tinggi
         o.parent, o.location = self.main, (.6, y, float(self.hull.deck(y / self.L + .5)) - .65 - d + .01)
+
+    def open_bag(self, p, r, d):
+        """Tas menganga: dinding tipis, dua penutup terbuka, isi terlihat, perban terurai bernoda cokelat (tanpa darah segar)."""
+        p.box(0, 0, d, .50, .28, .03, "tan")
+        for y in (-.14, .14):
+            p.box(0, y, d, .50, .025, .19, "tan", top=(.94, 1))
+            p.box(0, y * 1.75, d + .17, .46, .12, .018, "tan", lean=y * .35)
+            p.rod([-.22, y * 1.02, d + .19], [.22, y * 1.02, d + .19], .012, "slats", n=6)
+        for x in (-.25, .25):
+            p.box(x, 0, d, .025, .28, .17, "tan")
+        for x, y in ((-.14, -.04), (-.03, .05), (.09, -.05)):              # gulungan perban di dalam
+            p.rod([x, y - .06, d + .09], [x, y + .06, d + .09], .045, "bandage", n=14)
+        p.rod([.17, -.09, d + .08], [.19, .09, d + .12], .014, "slats", n=8)   # botol kecil dan pisau bedah
+        p.rod([-.55, -.25, d + .012], [-.34, -.31, d + .012], .008, "slats", n=6)
+        p.box(-.31, -.318, d + .006, .06, .014, .006, "white")
+        for k, (cx, cy, ang, long) in enumerate(((.02, .36, .35, .40), (-.08, .47, -.55, .30), (.12, .52, 1.25, .26))):   # perban terurai, rata di dek
+            u = np.linspace(-.5, .5, 30)
+            along, side = np.array([math.cos(ang), math.sin(ang), 0]), np.array([-math.sin(ang), math.cos(ang), 0])
+            line = np.array([cx, cy, d + .006 + .004 * k]) + along * (u * long)[:, None] + side * (.018 * np.sin(u * 11 + 2 * k))[:, None]
+            p.grid(np.stack([line - side * .03, line + side * .03]), "bandage")
+            for start in r.integers(4, 22, 2):                               # noda cokelat tua yang sudah kering
+                n = int(r.integers(3, 6))
+                w = np.sin(np.linspace(.35, np.pi - .35, n))[:, None] * side * r.uniform(.016, .027)
+                c = line[start:start + n] + [0, 0, .0015]
+                p.grid(np.stack([c - w, c + w * r.uniform(.4, .9)]), "stain")
+        p.rod([-.17, .40, d], [-.17, .40, d + .07], .045, "bandage", n=16)      # satu gulungan jatuh
 
     def lights(self):
         warm = self.glow((1.0, .62, .24), self.s["lights"])
@@ -194,9 +224,13 @@ class Engine:
         self.s, self.cam = s, cam
         cam.data.lens, cam.data.clip_start = s.get("lens", 30), .05
         sun.data.energy = 0
+        self.wheel = self.jet = self.flood = None
+        if s["scene"] == "bridge":
+            self.bridge(world)
+            return
         w = Nodes(world.node_tree)
         w("ShaderNodeOutputWorld", (0, w("ShaderNodeBackground", (0, (.004, .007, .010, 1)), (1, 1)).outputs[0]))
-        paint = self.paints()
+        self.paint = paint = self.paints()
         p, r = ships.Parts(), np.random.default_rng(4)
         for x in np.arange(-3.0, 3.01, .34):                    # papan lambung dan sekat belakang
             p.box(x, 3.15 + r.uniform(-.01, .01), -.8, .32, .12, 3.6, "wood")
@@ -248,6 +282,8 @@ class Engine:
         me.polygons.foreach_set("material_index", np.array([names.index(m) for m in mats], np.int32))
         me.set_sharp_from_angle(angle=math.radians(38))
         add(me, "ruang-mesin")
+        if s.get("mattress"):
+            self.mattresses()
         for loc, color, power, size in (((-.4, -.8, 2.35), (1, .66, .32), 75, .12), ((1.9, 2.2, 2.0), (1, .55, .22), 30, .1),
                                         ((-2.0, -2.8, 1.4), (.35, .55, 1.0), 18, .6)):
             lamp = bpy.data.lights.new("lampu", "AREA")
@@ -276,15 +312,20 @@ class Engine:
         b = k("ShaderNodeBsdfPrincipled", ("Base Color", (.5, .7, .72, 1)), ("Roughness", .1), ("Emission Color", (.3, .45, .5, 1)), ("Emission Strength", .35))
         k("ShaderNodeOutputMaterial", (0, b.outputs[0]))
         self.jet = add(me, "semburan", m)
+        self.jet.hide_render = not s.get("jet", True)
 
     def paints(self):
         out = {}
         for name, col, rough, metal in (("wood", (.11, .058, .028), .7, 0), ("rib", (.065, .034, .017), .7, 0), ("iron", (.07, .07, .072), .45, .8),
-                                        ("engine", (.035, .075, .06), .4, .5), ("rust", (.17, .065, .022), .65, .45), ("black", (.008, .006, .005), .8, 0)):
+                                        ("engine", (.035, .075, .06), .4, .5), ("rust", (.17, .065, .022), .65, .45), ("black", (.008, .006, .005), .8, 0),
+                                        ("brass", (.42, .27, .07), .35, .9), ("cream", (.78, .74, .62), .6, 0), ("panel", (.05, .06, .065), .45, .4),
+                                        ("copper", (.65, .22, .07), .3, 1), ("ticking", (.55, .50, .38), .95, 0), ("stripe", (.07, .11, .22), .95, 0),
+                                        ("sea", (.008, .030, .045), .15, 0)):
             m, k = material(name)
             co = k("ShaderNodeTexCoord").outputs["Object"]
             big = k("ShaderNodeTexNoise", ("Vector", co), ("Scale", 3.0), ("Detail", 9), ("Roughness", .65)).outputs[0]
-            c = k("ShaderNodeMix", (0, k.ramp(big, .34, .68)), (6, (*[x * .5 for x in col], 1)), (7, (*[x * 1.35 for x in col], 1)), data_type="RGBA").outputs[2]
+            lo, hi = (.92, 1.04) if name in ("cream", "ticking", "stripe") else (.5, 1.35)
+            c = k("ShaderNodeMix", (0, k.ramp(big, .34, .68)), (6, (*[x * lo for x in col], 1)), (7, (*[x * hi for x in col], 1)), data_type="RGBA").outputs[2]
             if name in ("engine", "iron", "rust"):
                 spot = k("ShaderNodeTexNoise", ("Vector", co), ("Scale", 6.0), ("Detail", 8)).outputs[0]
                 c = k("ShaderNodeMix", (0, k.ramp(spot, .55, .66, 0, .9)), (6, c), (7, (.24, .09, .025, 1)), data_type="RGBA").outputs[2]
@@ -294,8 +335,151 @@ class Engine:
             out[name] = m
         return out
 
+    def put(self, parts, name, parent=None, smooth=False):
+        co, faces, mats = parts.mesh()
+        me = bpy.data.meshes.new(name)
+        me.from_pydata(co.tolist(), [], faces)
+        names = list(dict.fromkeys(mats))
+        for n in names:
+            me.materials.append(self.paint[n])
+        me.polygons.foreach_set("material_index", np.array([names.index(m) for m in mats], np.int32))
+        if smooth:
+            me.polygons.foreach_set("use_smooth", np.ones(len(faces), bool))
+        me.set_sharp_from_angle(angle=math.radians(38))
+        o = add(me, name)
+        o.parent = parent
+        return o
+
+    def text(self, body, loc, size, mat, parent=None):
+        """Tulisan menghadap ke -Y (arah kamera dari buritan)."""
+        cu = bpy.data.curves.new("teks", "FONT")
+        cu.body, cu.size, cu.align_x, cu.align_y, cu.offset = body, size, "CENTER", "CENTER", size * .018
+        o = add(cu, "teks", self.paint[mat])
+        o.location, o.rotation_euler, o.parent = loc, (math.pi / 2, 0, 0), parent
+        return o
+
+    def mattresses(self):
+        """Matras bergaris ditumpuk menutupi mesin, sedikit miring dan tidak rapi."""
+        r = np.random.default_rng(9)
+        for i, (x, y, z, ang) in enumerate(((0.0, .95, .86, .05), (-.06, 1.05, 1.07, -.10), (.07, .90, 1.28, .08), (.66, 1.0, .55, -.04))):
+            p = ships.Parts()
+            p.box(0, 0, -.11, 1.25, 1.75, .22, "ticking")
+            for sx in np.arange(-.54, .55, .135):
+                p.box(sx, 0, .1105, .03, 1.76, .002, "stripe")
+                p.box(sx, -.876, -.11, .03, .002, .22, "stripe")
+            o = self.put(p, "matras")
+            o.location, o.rotation_euler = (x, y, z), (0, r.uniform(-.03, .03) if i < 3 else 1.15, ang)
+            md = o.modifiers.new("b", "BEVEL")
+            md.width, md.segments = .07, 3
+
+    def bridge(self, world):
+        """Anjungan kosong: kemudi, kompas, jam berhenti 10.25, radio 2182 kHz dengan kabel antena putus."""
+        s = self.s
+        w = Nodes(world.node_tree)                              # luar jendela: langit kelabu dan garis laut
+        z = w("ShaderNodeSeparateXYZ", (0, w("ShaderNodeTexCoord").outputs["Generated"])).outputs[2]
+        sky = w("ShaderNodeMix", (0, w.ramp(z, .0, .5)), (6, (.42, .48, .55, 1)), (7, (.12, .18, .30, 1)), data_type="RGBA").outputs[2]
+        col = w("ShaderNodeMix", (0, w.ramp(z, -.012, -.004)), (6, (.010, .032, .048, 1)), (7, sky), data_type="RGBA").outputs[2]
+        w("ShaderNodeOutputWorld", (0, w("ShaderNodeBackground", (0, col), (1, 1)).outputs[0]))
+        self.paint = paint = self.paints()
+        ship = add(None, "anjungan")
+        ship.rotation_euler = (0, s.get("list", -.07), 0)
+        p, r = ships.Parts(), np.random.default_rng(14)
+        for x in np.arange(-1.6, 1.61, .2):                     # lantai
+            p.box(x, -.6, -.06, .19, 3.6, .06, "wood")
+        for x0, x1 in ((-1.7, -1.42), (-.56, -.44), (.44, .56), (1.42, 1.7)):      # tiang antarjendela
+            p.box((x0 + x1) / 2, 1.2, 1.25, x1 - x0, .12, .8, "cream")
+        p.box(0, 1.2, 0, 3.4, .12, 1.25, "wood")
+        p.box(0, 1.2, 2.05, 3.4, .12, .75, "cream")
+        p.box(0, 1.13, 1.25, 3.3, .1, .05, "wood")
+        for k in (-1, 1):
+            p.box(k * 1.7, -.6, 0, .1, 3.7, 2.8, "cream")
+        p.box(0, -.6, 2.8, 3.5, 3.7, .1, "rib")
+        for y in (-1.6, -.6, .4):
+            p.box(0, y, 2.68, 3.4, .1, .12, "rib")
+        for _ in range(14):                                     # kertas dan serpihan di lantai
+            a, ang = np.array([r.uniform(-1.3, 1.3), r.uniform(-1.6, .6), .006]), r.uniform(0, 6.3)
+            p.box(a[0], a[1], 0, r.uniform(.05, .22), r.uniform(.03, .15), .006, "cream" if _ % 2 else "rib")
+        p.box(0, .62, 0, .34, .3, .9, "wood", top=(.85, .85))   # tiang kemudi
+        p.rod([0, .62, .9], [0, .62, 1.02], .12, "brass", n=20)            # kompas
+        p.rod([0, .62, 1.02], [0, .62, 1.035], .10, "cream", n=20)
+        p.box(.98, .93, .0, .86, .42, .98, "wood")              # meja radio
+        self.put(p, "ruang", ship)
+
+        q = ships.Parts()                                       # roda kemudi
+        t = np.linspace(0, 2 * np.pi, 41)
+        ring = np.stack([np.cos(t) * .31, 0 * t, np.sin(t) * .31], -1)
+        for a, b in zip(ring, ring[1:]):
+            q.rod(a, b, .026, "wood", n=8)
+        for k in range(8):
+            v = np.array([math.cos(k * math.pi / 4), 0, math.sin(k * math.pi / 4)])
+            q.rod(v * .05, v * .40, .015, "wood", n=8)
+            q.rod(v * .34, v * .43, .023, "brass", n=8)
+        q.rod([0, -.04, 0], [0, .04, 0], .075, "brass", n=20)
+        self.wheel = self.put(q, "kemudi", ship, smooth=True)
+        self.wheel.location = (0, .40, .86)
+
+        c = add(None, "jam")                                    # jam dinding
+        c.parent, c.location = ship, s.get("clock", [0, 1.08, 2.22])
+        d = ships.Parts()
+        d.rod([0, .04, 0], [0, -.015, 0], .30, "brass", n=64)
+        d.rod([0, -.015, 0], [0, -.022, 0], .262, "cream", n=64)
+        for i in range(60):
+            a = i * math.pi / 30
+            v = np.array([math.sin(a), 0, math.cos(a)])
+            d.rod(v * (.255 if i % 5 else .25) + [0, -.025, 0], v * .235 + [0, -.025, 0], .0022 if i % 5 else .006, "black", n=4)
+        for ang, length, rad, y in (((10 + 25 / 60) * 30, .12, .017, -.034), (25 * 6, .205, .011, -.040)):
+            v = np.array([math.sin(math.radians(ang)), 0, math.cos(math.radians(ang))])
+            d.rod(-v * .04 + [0, y, 0], v * length + [0, y, 0], rad, "black", .004, n=10)
+        d.rod([0, -.022, 0], [0, -.05, 0], .019, "black", n=16)
+        self.put(d, "jam", c)
+        for i in range(1, 13):
+            a = i * math.pi / 6
+            self.text(str(i), (.19 * math.sin(a), -.026, .19 * math.cos(a)), .05, "black", c)
+
+        o = add(None, "radio")                                  # radio di atas meja
+        o.parent, o.location = ship, (.98, .86, .98)
+        d = ships.Parts()
+        d.box(0, 0, 0, .66, .30, .40, "panel")
+        d.box(-.12, -.152, .20, .32, .008, .15, "cream")        # skala frekuensi
+        d.box(-.07, -.158, .205, .006, .004, .14, "rust")
+        for i in range(17):
+            d.box(-.265 + i * .018, -.157, .315, .003, .003, .022 if i % 4 else .034, "black")
+        for x, z, rad in ((-.22, .09, .045), (-.06, .09, .045), (.17, .09, .03), (.26, .09, .03)):
+            d.rod([x, -.15, z], [x, -.19, z], rad, "black", n=20)
+            d.box(x, -.193, z, .008, .004, rad * .9, "cream")
+        for z in np.arange(.19, .37, .022):                     # kisi pengeras suara
+            d.box(.19, -.152, z, .22, .006, .008, "black")
+        d.rod([-.36, -.10, .05], [-.36, -.10, .22], .03, "black", n=12)  # mikrofon
+        d.rod([-.36, -.13, .22], [-.36, -.07, .25], .045, "black", n=14)
+        self.put(d, "radio", o)
+        self.text("2182 kHz", (-.12, -.158, .235), .058, "black", o)
+        d = ships.Parts()                                       # kabel antena putus: ujung tembaga terurai
+        def cable(pts):
+            for a, b in zip(pts, pts[1:]):
+                d.rod(a, b, .016, "black", n=10)
+        top, low = s.get("break", [[-.02, -.09, .78], [.05, -.11, .62]])
+        cable([(.22, .14, .34), (.30, .12, .46), (.24, .02, .56), (.12, -.08, .58), tuple(low)])
+        cable([tuple(top), (-.07, -.02, .92), (-.02, .16, 1.15), (.0, .22, 1.85)])
+        for end, out in ((low, (-.6, -.1, 1)), (top, (.55, -.1, -1))):
+            end = np.array(end, float)
+            for _ in range(9):
+                v = np.array(out) / np.linalg.norm(out) + r.normal(0, .45, 3)
+                d.rod(end, end + v * r.uniform(.025, .05), .0032, "copper", n=5)
+        self.put(d, "kabel", o)
+        for loc, color, power, size, at in (((-.9, -1.3, 2.4), (1, .80, .55), 38, .5, (0, 1, 1.6)), ((1.3, -.3, 2.2), (.75, .85, 1.0), 14, .4, (.8, 1, 1.2)),
+                                            ((0, .9, 2.0), (.75, .85, 1.0), 9, 1.2, (0, -.5, .8))):
+            lamp = bpy.data.lights.new("lampu", "AREA")
+            lamp.color, lamp.energy, lamp.size = color, power, size
+            li = add(lamp, "lampu")
+            li.location = loc
+            aim(li, Vector(loc), Vector(at))
+
     def update(self, t):
         c = sp.camera_at(self.s, t)
+        if self.wheel:
+            self.wheel.rotation_euler = (0, .28 * math.sin(2 * math.pi * t / 6.5), 0)
+            aim(self.cam, Vector((c["x"], c["y"], c["z"])), Vector((c["tx"], c["ty"], c["tz"])))
+            return
         a, b = self.s.get("water", [-.35, .28])
         level = a + (b - a) * sp.smooth(t / self.s["duration"])
         self.flood.location.z = level

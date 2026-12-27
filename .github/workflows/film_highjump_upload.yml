@@ -44,7 +44,9 @@ jobs:
           id=${{ matrix.id }}; D=renders/draft; mkdir -p $D
           art=film-$id; [ $id = L004_highjump_1947 ] && art=film-L004
           gh run download "$(jq -r .run ops/highjump_publish.json)" -n $art -D /tmp/a
-          mv /tmp/a/$id.mp4 $D/; cp /tmp/a/timeline.json $D/$id.timeline.json
+          # sama dengan film-highjump-qc: suara dari build*/audio.m4a, jadi file = yang dicek dan ditonton
+          B=prototype/highjump_1947/film/build; [ $id = 0036_highjump_13_days ] && B=${B}_s1; [ $id = 0037_highjump_bombs ] && B=${B}_s2
+          ffmpeg -v error -i /tmp/a/$id.mp4 -i $B/audio.m4a -map 0:v -map 1:a -c copy -movflags +faststart $D/$id.mp4; cp /tmp/a/timeline.json $D/$id.timeline.json
           cp /tmp/a/hj_en.srt $D/$id.en.srt; cp /tmp/a/hj_id.srt $D/$id.id.srt
           if [ $id = L004_highjump_1947 ]; then python prototype/highjump_1947/film/thumb.py $D/${id}_thumb.jpg; else cp /tmp/a/${id}_thumb.jpg $D/; fi
           python -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base.en', local_dir='models/whisper/faster-whisper-base.en')"
@@ -55,12 +57,26 @@ jobs:
         run: |
           id=${{ matrix.id }}
           git fetch -q origin main "$GITHUB_REF_NAME"
+          # "replace": {id: id YouTube lama} = ganti video terjadwal (disetujui pemilik); hanya id lama itu yang dilewati
+          old=$(jq -r --arg i "$id" '.replace[$i] // ""' ops/highjump_publish.json)
           for r in origin/main "origin/$GITHUB_REF_NAME"; do
-            if git cat-file -e "$r:publish/queue/$id.uploaded.json" 2>/dev/null; then echo "sudah pernah diupload"; exit 1; fi
+            have=$(git show "$r:publish/queue/$id.uploaded.json" 2>/dev/null | jq -r .youtube_video_id) || true
+            if [ -n "$have" ] && [ "$have" != "$old" ]; then echo "sudah pernah diupload"; exit 1; fi
           done
+          Q=publish/queue/$id.uploaded.json
+          if [ -n "$old" ]; then mv $Q publish/queue/$id.replaced.json; fi
           mkdir -p config && umask 077
           printf '%s' "$TOKEN_JSON" > config/token.json; printf '%s' "$CLIENT_JSON" > config/client_secret.json
-          python tools/film_publish.py "$id" --upload
+          rc=0; python tools/film_publish.py "$id" --upload || rc=$?
+          if [ -n "$old" ]; then
+            if [ -f $Q ]; then
+              # versi baru sudah ada di YouTube: cabut jadwal yang lama supaya tidak tayang dua kali
+              python -c "import sys; sys.path[:0]=['.','tools']; import jadwal; print(jadwal.unschedule(jadwal.youtube(), '$id', '$old'))"
+            else
+              mv publish/queue/$id.replaced.json $Q      # gagal upload: jadwal lama tetap
+            fi
+          fi
+          exit $rc
       - name: Hapus kredensial
         if: always()
         run: rm -rf config

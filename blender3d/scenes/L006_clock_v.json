@@ -1,0 +1,4 @@
+{"id": "L006_clock_v", "template": "engine", "scene": "bridge", "duration": 8, "size": [1080, 1920], "samples": 14, "note": "3D reconstruction. The vessel and its interior are illustrative.", "sources": ["Procedural 3D model by Mapwise"], "sun": {"azimuth": 0, "elevation": 30}, 
+ "camera": [
+  {"t": 0.0, "x": -0.155, "y": -0.42, "z": 2.1, "tx": -0.155, "ty": 1.05, "tz": 2.2},
+  {"t": 8.0, "x": -0.155, "y": -0.16, "z": 2.14, "tx": -0.155, "ty": 1.05, "tz": 2.215}], "lens": 36}

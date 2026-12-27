@@ -1,6 +1,7 @@
 # Rencana produksi L007_glomar
 Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-26 12:21 WIB lewat kartu keputusan -->
 Izin tayang: 2026-12-27   <!-- Alfath, kartu "Tayangkan" untuk video versi 3, 27 Des 22:29 WIB -->
+Jadwal tayang: 2027-01-04T00:00:00Z   <!-- 4 Jan 07:00 WIB, target tim/README.md; 30-31 Des untuk Short L005 -->
 Siklus: 2026-12-26
 Riwayat: IDEA 2026-12-26, RESEARCH 2026-12-26, SCRIPT READY 2026-12-26, REVIEW 2026-12-26 (WIB), SIAP PRODUKSI 2026-12-26 12:21 WIB, PRODUKSI 2026-12-27 22:29 WIB
 

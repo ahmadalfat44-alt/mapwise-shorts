@@ -576,6 +576,15 @@ class SceneAnim:
             return draw_land(self.stage, (cx, cy, s))
         return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh))
 
+    def release(self):
+        """Matikan dekoder video scene yang sudah lewat. Tanpa ini tiap scene meninggalkan satu FFmpeg hidup dan
+        runner kehabisan memori pada video dengan puluhan scene rekaman."""
+        if isinstance(self._fsrc, dict):
+            self._fsrc["p"].kill()
+            self._fsrc["p"].stdout.close()
+            self._fsrc["p"].wait()
+            self._fsrc = None
+
     def _footage(self, t):
         """Latar foto/video asli 1920x1080 (cover), bergerak pelan."""
         m = self.media
@@ -957,8 +966,12 @@ def _render_range(args):
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
     caps = job["caps"]
     cap_cache = {}
+    prev_si = None
     for f in range(f_from, f_to):
         si = max(i for i, s0 in enumerate(starts) if s0 <= f)
+        if prev_si not in (None, si):
+            objs[prev_si].release()
+        prev_si = si
         t = (f - starts[si]) / FPS
         o = objs[si]
         img = o.frame(t, float(mouth[f]), (f + 1) / total, job["marks"])
@@ -972,6 +985,8 @@ def _render_range(args):
                 cap_cache = {ck: lay.crop((0, maps.CAPTION_TOP - 20, W, H))}
             img.alpha_composite(cap_cache[ck], (0, maps.CAPTION_TOP - 20))
         p.stdin.write(img.convert("RGB").tobytes())
+    if prev_si is not None:
+        objs[prev_si].release()
     p.stdin.close()
     err = p.stderr.read().decode("utf-8", "replace")
     rc = p.wait()

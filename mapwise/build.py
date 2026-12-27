@@ -27,7 +27,7 @@ SKIP_KEYS = {"type", "proj", "view", "color", "label_color", "select", "target",
              "log", "_chapter", "media", "inset", "step", "glow_at", "y", "size",
              # animasi video panjang (mapwise.anim): kunci teknis, bukan teks layar
              "do", "camera", "pip", "to", "points", "lonlat", "focus", "pos", "from_prev", "pad", "zoom", "text_color",
-             "until", "at", "dur", "rotate", "items_color", "_media", "locator", "xy"}
+             "until", "at", "dur", "rotate", "items_color", "_media", "locator", "xy", "bright"}
 log = logging.getLogger("mapwise")
 
 

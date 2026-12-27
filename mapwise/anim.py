@@ -661,6 +661,10 @@ class SceneAnim:
             return self._frame_footage(t, progress, chapters_marks)
         cam = self.cam.at(t)
         img = self._land(t)
+        if self.v.get("bright"):   # peta gelap diterangkan untuk layar HP, hanya bila spec memintanya
+            k = float(self.v["bright"])
+            lut = [min(255, int(i * k + 8)) for i in range(256)]
+            img = img.point(lut * 3 + list(range(256)))
         # area sengketa yang terlihat: arsiran sudah ada di peta dasar; di sini hanya dicatat (QC + catatan)
         vis = [n for n, _ in disputed_px(self.stage, cam)]
         if vis:

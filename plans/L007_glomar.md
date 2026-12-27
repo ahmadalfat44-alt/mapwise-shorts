@@ -700,7 +700,7 @@ Durasi scene non-Blender = panjang narasinya (kata / 2,5 dtk). Durasi klip Blend
 | 63 | 8 | kartu: 1992 film diberikan | 1992 |
 | 64 | 6 | anim: garis waktu kembali ke 1975 | BUT FIRST… |
 | 65 | 8 | kartu koran: LA Times 7 Feb 1975 | 7 FEB 1975 |
-| 66 | 6 | kartu: Colby | PLEASE DO NOT PRINT |
+| 66 | 6 | kartu: Colby | COLBY ASKED FOR TIME |
 | 67 | 8 | anim: siaran radio | 18 MARCH 1975 |
 | 68 | 7 | kutipan Anderson | "NO REAL SECRETS" |
 | 69 | 6 | kartu: neither confirm nor deny | NEITHER CONFIRM NOR DENY |

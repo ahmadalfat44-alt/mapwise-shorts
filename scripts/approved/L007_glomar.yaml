@@ -494,6 +494,7 @@ scenes:
       - -179.9
       - 40.1
       text: Check every clue
+    bright: 1.55
 - narration: Our evidence comes from CIA papers, historians and people who were there. Some of them disagree.
   visual:
     type: footage
@@ -582,6 +583,7 @@ scenes:
       dy: 170
       size: 44
     headline: Due back in May
+    bright: 1.55
 - narration: There were 98 men on board. As many as 40 of them may have been new to this boat.
   visual:
     type: footage
@@ -633,6 +635,7 @@ scenes:
       - -179.9
       - 40.1
       text: Why the extra men?
+    bright: 1.55
 - narration: It was expected home on May 5. Families had no reason to worry yet. The boat was already on the bottom.
   visual:
     type: anim
@@ -663,6 +666,7 @@ scenes:
       - -179.9
       - 40.1
       label: Already on the bottom
+    bright: 1.55
 - narration: The submarine sank on March 8. By the third week of March, Soviet commanders declared it missing.
   visual:
     type: footage
@@ -777,6 +781,7 @@ scenes:
       text: to a certain area
       dy: 260
       size: 40
+    bright: 1.55
 - narration: 'Quick guess: how deep was that spot? Shallow enough for a diver, or several kilometers down? Hold
     your answer.'
   visual:
@@ -951,6 +956,7 @@ scenes:
       text: only one side knew
       dy: 170
       size: 44
+    bright: 1.55
 - narration: Down there might be nuclear missiles, torpedoes and secret code material. That was the prize.
   visual:
     type: footage
@@ -1787,14 +1793,14 @@ scenes:
       xy:
       - 960
       - 215
-      text: '"Like a little'
+      text: '"A little earthquake"'
       size: 60
     - at: 0.8
       do: label
       xy:
       - 960
       - 305
-      text: earthquake in California"
+      text: in California, he said
       size: 40
 - narration: 'Quick guess: after that, did the claw come up empty, with a small piece, or with the whole prize?'
   visual:
@@ -1823,6 +1829,7 @@ scenes:
       - 40.1
       label: Hold your answer
     pip: think
+    bright: 1.55
 - narration: 'Something did come up: a smaller front piece, into the moon pool, hidden from every camera outside.'
   visual:
     type: footage
@@ -1963,6 +1970,7 @@ scenes:
       - -179.9
       - 40.1
       label: From a crew of 98
+    bright: 1.55
 - narration: The Americans held a burial at sea, with a metal casket, and filmed the ceremony.
   visual:
     type: footage
@@ -2049,6 +2057,7 @@ scenes:
     - at: 3.0
       do: year
       value: '1975'
+    bright: 1.55
 - narration: In February 1975, the Los Angeles Times linked the burglary to Hughes and the CIA. Some details were
     wrong.
   visual:
@@ -2100,17 +2109,19 @@ scenes:
       lonlat:
       - -179.9
       - 40.1
-      text: '"Please hold'
+      text: Colby asked for time
       dy: 170
       size: 52
+      until: 3.0
     - at: 0.3
       do: label
       lonlat:
       - -179.9
       - 40.1
-      text: the story"
+      text: months of persuading
       dy: 260
       size: 40
+      until: 3.0
     - at: 3.0
       do: label
       lonlat:
@@ -2124,9 +2135,10 @@ scenes:
       lonlat:
       - -179.9
       - 40.1
-      text: a syndicated columnist
+      text: Anderson, a syndicated columnist
       dy: 260
       size: 40
+    bright: 1.55
 - narration: On March 18, 1975, Anderson told the story in a national broadcast. The world learned what the mining
     ship was.
   visual:
@@ -2260,6 +2272,7 @@ scenes:
       text: the answer was upheld
       dy: 260
       size: 40
+    bright: 1.55
 - chapter: Why did it sink?
   narration: Now the biggest question. Why did K-129 sink in the first place? There are several explanations, and
     none is proven.
@@ -2394,6 +2407,7 @@ scenes:
       - 139.67
       - 35.28
       text: bent periscope
+    bright: 1.55
 - narration: But US Navy sources blamed ice. A naval journal article says Swordfish was hundreds of miles away,
     off Vladivostok.
   visual:
@@ -2439,6 +2453,7 @@ scenes:
       text: EVIDENCE AGAINST
       dy: 170
       size: 44
+    bright: 1.55
 - narration: 'In 1993, US Ambassador Malcolm Toon told Russians: "the U.S. had nothing to do with the loss of the
     submarine."'
   visual:
@@ -2552,6 +2567,7 @@ scenes:
       dy: 170
       size: 44
     headline: Why was it there?
+    bright: 1.55
 - narration: 'One author, Kenneth Sewell, went further: he claimed a missile was being fired without orders. No
     released document proves it.'
   visual:
@@ -2824,6 +2840,7 @@ scenes:
       title: More mysteries
       size: 96
       sub: checked against the evidence
+    bright: 1.55
 lang_id:
   title: Kapal selam hilang bersama 98 orang. Lalu datang kapal aneh.
   description: 'Tahun 1968 kapal selam Soviet K-129 hilang bersama 98 orang. Tahun 1974 sebuah kapal yang menyamar

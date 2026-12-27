@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "duration": 32.166666666666664,
+ "duration": 23.8,
  "shots": [
   {
    "id": "papers",
@@ -11,31 +11,31 @@
   {
    "id": "retract",
    "a": 5.4,
-   "b": 10.3667,
+   "b": 9.5,
    "chapter": null
   },
   {
    "id": "accuser",
-   "a": 10.3667,
-   "b": 13.8667,
+   "a": 9.5,
+   "b": 11.9333,
    "chapter": null
   },
   {
    "id": "gun",
-   "a": 13.8667,
-   "b": 21.7333,
+   "a": 11.9333,
+   "b": 15.9667,
    "chapter": null
   },
   {
    "id": "pages",
-   "a": 21.7333,
-   "b": 25.3667,
+   "a": 15.9667,
+   "b": 18.9667,
    "chapter": null
   },
   {
    "id": "diary",
-   "a": 25.3667,
-   "b": 32.1667,
+   "a": 18.9667,
+   "b": 23.8,
    "chapter": null
   }
  ],
@@ -60,55 +60,47 @@
    "n": 2,
    "shot": "retract",
    "t": 7.662,
-   "d": 2.153,
-   "en": "The man who made it later took it back.",
-   "id": "Orang yang menuduh belakangan menariknya."
+   "d": 1.485,
+   "en": "Later, he took it back.",
+   "id": "Belakangan, penuduhnya menariknya."
   },
   {
    "n": 3,
    "shot": "accuser",
-   "t": 10.567,
-   "d": 2.81,
-   "en": "He was Harold Noice, the man who rescued her.",
-   "id": "Ia Harold Noice, orang yang menyelamatkannya."
+   "t": 9.7,
+   "d": 1.926,
+   "en": "He was Harold Noice, her rescuer.",
+   "id": "Ia Harold Noice, penyelamatnya."
   },
   {
    "n": 4,
    "shot": "gun",
-   "t": 14.067,
-   "d": 3.874,
-   "en": "He had claimed she could shoot, but did not hunt to save Lorne Knight.",
+   "t": 12.033,
+   "d": 3.676,
+   "en": "He claimed she could shoot, but did not hunt to save Lorne Knight.",
    "id": "Ia menuduh Ada bisa menembak, tapi tidak berburu untuk menyelamatkan Lorne Knight."
   },
   {
    "n": 5,
-   "shot": "gun",
-   "t": 18.191,
-   "d": 3.029,
-   "en": "He called her healthy, while Knight was terribly thin.",
-   "id": "Ia menyebut Ada sehat, sementara Knight sangat kurus."
+   "shot": "pages",
+   "t": 16.167,
+   "d": 2.485,
+   "en": "And that she tore pages from his diary.",
+   "id": "Dan bahwa Ada merobek halaman buku hariannya."
   },
   {
    "n": 6,
-   "shot": "pages",
-   "t": 21.933,
-   "d": 2.939,
-   "en": "And he said she tore pages from the man's diary.",
-   "id": "Dan katanya, Ada merobek halaman dari buku harian pria itu."
+   "shot": "diary",
+   "t": 19.167,
+   "d": 1.818,
+   "en": "But Ada kept a diary too.",
+   "id": "Tapi Ada juga punya buku harian."
   },
   {
    "n": 7,
    "shot": "diary",
-   "t": 25.567,
-   "d": 2.505,
-   "en": "Ada also kept a diary of her own.",
-   "id": "Ada juga punya buku harian sendiri."
-  },
-  {
-   "n": 8,
-   "shot": "diary",
-   "t": 28.372,
-   "d": 1.308,
+   "t": 21.184,
+   "d": 1.307,
    "en": "So what did it say?",
    "id": "Jadi apa isinya?"
   }

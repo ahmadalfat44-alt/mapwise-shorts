@@ -8,7 +8,7 @@ pillar: mystery
 music: true
 synthetic_realistic: true
 voice: af_heart
-speed: 0.93
+speed: 0.91
 # ejaan bunyi untuk mesin suara saja (fonem dicek): Floreana flo-ri-AH-na, Strauch "shtrowk"
 say: {Floreana: Floriana, Strauch: Strouck}
 sources_used:
@@ -1482,7 +1482,7 @@ scenes:
       title: '"Heinz Wittmer"'
       size: 86
       sub: the Wittmers denied it
-- narration: But Ritter was no neutral witness. He disliked the Baroness, and his relations with his neighbors were hardly
+- narration: Ritter, however, was no neutral witness. He disliked the Baroness, and his relations with his neighbors were hardly
     warm.
   visual:
     type: anim
@@ -2099,7 +2099,7 @@ scenes:
       title: They vanished
       size: 86
       sub: the yacht has a story, not a record
-- narration: Weigh the witnesses. Strauch hated the Baroness, Ritter is dead, and Margret had sheltered Lorenz. None of
+- narration: Weigh the witnesses. Strauch, for one, hated the Baroness, Ritter is dead, and Margret had sheltered Lorenz. None of
     them stands completely clear.
   visual:
     type: anim

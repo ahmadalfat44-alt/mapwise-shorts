@@ -1,0 +1,54 @@
+{
+ "id": "L008_opening",
+ "template": "sea",
+ "scene": "schooner",
+ "duration": 12,
+ "samples": 12,
+ "note": "3D reconstruction. The vessel and the sea are illustrative.",
+ "sources": [
+  "Procedural 3D model by Mapwise"
+ ],
+ "sun": {
+  "azimuth": -110,
+  "elevation": 7,
+  "energy": 1.8
+ },
+ "camera": [
+  {
+   "t": 0,
+   "x": 30,
+   "y": -60,
+   "z": 6,
+   "tx": 0,
+   "ty": 10,
+   "tz": 10
+  },
+  {
+   "t": 12,
+   "x": 45,
+   "y": -130,
+   "z": 12,
+   "tx": 0,
+   "ty": 20,
+   "tz": 10
+  }
+ ],
+ "ice": false,
+ "clear": [
+  120,
+  1400
+ ],
+ "lens": 42,
+ "speed": 2.6,
+ "waves": 0.35,
+ "glow": [
+  1,
+  0.48,
+  0.18
+ ],
+ "haze": [
+  0.55,
+  0.45,
+  0.42
+ ]
+}

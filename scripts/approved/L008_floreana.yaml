@@ -1,0 +1,2320 @@
+# Video panjang L008: Floreana 1934. Rencana: plans/L008_floreana.md (disetujui Alfath 2026-12-28).
+id: L008_floreana
+format: long
+anim: true
+title: She Sailed Away on a Yacht. But Did the Yacht Exist?
+youtube_title: She Sailed Away on a Yacht. But Did the Yacht Exist?
+pillar: mystery
+music: true
+synthetic_realistic: true
+voice: af_heart
+speed: 1.0
+sources_used:
+- natural_earth
+- own_media
+- wikipedia
+- cited_reference
+- inter_font
+- kokoro_tts
+- copernicus_dem_glo30
+facts:
+  type: cited_only
+  cited:
+  - key: area
+    value: 173
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Floreana_Island
+    phrase: area of 173 km2
+    verified: '2026-12-28'
+  - key: darwin
+    value: '1835'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Floreana_Island
+    phrase: Charles Darwin visited the island in 1835
+    verified: '2026-12-28'
+  - key: y29
+    value: '1929'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Floreana_Island
+    phrase: In 1929, Friedrich Ritter and Dore Strauch
+    verified: '2026-12-28'
+  - key: y32
+    value: '1932'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Floreana_Island
+    phrase: In 1932, Heinz and Margret Wittmer arrived
+    verified: '2026-12-28'
+  - key: lovers
+    value: 2
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Floreana_Island
+    phrase: arrived with two German companions
+    verified: '2026-12-28'
+  - key: decade
+    value: '1920'
+    source: cited_reference
+    url: https://siarchives.si.edu/blog/empress-galapagos-islands-part-2
+    phrase: During the 1920s
+    verified: '2026-12-28'
+  - key: taxfree
+    value: 10
+    source: cited_reference
+    url: https://siarchives.si.edu/blog/empress-galapagos-islands-part-2
+    phrase: no taxes for ten years
+    verified: '2026-12-28'
+  - key: y33
+    value: '1933'
+    source: cited_reference
+    url: https://gizmodo.com/the-gruesome-tale-of-the-galapagos-islands-nietzsche-fu-1743091190
+    phrase: A drought came to the island in 1933
+    verified: '2026-12-28'
+  - key: shriek
+    value: '19'
+    source: cited_reference
+    url: https://gizmodo.com/the-gruesome-tale-of-the-galapagos-islands-nietzsche-fu-1743091190
+    phrase: midday on the 19th of March
+    verified: '2026-12-28'
+  - key: y34
+    value: '1934'
+    source: cited_reference
+    url: https://pbssocal.org/shows/lost-la/an-unsolvable-mystery-captain-hancock-and-the-case-of-the-quarrelsome-castaways
+    phrase: December 4th, 1934
+    verified: '2026-12-28'
+  - key: leave_day
+    value: '28'
+    source: cited_reference
+    url: https://siarchives.si.edu/blog/empress-galapagos-islands-part-4
+    phrase: On the 28th of March
+    verified: '2026-12-28'
+  - key: north_mi
+    value: 160
+    source: cited_reference
+    url: https://content.time.com/time/subscriber/article/0,33009,929973-2,00.html
+    phrase: 160 miles north of Charles Island
+    verified: '2026-12-28'
+  - key: dec_day
+    value: '4'
+    source: cited_reference
+    url: https://pbssocal.org/shows/lost-la/an-unsolvable-mystery-captain-hancock-and-the-case-of-the-quarrelsome-castaways
+    phrase: Tuesday, December 4th, 1934
+    verified: '2026-12-28'
+  - key: film_day
+    value: '22'
+    source: cited_reference
+    url: https://pbssocal.org/shows/lost-la/an-unsolvable-mystery-captain-hancock-and-the-case-of-the-quarrelsome-castaways
+    phrase: On April 22, 1935
+    verified: '2026-12-28'
+  - key: film_year
+    value: '1935'
+    source: cited_reference
+    url: https://pbssocal.org/shows/lost-la/an-unsolvable-mystery-captain-hancock-and-the-case-of-the-quarrelsome-castaways
+    phrase: On April 22, 1935
+    verified: '2026-12-28'
+  - key: dead
+    value: 2
+    source: cited_reference
+    url: https://content.time.com/time/subscriber/article/0,33009,929973-1,00.html
+    phrase: two human corpses
+    verified: '2026-12-28'
+  - key: dore_year
+    value: '1943'
+    source: cited_reference
+    url: https://lithub.com/murder-in-paradise-the-tale-of-the-baroness-and-the-bohemians
+    phrase: where she died in 1943
+    verified: '2026-12-28'
+  - key: m_age
+    value: 95
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Margret_Wittmer
+    phrase: at the age of 95
+    verified: '2026-12-28'
+  - key: m_year
+    value: '2000'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Margret_Wittmer
+    phrase: 21 March 2000
+    verified: '2026-12-28'
+  derive:
+  - key: north_km
+    expr: north_mi*1.609344
+    decimals: 0
+description: 'In {y34} a self-styled Baroness and her lover vanished from Floreana, a small island in the Galápagos. One
+  neighbor said a yacht took them to Tahiti. Others said they were killed. We separate what is verified from what is only
+  claimed.
+
+  '
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), articles Floreana Island and Margret Wittmer.'
+- Smithsonian Institution Archives; TIME (1934); PBS SoCal; Gizmodo; LitHub; John Woram, Charles Darwin Slept Here.
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 'Elevation: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and
+  Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations
+  in charge of the Copernicus programme do not incur any liability for any use of the data.'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+- 'Animation and the Pip mascot: original work by Mapwise.'
+hashtags:
+- '#galapagos'
+- '#mystery'
+- '#history'
+thumbnail:
+  file: assets/thumbnails/L008_floreana.jpg
+scenes:
+- chapter: Intro
+  narration: Margret Wittmer said a yacht came for the Baroness. Nobody has ever found any record of that yacht.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_opening.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: MARCH {y34}
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'CLAIM: a yacht'
+      size: 44
+- narration: She lived on Floreana, a small Galápagos island, far from home. Then she was gone, and so was her lover.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_globe.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: FLOREANA
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Galápagos Islands
+      size: 44
+- narration: Several households of Europeans shared this island. Each one had a reason to dislike the others.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 5.4
+    steps:
+    - at: 0
+      do: card
+      kicker: ONE SMALL ISLAND
+      title: Neighbors at odds
+      size: 80
+      sub: and very few witnesses
+- narration: Did the Baroness sail away? Was she killed? And why did the people who stayed tell such different stories?
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.7920000000000003
+      dur: 6.6
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.43
+      - -1.29
+      text: Sailed away?
+    - at: 2.3
+      do: label
+      lonlat:
+      - -90.2
+      - -1.0
+      text: Killed?
+    - at: 4.4
+      do: label
+      lonlat:
+      - -90.7
+      - -1.55
+      text: Who is telling the truth?
+    headline: Intro
+- narration: We will mark each clue as verified, claimed or unproven. Watch the labels, because the loudest witness is
+    not always right.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: WATCH THE LABELS
+      title: VERIFIED · CLAIM · UNPROVEN
+      size: 62
+      sub: the loudest witness is not always right
+    - at: 4.2
+      do: card
+      kicker: WATCH THE LABELS
+      title: VERIFIED · CLAIM · UNPROVEN
+      size: 68
+      sub: the loudest witness is not always right
+- narration: 'Our evidence is thin but real: letters, memoirs, ship visits and newspapers from {y34}. Almost every witness
+    had a reason to shade the truth.'
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.6
+    steps:
+    - at: 0
+      do: card
+      kicker: THE EVIDENCE
+      title: Letters. Memoirs. Ships.
+      size: 62
+      sub: and newspapers from {y34}
+    - at: 4.8
+      do: card
+      kicker: THE EVIDENCE
+      title: Letters. Memoirs. Ships.
+      size: 68
+      sub: and newspapers from {y34}
+- chapter: The doctor's paradise
+  narration: Floreana covers {area} square kilometers of black rock, thorn bush and green hills. In {y29} it was about
+    as far from city life as you could get.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '{area} km²'
+      size: 48
+    - at: 5.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: FLOREANA · {y29}
+      size: 44
+- narration: The island had seen pirates, whalers and a failed convict colony. Charles Darwin stopped here in {darwin},
+    long before the Germans.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: BEFORE THE GERMANS
+      title: Pirates, whalers, Darwin
+      size: 62
+      sub: he visited in {darwin}
+    - at: 4.2
+      do: card
+      kicker: BEFORE THE GERMANS
+      title: Pirates, whalers, Darwin
+      size: 68
+      sub: he visited in {darwin}
+- narration: That year, a Berlin dentist named Friedrich Ritter arrived with Dore Strauch. They had left their old lives
+    behind.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: ARRIVED {y29}
+      title: Ritter and Strauch
+      size: 80
+      sub: a Berlin dentist and Dore Strauch
+    - at: 3.8
+      do: card
+      kicker: ARRIVED {y29}
+      title: Ritter and Strauch
+      size: 86
+      sub: a Berlin dentist and Dore Strauch
+- narration: In the {decade}s, a popular book made the Galápagos famous. Ecuador offered free land and {taxfree} years
+    without taxes, and some Germans listened.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: south_america
+    - at: 0.4
+      lonlat:
+      - -84
+      - -1
+      zoom: 2.9120000000000004
+      dur: 8.2
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.43
+      - -1.29
+      text: Floreana
+    - at: 4.2
+      do: label
+      lonlat:
+      - -80.0
+      - -1.5
+      text: Ecuador
+    headline: The doctor's paradise
+- narration: Ritter wanted to write philosophy and live on what he could grow. Strauch had multiple sclerosis, and she
+    believed in him completely.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.8
+    steps:
+    - at: 0
+      do: card
+      kicker: PHILOSOPHY AND A GARDEN
+      title: No doctors. No shops.
+      size: 80
+      sub: live on what you grow
+    - at: 4.4
+      do: card
+      kicker: PHILOSOPHY AND A GARDEN
+      title: No doctors. No shops.
+      size: 86
+      sub: live on what you grow
+- narration: Accounts say he had his teeth removed before the trip. The couple later shared a single set of stainless
+    steel false teeth.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.8
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Steel false teeth
+      size: 80
+      sub: one set, shared, according to accounts
+    - at: 4.4
+      do: card
+      kicker: CLAIM
+      title: Steel false teeth
+      size: 86
+      sub: one set, shared, according to accounts
+- narration: Paradise was hard work. The couple fought thorn bushes, sharp lava and wild animals that raided whatever
+    they planted.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: floreana
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.45
+      - -1.27
+      text: thorn bush and lava
+    - at: 3.4
+      do: label
+      lonlat:
+      - -90.41
+      - -1.31
+      text: the garden
+    headline: The doctor's paradise
+- narration: Stories called them nudists. A visiting Smithsonian scientist said they were simply naked at times, which
+    is a smaller and more practical thing.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: VERIFIED
+      title: Not really nudists
+      size: 80
+      sub: a visiting scientist's view
+    - at: 4.6
+      do: card
+      kicker: VERIFIED
+      title: Not really nudists
+      size: 86
+      sub: a visiting scientist's view
+- narration: Newspapers found them anyway. Soon people far away were reading about them, and visiting yachts came to look.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: SOON PEOPLE HEARD
+      title: Visitors by yacht
+      size: 80
+      sub: the island became a story
+    - at: 3.6
+      do: card
+      kicker: SOON PEOPLE HEARD
+      title: Visitors by yacht
+      size: 86
+      sub: the island became a story
+- narration: Mail went into an old barrel on the beach. Whalers had used it long before, and passing ships still picked
+    up letters there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_barrel.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: POST OFFICE BAY
+      size: 48
+    - at: 4.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a barrel for a post office
+      size: 44
+- narration: For a few years the doctor had his paradise, hard as it was. Then he got neighbors.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 5.8
+    steps:
+    - at: 0
+      do: card
+      kicker: A FEW QUIET YEARS
+      title: Then came neighbors
+      size: 80
+    - at: 3.4
+      do: card
+      kicker: A FEW QUIET YEARS
+      title: Then came neighbors
+      size: 86
+      sub: ''
+- chapter: The Baroness
+  narration: In {y32}, Heinz and Margret Wittmer arrived from Germany with their son Harry. Margret was expecting a baby.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '{y32}'
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: The Wittmers arrive
+      size: 44
+- narration: Their son Rolf was born on the island, in an old cave once used by pirates. These were practical people,
+    and they came to stay.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 9.0
+    steps:
+    - at: 0
+      do: card
+      kicker: VERIFIED
+      title: Born on the island
+      size: 80
+      sub: their son Rolf, in an old pirate cave
+    - at: 5.0
+      do: card
+      kicker: VERIFIED
+      title: Born on the island
+      size: 86
+      sub: their son Rolf, in an old pirate cave
+- narration: A visiting writer called Heinz Wittmer a quiet, ordinary man. That makes what Ritter later wrote about him
+    even more startling.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: A VISITOR'S VERDICT
+      title: '"Quiet, ordinary man"'
+      size: 80
+      sub: said of Heinz Wittmer
+    - at: 4.2
+      do: card
+      kicker: A VISITOR'S VERDICT
+      title: '"Quiet, ordinary man"'
+      size: 86
+      sub: said of Heinz Wittmer
+- narration: Months later came a woman who called herself Baroness Eloise von Wagner. She brought {lovers} lovers, Rudolf
+    Lorenz and Robert Philippson.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: floreana
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.43
+      - -1.31
+      text: a new arrival
+    - at: 3.8
+      do: label
+      lonlat:
+      - -90.45
+      - -1.24
+      text: Baroness Eloise
+    headline: The Baroness
+- narration: She had worked as a secretary, danced in cabaret and run a shop in Paris. The trio reportedly left that shop
+    without paying its debts.
+  visual:
+    type: anim
+    proj: equal_earth
+    camera:
+    - at: 0
+      view: world
+    - at: 0.4
+      lonlat:
+      - -40
+      - 20
+      zoom: 1.288
+      dur: 9.0
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - 2.35
+      - 48.85
+      text: Paris
+    - at: 4.5
+      do: label
+      lonlat:
+      - -90.4
+      - -1.3
+      text: Floreana
+    - at: 1.0
+      do: route
+      points:
+      - - 2.35
+        - 48.85
+      - - -80
+        - 9
+      - - -90.4
+        - -1.3
+      dur: 8.0
+    headline: The Baroness
+- narration: 'She announced plans for a luxury hotel. What she built was a rough camp with a grand name: Hacienda Paradise.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_camp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: HACIENDA PARADISE
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a hotel that was a camp
+      size: 44
+- narration: Wealthy yachts began stopping to see her. Many left gifts and supplies, and the story of the island queen
+    traveled home with them.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: WEALTHY VISITORS
+      title: Gifts and supplies
+      size: 80
+      sub: the story sailed home with them
+    - at: 4.6
+      do: card
+      kicker: WEALTHY VISITORS
+      title: Gifts and supplies
+      size: 86
+      sub: the story sailed home with them
+- narration: Strauch wrote that if this was a mere Baroness, she certainly behaved as though she were at least a queen.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.0
+    steps:
+    - at: 0
+      do: card
+      kicker: STRAUCH WROTE
+      title: At least a queen
+      size: 80
+      sub: about "a mere Baroness"
+    - at: 4.0
+      do: card
+      kicker: STRAUCH WROTE
+      title: At least a queen
+      size: 86
+      sub: about "a mere Baroness"
+- narration: One quote attributed to her says the man is not born who can resist her. Margret Wittmer called her a woman
+    hungry for sensation.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.6
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: '"Resist me"'
+      size: 80
+      sub: a quote attributed to the Baroness
+    - at: 4.8
+      do: card
+      kicker: CLAIM
+      title: '"Resist me"'
+      size: 86
+      sub: a quote attributed to the Baroness
+- narration: Another account says she ruled in shorts, carrying a pistol. Visitors wrote her up as the Empress of the
+    Galápagos.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.0
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Shorts and a pistol
+      size: 80
+      sub: the "Empress of the Galápagos"
+    - at: 4.0
+      do: card
+      kicker: CLAIM
+      title: Shorts and a pistol
+      size: 86
+      sub: the "Empress of the Galápagos"
+- narration: There were no police and no judge on Floreana. Every quarrel stayed on the island and grew.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: floreana
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.12
+      dur: 5.8
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.49
+      - -1.27
+      text: the doctor
+    - at: 2.1
+      do: label
+      lonlat:
+      - -90.43
+      - -1.31
+      text: the Wittmers
+    - at: 3.8
+      do: label
+      lonlat:
+      - -90.45
+      - -1.24
+      text: the Baroness
+    headline: The Baroness
+- chapter: The drought
+  narration: Then the rain stopped. A drought that began in {y33} lasted more than a year, and food and water became serious
+    matters.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_drought.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: DROUGHT
+      size: 48
+    - at: 4.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: '{y33}'
+      size: 44
+- narration: Inside the hotel camp, the balance had shifted. Philippson was now the favorite, and Lorenz was pushed aside.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: INSIDE THE CAMP
+      title: Lorenz pushed aside
+      size: 80
+      sub: Philippson is now the favorite
+    - at: 3.6
+      do: card
+      kicker: INSIDE THE CAMP
+      title: Lorenz pushed aside
+      size: 86
+      sub: Philippson is now the favorite
+- narration: Lorenz spent long stretches with the Wittmers. Visitors described him as weak, and one thought he had tuberculosis.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: floreana
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.45
+      - -1.24
+      text: the Baroness camp
+    - at: 3.1
+      do: label
+      lonlat:
+      - -90.43
+      - -1.31
+      text: the Wittmers
+    - at: 1.0
+      do: route
+      points:
+      - - -90.45
+        - -1.24
+      - - -90.43
+        - -1.31
+      dur: 5.2
+    headline: The drought
+- narration: Strauch had no kind words for the men either, and called them servile gigolos. Remember that when she becomes
+    a witness.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: STRAUCH'S WORDS
+      title: '"Servile gigolos"'
+      size: 80
+      sub: remember this when she testifies
+    - at: 4.2
+      do: card
+      kicker: STRAUCH'S WORDS
+      title: '"Servile gigolos"'
+      size: 86
+      sub: remember this when she testifies
+- narration: Quick guess before we go on. Of all these people, who do you think is about to disappear, and who knows why?
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.8
+    steps:
+    - at: 0
+      do: card
+      kicker: QUICK GUESS
+      title: Who vanishes?
+      size: 80
+      sub: and who knows why?
+    - at: 4.4
+      do: card
+      kicker: QUICK GUESS
+      title: Who vanishes?
+      size: 86
+      sub: and who knows why?
+- narration: Strauch later wrote that around midday, on March {shriek}, {y34}, she heard a long shriek. At first, she
+    told herself it was nothing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_scream.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '{shriek} MARCH?'
+      size: 48
+    - at: 4.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'CLAIM: a long shriek'
+      size: 44
+- narration: A short time later, she said, Lorenz appeared and told them he had made peace with the Baroness.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: '"We made peace"'
+      size: 80
+      sub: Lorenz, a short time later
+    - at: 3.6
+      do: card
+      kicker: CLAIM
+      title: '"We made peace"'
+      size: 86
+      sub: Lorenz, a short time later
+- chapter: Gone to Tahiti?
+  narration: Margret Wittmer told a different story. She said the Baroness came by and announced that friends had arrived
+    on a yacht.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_yacht.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: A YACHT TO TAHITI?
+      size: 48
+    - at: 4.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Margret Wittmer's account
+      size: 44
+- narration: She and Philippson were leaving for Tahiti. She asked that Lorenz let bygones be bygones and look after the
+    hacienda.
+  visual:
+    type: anim
+    proj: equal_earth
+    camera:
+    - at: 0
+      view: world
+    - at: 0.4
+      lonlat:
+      - -120
+      - -10
+      zoom: 1.7920000000000003
+      dur: 7.0
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.4
+      - -1.3
+      text: Floreana
+    - at: 3.5
+      do: label
+      lonlat:
+      - -149.6
+      - -17.5
+      text: Tahiti
+    - at: 1.0
+      do: route
+      points:
+      - - -90.4
+        - -1.3
+      - - -149.6
+        - -17.5
+      dur: 6.0
+    headline: Gone to Tahiti?
+- narration: Here the dates stop fitting. Margret places the farewell on March {leave_day}. Ritter wrote that by that
+    morning, he was told they had already left.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 9.0
+    steps:
+    - at: 0
+      do: card
+      kicker: THE DATES
+      title: Which day?
+      size: 80
+      sub: Strauch, Margret and Ritter do not match
+    - at: 5.0
+      do: card
+      kicker: THE DATES
+      title: Which day?
+      size: 86
+      sub: Strauch, Margret and Ritter do not match
+- narration: Ritter adds a strange detail. That morning was Strauch's birthday, and Lorenz came with Margret Wittmer,
+    bringing a cake, presents and the news.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: RITTER'S DETAIL
+      title: A birthday cake
+      size: 80
+      sub: and the news that they had gone
+    - at: 4.6
+      do: card
+      kicker: RITTER'S DETAIL
+      title: A birthday cake
+      size: 86
+      sub: and the news that they had gone
+- narration: Ritter and Strauch said their home had the best view of the bay. They said they saw no ship.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_bay.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: NO SHIP SEEN
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: so said Ritter and Strauch
+      size: 44
+- narration: No yacht is on record calling at Floreana then. The pair were never reported in Tahiti, or anywhere else.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: No record of a yacht
+      size: 80
+      sub: and no sighting in Tahiti
+    - at: 3.8
+      do: card
+      kicker: UNPROVEN
+      title: No record of a yacht
+      size: 86
+      sub: and no sighting in Tahiti
+- narration: Things she treasured were left behind, including her copy of The Picture of Dorian Gray. Would you sail away
+    forever without yours?
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.8
+    steps:
+    - at: 0
+      do: card
+      kicker: LEFT BEHIND
+      title: The Picture of Dorian Gray
+      size: 62
+      sub: one of the things she treasured
+    - at: 4.4
+      do: card
+      kicker: LEFT BEHIND
+      title: The Picture of Dorian Gray
+      size: 68
+      sub: one of the things she treasured
+- narration: Lorenz, on the other hand, began selling what she had left. One writer says he did it with amazing efficiency.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.0
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: Sold off
+      size: 80
+      sub: her belongings, after she was gone
+    - at: 4.0
+      do: card
+      kicker: CLAIM
+      title: Sold off
+      size: 86
+      sub: her belongings, after she was gone
+- narration: 'So the yacht story has several loose threads: a ship nobody else reported, a favorite book left behind and
+    a house quickly emptied.'
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: LOOSE THREADS
+      title: Ship. Book. House.
+      size: 80
+      sub: none of them proves what happened
+    - at: 4.6
+      do: card
+      kicker: LOOSE THREADS
+      title: Ship. Book. House.
+      size: 86
+      sub: none of them proves what happened
+- narration: A man who expects his employer to return does not usually sell the house. So what did Lorenz know?
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: THE QUESTION
+      title: What did Lorenz know?
+      size: 80
+    - at: 3.8
+      do: card
+      kicker: THE QUESTION
+      title: What did Lorenz know?
+      size: 86
+      sub: ''
+- chapter: The suspects
+  narration: 'Strauch did not believe in the yacht. Her verdict was blunt: the Baroness had been murdered, and Philippson
+    had been murdered.'
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: STRAUCH'S VERDICT
+      title: '"Murdered"'
+      size: 80
+      sub: a claim, not a court finding
+    - at: 4.2
+      do: card
+      kicker: STRAUCH'S VERDICT
+      title: '"Murdered"'
+      size: 86
+      sub: a claim, not a court finding
+- narration: She pointed at Lorenz, and suggested the Wittmers helped him hide it. Some writers think he burned or dumped
+    the bodies.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: floreana
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.43
+      - -1.31
+      text: 'SUSPECT: Lorenz?'
+    - at: 3.8
+      do: label
+      lonlat:
+      - -90.45
+      - -1.24
+      text: the camp
+    headline: The suspects
+- narration: But Ritter sent a letter to a newspaper in Ecuador. He wrote that during the night, he had heard shots and
+    a woman's scream.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.6
+    steps:
+    - at: 0
+      do: card
+      kicker: RITTER'S LETTER
+      title: Shots and a scream
+      size: 80
+      sub: sent to a newspaper in Ecuador
+    - at: 4.8
+      do: card
+      kicker: RITTER'S LETTER
+      title: Shots and a scream
+      size: 86
+      sub: sent to a newspaper in Ecuador
+- narration: He went further, naming Heinz Wittmer as the only person who could have fired them. The Wittmers denied it.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: '"Heinz Wittmer"'
+      size: 80
+      sub: the Wittmers denied it
+    - at: 3.8
+      do: card
+      kicker: CLAIM
+      title: '"Heinz Wittmer"'
+      size: 86
+      sub: the Wittmers denied it
+- narration: But Ritter was no neutral witness. He disliked the Baroness, and his relations with his neighbors were hardly
+    warm.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: NOT A NEUTRAL WITNESS
+      title: Ritter
+      size: 80
+      sub: he disliked the Baroness
+    - at: 3.8
+      do: card
+      kicker: NOT A NEUTRAL WITNESS
+      title: Ritter
+      size: 86
+      sub: he disliked the Baroness
+- narration: 'Margret kept her account: the Baroness left by yacht. Note that she is also the one who preserved Ritter''s
+    accusation, and rejected it.'
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: THE OTHER SIDE
+      title: '"She left by yacht"'
+      size: 80
+      sub: Margret kept to her account
+    - at: 4.6
+      do: card
+      kicker: THE OTHER SIDE
+      title: '"She left by yacht"'
+      size: 86
+      sub: Margret kept to her account
+- narration: Others have asked about Ritter and Strauch themselves, who openly disliked her. No evidence shows they harmed
+    anyone.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: UNPROVEN
+      title: Ritter and Strauch?
+      size: 80
+      sub: no evidence they harmed anyone
+    - at: 3.6
+      do: card
+      kicker: UNPROVEN
+      title: Ritter and Strauch?
+      size: 86
+      sub: no evidence they harmed anyone
+- narration: Here is the problem with all these theories. No bodies, no weapon and no trial. Nobody was ever charged.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: THE PROBLEM
+      title: No bodies. No trial.
+      size: 80
+      sub: nobody was ever charged
+    - at: 3.8
+      do: card
+      kicker: THE PROBLEM
+      title: No bodies. No trial.
+      size: 86
+      sub: nobody was ever charged
+- narration: Lorenz wanted out. He left a note at the post barrel asking the first passing ship to take him.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: floreana
+    - at: 0.4
+      lonlat:
+      - -90.43
+      - -1.29
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.455
+      - -1.235
+      text: the post barrel
+    - at: 3.4
+      do: label
+      lonlat:
+      - -90.43
+      - -1.31
+      text: the Wittmers
+    headline: The suspects
+- narration: Yet when one visitor offered passage, he reportedly said no. Was he afraid of the questions that man might
+    ask?
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.0
+    steps:
+    - at: 0
+      do: card
+      kicker: CLAIM
+      title: He said no
+      size: 80
+      sub: to a passage off the island
+    - at: 4.0
+      do: card
+      kicker: CLAIM
+      title: He said no
+      size: 86
+      sub: to a passage off the island
+- chapter: The island with no water
+  narration: In July, Lorenz finally hired a Norwegian, Trygve Nuggerud, to carry him to San Cristóbal in a small boat,
+    the Dinamita.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_dinamita.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: JULY {y34}
+      size: 48
+    - at: 4.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Lorenz leaves at last
+      size: 44
+- narration: They never arrived. Months later they turned up on Marchena, a waterless island about {north_mi} miles north
+    of Floreana.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_marchena_route.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: MARCHENA
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: about {north_mi} miles north
+      size: 44
+- narration: In November, a tuna boat saw a skiff on the rocks and a pole with rags. {dead} men lay dead on the shore,
+    apparently of thirst.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_marchena.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: NOVEMBER {y34}
+      size: 48
+    - at: 5.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a skiff on the rocks
+      size: 44
+- narration: The crew sent word by radio to Los Angeles. Within days, newspapers were asking who the second body was,
+    and where the Baroness had gone.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 9.0
+    steps:
+    - at: 0
+      do: card
+      kicker: BY RADIO
+      title: News reaches Los Angeles
+      size: 62
+      sub: who was the second body?
+    - at: 5.0
+      do: card
+      kicker: BY RADIO
+      title: News reaches Los Angeles
+      size: 68
+      sub: who was the second body?
+- narration: Some feared the other body was Margret. A radio preacher reported that he had dined with the Wittmers only
+    a week before.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.8
+    steps:
+    - at: 0
+      do: card
+      kicker: NOT MARGRET
+      title: The Wittmers were alive
+      size: 80
+      sub: a radio preacher had just dined with them
+    - at: 4.4
+      do: card
+      kicker: NOT MARGRET
+      title: The Wittmers were alive
+      size: 86
+      sub: a radio preacher had just dined with them
+- narration: Beside them lay Lorenz's passport, some French money, and letters and photographs, many bearing Margret Wittmer's
+    name.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 5.8
+    steps:
+    - at: 0
+      do: card
+      kicker: FOUND WITH THEM
+      title: Passport and letters
+      size: 80
+      sub: Lorenz's passport, Margret's name
+    - at: 3.4
+      do: card
+      kicker: FOUND WITH THEM
+      title: Passport and letters
+      size: 86
+      sub: Lorenz's passport, Margret's name
+- narration: The Dinamita was never found. A common explanation is engine trouble and a desperate landing, but nobody
+    can prove it.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.0
+    steps:
+    - at: 0.3
+      do: label
+      lonlat:
+      - -90.3
+      - 0.34
+      text: Marchena
+    - at: 2.5
+      do: label
+      lonlat:
+      - -90.43
+      - -1.29
+      text: Floreana
+    - at: 4.6
+      do: label
+      lonlat:
+      - -89.9
+      - -0.1
+      text: 'the Dinamita: never found'
+    headline: The island with no water
+- narration: Whatever Lorenz knew about March, he took it with him. Only the people on Floreana were left to explain.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.6
+    steps:
+    - at: 0
+      do: card
+      kicker: HIS STORY ENDS
+      title: Only Floreana could explain
+      size: 62
+    - at: 3.8
+      do: card
+      kicker: HIS STORY ENDS
+      title: Only Floreana could explain
+      size: 68
+      sub: ''
+- chapter: The last witnesses
+  narration: That same November, Friedrich Ritter fell badly ill. Strauch blamed spoiled chicken that had not been preserved
+    properly.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: NOVEMBER {y34}
+      title: Ritter falls ill
+      size: 80
+      sub: spoiled chicken, said Strauch
+    - at: 3.6
+      do: card
+      kicker: NOVEMBER {y34}
+      title: Ritter falls ill
+      size: 86
+      sub: spoiled chicken, said Strauch
+- narration: The doctor aboard an expedition ship later suspected a burst blood vessel instead. So even the death of the
+    doctor has competing explanations.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: OR AN ANEURYSM?
+      title: A second explanation
+      size: 80
+      sub: from a ship's doctor
+    - at: 4.6
+      do: card
+      kicker: OR AN ANEURYSM?
+      title: A second explanation
+      size: 86
+      sub: from a ship's doctor
+- narration: Margret said he wrote a curse at Strauch before he died. Strauch's own book does not mention it.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: DIFFERENT STORIES
+      title: A curse?
+      size: 80
+      sub: Margret's account only
+    - at: 3.6
+      do: card
+      kicker: DIFFERENT STORIES
+      title: A curse?
+      size: 86
+      sub: Margret's account only
+- narration: On December {dec_day}, the American Captain Allan Hancock arrived aboard Velero III, hoping for answers.
+    He was told that Ritter was dead.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_hancock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: DECEMBER {dec_day}
+      size: 48
+    - at: 4.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Hancock arrives aboard Velero III
+      size: 44
+- narration: 'Ritter had once written to him: come again, and I will tell you what I cannot write, because I have no proof
+    of it.'
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.6
+    steps:
+    - at: 0
+      do: card
+      kicker: RITTER TO HANCOCK
+      title: '"I cannot write"'
+      size: 80
+      sub: because I have no proof of it
+    - at: 4.8
+      do: card
+      kicker: RITTER TO HANCOCK
+      title: '"I cannot write"'
+      size: 86
+      sub: because I have no proof of it
+- narration: He never got to say it. Strauch left the island with Hancock and died in Germany in {dore_year}. The Wittmers
+    stayed.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: WHO LEFT, WHO STAYED
+      title: Strauch left
+      size: 80
+      sub: the Wittmers stayed
+    - at: 4.2
+      do: card
+      kicker: WHO LEFT, WHO STAYED
+      title: Strauch left
+      size: 86
+      sub: the Wittmers stayed
+- narration: Hancock took the story home. On April {film_day}, {film_year}, he showed a film in Los Angeles called The
+    Empress of Floreana.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: A {film_year} FILM
+      title: The Empress of Floreana
+      size: 80
+      sub: shown in Los Angeles
+    - at: 4.2
+      do: card
+      kicker: A {film_year} FILM
+      title: The Empress of Floreana
+      size: 86
+      sub: shown in Los Angeles
+- narration: Margret wrote her own book and lived to {m_age}, dying in {m_year}. Her family still runs a business in the
+    islands.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: VERIFIED
+      title: Margret's long life
+      size: 80
+      sub: died {m_year}, aged {m_age}
+    - at: 4.2
+      do: card
+      kicker: VERIFIED
+      title: Margret's long life
+      size: 86
+      sub: died {m_year}, aged {m_age}
+- narration: So what can we fairly say? The Baroness and Philippson vanished in March {y34}. The yacht has one witness
+    side and no record.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 8.2
+    steps:
+    - at: 0
+      do: card
+      kicker: WHAT WE CAN SAY
+      title: They vanished
+      size: 80
+      sub: the yacht has a story, not a record
+    - at: 4.6
+      do: card
+      kicker: WHAT WE CAN SAY
+      title: They vanished
+      size: 86
+      sub: the yacht has a story, not a record
+- narration: Weigh the witnesses. Strauch hated the Baroness, Ritter is dead, and Margret had sheltered Lorenz. None of
+    them stands completely clear.
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 7.4
+    steps:
+    - at: 0
+      do: card
+      kicker: THE WITNESSES
+      title: No one is clear
+      size: 80
+      sub: each had a reason to shade it
+    - at: 4.2
+      do: card
+      kicker: THE WITNESSES
+      title: No one is clear
+      size: 86
+      sub: each had a reason to shade it
+- narration: Murder is a reasonable suspicion, especially around Lorenz, but it is not proven. Which witness would you
+    believe?
+  visual:
+    type: anim
+    proj: sa_laea
+    camera:
+    - at: 0
+      view: galapagos
+    - at: 0.4
+      lonlat:
+      - -90.4
+      - -0.7
+      zoom: 1.12
+      dur: 6.2
+    steps:
+    - at: 0
+      do: card
+      kicker: YOUR VERDICT?
+      title: Which witness?
+      size: 80
+      sub: suspicion is not proof
+    - at: 3.6
+      do: card
+      kicker: YOUR VERDICT?
+      title: Which witness?
+      size: 86
+      sub: suspicion is not proof
+- narration: Floreana still has its barrel on the beach. For another mystery, watch our boat found drifting with nobody
+    aboard. And subscribe.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_ending.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: equal_earth
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: FLOREANA
+      size: 48
+    - at: 4.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'Next: the boat with nobody aboard'
+      size: 44
+lang_id:
+  title: Ia berlayar dengan kapal pesiar. Tapi adakah kapalnya?
+  description: 'Tahun {y34}, seorang Baroness dan kekasihnya lenyap dari Floreana, pulau kecil di Galápagos. Kita pisahkan
+    fakta dari klaim.
+
+    '
+  narration:
+  - Margret Wittmer berkata sebuah kapal pesiar menjemput sang Baroness. Tak pernah ditemukan catatan tentang kapal itu.
+  - Ia tinggal di Floreana, pulau kecil di Galápagos, jauh sekali dari rumah. Lalu ia lenyap, bersama kekasihnya.
+  - Beberapa keluarga Eropa berbagi pulau ini. Masing-masing punya alasan untuk tidak menyukai yang lain.
+  - Apakah sang Baroness berlayar pergi? Apakah ia dibunuh? Dan mengapa mereka yang tinggal memberi cerita yang begitu
+    berbeda?
+  - Setiap petunjuk kita tandai terverifikasi, klaim, atau belum terbukti. Perhatikan labelnya, karena saksi paling lantang
+    belum tentu benar.
+  - 'Bukti kita tipis tetapi nyata: surat, memoar, kunjungan kapal, dan koran tahun {y34}. Hampir setiap saksi punya alasan
+    untuk membelokkan kebenaran.'
+  - 'Luas Floreana {area} kilometer persegi: batu hitam, semak berduri, dan bukit hijau. Pada {y29}, tempat ini nyaris
+    sejauh mungkin dari kehidupan kota.'
+  - Pulau ini pernah dilalui bajak laut, pemburu paus, dan koloni narapidana yang gagal. Charles Darwin singgah pada {darwin},
+    jauh sebelum orang Jerman.
+  - Tahun itu, seorang dokter gigi asal Berlin bernama Friedrich Ritter tiba bersama Dore Strauch. Mereka meninggalkan
+    kehidupan lama.
+  - Pada {decade}-an, sebuah buku populer membuat Galápagos terkenal. Ekuador menawarkan tanah gratis dan {taxfree} tahun
+    tanpa pajak, dan sebagian orang Jerman tertarik.
+  - Ritter ingin menulis filsafat dan hidup dari hasil kebunnya. Strauch mengidap multiple sclerosis, dan ia percaya sepenuhnya
+    kepada Ritter.
+  - Menurut sejumlah catatan, ia mencabut semua giginya sebelum berangkat. Pasangan itu kemudian memakai satu gigi palsu
+    baja bergantian.
+  - Surga itu penuh kerja keras. Pasangan itu melawan semak berduri, lava tajam, dan hewan liar yang menyerbu apa pun
+    yang mereka tanam.
+  - Cerita menyebut mereka kaum nudis. Seorang ilmuwan Smithsonian yang berkunjung mengatakan mereka hanya kadang telanjang,
+    hal yang lebih sederhana dan praktis.
+  - Koran tetap menemukan mereka. Tak lama, orang di tempat jauh membaca tentang mereka, dan kapal pesiar berdatangan
+    untuk melihat.
+  - Surat dimasukkan ke tong tua di pantai. Pemburu paus sudah memakainya sejak lama, dan kapal lewat masih mengambil
+    surat di sana.
+  - Selama beberapa tahun sang dokter memiliki surganya, seberat apa pun itu. Lalu datanglah tetangga.
+  - Pada {y32}, Heinz dan Margret Wittmer tiba dari Jerman bersama Harry, putra mereka. Margret sedang mengandung.
+  - Putra mereka, Rolf, lahir di pulau itu, di gua tua yang dulu dipakai bajak laut. Mereka orang yang praktis, dan datang
+    untuk menetap.
+  - Seorang penulis tamu menyebut Heinz Wittmer pria pendiam dan biasa. Karena itu tulisan Ritter tentangnya kelak terasa
+    makin mengejutkan.
+  - Beberapa bulan kemudian datang perempuan yang menyebut dirinya Baroness Eloise von Wagner. Ia membawa {lovers} kekasih,
+    Rudolf Lorenz dan Robert Philippson.
+  - Ia pernah menjadi sekretaris, penari kabaret, dan pengelola toko di Paris. Ketiganya dilaporkan meninggalkan toko
+    itu tanpa melunasi utang.
+  - 'Ia mengumumkan rencana hotel mewah. Yang dibangunnya adalah kemah sederhana bernama megah: Hacienda Paradise.'
+  - Kapal pesiar orang kaya mulai singgah untuk melihatnya. Banyak yang meninggalkan hadiah dan perbekalan, dan kisah
+    ratu pulau ikut pulang bersama mereka.
+  - 'Strauch menulis: kalau perempuan ini cuma seorang baroness, kelakuannya seperti paling sedikit seorang ratu.'
+  - 'Satu kutipan yang dikaitkan dengannya berbunyi: belum lahir pria yang bisa menolakku. Margret Wittmer menyebutnya
+    perempuan yang haus sensasi.'
+  - Catatan lain menyebut ia berkuasa dengan celana pendek dan pistol. Para tamu menjulukinya Maharani Galápagos.
+  - Di Floreana tak ada polisi dan tak ada hakim. Setiap pertengkaran tetap di pulau itu dan membesar.
+  - Lalu hujan berhenti. Kemarau yang mulai pada {y33} berlangsung lebih dari setahun, dan makanan serta air menjadi urusan
+    serius.
+  - Di dalam kemah itu, keseimbangan sudah bergeser. Philippson kini kesayangan, dan Lorenz tersingkir.
+  - Lorenz sering lama tinggal di rumah keluarga Wittmer. Para tamu menyebutnya lemah, dan seorang di antaranya mengira
+    ia mengidap tuberkulosis.
+  - Strauch juga tak punya kata baik untuk para pria itu, dan menyebut mereka gigolo yang menghamba. Ingat hal itu ketika
+    ia menjadi saksi.
+  - Tebak cepat sebelum lanjut. Dari semua orang ini, menurutmu siapa yang akan menghilang, dan siapa yang tahu sebabnya?
+  - Strauch kemudian menulis bahwa sekitar tengah hari, {shriek} Maret {y34}, ia mendengar jeritan panjang. Awalnya ia
+    meyakinkan diri itu bukan apa-apa.
+  - Tak lama kemudian, tulisnya, Lorenz muncul dan bilang ia sudah berdamai dengan sang Baroness.
+  - Margret Wittmer bercerita lain. Menurutnya, sang Baroness mampir dan mengumumkan bahwa teman-temannya datang dengan
+    kapal pesiar.
+  - Ia dan Philippson akan pergi ke Tahiti. Ia meminta Lorenz melupakan yang sudah lewat dan menjaga hacienda.
+  - Di sini tanggalnya tidak cocok. Margret menempatkan perpisahan itu pada {leave_day} Maret. Ritter menulis bahwa pagi
+    itu ia sudah diberi tahu mereka telah pergi.
+  - Ritter menambahkan detail aneh. Pagi itu ulang tahun Strauch, dan Lorenz datang bersama Margret Wittmer membawa kue,
+    hadiah, dan kabar itu.
+  - Ritter dan Strauch mengatakan rumah mereka punya pandangan terbaik ke teluk. Mereka tidak melihat kapal apa pun.
+  - Tak ada catatan kapal pesiar singgah di Floreana saat itu. Keduanya tak pernah dilaporkan di Tahiti, atau di mana
+    pun.
+  - Barang yang ia sayangi tertinggal, termasuk bukunya, The Picture of Dorian Gray. Apakah kamu akan pergi selamanya
+    tanpa milikmu?
+  - Sebaliknya, Lorenz mulai menjual barang tinggalannya. Seorang penulis menyebut ia melakukannya dengan sangat cekatan.
+  - 'Jadi cerita kapal itu punya beberapa benang lepas: kapal yang tak dilaporkan orang lain, buku kesayangan yang tertinggal,
+    dan rumah yang cepat dikosongkan.'
+  - Orang yang yakin majikannya akan kembali biasanya tidak menjual rumahnya. Jadi apa yang Lorenz ketahui?
+  - 'Strauch tidak percaya pada kapal itu. Vonisnya tegas: sang Baroness dibunuh, dan Philippson dibunuh.'
+  - Ia menunjuk Lorenz, dan menyiratkan keluarga Wittmer membantu menutupinya. Sebagian penulis menduga ia membakar atau
+    membuang jasadnya.
+  - Tetapi Ritter mengirim surat ke koran di Ekuador. Ia menulis bahwa pada malam hari ia mendengar tembakan dan jeritan
+    perempuan.
+  - Ia bahkan menyebut Heinz Wittmer satu-satunya orang yang bisa melepaskan tembakan itu. Keluarga Wittmer membantahnya.
+  - Tetapi Ritter bukan saksi netral. Ia tidak menyukai sang Baroness, dan hubungannya dengan para tetangga jauh dari
+    hangat.
+  - 'Margret bertahan pada ceritanya: sang Baroness pergi dengan kapal. Perhatikan, ia pula yang menyimpan tuduhan Ritter,
+    lalu menolaknya.'
+  - Ada pula yang mempertanyakan Ritter dan Strauch sendiri, yang terang-terangan membencinya. Tak ada bukti mereka menyakiti
+    siapa pun.
+  - Inilah masalah semua teori itu. Tak ada jasad, tak ada senjata, tak ada pengadilan. Tak seorang pun pernah didakwa.
+  - Lorenz ingin pergi. Ia meninggalkan pesan di tong pos, minta dibawa kapal pertama yang lewat.
+  - Namun ketika seorang tamu menawarkan tumpangan, ia dilaporkan menolak. Apakah ia takut pada pertanyaan orang itu?
+  - Pada Juli, Lorenz akhirnya menyewa orang Norwegia, Trygve Nuggerud, untuk membawanya ke San Cristóbal dengan perahu
+    kecil, Dinamita.
+  - Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air sekitar {north_km}
+    kilometer di utara Floreana.
+  - Pada November, kapal tuna melihat sekoci di bebatuan dan tiang berkain lusuh. {dead} pria terbaring mati di pantai,
+    tampaknya karena kehausan.
+  - Awak kapal mengirim kabar lewat radio ke Los Angeles. Dalam hitungan hari, koran bertanya siapa jasad kedua itu, dan
+    ke mana sang Baroness.
+  - Ada yang khawatir jasad satunya adalah Margret. Seorang penginjil radio melaporkan bahwa ia baru seminggu sebelumnya
+    makan bersama keluarga Wittmer.
+  - Di dekat mereka ada paspor Lorenz, sedikit uang Prancis, serta surat dan foto, banyak di antaranya memuat nama Margret
+    Wittmer.
+  - 'Dinamita tak pernah ditemukan. Penjelasan umum: mesin rusak lalu pendaratan putus asa, tetapi tak ada yang bisa membuktikannya.'
+  - Apa pun yang Lorenz tahu tentang bulan Maret, ia bawa bersamanya. Tinggal orang-orang di Floreana yang bisa menjelaskan.
+  - Pada November yang sama, Friedrich Ritter jatuh sakit parah. Strauch menyalahkan daging ayam basi yang tidak diawetkan
+    dengan benar.
+  - Dokter di kapal ekspedisi kemudian menduga pembuluh darah pecah. Jadi bahkan kematian sang dokter pun punya penjelasan
+    yang bertentangan.
+  - Margret berkata sebelum meninggal ia menulis kutukan untuk Strauch. Buku Strauch sendiri tidak menyebutnya.
+  - Pada {dec_day} Desember, Kapten Amerika Allan Hancock tiba dengan Velero III, mencari jawaban. Ia diberi tahu bahwa
+    Ritter sudah meninggal.
+  - 'Ritter pernah menulis kepadanya: datanglah lagi, dan akan kukatakan apa yang tak bisa kutulis, karena aku tak punya
+    buktinya.'
+  - Ia tak pernah sempat mengatakannya. Strauch meninggalkan pulau bersama Hancock dan meninggal di Jerman pada {dore_year}.
+    Keluarga Wittmer bertahan.
+  - Hancock membawa pulang kisah itu. Pada {film_day} April {film_year}, ia memutar film di Los Angeles berjudul The Empress
+    of Floreana.
+  - Margret menulis bukunya sendiri dan hidup sampai usia {m_age}, wafat pada {m_year}. Keluarganya masih menjalankan
+    usaha di kepulauan itu.
+  - Jadi apa yang wajar disimpulkan? Sang Baroness dan Philippson lenyap pada Maret {y34}. Kapal pesiar itu hanya punya
+    cerita saksi, tanpa catatan.
+  - Timbang para saksinya. Strauch membenci sang Baroness, Ritter sudah mati, dan Margret pernah menampung Lorenz. Tak
+    satu pun benar-benar bersih.
+  - Pembunuhan adalah dugaan yang masuk akal, terutama terhadap Lorenz, tetapi tidak terbukti. Saksi mana yang akan kamu
+    percaya?
+  - Floreana masih punya tong di pantainya. Untuk misteri lain, tonton kisah kapal yang hanyut tanpa seorang pun. Lalu
+    subscribe.

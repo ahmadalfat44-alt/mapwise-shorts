@@ -1,8 +1,8 @@
 # Rencana produksi L008_floreana
-Status: REVIEW   <!-- alur di strategy/editorial.md; SIAP PRODUKSI (= APPROVED) hanya setelah pemilik setuju -->
+Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-28 15:15 WIB lewat kartu keputusan -->
 Izin tayang: BELUM
 Siklus: 2026-12-28
-Riwayat: IDEA 2026-12-28, RESEARCH 2026-12-28, SCRIPT READY 2026-12-28, REVIEW 2026-12-28 (WIB)
+Riwayat: IDEA 2026-12-28, RESEARCH 2026-12-28, SCRIPT READY 2026-12-28, REVIEW 2026-12-28 (WIB), SIAP PRODUKSI 2026-12-28 15:15 WIB
 
 Video panjang 10-12 menit (1564 kata Inggris, 8 bab, 75 scene).
 
@@ -78,15 +78,15 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **2.** Blender `L008_globe`: bola dunia berputar dari Eropa ke Galápagos. Label: VERIFIED; 3D RECONSTRUCTION
 
-> EN: She lived on Floreana, a small Galápagos island, half a world from home. Then she was gone, and so was her lover.
+> EN: She lived on Floreana, a small Galápagos island, far from home. Then she was gone, and so was her lover.
 >
 > ID: Ia tinggal di Floreana, pulau kecil di Galápagos, jauh sekali dari rumah. Lalu ia lenyap, bersama kekasihnya.
 
 **3.** anim: kartu nama tiga keluarga/kelompok. Label: VERIFIED
 
-> EN: Three groups of Europeans shared this island. Each one had a reason to dislike the others.
+> EN: Several households of Europeans shared this island. Each one had a reason to dislike the others.
 >
-> ID: Tiga kelompok orang Eropa berbagi pulau ini. Masing-masing punya alasan untuk tidak menyukai yang lain.
+> ID: Beberapa keluarga Eropa berbagi pulau ini. Masing-masing punya alasan untuk tidak menyukai yang lain.
 
 **4.** anim: tiga tanda tanya di peta pulau. Label: -
 
@@ -96,15 +96,15 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **5.** anim: tumpukan surat, buku, dan paspor. Label: VERIFIED
 
-> EN: Our evidence is thin but real: letters, memoirs, ship visits and newspapers from 1934. Almost every witness had a reason to shade the truth.
->
-> ID: Bukti kita tipis tetapi nyata: surat, memoar, kunjungan kapal, dan koran tahun 1934. Hampir setiap saksi punya alasan untuk membelokkan kebenaran.
-
-**6.** anim: kartu label. Label: -
-
 > EN: We will mark each clue as verified, claimed or unproven. Watch the labels, because the loudest witness is not always right.
 >
 > ID: Setiap petunjuk kita tandai terverifikasi, klaim, atau belum terbukti. Perhatikan labelnya, karena saksi paling lantang belum tentu benar.
+
+**6.** anim: kartu label. Label: -
+
+> EN: Our evidence is thin but real: letters, memoirs, ship visits and newspapers from 1934. Almost every witness had a reason to shade the truth.
+>
+> ID: Bukti kita tipis tetapi nyata: surat, memoar, kunjungan kapal, dan koran tahun 1934. Hampir setiap saksi punya alasan untuk membelokkan kebenaran.
 
 
 ### Bab 2. Dokter yang ingin sendirian
@@ -165,15 +165,15 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **16.** Blender `L008_barrel`: tong pos di pantai. Label: VERIFIED; 3D RECONSTRUCTION
 
-> EN: Mail went into an old barrel on the beach. Whalers had used it in the 1800s, and passing ships still picked up letters there.
+> EN: Mail went into an old barrel on the beach. Whalers had used it long before, and passing ships still picked up letters there.
 >
-> ID: Surat dimasukkan ke tong tua di pantai. Pemburu paus sudah memakainya pada 1800-an, dan kapal lewat masih mengambil surat di sana.
+> ID: Surat dimasukkan ke tong tua di pantai. Pemburu paus sudah memakainya sejak lama, dan kapal lewat masih mengambil surat di sana.
 
 **17.** anim: kalender 1929-1932. Label: -
 
-> EN: For about 3 years the doctor had his paradise, hard as it was. Then he got neighbors.
+> EN: For a few years the doctor had his paradise, hard as it was. Then he got neighbors.
 >
-> ID: Selama sekitar 3 tahun sang dokter memiliki surganya, seberat apa pun itu. Lalu datanglah tetangga.
+> ID: Selama beberapa tahun sang dokter memiliki surganya, seberat apa pun itu. Lalu datanglah tetangga.
 
 
 ### Bab 3. Keluarga Wittmer dan sang Ratu
@@ -285,9 +285,9 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **35.** anim: Lorenz berjalan di peta. Label: CLAIM
 
-> EN: Two days later, she said, Lorenz appeared and told them he had made peace with the Baroness.
+> EN: A short time later, she said, Lorenz appeared and told them he had made peace with the Baroness.
 >
-> ID: Dua hari kemudian, tulisnya, Lorenz muncul dan bilang ia sudah berdamai dengan sang Baroness.
+> ID: Tak lama kemudian, tulisnya, Lorenz muncul dan bilang ia sudah berdamai dengan sang Baroness.
 
 
 ### Bab 5. Kapal pesiar
@@ -312,15 +312,15 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **39.** Blender `L008_bay`: teluk kosong dari ketinggian. Label: UNPROVEN; 3D RECONSTRUCTION
 
-> EN: Ritter and Strauch said their home had the best view of the bay. They said they saw no ship.
->
-> ID: Ritter dan Strauch mengatakan rumah mereka punya pandangan terbaik ke teluk. Mereka tidak melihat kapal apa pun.
-
-**40.** anim: Ritter menunjuk teluk. Label: UNPROVEN
-
 > EN: Ritter adds a strange detail. That morning was Strauch's birthday, and Lorenz came with Margret Wittmer, bringing a cake, presents and the news.
 >
 > ID: Ritter menambahkan detail aneh. Pagi itu ulang tahun Strauch, dan Lorenz datang bersama Margret Wittmer membawa kue, hadiah, dan kabar itu.
+
+**40.** anim: Ritter menunjuk teluk. Label: UNPROVEN
+
+> EN: Ritter and Strauch said their home had the best view of the bay. They said they saw no ship.
+>
+> ID: Ritter dan Strauch mengatakan rumah mereka punya pandangan terbaik ke teluk. Mereka tidak melihat kapal apa pun.
 
 **41.** anim: pencarian arsip. Label: UNPROVEN
 
@@ -342,15 +342,15 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **44.** anim: garis: apakah ia tahu?. Label: -
 
-> EN: A man who expects his employer to return does not usually sell the house. So what did Lorenz know?
+> EN: So the yacht story has several loose threads: a ship nobody else reported, a favorite book left behind and a house quickly emptied.
 >
-> ID: Orang yang yakin majikannya akan kembali biasanya tidak menjual rumahnya. Jadi apa yang Lorenz ketahui?
+> ID: Jadi cerita kapal itu punya beberapa benang lepas: kapal yang tak dilaporkan orang lain, buku kesayangan yang tertinggal, dan rumah yang cepat dikosongkan.
 
 **45.** anim: cek: buku, rumah, penjualan. Label: CLAIM
 
-> EN: So the yacht story has 3 loose threads: a ship nobody else reported, a favorite book left behind and a house quickly emptied.
+> EN: A man who expects his employer to return does not usually sell the house. So what did Lorenz know?
 >
-> ID: Jadi cerita kapal itu punya 3 benang lepas: kapal yang tak dilaporkan orang lain, buku kesayangan yang tertinggal, dan rumah yang cepat dikosongkan.
+> ID: Orang yang yakin majikannya akan kembali biasanya tidak menjual rumahnya. Jadi apa yang Lorenz ketahui?
 
 
 ### Bab 6. Tiga tersangka
@@ -399,9 +399,9 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **53.** anim: timbangan bukti. Label: UNPROVEN
 
-> EN: Here is the problem with all 3 theories. No bodies, no weapon and no trial. Nobody was ever charged.
+> EN: Here is the problem with all these theories. No bodies, no weapon and no trial. Nobody was ever charged.
 >
-> ID: Inilah masalah semua 3 teori itu. Tak ada jasad, tak ada senjata, tak ada pengadilan. Tak seorang pun pernah didakwa.
+> ID: Inilah masalah semua teori itu. Tak ada jasad, tak ada senjata, tak ada pengadilan. Tak seorang pun pernah didakwa.
 
 **54.** anim: tong pos dengan catatan. Label: VERIFIED
 
@@ -428,13 +428,13 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 > EN: They never arrived. Months later they turned up on Marchena, a waterless island about 160 miles north of Floreana.
 >
-> ID: Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air sekitar 260 kilometer di utara Floreana.
+> ID: Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air sekitar 257 kilometer di utara Floreana.
 
 **58.** Blender `L008_marchena`: pantai batu, sekoci, tiang dengan kain. Label: VERIFIED; 3D RECONSTRUCTION
 
-> EN: In November, a tuna boat saw a skiff on the rocks and a pole with rags. Two men lay dead on the shore, apparently of thirst.
+> EN: In November, a tuna boat saw a skiff on the rocks and a pole with rags. 2 men lay dead on the shore, apparently of thirst.
 >
-> ID: Pada November, kapal tuna melihat sekoci di bebatuan dan tiang berkain lusuh. Dua pria terbaring mati di pantai, tampaknya karena kehausan.
+> ID: Pada November, kapal tuna melihat sekoci di bebatuan dan tiang berkain lusuh. 2 pria terbaring mati di pantai, tampaknya karena kehausan.
 
 **59.** anim: radio dan koran. Label: VERIFIED
 
@@ -477,9 +477,9 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **65.** anim: ikon stetoskop. Label: UNPROVEN
 
-> EN: The doctor aboard an expedition ship later suspected a burst blood vessel instead. So even the death of the doctor has 2 explanations.
+> EN: The doctor aboard an expedition ship later suspected a burst blood vessel instead. So even the death of the doctor has competing explanations.
 >
-> ID: Dokter di kapal ekspedisi kemudian menduga pembuluh darah pecah. Jadi bahkan kematian sang dokter pun punya 2 penjelasan.
+> ID: Dokter di kapal ekspedisi kemudian menduga pembuluh darah pecah. Jadi bahkan kematian sang dokter pun punya penjelasan yang bertentangan.
 
 **66.** anim: dua versi catatan. Label: UNPROVEN
 
@@ -501,15 +501,15 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **69.** anim: proyektor film. Label: VERIFIED
 
-> EN: Hancock took the story home. On April 22, 1935, he showed a film in Los Angeles called The Empress of Floreana.
->
-> ID: Hancock membawa pulang kisah itu. Pada 22 April 1935, ia memutar film di Los Angeles berjudul The Empress of Floreana.
-
-**70.** anim: kartu nasib. Label: VERIFIED
-
 > EN: He never got to say it. Strauch left the island with Hancock and died in Germany in 1943. The Wittmers stayed.
 >
 > ID: Ia tak pernah sempat mengatakannya. Strauch meninggalkan pulau bersama Hancock dan meninggal di Jerman pada 1943. Keluarga Wittmer bertahan.
+
+**70.** anim: kartu nasib. Label: VERIFIED
+
+> EN: Hancock took the story home. On April 22, 1935, he showed a film in Los Angeles called The Empress of Floreana.
+>
+> ID: Hancock membawa pulang kisah itu. Pada 22 April 1935, ia memutar film di Los Angeles berjudul The Empress of Floreana.
 
 **71.** anim: foto hotel keluarga (ikon). Label: VERIFIED
 

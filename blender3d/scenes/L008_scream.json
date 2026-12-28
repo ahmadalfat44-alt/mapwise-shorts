@@ -1,0 +1,42 @@
+{
+ "id": "L008_scream",
+ "template": "terrain",
+ "duration": 12,
+ "samples": 12,
+ "center": [
+  -90.43,
+  -1.31
+ ],
+ "zoom": 13,
+ "tiles": 4,
+ "dem": "copernicus30",
+ "sea_color": [
+  16,
+  44,
+  66
+ ],
+ "snowline": 99999,
+ "note": "3D reconstruction from real elevation data. Colors are illustrative.",
+ "sources": [
+  "Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
+ ],
+ "sun": {
+  "azimuth": -80,
+  "elevation": 8
+ },
+ "haze_start": 0.5,
+ "camera": [
+  {
+   "t": 0,
+   "bearing": 280,
+   "dist_km": 9,
+   "height_km": 2.0
+  },
+  {
+   "t": 12,
+   "bearing": 320,
+   "dist_km": 7,
+   "height_km": 1.3
+  }
+ ]
+}

@@ -8,7 +8,9 @@ pillar: mystery
 music: true
 synthetic_realistic: true
 voice: af_heart
-speed: 1.0
+speed: 0.93
+# ejaan bunyi untuk mesin suara saja (fonem dicek): Floreana flo-ri-AH-na, Strauch "shtrowk"
+say: {Floreana: Floriana, Strauch: Strouck}
 sources_used:
 - natural_earth
 - own_media

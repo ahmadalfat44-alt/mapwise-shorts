@@ -8,12 +8,12 @@
   -0.75
  ],
  "zoom": 9,
- "tiles": 4,
+ "tiles": 6,
  "dem": "copernicus30",
  "sea_color": [
-  16,
-  44,
-  66
+  34,
+  92,
+  128
  ],
  "snowline": 99999,
  "note": "3D reconstruction from real elevation data. Colors are illustrative.",
@@ -21,10 +21,25 @@
   "Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA"
  ],
  "sun": {
-  "azimuth": 80,
-  "elevation": 14
+  "azimuth": 245,
+  "elevation": 28,
+  "energy": 10,
+  "color": [
+   1,
+   0.9,
+   0.76
+  ]
  },
- "haze_start": 0.5,
+ "sky": [
+  0.5,
+  0.62,
+  0.8
+ ],
+ "sky_top": [
+  0.08,
+  0.2,
+  0.48
+ ],
  "camera": [
   {
    "t": 0,
@@ -45,5 +60,6 @@
    -1.29
   ]
  ],
- "marker_km": 1.6
+ "marker_km": 1.6,
+ "haze_start": 0.8
 }

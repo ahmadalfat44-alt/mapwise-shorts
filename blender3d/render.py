@@ -323,7 +323,7 @@ class Terrain:
         self.surface = add(grid_mesh("medan", co, np.stack([u, 1 - d], -1)), "medan", m)
         a, e = math.radians(s["sun"]["azimuth"]), math.radians(s["sun"]["elevation"])
         frm = Vector((math.sin(a) * math.cos(e), math.cos(a) * math.cos(e), math.sin(e)))
-        sun.data.energy, sun.data.angle, sun.data.color = 5, .01, tuple(s["sun"].get("color", (1, .82, .62)))
+        sun.data.energy, sun.data.angle, sun.data.color = s["sun"].get("energy", 5), .01, tuple(s["sun"].get("color", (1, .82, .62)))
         sun.rotation_mode = "QUATERNION"
         sun.rotation_quaternion = (-frm).to_track_quat("-Z", "Y")
         w = Nodes(world.node_tree)

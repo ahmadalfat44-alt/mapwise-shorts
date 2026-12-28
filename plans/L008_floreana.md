@@ -43,12 +43,12 @@ Dicek 28 Des 2026. Jaringan sesi ini memblokir unduhan langsung, jadi halaman di
 | Kapal pesiar | versi Margret: teman datang dengan yacht, pergi ke Tahiti, "let bygones be bygones"; "no record of a yacht calling at Floreana" | W, S2 |
 | Tanggal bentrok | Margret: 28 Mar; Ritter: pagi 28 Mar ia diberi tahu mereka sudah pergi sehari sebelumnya | S2 |
 | Teluk | Ritter: tidak ada kapal terlihat, rumahnya punya pandangan terbaik | S2, G |
-| Barang | buku The Picture of Dorian Gray tertinggal; harta ditinggal; "Lorenz sold off everything Madam had left behind with amazing efficiency" | G, CT, W |
+| Barang | buku The Picture of Dorian Gray tertinggal; harta ditinggal; "Lorenz sold off everything Madam had left behind with amazing efficiency"; rumah: "Lorenz dismantled the house" lalu menjual seng, kayu, perkakas | G, CT, W, M |
 | Vonis Strauch | "The Baroness had been murdered. Philippson had been murdered." | G |
 | Surat Ritter (dikutip Margret) | "There was no ship anywhere near Floreana..."; "During the night I heard shots and a woman's scream"; "the only person who could have fired the shots is Heinz Wittmer"; Wittmer membantah | G |
 | Teori lain | Lorenz membunuh, Wittmer menutupi (Strauch menyiratkan); jasad dibakar/hiu; Ritter/Strauch dicurigai; tak ada bukti, tak ada dakwaan | L, S2, CT, B |
 | Tong pos, tawaran | catatan minta dijemput; menolak tumpangan Thomas Howell | T2, S2 |
-| Marchena | Juli 1934 sewa Nuggerud (Dinamita) ke San Cristóbal; ditemukan Nov 1934, 160 mil utara, tanpa air; sekoci, tiang berkain, paspor Lorenz, uang Prancis, surat/foto bernama Margaret Wittmer; Dinamita tak ditemukan | B, T1, T2, W |
+| Marchena | Juli 1934 sewa Nuggerud (Dinamita) ke San Cristóbal; ditemukan Nov 1934, jauh di utara, tanpa air (TIME menulis 160 mil, tetapi koordinat memberi sekitar 114 mil: angka tidak dipakai); sekoci, tiang berkain, paspor Lorenz, uang Prancis, surat/foto bernama Margaret Wittmer; Dinamita tak ditemukan | B, T1, T2, W |
 | Kematian Ritter | Nov 1934 (19 menurut W, 21 menurut B); ayam basi; dokter kapal menduga aneurisma | W, B, S2 |
 | Kutukan | versi Margret; tidak ada di buku Strauch | G |
 | Hancock | tiba 4 Des 1934 dengan Velero III; "Dr. Ritter is dead."; Strauch ikut pergi | P |
@@ -348,9 +348,9 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **45.** anim: cek: buku, rumah, penjualan. Label: CLAIM
 
-> EN: A man who expects his employer to return does not usually sell the house. So what did Lorenz know?
+> EN: A visitor's account says Lorenz even took her house apart and sold it. So what did Lorenz know?
 >
-> ID: Orang yang yakin majikannya akan kembali biasanya tidak menjual rumahnya. Jadi apa yang Lorenz ketahui?
+> ID: Catatan seorang tamu menyebut Lorenz bahkan membongkar rumahnya lalu menjualnya. Jadi apa yang Lorenz ketahui?
 
 
 ### Bab 6. Tiga tersangka
@@ -426,9 +426,9 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **57.** Blender `L008_marchena_route`: rute putus di globe, ke utara. Label: VERIFIED; 3D RECONSTRUCTION
 
-> EN: They never arrived. Months later they turned up on Marchena, a waterless island about 160 miles north of Floreana.
+> EN: They never arrived. Months later they turned up on Marchena, a waterless island far to the north of Floreana.
 >
-> ID: Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air sekitar 257 kilometer di utara Floreana.
+> ID: Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air jauh di utara Floreana.
 
 **58.** Blender `L008_marchena`: pantai batu, sekoci, tiang dengan kain. Label: VERIFIED; 3D RECONSTRUCTION
 
@@ -605,7 +605,7 @@ Blender: **15 adegan, total 180 dtk** (batas 10-20 adegan, 180 dtk). Pembuka sce
 | 54 | 9 | anim: tong pos dengan catatan | TAKE ME AWAY |
 | 55 | 9 | anim: kapal menawarkan tumpangan | HE SAID NO |
 | 56 | 12 | **Blender L008_dinamita** (sea/drifter) | JULY 1934 |
-| 57 | 10 | **Blender L008_marchena_route** (globe) | 160 MILES NORTH |
+| 57 | 10 | **Blender L008_marchena_route** (globe) | FAR NORTH |
 | 58 | 12 | **Blender L008_marchena** (BUTUH TEMPLATE BARU: pantai batu + sekoci; alt terrain Marchena) | MARCHENA |
 | 59 | 11 | anim: radio dan koran | RADIO TO LOS ANGELES |
 | 60 | 10 | anim: tanda tanya jasad kedua | NOT MARGRET |

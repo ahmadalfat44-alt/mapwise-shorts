@@ -86,12 +86,6 @@ facts:
     url: https://siarchives.si.edu/blog/empress-galapagos-islands-part-4
     phrase: On the 28th of March
     verified: '2026-12-28'
-  - key: north_mi
-    value: 160
-    source: cited_reference
-    url: https://content.time.com/time/subscriber/article/0,33009,929973-2,00.html
-    phrase: 160 miles north of Charles Island
-    verified: '2026-12-28'
   - key: dec_day
     value: '4'
     source: cited_reference
@@ -134,10 +128,7 @@ facts:
     url: https://en.wikipedia.org/wiki/Margret_Wittmer
     phrase: 21 March 2000
     verified: '2026-12-28'
-  derive:
-  - key: north_km
-    expr: north_mi*1.609344
-    decimals: 0
+  derive: []
 description: 'In {y34} a self-styled Baroness and her lover vanished from Floreana, a small island in the Galápagos. One
   neighbor said a yacht took them to Tahiti. Others said they were killed. We separate what is verified from what is only
   claimed.
@@ -145,7 +136,8 @@ description: 'In {y34} a self-styled Baroness and her lover vanished from Florea
   '
 sources:
 - 'Facts: Wikipedia (CC BY-SA 4.0), articles Floreana Island and Margret Wittmer.'
-- Smithsonian Institution Archives; TIME (1934); PBS SoCal; Gizmodo; LitHub; John Woram, Charles Darwin Slept Here.
+- Smithsonian Institution Archives; TIME (1934); PBS SoCal; Gizmodo; LitHub; John Woram, Charles Darwin Slept Here; 1934
+  account at galapagos.to.
 - 'Map data: Natural Earth (public domain) - naturalearthdata.com'
 - 'Elevation: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and
   Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations
@@ -1354,7 +1346,7 @@ scenes:
       title: Ship. Book. House.
       size: 86
       sub: none of them proves what happened
-- narration: A man who expects his employer to return does not usually sell the house. So what did Lorenz know?
+- narration: A visitor's account says Lorenz even took her house apart and sold it. So what did Lorenz know?
   visual:
     type: anim
     proj: sa_laea
@@ -1675,8 +1667,7 @@ scenes:
       - 290
       text: Lorenz leaves at last
       size: 44
-- narration: They never arrived. Months later they turned up on Marchena, a waterless island about {north_mi} miles north
-    of Floreana.
+- narration: They never arrived. Months later they turned up on Marchena, a waterless island far to the north of Floreana.
   visual:
     type: footage
     media:
@@ -1698,7 +1689,7 @@ scenes:
       xy:
       - 960
       - 290
-      text: about {north_mi} miles north
+      text: far to the north
       size: 44
 - narration: In November, a tuna boat saw a skiff on the rocks and a pole with rags. {dead} men lay dead on the shore,
     apparently of thirst.
@@ -2265,7 +2256,7 @@ lang_id:
   - Sebaliknya, Lorenz mulai menjual barang tinggalannya. Seorang penulis menyebut ia melakukannya dengan sangat cekatan.
   - 'Jadi cerita kapal itu punya beberapa benang lepas: kapal yang tak dilaporkan orang lain, buku kesayangan yang tertinggal,
     dan rumah yang cepat dikosongkan.'
-  - Orang yang yakin majikannya akan kembali biasanya tidak menjual rumahnya. Jadi apa yang Lorenz ketahui?
+  - Catatan seorang tamu menyebut Lorenz bahkan membongkar rumahnya lalu menjualnya. Jadi apa yang Lorenz ketahui?
   - 'Strauch tidak percaya pada kapal itu. Vonisnya tegas: sang Baroness dibunuh, dan Philippson dibunuh.'
   - Ia menunjuk Lorenz, dan menyiratkan keluarga Wittmer membantu menutupinya. Sebagian penulis menduga ia membakar atau
     membuang jasadnya.
@@ -2283,8 +2274,7 @@ lang_id:
   - Namun ketika seorang tamu menawarkan tumpangan, ia dilaporkan menolak. Apakah ia takut pada pertanyaan orang itu?
   - Pada Juli, Lorenz akhirnya menyewa orang Norwegia, Trygve Nuggerud, untuk membawanya ke San Cristóbal dengan perahu
     kecil, Dinamita.
-  - Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air sekitar {north_km}
-    kilometer di utara Floreana.
+  - Mereka tak pernah sampai. Berbulan-bulan kemudian mereka ditemukan di Marchena, pulau tanpa air jauh di utara Floreana.
   - Pada November, kapal tuna melihat sekoci di bebatuan dan tiang berkain lusuh. {dead} pria terbaring mati di pantai,
     tampaknya karena kehausan.
   - Awak kapal mengirim kabar lewat radio ke Los Angeles. Dalam hitungan hari, koran bertanya siapa jasad kedua itu, dan

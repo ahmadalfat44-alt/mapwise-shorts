@@ -348,9 +348,9 @@ Narasi EN + ID per scene. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec d
 
 **45.** anim: cek: buku, rumah, penjualan. Label: CLAIM
 
-> EN: A visitor's account says Lorenz even took her house apart and sold it. So what did Lorenz know?
+> EN: A 1934 news report says Lorenz even took her house apart and sold it. So what did Lorenz know?
 >
-> ID: Catatan seorang tamu menyebut Lorenz bahkan membongkar rumahnya lalu menjualnya. Jadi apa yang Lorenz ketahui?
+> ID: Berita tahun 1934 menyebut Lorenz bahkan membongkar rumahnya lalu menjualnya. Jadi apa yang Lorenz ketahui?
 
 
 ### Bab 6. Tiga tersangka

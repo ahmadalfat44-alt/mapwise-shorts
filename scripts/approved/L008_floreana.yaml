@@ -136,8 +136,8 @@ description: 'In {y34} a self-styled Baroness and her lover vanished from Florea
   '
 sources:
 - 'Facts: Wikipedia (CC BY-SA 4.0), articles Floreana Island and Margret Wittmer.'
-- Smithsonian Institution Archives; TIME (1934); PBS SoCal; Gizmodo; LitHub; John Woram, Charles Darwin Slept Here; 1934
-  account at galapagos.to.
+- Smithsonian Institution Archives; TIME (1934); PBS SoCal; Gizmodo; LitHub; John Woram, Charles Darwin Slept Here; United
+  Press news report (1934) at galapagos.to.
 - 'Map data: Natural Earth (public domain) - naturalearthdata.com'
 - 'Elevation: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and
   Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations
@@ -1346,7 +1346,7 @@ scenes:
       title: Ship. Book. House.
       size: 86
       sub: none of them proves what happened
-- narration: A visitor's account says Lorenz even took her house apart and sold it. So what did Lorenz know?
+- narration: A {y34} news report says Lorenz even took her house apart and sold it. So what did Lorenz know?
   visual:
     type: anim
     proj: sa_laea
@@ -2256,7 +2256,7 @@ lang_id:
   - Sebaliknya, Lorenz mulai menjual barang tinggalannya. Seorang penulis menyebut ia melakukannya dengan sangat cekatan.
   - 'Jadi cerita kapal itu punya beberapa benang lepas: kapal yang tak dilaporkan orang lain, buku kesayangan yang tertinggal,
     dan rumah yang cepat dikosongkan.'
-  - Catatan seorang tamu menyebut Lorenz bahkan membongkar rumahnya lalu menjualnya. Jadi apa yang Lorenz ketahui?
+  - Berita tahun {y34} menyebut Lorenz bahkan membongkar rumahnya lalu menjualnya. Jadi apa yang Lorenz ketahui?
   - 'Strauch tidak percaya pada kapal itu. Vonisnya tegas: sang Baroness dibunuh, dan Philippson dibunuh.'
   - Ia menunjuk Lorenz, dan menyiratkan keluarga Wittmer membantu menutupinya. Sebagian penulis menduga ia membakar atau
     membuang jasadnya.

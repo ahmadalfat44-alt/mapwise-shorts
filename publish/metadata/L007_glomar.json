@@ -110,7 +110,7 @@
     "A CIA history was released in 2010, but parts were cut out. The gaps are where the rumors live.",
     "Some writers suggest the CIA recovered far more than it admitted. That would change the story, but proof is missing.",
     "The collision story and the rogue launch remain claims. A claim is not a fact just because files stay closed.",
-    "And the Glomar Explorer? Years later it became an oil drilling ship, and in 2015 its owner announced it would be scrapped.",
+    "The Glomar Explorer later became an oil drilling ship, and in 2015 its owner announced it would be scrapped.",
     "The strangest part is true: a mining ship really was built to steal from the bottom of the ocean.",
     "For another ship with no easy answer, watch the Joyita, found floating with nobody aboard. Subscribe if you want more."
   ],
@@ -373,8 +373,8 @@
   "voice": "af_heart",
   "encoder": "x264",
   "ai_disclosure": {
-    "altered_or_synthetic_realistic": false,
-    "reason": "Grafis peta/data, tidak realistis; suara AI tidak meniru orang nyata (dicantumkan di deskripsi).",
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
     "flag_for_review": true
   },
   "status": "draft - belum diupload"

@@ -1,6 +1,6 @@
 {
   "id": "L007_glomar",
-  "generated_at": "2026-12-28T18:53:06+00:00",
+  "generated_at": "2026-12-29T16:19:57+00:00",
   "facts": {
     "sub": {
       "kind": "text",
@@ -8,7 +8,7 @@
       "display": "K-129",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"K-129 reached deep water\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "lost_date": {
@@ -17,7 +17,7 @@
       "display": "8 March 1968",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"during which she sank on 8 March 1968\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "crew": {
@@ -26,7 +26,7 @@
       "display": "98",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"with all 98 hands\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "dep": {
@@ -35,7 +35,7 @@
       "display": "24 February 1968",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"Upon departure on 24 February\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "due": {
@@ -44,7 +44,7 @@
       "display": "5 May 1968",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"with an expected completion date of 5 May 1968\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "complement": {
@@ -53,7 +53,7 @@
       "display": "83",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"was about 83\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "new_men": {
@@ -62,7 +62,7 @@
       "display": "40",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"as many as 40 of the complement of 98 were new\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "missiles": {
@@ -71,7 +71,7 @@
       "display": "3",
       "method": "dikutip dari https://cia.gov/legacy/museum/exhibit/project-azorian (diverifikasi 2026-12-26): \"carrying three SS-N-4 nuclear-armed ballistic missiles\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://cia.gov/legacy/museum/exhibit/project-azorian"
     },
     "years_later": {
@@ -80,7 +80,7 @@
       "display": "6",
       "method": "dikutip dari https://www.cia.gov/stories/story/the-exposing-of-project-azorian (diverifikasi 2026-12-26): \"disappeared in 1968; Glomar Explorer arrived 4 July 1974\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
     },
     "found": {
@@ -89,7 +89,7 @@
       "display": "August 1968",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"on 20 August 1968\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "depth_m": {
@@ -98,7 +98,7 @@
       "display": "4,900",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"an approximate depth of 4,900 m\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "depth_km": {
@@ -107,7 +107,7 @@
       "display": "5",
       "method": "dikutip dari https://www.cia.gov/stories/story/the-exposing-of-project-azorian (diverifikasi 2026-12-26): \"more than three miles below the surface\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
     },
     "photos": {
@@ -116,7 +116,7 @@
       "display": "20,000",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"reportedly with over 20,000 close-up photos\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "hawaii_km": {
@@ -125,7 +125,7 @@
       "display": "2,400",
       "method": "dikutip dari https://www.cia.gov/stories/story/the-exposing-of-project-azorian (diverifikasi 2026-12-26): \"about 1,500 miles northwest of Hawaii\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
     },
     "decide": {
@@ -134,7 +134,7 @@
       "display": "1970",
       "method": "dikutip dari https://cia.gov/legacy/museum/exhibit/project-azorian (diverifikasi 2026-12-26): \"In 1970, after careful study\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://cia.gov/legacy/museum/exhibit/project-azorian"
     },
     "tons": {
@@ -143,7 +143,7 @@
       "display": "1,750",
       "method": "dikutip dari https://cia.gov/legacy/museum/exhibit/project-azorian (diverifikasi 2026-12-26): \"lift the huge 1,750-ton, 132-foot-long portion\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://cia.gov/legacy/museum/exhibit/project-azorian"
     },
     "target_m": {
@@ -152,7 +152,7 @@
       "display": "40",
       "method": "dikutip dari https://cia.gov/legacy/museum/exhibit/project-azorian (diverifikasi 2026-12-26): \"132-foot-long portion\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://cia.gov/legacy/museum/exhibit/project-azorian"
     },
     "ship_len": {
@@ -161,7 +161,7 @@
       "display": "189",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Azorian (diverifikasi 2026-12-26): \"619-foot-long (189 m) Hughes Glomar Explorer\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Azorian"
     },
     "ship_ft": {
@@ -170,7 +170,7 @@
       "display": "619",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Azorian (diverifikasi 2026-12-26): \"619-foot-long (189 m)\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Azorian"
     },
     "claw_size": {
@@ -179,7 +179,7 @@
       "display": "55 x 9",
       "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"the 179-foot-by-31-foot claw\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
     },
     "pipe_m": {
@@ -188,7 +188,7 @@
       "display": "18",
       "method": "dikutip dari https://cia.gov/legacy/museum/exhibit/project-azorian (diverifikasi 2026-12-26): \"adding 60-foot sections of supporting steel pipe\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://cia.gov/legacy/museum/exhibit/project-azorian"
     },
     "keel": {
@@ -197,7 +197,7 @@
       "display": "1971",
       "method": "dikutip dari https://nsarchive2.gwu.edu/nukevault/ebb305/ (diverifikasi 2026-12-26): \"keel was laid in November 1971\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://nsarchive2.gwu.edu/nukevault/ebb305/"
     },
     "launch": {
@@ -206,7 +206,7 @@
       "display": "4 November 1972",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Glomar_Explorer (diverifikasi 2026-12-26): \"Launched: 4 November 1972\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Glomar_Explorer"
     },
     "burglary": {
@@ -215,7 +215,7 @@
       "display": "June 1974",
       "method": "dikutip dari https://www.cia.gov/stories/story/the-exposing-of-project-azorian (diverifikasi 2026-12-26): \"June 1974: thieves broke into the Summa Corporation's offices\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
     },
     "arrive": {
@@ -224,7 +224,7 @@
       "display": "4 July 1974",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Azorian (diverifikasi 2026-12-26): \"arrived at the recovery site on July 4, 1974\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Azorian"
     },
     "meals": {
@@ -233,7 +233,7 @@
       "display": "4",
       "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"meals served four times a day\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
     },
     "engineers": {
@@ -242,7 +242,7 @@
       "display": "10, 12-hour shifts",
       "method": "dikutip dari https://www.cia.gov/stories/story/honoring-the-mission-of-project-azorian (diverifikasi 2026-12-26): \"a team of roughly ten engineers, all working 12-hour shifts\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/stories/story/honoring-the-mission-of-project-azorian"
     },
     "tug_m": {
@@ -251,7 +251,7 @@
       "display": "180",
       "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"coming as close as 200 yards\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
     },
     "tug_weeks": {
@@ -260,7 +260,7 @@
       "display": "2",
       "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"Soviet ships started coming to the search area two weeks after\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
     },
     "lift_h": {
@@ -269,7 +269,7 @@
       "display": "2,000",
       "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"had been pulled up over 6,700 feet when two of its grabber arms snapped\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
     },
     "lost_m": {
@@ -278,7 +278,7 @@
       "display": "30",
       "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"nearly 100 feet of the retrieved front section\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
     },
     "piece_m": {
@@ -287,7 +287,7 @@
       "display": "11",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Azorian (diverifikasi 2026-12-26): \"only the 38-foot (12 m) bow section was raised\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Azorian"
     },
     "panel": {
@@ -296,7 +296,7 @@
       "display": "1993, at least 2",
       "method": "dikutip dari https://nsarchive2.gwu.edu/nukevault/ebb305/ (diverifikasi 2026-12-26): \"at least two nuclear torpedoes\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://nsarchive2.gwu.edu/nukevault/ebb305/"
     },
     "nyt": {
@@ -305,7 +305,7 @@
       "display": "1975",
       "method": "dikutip dari https://nsarchive2.gwu.edu/nukevault/ebb305/ (diverifikasi 2026-12-26): \"March 19, 1975 New York Times article\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://nsarchive2.gwu.edu/nukevault/ebb305/"
     },
     "film": {
@@ -314,7 +314,7 @@
       "display": "1992",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Azorian (diverifikasi 2026-12-26): \"was given to the Russian government in 1992\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Azorian"
     },
     "film_wait": {
@@ -323,7 +323,7 @@
       "display": "18",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Azorian (diverifikasi 2026-12-26): \"was given to the Russian government in 1992\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Azorian"
     },
     "lat": {
@@ -332,7 +332,7 @@
       "display": "7 February 1975",
       "method": "dikutip dari https://cia.gov/legacy/museum/exhibit/project-azorian (diverifikasi 2026-12-26): \"on 7 February 1975 the Los Angeles Times published an account\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://cia.gov/legacy/museum/exhibit/project-azorian"
     },
     "anderson": {
@@ -341,7 +341,7 @@
       "display": "18 March 1975",
       "method": "dikutip dari https://www.cia.gov/stories/story/the-exposing-of-project-azorian (diverifikasi 2026-12-26): \"March 18, 1975\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
     },
     "court": {
@@ -350,7 +350,7 @@
       "display": "1976",
       "method": "dikutip dari https://nsarchive2.gwu.edu/nukevault/ebb305/ (diverifikasi 2026-12-26): \"Phillippi v. CIA\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://nsarchive2.gwu.edu/nukevault/ebb305/"
     },
     "swordfish": {
@@ -359,7 +359,7 @@
       "display": "17 March 1968",
       "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"received emergency repairs to a bent periscope\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/K-129"
     },
     "toon": {
@@ -368,7 +368,7 @@
       "display": "1993",
       "method": "dikutip dari https://www.usni.org/magazines/proceedings/2010/december/wake-sunken-soviet-submarine (diverifikasi 2026-12-26): \"the U.S. had nothing to do with the loss of the submarine\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://www.usni.org/magazines/proceedings/2010/december/wake-sunken-soviet-submarine"
     },
     "history": {
@@ -377,7 +377,7 @@
       "display": "2010",
       "method": "dikutip dari https://nsarchive2.gwu.edu/nukevault/ebb305/ (diverifikasi 2026-12-26): \"National Security Archive posting, February 2010\"",
       "source": "cited_reference",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://nsarchive2.gwu.edu/nukevault/ebb305/"
     },
     "scrap": {
@@ -386,7 +386,7 @@
       "display": "2015",
       "method": "dikutip dari https://en.wikipedia.org/wiki/Glomar_Explorer (diverifikasi 2026-12-26): \"Scrapped, 2015\"",
       "source": "wikipedia",
-      "accessed": "2026-12-28",
+      "accessed": "2026-12-29",
       "url": "https://en.wikipedia.org/wiki/Glomar_Explorer"
     }
   }

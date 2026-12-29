@@ -1,0 +1,29 @@
+{
+  "id": "L007_glomar",
+  "youtube_video_id": "sAGxY8zJRtE",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-04T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/sAGxY8zJRtE/edit",
+  "requested_privacy": "private",
+  "thumbnail": "set",
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2027-01-04T00:00:00Z",
+  "requested_publish_at": "2027-01-04T00:00:00Z",
+  "uploaded_at": "2026-12-29T16:47:29+00:00",
+  "sha256": "6193951b19ce2c1e4e6e722dc20f5388fe375f0a0ec30a51ad0539e2f9602265"
+}

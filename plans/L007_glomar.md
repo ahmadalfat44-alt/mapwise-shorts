@@ -610,7 +610,7 @@ Narasi EN + ID per adegan. Label di layar: VERIFIED, CLAIM, UNPROVEN. Saat spec 
 
 **87.** anim: kapal Glomar garis waktu 1998 dan 2015. Label: VERIFIED
 
-> EN: And the Glomar Explorer? Years later it became an oil drilling ship, and in 2015 its owner announced it would be scrapped.
+> EN: As for the Glomar Explorer, years later it became an oil drilling ship, and in 2015 its owner announced it would be scrapped.
 >
 > ID: Lalu Glomar Explorer? Bertahun-tahun kemudian ia jadi kapal bor minyak, dan tahun 2015 pemiliknya mengumumkan akan memotongnya.
 

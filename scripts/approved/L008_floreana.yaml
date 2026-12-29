@@ -1776,7 +1776,7 @@ scenes:
       size: 86
       sub: Margret's account only
     clear_card: true
-- narration: On December {dec_day}, the American Captain Allan Hancock arrived aboard Velero III, hoping for answers. He was
+- narration: On December {dec_day}, the American Captain Allan Hancock arrived aboard his ship Velero, hoping for answers. He was
     told that Ritter was dead.
   visual:
     type: footage

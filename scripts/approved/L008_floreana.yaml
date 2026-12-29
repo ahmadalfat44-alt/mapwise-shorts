@@ -619,18 +619,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: pixabay
-      query: galapagos
-      kind: video
-      fallback:
-        source: commons
-        file: File:Floreana4.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_island.mp4
-          credit: '3D reconstruction: Mapwise'
-      require:
-      - galapagos
+      source: local
+      path: blender3d/out/L008_camp.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 6
     steps:
     - at: 0
       do: card
@@ -960,18 +952,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: pixabay
-      query: iguana
-      kind: video
-      fallback:
-        source: commons
-        file: File:Galápagos marine iguana.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_barrel.mp4
-          credit: '3D reconstruction: Mapwise'
-      require:
-      - iguana
+      source: local
+      path: blender3d/out/L008_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 3
     steps:
     - at: 0
       do: card
@@ -1393,18 +1377,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: pixabay
-      query: tortoise
-      kind: video
-      fallback:
-        source: commons
-        file: File:Galápagos tortoise at Asilo de la Paz on Floreana Island.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_globe.mp4
-          credit: '3D reconstruction: Mapwise'
-      require:
-      - tortoise
+      source: local
+      path: blender3d/out/L008_barrel.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 5
     steps:
     - at: 0
       do: card
@@ -1424,16 +1400,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: pixabay
-      query: sea coast rocks
-      kind: video
-      fallback:
-        source: commons
-        file: File:Floreana Island.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_arrival.mp4
-          credit: '3D reconstruction: Mapwise'
+      source: local
+      path: blender3d/out/L008_bay.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 8
     steps:
     - at: 0
       do: card
@@ -1620,15 +1590,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: commons
-      query: 1930s radio receiver
-      fallback:
-        source: commons
-        file: File:Floreana Island.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_camp.mp4
-          credit: '3D reconstruction: Mapwise'
+      source: local
+      path: blender3d/out/L008_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 6
     steps:
     - at: 0
       do: card
@@ -1793,16 +1758,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: pixabay
-      query: sunset ocean
-      kind: video
-      fallback:
-        source: commons
-        file: File:Floreana4.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_barrel.mp4
-          credit: '3D reconstruction: Mapwise'
+      source: local
+      path: blender3d/out/L008_drought.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 5
     steps:
     - at: 0
       do: card

@@ -1,4 +1,5 @@
 """Narasi dengan Kokoro-82M (ONNX, lokal, Apache 2.0). Satu file WAV per scene agar timing scene tepat."""
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -23,6 +24,13 @@ def trim_silence(x: np.ndarray, sr: int, thresh_db: float = -45.0, keep: float =
         return x
     k = int(keep * sr)
     return x[max(0, idx[0] - k): min(x.size, idx[-1] + k)]
+
+
+def respell(text: str, say: dict | None) -> str:
+    """Ejaan khusus untuk mesin suara (spec `say`: {Nama: ejaan_bunyi}). Subtitle dan QC tetap memakai ejaan asli."""
+    for name, sound in (say or {}).items():
+        text = re.sub(rf"\b{re.escape(name)}\b", sound, text)
+    return text
 
 
 def synth(text: str, out_wav: Path, voice: str = "af_heart", speed: float = 1.0, lang: str = "en-us"):

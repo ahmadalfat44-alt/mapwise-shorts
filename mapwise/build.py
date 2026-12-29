@@ -190,7 +190,7 @@ def build(spec_path, voice=None, encoder="qsv") -> dict:
     t = time.perf_counter()
     parts, speech, sr = [], [], None
     for i, sc in enumerate(scenes, 1):
-        x, sr = tts.synth(sc["narration"], work / f"scene_{i:02d}.wav", voice=voice, speed=float(spec["speed"]))
+        x, sr = tts.synth(tts.respell(sc["narration"], spec.get("say")), work / f"scene_{i:02d}.wav", voice=voice, speed=float(spec["speed"]))
         pad = END_PAD if i == len(scenes) else SCENE_PAD
         speech.append(len(x) / sr)
         parts.append(np.concatenate([x, np.zeros(int(pad * sr), dtype=np.float32)]))

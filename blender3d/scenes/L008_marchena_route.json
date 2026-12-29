@@ -5,7 +5,7 @@
  "samples": 12,
  "center": [
   -90.45,
-  -0.48
+  -0.75
  ],
  "zoom": 9,
  "tiles": 6,
@@ -50,8 +50,8 @@
   {
    "t": 10,
    "bearing": 178,
-   "dist_km": 170,
-   "height_km": 100
+   "dist_km": 215,
+   "height_km": 140
   }
  ],
  "markers": [

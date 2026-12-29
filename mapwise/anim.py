@@ -777,12 +777,15 @@ class SceneAnim:
                 c.putalpha(c.getchannel("A").point(lambda x: int(x * a)))
                 img.alpha_composite(c, (40, 96))
             self.disputed_seen |= set(vis)
+        cards = [s for s in self.steps if s["do"] == "card" and float(s.get("at", 0)) <= t]
         for s in self.steps:
             at = float(s.get("at", 0))
             if t < at or (s.get("until") is not None and t >= float(s["until"])):
                 continue
             p = t - at
             do = s["do"]
+            if do == "card" and self.v.get("clear_card") and s is not cards[-1]:
+                continue   # hanya kartu terbaru, supaya teks tidak bertumpuk
             if do == "label" and "xy" in s:
                 pill(img, s["xy"][0], s["xy"][1], s.get("text", ""), size=s.get("size", 40),
                      fg=s.get("text_color", "white"), scale=back_out(min(1, p / 0.35)), border=s.get("color", "accent"))
@@ -870,13 +873,15 @@ class SceneAnim:
 
     def _card(self, img, s, p):
         a = ease(p / 0.35)
-        img.alpha_composite(Image.new("RGBA", (W, H), (6, 11, 22, int(230 * a))))
+        clear = self.v.get("clear_card")   # latar footage tetap terlihat: redup tipis, teks diberi garis tepi
+        stroke = 5 if clear else 0
+        img.alpha_composite(Image.new("RGBA", (W, H), (6, 11, 22, int((105 if clear else 230) * a))))
         sl = (1 - ease_out(p / 0.6)) * 120
         if s.get("kicker"):
-            text_center(img, 330 - sl * 0.5, s["kicker"], "Bold", 44, "accent", alpha=int(255 * a))
-        text_center(img, 400 + sl, s["title"], "Black", s.get("size", 110), "white", alpha=int(255 * a))
+            text_center(img, 330 - sl * 0.5, s["kicker"], "Bold", 44, "accent", stroke=stroke, alpha=int(255 * a))
+        text_center(img, 400 + sl, s["title"], "Black", s.get("size", 110), "white", stroke=stroke, alpha=int(255 * a))
         if s.get("sub"):
-            text_center(img, 560 + sl * 1.4, s["sub"], "SemiBold", 48, "muted", alpha=int(255 * ease((p - 0.3) / 0.4)))
+            text_center(img, 560 + sl * 1.4, s["sub"], "SemiBold", 48, "white" if clear else "muted", stroke=stroke, alpha=int(255 * ease((p - 0.3) / 0.4)))
 
     def _chrome(self, img, t, progress, chapter_marks, disputed):
         img.alpha_composite(_gradient(True), (0, 0))

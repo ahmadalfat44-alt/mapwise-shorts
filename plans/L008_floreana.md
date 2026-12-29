@@ -693,3 +693,4 @@ In 1934, a self-styled Baroness and her lover vanished from Floreana, a small is
 
 **Thumbnail:** satu kapal pesiar putih setengah transparan di teluk, pulau gelap; 4 kata: WHERE IS THE YACHT?
 **Tag:** Floreana, Galapagos mystery, Baroness, 1934, unsolved mystery, Margret Wittmer, Dore Strauch, lost on an island
+- 2026-12-29 21:33 WIB: DITAHAN. Alfath menolak pengecualian pilar (kartu keputusan: "Tidak"). Tunggu video panjang berpilar lain lebih dulu; QC membandingkan menurut urutan ID, jadi L008 perlu diberi nomor sesudah video itu lalu diuji ulang. Video uji terakhir: video-panjang/L008_floreana_uji_v3.mp4.

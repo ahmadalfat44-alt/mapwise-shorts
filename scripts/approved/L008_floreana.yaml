@@ -219,36 +219,34 @@ scenes:
     clear_card: true
 - narration: Did the Baroness sail away? Was she killed? And why did the people who stayed tell such different stories?
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: galapagos
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.7920000000000003
-      dur: 6.6
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_opening.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 5
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.43
-      - -1.29
       text: Sailed away?
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 2.3
       do: label
-      lonlat:
-      - -90.2
-      - -1.0
       text: Killed?
+      xy:
+      - 960
+      - 300
+      size: 48
     - at: 4.4
       do: label
-      lonlat:
-      - -90.7
-      - -1.55
       text: Who is telling the truth?
+      xy:
+      - 960
+      - 400
+      size: 48
     headline: Intro
 - narration: We will mark each clue as verified, claimed or unproven. Watch the labels, because the loudest witness is not
     always right.
@@ -325,15 +323,10 @@ scenes:
   visual:
     type: footage
     media:
-      source: commons
-      query: Charles Darwin portrait photograph
-      fallback:
-        source: commons
-        file: File:Floreana Island.jpg
-        fallback:
-          source: local
-          path: blender3d/out/L008_bay.mp4
-          credit: '3D reconstruction: Mapwise'
+      source: local
+      path: blender3d/out/L008_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 4
     steps:
     - at: 0
       do: card
@@ -447,30 +440,27 @@ scenes:
 - narration: Paradise was hard work. The couple fought thorn bushes, sharp lava and wild animals that raided whatever they
     planted.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: floreana
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.12
-      dur: 6.6
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_drought.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 2
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.45
-      - -1.27
       text: thorn bush and lava
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 3.4
       do: label
-      lonlat:
-      - -90.41
-      - -1.31
       text: the garden
+      xy:
+      - 960
+      - 300
+      size: 48
     headline: The doctor's paradise
 - narration: Stories called them nudists. A visiting Smithsonian scientist said they were simply naked at times, which is
     a smaller and more practical thing.
@@ -640,30 +630,27 @@ scenes:
 - narration: Months later came a woman who called herself Baroness Eloise von Wagner. She brought {lovers} lovers, Rudolf
     Lorenz and Robert Philippson.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: floreana
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.12
-      dur: 7.4
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 3
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.43
-      - -1.31
       text: a new arrival
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 3.8
       do: label
-      lonlat:
-      - -90.45
-      - -1.24
       text: Baroness Eloise
+      xy:
+      - 960
+      - 300
+      size: 48
     headline: The Baroness
 - narration: She had worked as a secretary, danced in cabaret and run a shop in Paris. The trio reportedly left that shop
     without paying its debts.
@@ -833,36 +820,34 @@ scenes:
     clear_card: true
 - narration: There were no police and no judge on Floreana. Every quarrel stayed on the island and grew.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: floreana
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.12
-      dur: 5.8
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_camp.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 4
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.49
-      - -1.27
       text: the doctor
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 2.1
       do: label
-      lonlat:
-      - -90.43
-      - -1.31
       text: the Wittmers
+      xy:
+      - 960
+      - 300
+      size: 48
     - at: 3.8
       do: label
-      lonlat:
-      - -90.45
-      - -1.24
       text: the Baroness
+      xy:
+      - 960
+      - 400
+      size: 48
     headline: The Baroness
 - chapter: The drought
   narration: Then the rain stopped. A drought that began in {y33} lasted more than a year, and food and water became serious
@@ -914,38 +899,27 @@ scenes:
     clear_card: true
 - narration: Lorenz spent long stretches with the Wittmers. Visitors described him as weak, and one thought he had tuberculosis.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: floreana
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.12
-      dur: 6.2
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_camp.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 1
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.45
-      - -1.24
       text: the Baroness camp
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 3.1
       do: label
-      lonlat:
-      - -90.43
-      - -1.31
       text: the Wittmers
-    - at: 1.0
-      do: route
-      points:
-      - - -90.45
-        - -1.24
-      - - -90.43
-        - -1.31
-      dur: 5.2
+      xy:
+      - 960
+      - 300
+      size: 48
     headline: The drought
 - narration: Strauch had no kind words for the men either, and called them servile gigolos. Remember that when she becomes
     a witness.
@@ -1303,30 +1277,27 @@ scenes:
 - narration: She pointed at Lorenz, and suggested the Wittmers helped him hide it. Some writers think he burned or dumped
     the bodies.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: floreana
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.12
-      dur: 7.4
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_scream.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 7
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.43
-      - -1.31
       text: 'SUSPECT: Lorenz?'
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 3.8
       do: label
-      lonlat:
-      - -90.45
-      - -1.24
       text: the camp
+      xy:
+      - 960
+      - 300
+      size: 48
     headline: The suspects
 - narration: But Ritter sent a letter to a newspaper in Ecuador. He wrote that during the night, he had heard shots and a
     woman's scream.
@@ -1464,30 +1435,27 @@ scenes:
     clear_card: true
 - narration: Lorenz wanted out. He left a note at the post barrel asking the first passing ship to take him.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: floreana
-    - at: 0.4
-      lonlat:
-      - -90.43
-      - -1.29
-      zoom: 1.12
-      dur: 6.6
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_barrel.mp4
+      credit: '3D reconstruction: Mapwise'
+      start: 2
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.455
-      - -1.235
       text: the post barrel
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 3.4
       do: label
-      lonlat:
-      - -90.43
-      - -1.31
       text: the Wittmers
+      xy:
+      - 960
+      - 300
+      size: 48
     headline: The suspects
 - narration: Yet when one visitor offered passage, he reportedly said no. Was he afraid of the questions that man might ask?
   visual:
@@ -1656,36 +1624,33 @@ scenes:
 - narration: The Dinamita was never found. A common explanation is engine trouble and a desperate landing, but nobody can
     prove it.
   visual:
-    type: anim
-    proj: sa_laea
-    camera:
-    - at: 0
-      view: galapagos
-    - at: 0.4
-      lonlat:
-      - -90.4
-      - -0.7
-      zoom: 1.12
-      dur: 7.0
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L008_marchena_route.mp4
+      credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0.3
       do: label
-      lonlat:
-      - -90.3
-      - 0.34
       text: Marchena
+      xy:
+      - 960
+      - 200
+      size: 48
     - at: 2.5
       do: label
-      lonlat:
-      - -90.43
-      - -1.29
       text: Floreana
+      xy:
+      - 960
+      - 300
+      size: 48
     - at: 4.6
       do: label
-      lonlat:
-      - -89.9
-      - -0.1
       text: 'the Dinamita: never found'
+      xy:
+      - 960
+      - 400
+      size: 48
     headline: The island with no water
 - narration: Whatever Lorenz knew about March, he took it with him. Only the people on Floreana were left to explain.
   visual:
@@ -1776,8 +1741,8 @@ scenes:
       size: 86
       sub: Margret's account only
     clear_card: true
-- narration: On December {dec_day}, the American Captain Allan Hancock arrived aboard his ship Velero, hoping for answers. He was
-    told that Ritter was dead.
+- narration: On December {dec_day}, the American Captain Allan Hancock arrived aboard his ship Velero, hoping for answers.
+    He was told that Ritter was dead.
   visual:
     type: footage
     media:

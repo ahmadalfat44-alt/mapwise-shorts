@@ -3,7 +3,7 @@ id: 0041_glomar_claw
 derived_from: L007_glomar
 title: Can the claw hold a submarine?
 youtube_title: 'Can this giant claw hold a submarine? #mystery #history'
-pillar: mystery
+pillar: history_maps
 music: true
 synthetic_realistic: true
 voice: af_heart
@@ -48,7 +48,7 @@ hashtags:
 - '#history'
 - '#submarine'
 scenes:
-- narration: A giant claw is lifting a Soviet submarine from {depth_km} kilometers down. Can it hold?
+- narration: A giant claw lifts a Soviet submarine from {depth_km} kilometers down. Can it hold?
   visual:
     type: footage
     media:

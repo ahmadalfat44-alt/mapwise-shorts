@@ -258,6 +258,10 @@ scenes:
     media:
       source: commons
       file: File:Floreana4.jpg
+      fallback:
+        source: local
+        path: blender3d/out/L008_island.mp4
+        credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -283,6 +287,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_camp.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -334,6 +342,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_bay.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -358,6 +370,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana4.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_barrel.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -431,6 +447,10 @@ scenes:
     media:
       source: commons
       file: File:Floreana Island.jpg
+      fallback:
+        source: local
+        path: blender3d/out/L008_opening.mp4
+        credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -481,6 +501,10 @@ scenes:
     media:
       source: commons
       file: File:Galápagos tortoise at Asilo de la Paz on Floreana Island.jpg
+      fallback:
+        source: local
+        path: blender3d/out/L008_drought.mp4
+        credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -505,6 +529,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana - Cormorant Point - Galapagos Islands - Ecuador (4870747319).jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_globe.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -599,6 +627,10 @@ scenes:
     media:
       source: commons
       file: File:Floreana - Cormorant Point - Galapagos Islands - Ecuador (4870747319).jpg
+      fallback:
+        source: local
+        path: blender3d/out/L008_arrival.mp4
+        credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -625,6 +657,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana4.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_island.mp4
+          credit: '3D reconstruction: Mapwise'
       require:
       - galapagos
     steps:
@@ -790,6 +826,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_camp.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -815,6 +855,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana - Cormorant Point - Galapagos Islands - Ecuador (4870747319).jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_bay.mp4
+          credit: '3D reconstruction: Mapwise'
       require:
       - cactus
     steps:
@@ -960,6 +1004,10 @@ scenes:
       fallback:
         source: commons
         file: File:Galápagos marine iguana.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_barrel.mp4
+          credit: '3D reconstruction: Mapwise'
       require:
       - iguana
     steps:
@@ -1138,6 +1186,10 @@ scenes:
     media:
       source: commons
       file: File:Floreana4.jpg
+      fallback:
+        source: local
+        path: blender3d/out/L008_opening.mp4
+        credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1210,6 +1262,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana - Cormorant Point - Galapagos Islands - Ecuador (4870747319).jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_drought.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1403,6 +1459,10 @@ scenes:
       fallback:
         source: commons
         file: File:Galápagos tortoise at Asilo de la Paz on Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_globe.mp4
+          credit: '3D reconstruction: Mapwise'
       require:
       - tortoise
     steps:
@@ -1431,6 +1491,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_arrival.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1480,6 +1544,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana4.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_island.mp4
+          credit: '3D reconstruction: Mapwise'
       require:
       - galapagos
     steps:
@@ -1631,6 +1699,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_camp.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1656,6 +1728,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana - Cormorant Point - Galapagos Islands - Ecuador (4870747319).jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_bay.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1809,6 +1885,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana4.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_barrel.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1883,6 +1963,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana Island.jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_opening.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1908,6 +1992,10 @@ scenes:
       fallback:
         source: commons
         file: File:Floreana - Cormorant Point - Galapagos Islands - Ecuador (4870747319).jpg
+        fallback:
+          source: local
+          path: blender3d/out/L008_drought.mp4
+          credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade
@@ -1929,6 +2017,10 @@ scenes:
     media:
       source: commons
       file: File:Galápagos tortoise at Asilo de la Paz on Floreana Island.jpg
+      fallback:
+        source: local
+        path: blender3d/out/L008_globe.mp4
+        credit: '3D reconstruction: Mapwise'
     steps:
     - at: 0
       do: shade

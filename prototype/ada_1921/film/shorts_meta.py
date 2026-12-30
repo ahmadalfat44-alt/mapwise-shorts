@@ -21,7 +21,7 @@ SHORTS = {
 SRC = """Sources:
 - Ada Blackjack's diary and papers, Dartmouth College Library: https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html
 - U.S. National Park Service: https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm
-- Wikipedia: https://en.wikipedia.org/wiki/Ada_Blackjack
+- Wikipedia (CC BY-SA 4.0): https://en.wikipedia.org/wiki/Ada_Blackjack
 - Computer-made scenes are reconstructions. Cards are summaries made by Mapwise, not original pages.
 - Narration: AI-generated voice (Kokoro TTS)."""
 

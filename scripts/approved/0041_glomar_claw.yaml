@@ -1,0 +1,96 @@
+# Short potongan L007 (capit patah). Rencana: plans/0041_glomar_claw.md
+id: 0041_glomar_claw
+derived_from: L007_glomar
+title: Can the claw hold a submarine?
+youtube_title: 'Can this giant claw hold a submarine? #mystery #history'
+pillar: history_maps
+music: true
+synthetic_realistic: true
+voice: af_heart
+speed: 1.0
+sources_used:
+- wikipedia
+- cited_reference
+- own_media
+- inter_font
+- natural_earth
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: depth_km
+    value: '5'
+    source: cited_reference
+    url: https://www.cia.gov/stories/story/the-exposing-of-project-azorian
+    phrase: more than three miles below the surface
+    verified: '2026-12-26'
+  - key: arms
+    value: '2'
+    source: cited_reference
+    url: https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf
+    phrase: had been pulled up over 6,700 feet when two of its grabber arms snapped
+    verified: '2026-12-26'
+  - key: history
+    value: '2010'
+    source: cited_reference
+    url: https://nsarchive2.gwu.edu/nukevault/ebb305/
+    phrase: National Security Archive posting, February 2010
+    verified: '2026-12-26'
+description: A giant claw, a lost Soviet submarine, and {arms} arms that snapped. The full story is on our channel.
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.'
+- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#mystery'
+- '#history'
+- '#submarine'
+scenes:
+- narration: A giant claw lifts a Soviet submarine from {depth_km} kilometers down. Can it hold?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_claw_grab_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: '{depth_km} km down'
+- narration: Then {arms} of its arms snap, and a huge piece drops back into the dark.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_breakup_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Snap
+- narration: Weeks earlier, Soviet sailors had photographed the ship, and the cover story still held.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_soviet_ship_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Watched
+- narration: The CIA history came out in {history} with parts cut out. So what was left inside the claw?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_wreck_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: What was left?
+lang_id:
+  title: 'Kuatkah capit ini mengangkat kapal selam? #misteri #sejarah'
+  description: Capit raksasa, kapal selam di dasar laut, dan dua lengan yang patah. Cerita lengkapnya ada di channel
+    kami.
+  narration:
+  - Capit raksasa mengangkat kapal selam Soviet dari kedalaman {depth_km} kilometer. Kuatkah?
+  - Lalu {arms} lengannya patah, dan potongan besar jatuh ke gelap.
+  - Beberapa minggu sebelumnya, pelaut Soviet sudah memotret kapal itu, dan penyamaran tetap bertahan.
+  - Sejarah CIA dibuka {history} dengan bagian yang dipotong. Jadi apa yang tersisa di dalam capit?
+motion: true

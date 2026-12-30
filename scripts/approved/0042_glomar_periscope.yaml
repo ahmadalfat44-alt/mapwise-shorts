@@ -73,12 +73,12 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: '{crew} men'
-- narration: Some Russians saw a link. A Naval Institute account puts Swordfish far away.
+- narration: Some Russians saw a link. A Naval Institute account puts Swordfish far away, off Vladivostok.
   visual:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_descent_v.mp4
+      path: blender3d/out/L007_vladivostok_v.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: CLAIM
@@ -87,7 +87,7 @@ scenes:
     type: footage
     media:
       source: local
-      path: blender3d/out/L007_search_v.mp4
+      path: blender3d/out/L007_periscope_v.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: Who hit what?
@@ -98,7 +98,7 @@ lang_id:
   narration:
   - Apakah kapal selam Amerika menabrak yang ini? Maret {lost_year}, Swordfish merapat dengan periskop bengkok.
   - Angkatan Laut menyebut es. Bulan itu juga, {sub} tenggelam bersama {crew} orang.
-  - Sebagian orang Rusia melihat kaitan. Catatan Naval Institute menempatkan Swordfish jauh dari sana.
+  - Sebagian orang Rusia melihat kaitan. Catatan Naval Institute menempatkan Swordfish jauh, di lepas Vladivostok.
   - Pada {toon_year}, duta besar AS berkata Amerika tidak tahu mengapa kapal itu tenggelam. Jadi siapa menabrak
     apa?
 motion: true

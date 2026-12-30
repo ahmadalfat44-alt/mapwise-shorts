@@ -19,3 +19,5 @@ floreana: [floriana, florianna]
 strauch: [strouk, strouck, strauk]
 wittmer: [whitmer]
 wittmers: [whitmers]
+# L010: "Vidal" dieja "Vidahl" untuk mesin suara (spec `say`); variasi ejaan Whisper untuk bunyi yang sama.
+vidal: [vidahl, viddle, vedal, veedal]

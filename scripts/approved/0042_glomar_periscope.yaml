@@ -1,0 +1,104 @@
+# Short potongan L007 (periskop bengkok). Rencana: plans/0042_glomar_periscope.md
+id: 0042_glomar_periscope
+derived_from: L007_glomar
+title: Who bent the periscope?
+youtube_title: 'A bent periscope and a lost submarine #mystery #history'
+pillar: geopolitics
+music: true
+synthetic_realistic: true
+voice: af_heart
+speed: 1.0
+sources_used:
+- wikipedia
+- cited_reference
+- own_media
+- inter_font
+- natural_earth
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: sub
+    value: K-129
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: K-129 reached deep water
+    verified: '2026-12-26'
+  - key: crew
+    value: '98'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: with all 98 hands
+    verified: '2026-12-26'
+  - key: lost_year
+    value: '1968'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/K-129
+    phrase: during which she sank on 8 March 1968
+    verified: '2026-12-26'
+  - key: toon_year
+    value: '1993'
+    source: cited_reference
+    url: https://www.usni.org/magazines/proceedings/2010/december/wake-sunken-soviet-submarine
+    phrase: the U.S. had nothing to do with the loss of the submarine
+    verified: '2026-12-26'
+description: An American submarine came back with a bent periscope the month {sub} was lost. The full story is on
+  our channel.
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.'
+- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#mystery'
+- '#history'
+- '#submarine'
+scenes:
+- narration: Did an American sub ram this one? In March {lost_year}, Swordfish docked, periscope bent.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_collision_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Bent periscope
+- narration: The Navy blamed ice. That same month, {sub} sank with {crew} men.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_departure_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: '{crew} men'
+- narration: Some Russians saw a link. A Naval Institute account puts Swordfish far away.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_descent_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: CLAIM
+- narration: In {toon_year}, a US ambassador said America did not know why it sank. So who hit what?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L007_search_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Who hit what?
+lang_id:
+  title: 'Periskop bengkok dan kapal selam yang hilang #misteri #sejarah'
+  description: Kapal selam Amerika pulang dengan periskop bengkok pada bulan K-129 hilang. Cerita lengkapnya ada
+    di channel kami.
+  narration:
+  - Apakah kapal selam Amerika menabrak yang ini? Maret {lost_year}, Swordfish merapat dengan periskop bengkok.
+  - Angkatan Laut menyebut es. Bulan itu juga, {sub} tenggelam bersama {crew} orang.
+  - Sebagian orang Rusia melihat kaitan. Catatan Naval Institute menempatkan Swordfish jauh dari sana.
+  - Pada {toon_year}, duta besar AS berkata Amerika tidak tahu mengapa kapal itu tenggelam. Jadi siapa menabrak
+    apa?
+motion: true

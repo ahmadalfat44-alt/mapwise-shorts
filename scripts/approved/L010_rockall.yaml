@@ -1299,7 +1299,7 @@ scenes:
       - 290
       text: House of Commons
       size: 44
-- narration: An opposition speaker complained that ministers were "springing a major new policy on us" late at night.
+- narration: Even a government backbencher complained that ministers were "springing a major new policy on us" late at night.
   visual:
     type: footage
     media:
@@ -1314,7 +1314,7 @@ scenes:
       do: card
       title: '"a major new policy"'
       size: 82
-      sub: an opposition speaker, late at night
+      sub: a government backbencher, late at night
     clear_card: true
 - narration: 'A member asked the obvious question: "why now?" The minister answered, "I ask him, why not?"'
   visual:
@@ -2441,7 +2441,7 @@ lang_id:
   - Ingat itu. Bendera dan plakat gampang ditinggalkan. Tetapi apakah itu benar-benar membuat batu itu milik Anda?
   - Lompat ke Desember 1971. Larut hari, parlemen Inggris membahas rancangan undang-undang yang sangat pendek soal
     Rockall.
-  - Seorang anggota oposisi memprotes kebijakan besar yang dimunculkan mendadak di tengah malam.
+  - Bahkan anggota partai pemerintah sendiri memprotes kebijakan besar yang dimunculkan mendadak di tengah malam.
   - Seorang anggota bertanya, mengapa sekarang? Menteri balik bertanya, mengapa tidak?
   - Pemerintah menyatakan itu murni aturan dalam negeri, agar pulau tersebut berada di bawah hukum Inggris.
   - Undang-Undang Pulau Rockall disahkan Februari 1972. Batu itu menjadi bagian Skotlandia, dalam county Inverness.
@@ -2490,7 +2490,7 @@ lang_id:
   - 'Jadi apa yang wajar disimpulkan? TERBUKTI: tahun 1955, kekhawatiran mata-mata dekat uji rudal mendorong Inggris
     mengklaim batu itu.'
   - Bagaimana dengan mata-matanya? Sumber kami tidak mencatat ada yang pernah ditemukan. Ketakutan saja cukup menggerakkan
-    kapal perang.
+    kapal Angkatan Laut.
   - 'KLAIM: ini sebenarnya soal minyak dan ikan. Debat dan protes belakangan menunjukkan kekayaan itu memang penting.'
   - 'BELUM TERBUKTI: bahwa minyak adalah alasan tersembunyi pada 1955. Kami tidak menemukan dokumen yang menyatakan
     itu.'

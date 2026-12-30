@@ -1211,7 +1211,7 @@ scenes:
       sub: Britain grows by a small rock
     clear_card: true
 - narration: The plaque spoke of the authority of Queen Elizabeth II, and recorded that a landing had been made
-    from HMS Vidal.
+    from the ship Vidal.
   visual:
     type: footage
     media:

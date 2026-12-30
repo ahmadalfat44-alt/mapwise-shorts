@@ -1,0 +1,49 @@
+# Unggah ulang L006_joyita (pilihan Alfath 31 Des): file yang sama dari run long 52134363248. Jalan saat ops/reupload_l006.json berubah.
+name: reupload-l006
+on:
+  push:
+    branches: ["claude/project-thread-paj5jr"]
+    paths: ["ops/reupload_l006.json"]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: produce
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SHORTS_ROOT: ${{ github.workspace }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.ref_name }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock.txt}
+      - name: Pasang paket dan ambil file
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.lock.txt
+          gh run download 52134363248 -n long-renders-52134363248 -D /tmp/a
+      - name: Upload
+        env:
+          TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+        run: |
+          git fetch -q origin main "$GITHUB_REF_NAME"
+          if git cat-file -e "origin/$GITHUB_REF_NAME:publish/queue/L006_joyita.uploaded.json" 2>/dev/null; then echo "sudah pernah diupload ulang"; exit 1; fi
+          mkdir -p config && umask 077
+          printf '%s' "$TOKEN_JSON" > config/token.json; printf '%s' "$CLIENT_JSON" > config/client_secret.json
+          python tools/reupload.py L006_joyita YES4GQSNBkU /tmp/a 759c3d56826b2b5f65de7007d2f244289f2e6b5b8ae1c3ce86ccdb2ca918914a
+      - name: Hapus kredensial
+        if: always()
+        run: rm -rf config
+      - name: Commit catatan
+        if: always()
+        run: |
+          git config user.name "mapwise-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publish/queue 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "long: catatan unggah ulang L006 run ${{ github.run_id }}"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1

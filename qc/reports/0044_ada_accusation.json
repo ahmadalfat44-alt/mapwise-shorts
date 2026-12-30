@@ -1,7 +1,7 @@
 {
   "id": "0044_ada_accusation",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0044_ada_accusation.mp4",
-  "checked_at": "2026-12-30T03:21:48+00:00",
+  "checked_at": "2026-12-30T03:26:49+00:00",
   "passed_automatic": true,
   "n_checks": 29,
   "n_failed": 0,
@@ -108,7 +108,7 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0635,
+      "value": 0.0794,
       "expected": "<= 0.1",
       "severity": "error"
     },
@@ -262,7 +262,7 @@
     "bit_rate": 7513529
   },
   "speech": {
-    "wer": 0.0635,
+    "wer": 0.0794,
     "errors": [
       {
         "type": "delete",
@@ -293,6 +293,14 @@
           "claimed"
         ],
         "context": "harold noice her rescuer he claimed she could shoot but did",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "hiring",
+        "script_words": [],
+        "context": "tore pages from his diary but ada kept a diary",
         "proper_noun": false
       }
     ]

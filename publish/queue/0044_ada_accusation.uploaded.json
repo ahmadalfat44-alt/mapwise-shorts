@@ -1,0 +1,31 @@
+{
+  "id": "0044_ada_accusation",
+  "youtube_video_id": "QYKAn2Rftac",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-01T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/QYKAn2Rftac/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2027-01-01T00:00:00Z",
+  "requested_publish_at": "2027-01-01T00:00:00Z",
+  "uploaded_at": "2026-12-30T03:26:54+00:00",
+  "sha256": "891f9ef7337da5786a3eb907dada34e662a7dbca4e7ad034828a1efae0caa58e"
+}

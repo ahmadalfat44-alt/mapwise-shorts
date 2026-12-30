@@ -2,7 +2,7 @@
 
 Judul: She survived the Arctic. Then she was accused of letting a man die. #history #mystery  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0044_ada_accusation.mp4`  
-Durasi 23.8 dtk · -14.2 LUFS · true peak -2.0 dB · WER 6.3% · kemiripan teks 0.407 · jarak pHash min 16
+Durasi 23.8 dtk · -14.2 LUFS · true peak -2.0 dB · WER 7.9% · kemiripan teks 0.407 · jarak pHash min 16
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -18,7 +18,7 @@ Durasi 23.8 dtk · -14.2 LUFS · true peak -2.0 dB · WER 6.3% · kemiripan teks
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.0 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1620 | < 1632px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0635 | <= 0.1 |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0794 | <= 0.1 |
 | ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 4 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
@@ -40,6 +40,7 @@ Selisih transkrip Whisper vs naskah:
 - delete: naskah 'he was' / terdengar ''
 - replace: naskah 'her' / terdengar 'a'
 - replace: naskah 'claimed' / terdengar 'claims'
+- insert: naskah '' / terdengar 'hiring'
 
 ## Review manual pemilik
 

@@ -1,0 +1,30 @@
+{
+  "id": "0043_ada_bear",
+  "youtube_video_id": "qIk7hQA0NCo",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2026-12-31T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/qIk7hQA0NCo/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "en": "ok",
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2026-12-31T00:00:00Z",
+  "requested_publish_at": "2026-12-31T00:00:00Z",
+  "uploaded_at": "2026-12-30T03:25:08+00:00",
+  "sha256": "e9dfa682213765687fde22e91b31325dad96eeb7d83e865b34777fd31ccda9f7"
+}

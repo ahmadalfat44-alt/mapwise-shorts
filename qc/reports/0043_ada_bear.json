@@ -1,7 +1,7 @@
 {
   "id": "0043_ada_bear",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0043_ada_bear.mp4",
-  "checked_at": "2026-12-30T03:20:28+00:00",
+  "checked_at": "2026-12-30T03:25:04+00:00",
   "passed_automatic": true,
   "n_checks": 29,
   "n_failed": 0,
@@ -148,7 +148,7 @@
       "group": "keunikan",
       "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
       "ok": true,
-      "value": "jarak min 18 bit (vs 0001_greenland)",
+      "value": "jarak min 16 bit (vs 0044_ada_accusation)",
       "expected": ">= 6",
       "severity": "error"
     },
@@ -293,7 +293,7 @@
   "uniqueness": {
     "text_sim": 0.407,
     "text_sim_vs": "0044_ada_accusation",
-    "phash_min_dist": 18
+    "phash_min_dist": 16
   },
   "keyframe_phash": [
     "502d369269c5967e",

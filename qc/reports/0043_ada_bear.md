@@ -2,7 +2,7 @@
 
 Judul: A polar bear came to her camp. She was alone. #history #arctic  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0043_ada_bear.mp4`  
-Durasi 26.733 dtk · -14.2 LUFS · true peak -2.2 dB · WER 2.9% · kemiripan teks 0.407 · jarak pHash min 18
+Durasi 26.733 dtk · -14.2 LUFS · true peak -2.2 dB · WER 2.9% · kemiripan teks 0.407 · jarak pHash min 16
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ Durasi 26.733 dtk · -14.2 LUFS · true peak -2.2 dB · WER 2.9% · kemiripan te
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 4 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | keunikan | kemiripan teks (TF-IDF cosine) < 0.5, di luar Short asal L005_ada_blackjack | OK | 0.407 (vs 0044_ada_accusation) | < 0.5 |
-| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 18 bit (vs 0001_greenland) | >= 6 |
+| keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 16 bit (vs 0044_ada_accusation) | >= 6 |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | ada_research; wikipedia; natural_earth; inter_font; kokoro_tts | semua terdaftar |
 | lisensi | aset wajib tercatat (peta, font, suara) | OK | lengkap | lengkap |
 | lisensi | atribusi wajib ada di deskripsi | OK | lengkap | lengkap |

@@ -321,8 +321,8 @@ scenes:
       - 290
       text: to support the British claim
       size: 42
-- narration: His stay is only a small part of the story. There is a helicopter, a brass plaque, a law passed late
-    at night, and a storm.
+- narration: His stay is only part of the story. It has a helicopter, a brass plaque, a storm, and a law that passed
+    late at night.
   visual:
     type: footage
     media:
@@ -531,7 +531,7 @@ scenes:
       - 390
       text: smaller than a football pitch
       size: 42
-- narration: The sides are steep and wet. To land, you must jump from a moving boat or drop from the sky.
+- narration: The sides are steep and wet. Landing means jumping from a moving boat, or dropping from the sky.
   visual:
     type: footage
     media:
@@ -1029,7 +1029,8 @@ scenes:
       size: 46
     clear_card: true
 - chapter: The landing
-  narration: The ship was HMS Vidal. Its task read like something from another century.
+  narration: The ship for the job was the Vidal, from the Royal Navy. Its task read like something from another
+    century.
   visual:
     type: footage
     media:
@@ -1148,8 +1149,8 @@ scenes:
       - 290
       text: a narrow ledge
       size: 44
-- narration: They were Desmond Scott, a navy officer, Royal Marines Brian Peel and A. A. Fraser, and the naturalist
-    James Fisher.
+- narration: The landing party had a navy officer named Desmond Scott, Royal Marines Brian Peel and A. Fraser, and
+    the naturalist James Fisher.
   visual:
     type: footage
     media:
@@ -1601,8 +1602,8 @@ scenes:
       - 290
       text: show the claim is serious
       size: 44
-- narration: There is no beach and no shelter on the rock. Whatever you bring must be tied down, or the sea takes
-    it.
+- narration: There is no beach and no shelter on the rock. Whatever you bring needs to be tied down, or the sea
+    takes it.
   visual:
     type: footage
     media:
@@ -2352,7 +2353,7 @@ scenes:
       - 190
       text: 'TOM McCLEAN: 40 days, alive'
       size: 48
-- narration: Rockall is still empty. The waves still break over it, and the arguments go on.
+- narration: The rock is still empty. The waves still break over it, and the arguments go on.
   visual:
     type: footage
     media:
@@ -2369,8 +2370,7 @@ scenes:
       - 190
       text: the arguments go on
       size: 48
-- narration: Next, watch our story about the US Navy's secretive trip to Antarctica. Subscribe to Mapwise for more
-    places with hidden histories.
+- narration: Next, watch our story about the US Navy's secretive trip to Antarctica. Subscribe to Mapwise.
   visual:
     type: footage
     media:
@@ -2505,5 +2505,4 @@ lang_id:
   - Dan pria di dalam kotak? Tom McClean pulang setelah 40 hari dengan selamat, dan kisahnya masih melekat pada
     batu ini.
   - Rockall masih kosong. Ombak masih menghantamnya, dan perdebatan terus berjalan.
-  - Berikutnya, tonton cerita kami tentang ekspedisi Angkatan Laut AS ke Antarktika. Subscribe Mapwise untuk tempat
-    lain dengan sejarah tersembunyi.
+  - Berikutnya, tonton cerita kami tentang ekspedisi Angkatan Laut AS ke Antarktika. Subscribe Mapwise.

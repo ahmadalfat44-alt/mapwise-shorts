@@ -1,0 +1,48 @@
+{
+  "id": "0041_glomar_claw",
+  "title": "Can this giant claw hold a submarine? #mystery #history",
+  "description": "A giant claw, a lost Soviet submarine, and 2 arms that snapped. The full story is on our channel.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.\n- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #submarine",
+  "hashtags": [
+    "#Shorts",
+    "#mystery",
+    "#history",
+    "#submarine"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Kuatkah capit ini mengangkat kapal selam? #misteri #sejarah",
+      "description": "Capit raksasa, kapal selam di dasar laut, dan dua lengan yang patah. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.\n- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #submarine"
+    }
+  },
+  "pillar": "history_maps",
+  "format": "short",
+  "derived_from": "L007_glomar",
+  "sources_used": [
+    "wikipedia",
+    "cited_reference",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "A giant claw lifts a Soviet submarine from 5 kilometers down. Can it hold?",
+    "Then 2 of its arms snap, and a huge piece drops back into the dark.",
+    "Weeks earlier, Soviet sailors had photographed the ship, and the cover story still held.",
+    "The CIA history came out in 2010 with parts cut out. So what was left inside the claw?"
+  ],
+  "screen_texts": [
+    "5 km down",
+    "Snap",
+    "Watched",
+    "What was left?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

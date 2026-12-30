@@ -1,0 +1,33 @@
+{
+  "id": "0041_glomar_claw",
+  "generated_at": "2026-12-30T07:29:41+00:00",
+  "facts": {
+    "depth_km": {
+      "kind": "text",
+      "raw": "5",
+      "display": "5",
+      "method": "dikutip dari https://www.cia.gov/stories/story/the-exposing-of-project-azorian (diverifikasi 2026-12-26): \"more than three miles below the surface\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-30",
+      "url": "https://www.cia.gov/stories/story/the-exposing-of-project-azorian"
+    },
+    "arms": {
+      "kind": "text",
+      "raw": "2",
+      "display": "2",
+      "method": "dikutip dari https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf (diverifikasi 2026-12-26): \"had been pulled up over 6,700 feet when two of its grabber arms snapped\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-30",
+      "url": "https://www.cia.gov/resources/csi/static/The-Glomar-Explorer.pdf"
+    },
+    "history": {
+      "kind": "text",
+      "raw": "2010",
+      "display": "2010",
+      "method": "dikutip dari https://nsarchive2.gwu.edu/nukevault/ebb305/ (diverifikasi 2026-12-26): \"National Security Archive posting, February 2010\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-30",
+      "url": "https://nsarchive2.gwu.edu/nukevault/ebb305/"
+    }
+  }
+}

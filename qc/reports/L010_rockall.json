@@ -1,10 +1,10 @@
 {
   "id": "L010_rockall",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L010_rockall.mp4",
-  "checked_at": "2026-12-31T16:21:08+00:00",
-  "passed_automatic": false,
+  "checked_at": "2026-12-31T19:58:37+00:00",
+  "passed_automatic": true,
   "n_checks": 37,
-  "n_failed": 1,
+  "n_failed": 0,
   "n_warnings": 0,
   "n_info": 0,
   "checks": [
@@ -44,7 +44,7 @@
       "group": "teknis",
       "check": "durasi 600-720 dtk",
       "ok": true,
-      "value": 610.07,
+      "value": 610.1,
       "expected": "600-720",
       "severity": "error"
     },
@@ -108,17 +108,15 @@
       "group": "ucapan",
       "check": "WER transkrip vs naskah <= 10%",
       "ok": true,
-      "value": 0.0116,
+      "value": 0.0122,
       "expected": "<= 0.1",
       "severity": "error"
     },
     {
       "group": "ucapan",
       "check": "nama tempat terucap benar",
-      "ok": false,
-      "value": [
-        "waveland -> wavelength (… oil they called the rock waveland and announced a joke new …)"
-      ],
+      "ok": true,
+      "value": [],
       "expected": "tidak ada",
       "severity": "error"
     },
@@ -347,15 +345,15 @@
     }
   ],
   "technical": {
-    "duration": 610.067,
+    "duration": 610.1,
     "lufs": -14.2,
     "true_peak": -2.4,
     "max_volume": -2.4,
-    "size_bytes": 533878528,
-    "bit_rate": 7000920
+    "size_bytes": 533881365,
+    "bit_rate": 7000575
   },
   "speech": {
-    "wer": 0.0116,
+    "wer": 0.0122,
     "errors": [
       {
         "type": "replace",
@@ -391,7 +389,7 @@
       {
         "type": "replace",
         "script": "kilometres",
-        "heard": "km",
+        "heard": "kilometers",
         "script_words": [
           "kilometres"
         ],
@@ -440,6 +438,16 @@
       },
       {
         "type": "replace",
+        "script": "gannets",
+        "heard": "gannetts",
+        "script_words": [
+          "gannets"
+        ],
+        "context": "visitor nick hancock remembered watching gannets dive and minke whales surface",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
         "script": "minke",
         "heard": "mink",
         "script_words": [
@@ -480,9 +488,19 @@
         "proper_noun": false
       },
       {
-        "type": "replace",
+        "type": "delete",
+        "script": "and",
+        "heard": "",
+        "script_words": [
+          "and"
+        ],
+        "context": "scott royal marines brian peel and a fraser and the naturalist",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
         "script": "fraser",
-        "heard": "freiser",
+        "heard": "",
         "script_words": [
           "Fraser,"
         ],
@@ -519,16 +537,6 @@
       },
       {
         "type": "replace",
-        "script": "waveland",
-        "heard": "wavelength",
-        "script_words": [
-          "Waveland"
-        ],
-        "context": "oil they called the rock waveland and announced a joke new",
-        "proper_noun": true
-      },
-      {
-        "type": "replace",
         "script": "bare",
         "heard": "bear",
         "script_words": [
@@ -559,7 +567,7 @@
     "phash_min_dist": 10
   },
   "keyframe_phash": [
-    "66b01b254c5d28df",
+    "67b01b250c5d28df",
     "5ea07d209adb207e",
     "1ba1cc223b7b20de"
   ],

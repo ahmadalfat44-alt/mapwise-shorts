@@ -1,8 +1,8 @@
-# QC L010_rockall: GAGAL (1 cek)
+# QC L010_rockall: LOLOS
 
 Judul: He Lived 40 Days on a Tiny Rock. Why Did Britain Want It?  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L010_rockall.mp4`  
-Durasi 610.067 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan teks 0.25 · jarak pHash min 10
+Durasi 610.1 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan teks 0.25 · jarak pHash min 10
 
 | Grup | Cek | Hasil | Nilai | Syarat |
 |---|---|---|---|---|
@@ -10,7 +10,7 @@ Durasi 610.067 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan t
 | teknis | 30 fps | OK | 30/1 | 30/1 |
 | teknis | codec h264 | OK | h264 | h264 |
 | teknis | audio AAC 48 kHz | OK | aac 48000 | aac 48000 |
-| teknis | durasi 600-720 dtk | OK | 610.07 | 600-720 |
+| teknis | durasi 600-720 dtk | OK | 610.1 | 600-720 |
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 8 dtk | OK | 0 | < 8 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
@@ -18,8 +18,8 @@ Durasi 610.067 dtk · -14.2 LUFS · true peak -2.4 dB · WER 1.2% · kemiripan t
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.2 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
 | teknis | subtitle di dalam frame | OK | 1011 | <= 1072px |
-| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0116 | <= 0.1 |
-| ucapan | nama tempat terucap benar | **GAGAL** | waveland -> wavelength (… oil they called the rock waveland and announced a joke new …) | tidak ada |
+| ucapan | WER transkrip vs naskah <= 10% | OK | 0.0122 | <= 0.1 |
+| ucapan | nama tempat terucap benar | OK | - | tidak ada |
 | fakta | tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses | OK | 31 | semua lengkap |
 | fakta | semua angka di naskah/layar/judul terhubung ke facts.json | OK | semua cocok | 0 angka tanpa sumber |
 | fakta | tidak ada angka dalam bentuk kata (tak terlacak) | OK | tidak ada | 0 |
@@ -48,20 +48,21 @@ Selisih transkrip Whisper vs naskah:
 - replace: naskah 'ocean' / terdengar 'oceans'
 - replace: naskah 'kilometres' / terdengar 'kilometers'
 - replace: naskah 'seventeen metres' / terdengar 'seventy meters'
-- replace: naskah 'kilometres' / terdengar 'km'
+- replace: naskah 'kilometres' / terdengar 'kilometers'
 - replace: naskah 'metres' / terdengar 'meters'
 - replace: naskah 'metres' / terdengar 'meters'
 - delete: naskah 'thousand' / terdengar ''
 - replace: naskah 'haze' / terdengar 'hayes'
+- replace: naskah 'gannets' / terdengar 'gannetts'
 - replace: naskah 'minke' / terdengar 'mink'
 - replace: naskah 'watched' / terdengar 'watch'
 - delete: naskah 'be careful' / terdengar ''
 - replace: naskah 'effect' / terdengar 'affect'
-- replace: naskah 'fraser' / terdengar 'freiser'
+- delete: naskah 'and' / terdengar ''
+- delete: naskah 'fraser' / terdengar ''
 - insert: naskah '' / terdengar 'roman'
 - replace: naskah 'ask' / terdengar 'asked'
 - replace: naskah 'sole' / terdengar 'soul'
-- replace: naskah 'waveland' / terdengar 'wavelength'
 - replace: naskah 'bare' / terdengar 'bear'
 - replace: naskah 'sea' / terdengar 'c'
 

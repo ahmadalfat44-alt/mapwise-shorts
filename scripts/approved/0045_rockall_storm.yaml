@@ -7,7 +7,7 @@ pillar: history_maps
 music: true
 synthetic_realistic: true
 voice: af_heart
-speed: 0.95
+speed: 0.91
 sources_used:
 - wikipedia
 - cited_reference

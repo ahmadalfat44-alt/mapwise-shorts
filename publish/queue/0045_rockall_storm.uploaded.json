@@ -1,0 +1,30 @@
+{
+  "id": "0045_rockall_storm",
+  "youtube_video_id": "1lwLXQ0ra6k",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-07T02:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/1lwLXQ0ra6k/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2027-01-07T02:00:00Z",
+  "requested_publish_at": "2027-01-07T02:00:00Z",
+  "uploaded_at": "2026-12-31T20:24:33+00:00",
+  "sha256": "2180de0812c05964e7411055ad15d62f180aa6d87e93b06348a013884ad00c6f"
+}

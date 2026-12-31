@@ -1,0 +1,48 @@
+{
+  "id": "0045_rockall_storm",
+  "title": "A storm hit his tiny home on a rock #survival #history",
+  "description": "He planned to stay 60 days on a bare rock in the Atlantic. Then the storm came. The full story is on our channel.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), article Rockall.\n- Inmarsat news, 2014: Nick Hancock on Rockall.\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #survival #history #rockall",
+  "hashtags": [
+    "#Shorts",
+    "#survival",
+    "#history",
+    "#rockall"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Badai menghantam rumahnya di atas batu #bertahanhidup #sejarah",
+      "description": "Ia berencana tinggal 60 hari di batu gundul di Atlantik. Lalu badai datang. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), article Rockall.\n- Inmarsat news, 2014: Nick Hancock on Rockall.\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #survival #history #rockall"
+    }
+  },
+  "pillar": "history_maps",
+  "format": "short",
+  "derived_from": "L010_rockall",
+  "sources_used": [
+    "wikipedia",
+    "cited_reference",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "A wall of water just hit this man's tiny pod. Then the waves start tearing his food barrels away.",
+    "He is on a bare rock, far out in the Atlantic. There is no beach and no shelter.",
+    "Nick Hancock came to stay 60 days. He wrote that he had never been so scared.",
+    "Can his small home survive another wall of water?"
+  ],
+  "screen_texts": [
+    "A wall of water",
+    "Rockall",
+    "60 day plan",
+    "Another wall?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

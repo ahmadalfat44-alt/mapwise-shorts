@@ -1,0 +1,24 @@
+{
+  "id": "0045_rockall_storm",
+  "generated_at": "2026-12-31T20:23:36+00:00",
+  "facts": {
+    "nh_plan": {
+      "kind": "text",
+      "raw": "60",
+      "display": "60",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"to begin his 60-day attempt\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "nh_scared": {
+      "kind": "text",
+      "raw": "I have never been so scared",
+      "display": "I have never been so scared",
+      "method": "dikutip dari https://www.inmarsat.com/en/news/latest-news/enterprise/2014/inmarsat-helps-sets-new-record-rockall.html (diverifikasi 2026-12-31): \"I have never been so scared\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://www.inmarsat.com/en/news/latest-news/enterprise/2014/inmarsat-helps-sets-new-record-rockall.html"
+    }
+  }
+}

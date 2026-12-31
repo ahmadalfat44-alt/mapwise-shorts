@@ -1,8 +1,8 @@
 # Rencana produksi L010_rockall
 Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-30 13:54 WIB lewat kartu keputusan -->
-Izin tayang: BELUM
+Izin tayang: 2026-12-31
 Siklus: 2026-12-30
-Riwayat: IDEA 2026-12-30, RESEARCH 2026-12-30, SCRIPT READY 2026-12-30, REVIEW 2026-12-30, SIAP PRODUKSI 2026-12-30 13:54 WIB
+Riwayat: IDEA 2026-12-30, RESEARCH 2026-12-30, SCRIPT READY 2026-12-30, REVIEW 2026-12-30, SIAP PRODUKSI 2026-12-30 13:54 WIB, PRODUCTION 2026-12-31
 
 Video panjang 10-12 menit (8 bab, 16 adegan Blender berbeda). Pilar: history_maps (bukan misteri, supaya beda dari L007).
 

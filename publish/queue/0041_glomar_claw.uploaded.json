@@ -1,0 +1,29 @@
+{
+  "id": "0041_glomar_claw",
+  "youtube_video_id": "h3o0pgKyWXs",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-05T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/h3o0pgKyWXs/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2027-01-05T00:00:00Z",
+  "requested_publish_at": "2027-01-05T00:00:00Z",
+  "uploaded_at": "2026-12-30T07:30:37+00:00",
+  "sha256": "7881f198e3a65e81dfbba05dd95d3b26e6b61d79ea458f3d22e82b150746e474"
+}

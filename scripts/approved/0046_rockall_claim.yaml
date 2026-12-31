@@ -1,0 +1,88 @@
+# Short potongan L010 (Rockall). Rencana: plans/0046_rockall_claim.md
+id: 0046_rockall_claim
+derived_from: L010_rockall
+title: Why claim this tiny rock?
+youtube_title: 'Why did a navy claim this tiny rock? #history #geography'
+pillar: history_maps
+music: true
+synthetic_realistic: true
+voice: af_heart
+speed: 0.91
+sources_used:
+- wikipedia
+- cited_reference
+- own_media
+- inter_font
+- natural_earth
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: annex_year
+    value: '1955'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: On 18 September 1955, Rockall was annexed by the British Crown.
+    verified: '2026-12-30'
+description: In {annex_year} Britain put men on a tiny Atlantic rock by helicopter. The full story is on our channel.
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), article Rockall.'
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#history'
+- '#geography'
+- '#rockall'
+scenes:
+- narration: In {annex_year}, a man hung from a helicopter over this tiny rock.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_winch_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4
+    headline: '{annex_year}'
+- narration: The British navy had orders to claim it. There was no town, no harbour and no people. Waves broke against
+    it, again and again.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_plaque_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: Claim it
+- narration: Yet officials had a secret worry.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_spy_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 5
+    headline: A secret worry
+- narration: So why did London care about a rock where nobody could live?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_range_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3
+    headline: Why care?
+lang_id:
+  title: 'Mengapa angkatan laut mengklaim batu kecil ini? #sejarah #geografi'
+  description: Tahun {annex_year} Inggris menurunkan orang ke batu kecil di Atlantik dengan helikopter. Cerita lengkapnya
+    ada di channel kami.
+  narration:
+  - Tahun {annex_year}, seorang pria tergantung dari helikopter di atas batu kecil ini.
+  - Angkatan Laut Inggris diperintahkan mengklaimnya. Tak ada kota, pelabuhan, atau penduduk. Ombak menghantamnya,
+    berulang kali.
+  - Namun para pejabat punya kekhawatiran rahasia.
+  - Jadi mengapa London peduli pada batu yang tak bisa dihuni?
+motion: true

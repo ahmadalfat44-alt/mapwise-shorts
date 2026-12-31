@@ -1,0 +1,93 @@
+# Short potongan L010 (Rockall). Rencana: plans/0045_rockall_storm.md
+id: 0045_rockall_storm
+derived_from: L010_rockall
+title: A storm hit his home on a rock
+youtube_title: 'A storm hit his tiny home on a rock #survival #history'
+pillar: history_maps
+music: true
+synthetic_realistic: true
+voice: af_heart
+speed: 0.91
+sources_used:
+- wikipedia
+- cited_reference
+- own_media
+- inter_font
+- natural_earth
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: nh_plan
+    value: '60'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: to begin his 60-day attempt
+    verified: '2026-12-30'
+  - key: nh_scared
+    value: I have never been so scared
+    source: cited_reference
+    url: https://www.inmarsat.com/en/news/latest-news/enterprise/2014/inmarsat-helps-sets-new-record-rockall.html
+    phrase: I have never been so scared
+    verified: '2026-12-31'
+description: He planned to stay {nh_plan} days on a bare rock in the Atlantic. Then the storm came. The full story
+  is on our channel.
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), article Rockall.'
+- 'Inmarsat news, 2014: Nick Hancock on Rockall.'
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+hashtags:
+- '#Shorts'
+- '#survival'
+- '#history'
+- '#rockall'
+scenes:
+- narration: A wall of water just hit this man's tiny pod. Then the waves start tearing his food barrels away.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_storm_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: A wall of water
+- narration: He is on a bare rock, far out in the Atlantic. There is no beach and no shelter.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_globe_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2
+    headline: Rockall
+- narration: Nick Hancock came to stay {nh_plan} days. He wrote that he had never been so scared.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_pod_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    headline: '{nh_plan} day plan'
+- narration: Can his small home survive another wall of water?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_storm_v.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 6
+    headline: Another wall?
+lang_id:
+  title: 'Badai menghantam rumahnya di atas batu #bertahanhidup #sejarah'
+  description: Ia berencana tinggal {nh_plan} hari di batu gundul di Atlantik. Lalu badai datang. Cerita lengkapnya
+    ada di channel kami.
+  narration:
+  - Dinding air menghantam kapsul kecil pria ini. Lalu ombak mulai merenggut tong makanannya.
+  - Ia berada di batu gundul, jauh di Atlantik. Tak ada pantai dan tak ada tempat berlindung.
+  - Nick Hancock datang untuk tinggal {nh_plan} hari. Ia menulis belum pernah setakut itu.
+  - Sanggupkah rumah kecilnya menahan dinding air berikutnya?
+motion: true

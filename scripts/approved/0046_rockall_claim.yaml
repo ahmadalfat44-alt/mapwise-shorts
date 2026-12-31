@@ -7,7 +7,7 @@ pillar: history_maps
 music: true
 synthetic_realistic: true
 voice: af_heart
-speed: 1.0
+speed: 0.95
 sources_used:
 - wikipedia
 - cited_reference
@@ -45,7 +45,8 @@ scenes:
       license: own
       start: 4
     headline: '{annex_year}'
-- narration: The British navy had orders to claim it. There was no town, no harbour and no people.
+- narration: The British navy had orders to claim it. There was no town, no harbour and no people. Waves broke against
+    it, again and again.
   visual:
     type: footage
     media:
@@ -80,7 +81,8 @@ lang_id:
     ada di channel kami.
   narration:
   - Tahun {annex_year}, seorang pria tergantung dari helikopter di atas batu kecil ini.
-  - Angkatan Laut Inggris diperintahkan mengklaimnya. Tak ada kota, pelabuhan, atau penduduk.
+  - Angkatan Laut Inggris diperintahkan mengklaimnya. Tak ada kota, pelabuhan, atau penduduk. Ombak menghantamnya,
+    berulang kali.
   - Namun para pejabat punya kekhawatiran rahasia.
   - Jadi mengapa London peduli pada batu yang tak bisa dihuni?
 motion: true

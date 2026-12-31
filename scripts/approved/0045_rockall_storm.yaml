@@ -7,7 +7,7 @@ pillar: history_maps
 music: true
 synthetic_realistic: true
 voice: af_heart
-speed: 1.0
+speed: 0.95
 sources_used:
 - wikipedia
 - cited_reference
@@ -52,7 +52,7 @@ scenes:
       credit: '3D reconstruction: Mapwise'
       license: own
     headline: A wall of water
-- narration: He is on a bare rock, far out in the Atlantic.
+- narration: He is on a bare rock, far out in the Atlantic. There is no beach and no shelter.
   visual:
     type: footage
     media:
@@ -87,7 +87,7 @@ lang_id:
     ada di channel kami.
   narration:
   - Dinding air menghantam kapsul kecil pria ini. Lalu ombak mulai merenggut tong makanannya.
-  - Ia berada di batu gundul, jauh di Atlantik.
+  - Ia berada di batu gundul, jauh di Atlantik. Tak ada pantai dan tak ada tempat berlindung.
   - Nick Hancock datang untuk tinggal {nh_plan} hari. Ia menulis belum pernah setakut itu.
   - Sanggupkah rumah kecilnya menahan dinding air berikutnya?
 motion: true

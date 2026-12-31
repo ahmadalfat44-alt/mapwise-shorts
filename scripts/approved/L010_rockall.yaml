@@ -1,0 +1,2519 @@
+# Video panjang L010: Rockall. Rencana: plans/L010_rockall.md (naskah disetujui Alfath 2026-12-30).
+id: L010_rockall
+format: long
+anim: true
+synthetic_realistic: true
+title: He Lived 40 Days on a Tiny Rock. Why Did Britain Want It?
+youtube_title: He Lived 40 Days on a Tiny Rock. Why Did Britain Want It?
+pillar: history_maps
+voice: af_heart
+speed: 0.98
+say:
+  Vidal: Vidahl
+sources_used:
+- natural_earth
+- own_media
+- wikipedia
+- cited_reference
+- inter_font
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: mc_year
+    value: '1985'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Tom_McClean
+    phrase: lived on the island of Rockall from 26 May to 4 July 1985
+    verified: '2026-12-30'
+  - key: mc_days
+    value: '40'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: This solo visit set a new record stay of 40 days.
+    verified: '2026-12-30'
+  - key: dist_soay
+    value: '301'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: Soay, 301.3 kilometres (162.7 nmi) east
+    verified: '2026-12-30'
+  - key: height
+    value: '17'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: Rockall rises sheer to a height of 17.15 m
+    verified: '2026-12-30'
+  - key: dist_uist
+    value: '367'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: 367 kilometres (228 mi; 198 nmi) east in Scotland's Outer Hebrides
+    verified: '2026-12-30'
+  - key: width
+    value: '25'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: Rockall is about 25 metres (80 ft) wide
+    verified: '2026-12-30'
+  - key: length
+    value: '31'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: 31 m (102 ft) long at its base
+    verified: '2026-12-30'
+  - key: hall
+    value: '1810'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: often dated 8 July 1810
+    verified: '2026-12-30'
+  - key: norge_year
+    value: '1904'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: SS Norge 1904
+    verified: '2026-12-30'
+  - key: norge_lost
+    value: '635'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: the loss of more than 635 of its 750 passengers
+    verified: '2026-12-30'
+  - key: norge_all
+    value: '750'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: the loss of more than 635 of its 750 passengers
+    verified: '2026-12-30'
+  - key: wreck
+    value: '1686'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: '1686'
+    verified: '2026-12-30'
+  - key: helen
+    value: '1824'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: Helen of Dundee, bound for Quebec, shipwrecked with fatalities
+    verified: '2026-12-30'
+  - key: annex
+    value: 18 September 1955
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: On 18 September 1955, Rockall was annexed by the British Crown.
+    verified: '2026-12-30'
+  - key: announce
+    value: 21 September
+    source: cited_reference
+    url: http://secretscotland.org.uk/index.php/Secrets/Rockall
+    phrase: announced by the Admiralty on September 21, 1955
+    verified: '2026-12-30'
+  - key: wind
+    value: '3'
+    source: cited_reference
+    url: https://www.royalmarineshistory.com/post/annexation-of-rockall
+    phrase: high winds kept the team from landing for three days
+    verified: '2026-12-30'
+  - key: debate
+    value: December 1971
+    source: cited_reference
+    url: https://api.parliament.uk/historic-hansard/commons/1971/dec/13/island-of-rockall-bill-lords
+    phrase: 13 December 1971, Second Reading
+    verified: '2026-12-30'
+  - key: debate_quote
+    value: '10'
+    source: cited_reference
+    url: https://api.parliament.uk/historic-hansard/commons/1971/dec/13/island-of-rockall-bill-lords
+    phrase: there is sizable evidence of important oil-bearing strata
+    verified: '2026-12-30'
+  - key: act
+    value: February 1972
+    source: cited_reference
+    url: https://www.legislation.gov.uk/ukpga/1972/2/enacted
+    phrase: 10th February 1972
+    verified: '2026-12-30'
+  - key: gp_year
+    value: '1997'
+    source: cited_reference
+    url: https://api.parliament.uk/historic-hansard/written-answers/1997/jul/21/law-of-the-sea-convention
+    phrase: Rockall is not a valid base point for such limits under article 121(3)
+    verified: '2026-12-30'
+  - key: gp_people
+    value: '3'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: occupied the islet for 42 days
+    verified: '2026-12-30'
+  - key: gp_days
+    value: '42'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: occupied the islet for 42 days
+    verified: '2026-12-30'
+  - key: nh_year
+    value: June 2014
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: On 5 June 2014, Hancock landed on Rockall
+    verified: '2026-12-30'
+  - key: nh_plan
+    value: '60'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: to begin his 60-day attempt
+    verified: '2026-12-30'
+  - key: nh_storm
+    value: 1 July
+    source: cited_reference
+    url: https://www.inmarsat.com/en/news/latest-news/enterprise/2014/inmarsat-helps-sets-new-record-rockall.html
+    phrase: The storm that hit on 1 July was the worst experience of my life
+    verified: '2026-12-30'
+  - key: nh_days
+    value: '45'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: he left Rockall after 45 days
+    verified: '2026-12-30'
+  - key: cc_year
+    value: '2023'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: The attempt ended after 30 days
+    verified: '2026-12-30'
+  - key: cc_days
+    value: '30'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: The attempt ended after 30 days
+    verified: '2026-12-30'
+  - key: nm
+    value: '12'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: 12 nautical miles
+    verified: '2026-12-30'
+  - key: eu_year
+    value: '2021'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: Since 2021, fishing licences issued by the UK to EU vessels have excluded access
+    verified: '2026-12-30'
+  - key: cost
+    value: 7,000,000
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Rockall
+    phrase: costing the Irish fishing industry up to €7 million per year
+    verified: '2026-12-30'
+description: 'Rockall is a tiny rock far out in the Atlantic. In 1955 Britain landed men on it by helicopter. We
+  check the records on spies, missiles, oil and fishing, and meet the people who tried to live there.
+
+  '
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), articles Rockall and Tom McClean.'
+- UK Parliament Hansard (13 December 1971; 21 July 1997) and legislation.gov.uk, Island of Rockall Act 1972.
+- Secret Scotland, Royal Marines History and Inmarsat pages on Rockall.
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+- 'Animation and the Pip mascot: original work by Mapwise.'
+hashtags:
+- '#rockall'
+- '#history'
+- '#geography'
+thumbnail:
+  file: assets/thumbnails/L010_rockall.jpg
+scenes:
+- chapter: Intro
+  narration: In 1985, Tom McClean huddled inside a plywood box on a rock in the Atlantic. Around him, open ocean
+    stretched in every direction.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_box.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1985 · ROCKALL
+      size: 48
+    - at: 4.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a box on a rock
+      size: 44
+- narration: The rock is called Rockall. It is about 301 kilometres from the nearest small Scottish island.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_globe.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.6
+      do: label
+      xy:
+      - 960
+      - 190
+      text: ROCKALL
+      size: 60
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 301 km from Soay
+      size: 44
+- narration: It is about 17 metres tall. Nobody lives there, and nothing is farmed there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: count
+      value: '17'
+      suffix: ' m'
+      sub: tall, about
+      dur: 1.4
+      pos: left
+    - at: 3.8
+      do: label
+      xy:
+      - 1400
+      - 300
+      text: no one lives here
+      size: 44
+- narration: Yet McClean stayed for 40 days, to support Britain's claim to it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_box.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 5.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 40 DAYS
+      size: 64
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: to support the British claim
+      size: 42
+- narration: His stay is only part of the story, which also has a helicopter, a brass plaque, a storm and a law
+    passed late at night.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_winch.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a helicopter
+      size: 48
+    - at: 2.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a brass plaque
+      size: 48
+    - at: 4.2
+      do: label
+      xy:
+      - 960
+      - 390
+      text: a late night law
+      size: 48
+    - at: 6.2
+      do: label
+      xy:
+      - 960
+      - 490
+      text: a storm
+      size: 48
+- narration: As we go, watch the labels. VERIFIED means we have a record. CLAIM means someone says it. UNPROVEN
+    means the proof is missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: VERIFIED = on record
+      size: 44
+      color: '#06d6a0'
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: CLAIM = someone says it
+      size: 44
+    - at: 5.6
+      do: label
+      xy:
+      - 960
+      - 390
+      text: UNPROVEN = no proof yet
+      size: 44
+      color: '#ef476f'
+- narration: At the end, you can weigh the records and judge for yourself what Britain really wanted from this rock.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 960
+      - 190
+      text: You be the judge
+      size: 56
+- narration: To do that, we have to go back to a time before anyone had tried to sleep there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_vidal.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: BACK IN TIME
+      size: 56
+    - at: 3.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: before anyone slept there
+      size: 42
+- narration: So here is the puzzle. Why would a country want a rock like this? The answer starts with a secret worry
+    about spies. It does not end there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Why this rock?
+      size: 110
+    - at: 4.6
+      do: card
+      title: It starts with spies.
+      size: 110
+      sub: It does not end there.
+    clear_card: true
+- chapter: A rock nobody wanted
+  narration: Start with the map. The nearest place where people live all year is about 367 kilometres away, on North
+    Uist.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -10.5
+      - 57.4
+      zoom: 6.5
+      dur: 4
+    steps:
+    - at: 0.5
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: Rockall
+    - at: 2.5
+      do: route
+      points:
+      - - -13.69
+        - 57.6
+      - - -7.4
+        - 57.6
+      dur: 3
+      color: accent
+      label: 367 km
+    - at: 5.5
+      do: pin
+      lonlat:
+      - -7.4
+      - 57.6
+      label: North Uist
+      color: teal
+    bright: 1.45
+- narration: At its base, Rockall is about 25 metres wide and 31 metres long. It would easily fit on a football
+    pitch.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 25 m wide
+      size: 52
+    - at: 2.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 31 m long
+      size: 52
+    - at: 5.2
+      do: label
+      xy:
+      - 960
+      - 390
+      text: smaller than a football pitch
+      size: 42
+- narration: The sides are steep and wet. Landing means jumping from a moving boat, or dropping from the sky.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_greenpeace.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: STEEP AND WET
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: by boat, or from the sky
+      size: 44
+- narration: Sailors did get there. Around 1810, a Royal Navy party led by Basil Hall landed, and was briefly cut
+    off by haze.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: AROUND 1810
+      size: 56
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Basil Hall, Royal Navy
+      size: 44
+    - at: 6.0
+      do: label
+      xy:
+      - 960
+      - 390
+      text: cut off by haze
+      size: 42
+- narration: The sea around it is dangerous. In 1904, the liner Norge struck a nearby reef in fog. More than 635
+    of its 750 passengers were lost.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_norge.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1904 · THE LINER NORGE
+      size: 48
+    - at: 5.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 635 of 750 passengers lost
+      size: 44
+      color: '#ef476f'
+- narration: There is an older story too. In 1686, a ship ran aground near the rock. Some of the crew reached St
+    Kilda in a small boat.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -10
+      - 57.6
+      zoom: 7.0
+      dur: 4
+    steps:
+    - at: 0.4
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: '1686'
+    - at: 2.6
+      do: route
+      points:
+      - - -13.69
+        - 57.6
+      - - -8.58
+        - 57.81
+      dur: 4
+      color: teal
+      label: by small boat
+    - at: 6.4
+      do: pin
+      lonlat:
+      - -8.58
+      - 57.81
+      label: St Kilda
+    bright: 1.45
+- narration: In 1824, the ship Helen of Dundee was wrecked here, with loss of life. The reef nearby still carries
+    the name Helen.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_wind.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1824 · HELEN OF DUNDEE
+      size: 48
+    - at: 4.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Helen's Reef
+      size: 52
+- narration: James Fisher, a naturalist, later described it as the most isolated small rock in the oceans of the
+    world.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"the most isolated small rock"'
+      size: 68
+      sub: James Fisher, naturalist
+    clear_card: true
+- narration: A later visitor, Nick Hancock, remembered watching gannets dive and minke whales surface around it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: gannets and minke whales
+      size: 50
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: remembered by Nick Hancock
+      size: 42
+- narration: So this was a place to avoid. Then, in 1955, the British government suddenly wanted it, and wanted
+    it fast.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_wind.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: A place to avoid
+      size: 96
+    - at: 3.8
+      do: card
+      title: '1955'
+      size: 150
+      sub: Suddenly, London wants it.
+    clear_card: true
+- chapter: Missiles and spies
+  narration: Britain planned a missile range on the island of South Uist. The missiles would fly out over the Atlantic.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -11
+      - 57.6
+      zoom: 5.5
+      dur: 4
+    steps:
+    - at: 0.4
+      do: pin
+      lonlat:
+      - -7.38
+      - 57.25
+      label: South Uist
+    - at: 2.2
+      do: route
+      points:
+      - - -7.38
+        - 57.25
+      - - -12
+        - 58.4
+      - - -18
+        - 58.5
+      dur: 4
+      color: red
+      label: missile test line
+    - at: 6.0
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: Rockall
+    bright: 1.45
+- narration: The weapon was an American-made missile called Corporal. It was Britain's first guided nuclear weapon.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_range.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '"CORPORAL"'
+      size: 60
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: first British guided nuclear weapon
+      size: 40
+- narration: This was the early age of guided missiles. Britain needed empty sea, long distances, and privacy to
+    test them. Remember that list, because it matters later.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -10
+      - 57
+      zoom: 4.2
+      dur: 4
+    steps:
+    - at: 0.4
+      do: label
+      lonlat:
+      - -16
+      - 58
+      text: empty sea
+      dy: 0
+      size: 42
+    - at: 1.6
+      do: route
+      points:
+      - - -7.38
+        - 57.25
+      - - -19
+        - 58.6
+      dur: 4
+      color: red
+    - at: 4.4
+      do: label
+      lonlat:
+      - -13
+      - 56.2
+      text: long distances
+      dy: 0
+      size: 42
+    - at: 6.4
+      do: label
+      lonlat:
+      - -7.4
+      - 56.4
+      text: privacy
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: A test is full of information. A watcher could learn how a missile climbs, where it turns, and how
+    far it goes.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_range.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: What a watcher learns
+      size: 76
+      sub: how it climbs · where it turns · how far it goes
+    clear_card: true
+- narration: Officials worried about a strange possibility. What if a foreign agent set up on Rockall and watched
+    the tests?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: A FEAR, NOT AN EVENT
+      size: 50
+      color: '#ef476f'
+    - at: 4.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: what if a foreign agent watched?
+      size: 42
+- narration: Records later released speak of guarding against "hostile agents" on the island. In those years, that
+    mainly meant the Soviet Union.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"hostile agents"'
+      size: 100
+      sub: records released later
+      kicker: VERIFIED
+    clear_card: true
+- narration: Be careful here. The worry is documented. We found no source showing that any Soviet team ever planned
+    to go.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'WORRY: VERIFIED'
+      size: 48
+      color: '#06d6a0'
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'SOVIET PLAN: NOT FOUND'
+      size: 48
+      color: '#ef476f'
+- narration: Quick guess. How do you stop a spy from using an empty rock? Send guards, send a protest, or make the
+    rock officially yours?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.2
+      do: card
+      title: QUICK GUESS
+      size: 96
+    - at: 3.0
+      do: card
+      title: Guards? Protest? Claim it?
+      size: 76
+    clear_card: true
+- narration: London chose the last answer. An order in the Queen's name was on its way to a navy ship. It told the
+    crew exactly what to do.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -6
+      - 55
+      zoom: 4.0
+      dur: 5
+    steps:
+    - at: 0.4
+      do: pin
+      lonlat:
+      - -0.12
+      - 51.5
+      label: London
+    - at: 1.8
+      do: route
+      points:
+      - - -0.12
+        - 51.5
+      - - -6
+        - 55
+      - - -13.69
+        - 57.6
+      dur: 4
+      color: accent
+      label: the order
+    - at: 6.0
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: Rockall
+    bright: 1.45
+- narration: That order would turn a fear on paper into an action that was very real. But could the ship even get
+    a man onto that rock?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_vidal.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Fear becomes action
+      size: 86
+    - at: 5.0
+      do: label
+      xy:
+      - 960
+      - 190
+      text: Can a man get onto that rock?
+      size: 46
+    clear_card: true
+- chapter: The landing
+  narration: The ship for the job was the Vidal, from the Royal Navy. Its task read like something from another
+    century.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_vidal.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: HMS VIDAL
+      size: 60
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a navy survey ship
+      size: 42
+- narration: '"On arrival at Rockall you will effect a landing and hoist the Union flag on whatever spot appears
+    most suitable or practicable."'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_vidal.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"hoist the Union flag"'
+      size: 80
+      sub: '"on whatever spot appears most suitable or practicable"'
+      kicker: THE QUEEN'S ORDER
+    clear_card: true
+- narration: The ship arrived, but high winds would not let anyone near. The men waited for 3 days.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_wind.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: HIGH WINDS
+      size: 56
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 3 days of waiting
+      size: 48
+- narration: On 18 September 1955, a helicopter lowered men onto the rock on a cable.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_winch.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 18 SEPTEMBER 1955
+      size: 52
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: by cable, onto the rock
+      size: 42
+- narration: There was nowhere to park a helicopter. It had to hover while each man went down the cable to a narrow
+    ledge.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_winch.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: nowhere to land
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a narrow ledge
+      size: 44
+- narration: The landing party had a navy officer named Desmond Scott, Royal Marines Brian Peel and A. Fraser, and
+    the naturalist James Fisher.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_plaque.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Scott · Peel · Fraser · Fisher
+      size: 72
+      sub: officer · marines · naturalist
+    clear_card: true
+- narration: They cemented a brass plaque to a ledge and raised the flag. Fisher also collected pieces of rock.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_plaque.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: plaque and flag
+      size: 52
+    - at: 4.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: and rock samples
+      size: 44
+- narration: The Admiralty announced it on 21 September. Britain had just grown by a small rock.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_globe.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: 21 September 1955
+      size: 86
+      sub: Britain grows by a small rock
+    clear_card: true
+- narration: The plaque spoke of the authority of Queen Elizabeth II, and recorded that a landing had been made
+    from the ship Vidal.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_plaque.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '"HMS VIDAL"'
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: in the name of the Queen
+      size: 42
+- narration: Under the flag, nothing changed. No town appeared, and the waves did not care whose name was on the
+    brass.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_boats.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no town, no people
+      size: 50
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: the waves did not care
+      size: 44
+- narration: Keep that in mind. A flag and a plaque are easy to leave behind. But does that really make a rock yours?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Is it really yours?
+      size: 92
+    clear_card: true
+- chapter: A law at night
+  narration: Jump forward to December 1971. Late in the day, the House of Commons took up a very short bill about
+    Rockall.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_claims.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: DECEMBER 1971
+      size: 60
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: House of Commons
+      size: 44
+- narration: Even a government backbencher complained that ministers were "springing a major new policy on us" late
+    at night.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_box.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"a major new policy"'
+      size: 82
+      sub: a government backbencher, late at night
+    clear_card: true
+- narration: 'A member asked the obvious question: "why now?" The minister answered, "I ask him, why not?"'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_box.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"why now?"'
+      size: 130
+    - at: 4.2
+      do: card
+      title: '"why not?"'
+      size: 130
+      sub: the minister
+    clear_card: true
+- narration: The government said the bill was purely a domestic measure, to bring the island under British law.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -8
+      - 56.8
+      zoom: 4.5
+      dur: 4
+    steps:
+    - at: 0.4
+      do: fill
+      select:
+        iso3: GBR
+      color: accent
+    - at: 3.0
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: Rockall
+    - at: 5.0
+      do: label
+      lonlat:
+      - -11
+      - 55.6
+      text: under British law
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: The Island of Rockall Act passed in February 1972. It made the rock part of Scotland, inside the county
+    of Inverness.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -10
+      - 57.5
+      zoom: 6.0
+      dur: 4
+    steps:
+    - at: 0.4
+      do: fill
+      select:
+        iso3: GBR
+      color: blue
+    - at: 2.0
+      do: route
+      points:
+      - - -6.2
+        - 57.5
+      - - -13.69
+        - 57.6
+      dur: 2.5
+      color: accent
+    - at: 4.5
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: part of Scotland
+    - at: 6.0
+      do: label
+      lonlat:
+      - -6
+      - 61.2
+      text: February 1972
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: Why bother now? A clue sits in the same debate. A member spoke of "sizable evidence of important oil-bearing
+    strata".
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_boats.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"oil-bearing strata"'
+      size: 84
+      sub: said in the same debate
+    clear_card: true
+- narration: He asked whether owning the rock would give Britain the sole right to the riches of the seabed around
+    it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_boats.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the seabed around it
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: sole right to its riches?
+      size: 44
+- narration: 'Here is the claim you will hear: the rock was never the point. The real prize was what lies under
+    the sea.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3
+    proj: europe_laea
+    steps:
+    - at: 0.2
+      do: card
+      title: CLAIM
+      size: 170
+    - at: 3.6
+      do: card
+      title: The prize is under the sea
+      size: 72
+    clear_card: true
+- narration: For 1971, oil was openly on people's minds. For 1955, the evidence we found points to missiles and
+    spies, not oil.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_claims.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '1971: oil openly discussed'
+      size: 48
+    - at: 4.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: '1955: missiles and spies'
+      size: 48
+      color: '#06d6a0'
+- narration: That gap matters. A later reason can be real without being the first reason. Keep them apart as we
+    go.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a later reason
+      size: 52
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: is not the first reason
+      size: 52
+- narration: While politicians argued, a few people tried something harder. They went to live there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_greenpeace.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: PEOPLE TRY TO LIVE THERE
+      size: 48
+- chapter: Living on a rock
+  narration: Back to Tom McClean, a former paratrooper and special forces soldier. He landed in May 1985 and stayed
+    until July.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_box.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: TOM McCLEAN
+      size: 56
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: former paratrooper and special forces
+      size: 40
+- narration: 'His home was a plywood box. His job was simple and strange: just be there, and show that Britain''s
+    claim was serious.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_box.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a plywood box
+      size: 50
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: show the claim is serious
+      size: 44
+- narration: There is no beach and no shelter on the rock. Whatever you bring needs to be tied down, or the sea
+    takes it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_pod.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no beach, no shelter
+      size: 48
+    - at: 3.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: tie it down, or lose it
+      size: 44
+- narration: Then in 1997, 3 Greenpeace campaigners moved in for 42 days. They wanted to stop the search for oil.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_greenpeace.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1997 · GREENPEACE
+      size: 52
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 3 campaigners, 42 days
+      size: 46
+- narration: They called the rock Waveland and announced a joke new state. Their plaque said, "Leave the oil beneath
+    the waves."
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_greenpeace.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: '"Waveland"'
+      size: 130
+    - at: 4.6
+      do: card
+      title: '"Leave the oil beneath the waves."'
+      size: 60
+    clear_card: true
+- narration: In June 2014, Nick Hancock arrived with a survival pod. He planned to stay for 60 days.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_pod.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: JUNE 2014 · NICK HANCOCK
+      size: 48
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'plan: 60 days'
+      size: 46
+- narration: On 1 July, a storm hit. He wrote that a wave struck the pod high above the sea and moved it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_storm.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1 JULY · THE STORM
+      size: 56
+      color: '#ef476f'
+- narration: Barrels of kit and food were torn away. "I have never been so scared," he said.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_storm.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3
+    proj: europe_laea
+    steps:
+    - at: 3.2
+      do: card
+      title: '"I have never been so scared"'
+      size: 72
+      sub: Nick Hancock
+    clear_card: true
+- narration: He stayed anyway, then cut the trip short at 45 days. It still beat the earlier records.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_pod.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 45 days
+      size: 64
+    - at: 3.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: earlier records beaten
+      size: 44
+- narration: In 2023, a teacher named Chris Cameron aimed for 60 days. Bad weather ended it after 30, with a Coastguard
+    rescue.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_storm.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 2023 · CHRIS CAMERON
+      size: 52
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: plan 60, rescued after 30
+      size: 44
+- narration: Yet the rock's biggest defeat did not come from a storm. It came from a few lines of law.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Not a storm.
+      size: 110
+    - at: 3.6
+      do: card
+      title: A few lines of law.
+      size: 96
+    clear_card: true
+- chapter: The law that shrank it
+  narration: Now the biggest surprise. Countries can claim the fish in a very wide zone, far out from their coasts.
+    That changes what a tiny dot on a map can be worth.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -13
+      - 57.6
+      zoom: 2.5
+      dur: 4
+    steps:
+    - at: 0.4
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: Rockall
+    - at: 2.0
+      do: label
+      lonlat:
+      - -18
+      - 54.8
+      text: whose fish?
+      dy: 0
+      size: 42
+    - at: 4.5
+      do: label
+      lonlat:
+      - -9
+      - 59.6
+      text: a very wide zone
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: Close to shore, a country controls a narrow belt of sea. Much farther out, it can claim special rights
+    to resources.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -8
+      - 56.6
+      zoom: 5.0
+      dur: 4
+    steps:
+    - at: 0.4
+      do: outline
+      select:
+        iso3: GBR
+      color: teal
+    - at: 2.0
+      do: label
+      lonlat:
+      - -6.5
+      - 56.2
+      text: narrow belt of sea
+      dy: 0
+      size: 42
+    - at: 5.5
+      do: label
+      lonlat:
+      - -14.5
+      - 55.5
+      text: 'far out: resources'
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: Quick quiz. Can a bare rock give a country that huge circle of sea? Yes or no?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_boats.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.2
+      do: card
+      title: QUICK QUIZ
+      size: 96
+    - at: 3.2
+      do: card
+      title: 'A bare rock: yes or no?'
+      size: 76
+    clear_card: true
+- narration: The United Nations sea treaty says no. Rocks that cannot support people or their own economy do not
+    get that wide zone.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: 'NO'
+      size: 200
+    - at: 3.4
+      do: card
+      title: Rocks that cannot support people
+      size: 58
+      sub: UN sea treaty
+    clear_card: true
+- narration: In 1997, Britain joined the treaty. A government answer to Parliament said Rockall was "not a valid
+    base point" for those fishing limits. Those words came from the British side itself.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -11
+      - 57.6
+      zoom: 6.0
+      dur: 4
+    steps:
+    - at: 0.4
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: Rockall
+    - at: 2.5
+      do: label
+      lonlat:
+      - -13.69
+      - 57.6
+      text: '"not a valid base point"'
+      dy: 80
+      size: 42
+    - at: 6.0
+      do: label
+      lonlat:
+      - -13.69
+      - 57.6
+      text: '1997'
+      dy: 170
+      size: 42
+    bright: 1.45
+- narration: Read that again. After decades of flags and laws, the decisive question was simple. Can anyone really
+    live there?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_pod.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 3.0
+      do: card
+      title: Can anyone live there?
+      size: 76
+    clear_card: true
+- narration: So Britain redrew its limits from the islands of St Kilda instead. The rock stayed British, but the
+    great circle shrank.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -11
+      - 57.7
+      zoom: 6.5
+      dur: 4
+    steps:
+    - at: 0.4
+      do: pin
+      lonlat:
+      - -13.69
+      - 57.6
+      label: still British
+      color: red
+    - at: 2.0
+      do: route
+      points:
+      - - -13.69
+        - 57.6
+      - - -8.58
+        - 57.81
+      dur: 2.5
+      color: teal
+    - at: 4.6
+      do: pin
+      lonlat:
+      - -8.58
+      - 57.81
+      label: 'new base: St Kilda'
+    - at: 6.5
+      do: label
+      lonlat:
+      - -11
+      - 59.5
+      text: the zone shrinks
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: Britain still claims a ring of 12 sea miles around Rockall itself.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_globe.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.0
+    proj: europe_laea
+    steps:
+    - at: 0.4
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 12 sea miles
+      size: 60
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: around Rockall itself
+      size: 44
+- narration: And that ring still causes trouble. Since 2021, European Union boats have been shut out of it, including
+    boats from Ireland.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_boats.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: SINCE 2021
+      size: 56
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: EU boats shut out
+      size: 46
+      color: '#ef476f'
+- narration: Ireland has put the cost to its fishing fleet at up to 7,000,000 euros a year. The rock is tiny, but
+    the water around it is not.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -10
+      - 55.5
+      zoom: 5.0
+      dur: 4
+    steps:
+    - at: 0.4
+      do: fill
+      select:
+        iso3: IRL
+      color: green
+    - at: 2.5
+      do: label
+      lonlat:
+      - -8.0
+      - 53.2
+      text: IRELAND
+      dy: 0
+      size: 42
+    - at: 3.2
+      do: count
+      value: 7,000,000
+      prefix: €
+      sub: a year, at most
+      dur: 1.6
+      pos: right
+      size: 100
+    bright: 1.45
+- narration: So the circle shrank, yet the quarrel did not end. Who, in the end, gets a say here?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_claims.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Who gets a say?
+      size: 100
+    clear_card: true
+- chapter: So whose is it?
+  narration: Look around the map. Britain says the rock is part of Scotland.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_claims.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'BRITAIN: part of Scotland'
+      size: 50
+- narration: Ireland has not accepted that. But it has never claimed the rock for itself either. So Britain and
+    Ireland look at the same water and see it differently.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -9
+      - 55
+      zoom: 4.5
+      dur: 4
+    steps:
+    - at: 0.3
+      do: fill
+      select:
+        iso3: IRL
+      color: green
+    - at: 1.2
+      do: label
+      lonlat:
+      - -8.0
+      - 53.2
+      text: IRELAND
+      dy: 0
+      size: 42
+    - at: 3.0
+      do: label
+      lonlat:
+      - -11
+      - 56.4
+      text: does not accept the claim
+      dy: 0
+      size: 42
+    - at: 5.4
+      do: label
+      lonlat:
+      - -11
+      - 50.4
+      text: and does not claim the rock
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: Ireland, Iceland and Denmark, acting for the Faroe Islands, have their own claims to parts of the seabed
+    in the wider area.
+  visual:
+    type: anim
+    proj: europe_laea
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -13
+      - 60
+      zoom: 3.0
+      dur: 4
+    steps:
+    - at: 0.4
+      do: fill
+      select:
+        iso3: IRL
+      color: green
+    - at: 1.6
+      do: fill
+      select:
+        iso3: ISL
+      color: teal
+    - at: 3.2
+      do: pin
+      lonlat:
+      - -6.9
+      - 62.0
+      label: Faroe Islands (Denmark)
+      color: purple
+    - at: 5.5
+      do: label
+      lonlat:
+      - -15.5
+      - 58.5
+      text: seabed claims
+      dy: 0
+      size: 42
+    bright: 1.45
+- narration: Notice the difference. A small argument is about the rock. A bigger argument is about the water and
+    seabed around it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the rock
+      size: 56
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: or the sea and seabed around it?
+      size: 46
+- narration: 'So what can we fairly say? VERIFIED: in 1955, fear of spies near a missile test pushed Britain to
+    claim the rock.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_range.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Fear of spies, 1955
+      size: 86
+      kicker: VERIFIED
+    clear_card: true
+- narration: What about the spy? Our sources do not record any spy ever being found there. The fear was enough to
+    move a navy ship.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no spy on record
+      size: 48
+    - at: 4.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: fear alone moved a navy ship
+      size: 42
+- narration: 'CLAIM: it is really about oil and fish. Later debates and protests show those riches mattered a lot.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_boats.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Oil and fish
+      size: 96
+      kicker: CLAIM
+    clear_card: true
+- narration: 'UNPROVEN: that oil was the hidden reason in 1955. We found no document that says so.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_claims.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Oil as the 1955 motive
+      size: 76
+      sub: we found no document
+      kicker: UNPROVEN
+    clear_card: true
+- narration: And the man in the box? Tom McClean left after 40 days, alive, and his stay is still remembered in
+    the story of this rock.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_rock.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'TOM McCLEAN: 40 days, alive'
+      size: 48
+- narration: The rock is still empty. The waves still break over it, and the arguments go on.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 3.5
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the arguments go on
+      size: 48
+- narration: Next, watch our story about the US Navy's secretive trip to Antarctica. Subscribe to Mapwise.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L010_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: 'NEXT: Antarctica'
+      size: 92
+      sub: Subscribe to Mapwise
+      kicker: US Navy expedition
+    clear_card: true
+lang_id:
+  title: Ia tinggal 40 hari di batu kecil. Mengapa Inggris menginginkannya?
+  description: 'Rockall adalah batu kecil jauh di Atlantik. Tahun 1955 Inggris menurunkan orang ke atasnya dengan
+    helikopter. Kami cek catatan soal mata-mata, rudal, minyak, dan ikan.
+
+    '
+  narration:
+  - Tahun 1985, Tom McClean meringkuk di dalam kotak tripleks di atas batu di Atlantik. Di segala arah hanya ada
+    laut lepas.
+  - Batu itu bernama Rockall. Jaraknya sekitar 301 kilometer dari pulau kecil Skotlandia terdekat.
+  - Tingginya sekitar 17 meter. Tak ada yang menetap di sana, dan tak ada yang bertani di sana.
+  - Namun McClean bertahan 40 hari, untuk menguatkan klaim Inggris atas batu itu.
+  - Kisahnya hanya sebagian cerita. Ada helikopter, plakat kuningan, undang-undang yang dibahas larut malam, dan
+    badai.
+  - Perhatikan labelnya. TERBUKTI berarti ada catatan. KLAIM berarti ada yang menyatakannya. BELUM TERBUKTI berarti
+    buktinya belum ada.
+  - Di akhir, Anda bisa menimbang catatannya dan menilai sendiri apa yang sebenarnya diinginkan Inggris.
+  - Untuk itu, kita harus mundur ke masa sebelum ada orang yang mencoba tidur di sana.
+  - Inilah teka-tekinya. Mengapa sebuah negara menginginkan batu seperti ini? Jawabannya berawal dari kekhawatiran
+    rahasia soal mata-mata. Tapi tidak berhenti di situ.
+  - Mulai dari peta. Tempat berpenghuni tetap terdekat berjarak sekitar 367 kilometer, di North Uist.
+  - Di dasarnya, lebar Rockall sekitar 25 meter dan panjang 31 meter. Ia muat di lapangan sepak bola.
+  - Sisinya curam dan basah. Untuk mendarat, orang harus melompat dari perahu yang bergoyang atau turun dari udara.
+  - Pelaut pernah sampai ke sana. Sekitar 1810, regu Angkatan Laut pimpinan Basil Hall mendarat, lalu sempat terputus
+    dari kapalnya karena kabut.
+  - Laut di sekitarnya berbahaya. Tahun 1904, kapal penumpang Norge menabrak karang di dekatnya saat berkabut. Lebih
+    dari 635 dari 750 penumpangnya hilang.
+  - Ada cerita yang lebih tua. Tahun 1686, sebuah kapal kandas di dekat batu ini. Sebagian awaknya mencapai St Kilda
+    dengan perahu kecil.
+  - Tahun 1824, kapal Helen of Dundee karam di sini dan menelan korban. Karang di dekatnya masih memakai nama Helen.
+  - James Fisher, seorang naturalis, kemudian menyebutnya batu kecil paling terpencil di samudra dunia.
+  - Seorang pengunjung kemudian, Nick Hancock, mengenang burung gannet menyelam dan paus minke muncul di sekitarnya.
+  - Jadi tempat ini sebaiknya dihindari. Lalu, tahun 1955, pemerintah Inggris tiba-tiba menginginkannya, dan secepatnya.
+  - Inggris merencanakan lapangan uji rudal di pulau South Uist. Rudalnya akan terbang ke arah Atlantik.
+  - Senjatanya rudal buatan Amerika bernama Corporal. Itu senjata nuklir kendali pertama milik Inggris.
+  - Ini masa awal rudal kendali. Inggris butuh laut kosong, jarak jauh, dan kerahasiaan untuk mengujinya. Ingat
+    daftar itu, karena nanti penting.
+  - Uji coba penuh informasi. Pengintai bisa tahu cara rudal naik, di mana ia berbelok, dan seberapa jauh terbangnya.
+  - Para pejabat mencemaskan kemungkinan aneh. Bagaimana kalau agen asing menetap di Rockall dan mengintai uji coba?
+  - Arsip yang kemudian dibuka menyebut perlunya mencegah "hostile agents" di pulau itu. Saat itu, maksudnya terutama
+    Uni Soviet.
+  - Hati-hati di sini. Kekhawatirannya tercatat. Kami tidak menemukan sumber bahwa regu Soviet pernah berencana
+    ke sana.
+  - Tebak cepat. Bagaimana mencegah mata-mata memakai batu kosong? Kirim penjaga, kirim protes, atau resmikan batu
+    itu jadi milik sendiri?
+  - London memilih jawaban terakhir. Perintah atas nama Ratu sedang menuju sebuah kapal angkatan laut. Perintah
+    itu memberi tahu awak kapal persis apa yang harus dilakukan.
+  - Perintah itu mengubah ketakutan di atas kertas menjadi tindakan nyata. Tetapi bisakah kapal itu menaruh orang
+    di atas batu tersebut?
+  - Kapalnya HMS Vidal. Tugasnya terdengar seperti dari abad yang lain.
+  - '"Setibanya di Rockall, lakukan pendaratan dan kibarkan bendera Union di titik yang paling cocok."'
+  - Kapal tiba, tetapi angin kencang menghalangi siapa pun mendekat. Mereka menunggu 3 hari.
+  - Pada 18 September 1955, helikopter menurunkan orang ke atas batu dengan kabel.
+  - Tak ada tempat untuk mendaratkan helikopter. Ia harus melayang sementara tiap orang turun dengan kabel ke tonjolan
+    sempit.
+  - 'Mereka: perwira Desmond Scott, anggota marinir Brian Peel dan A. A. Fraser, serta naturalis James Fisher.'
+  - Mereka menyemen plakat kuningan pada tonjolan batu dan mengibarkan bendera. Fisher juga mengambil contoh batu.
+  - Angkatan Laut mengumumkannya pada 21 September. Wilayah Inggris baru saja bertambah sebongkah batu.
+  - Plakat itu menyebut wewenang Ratu Elizabeth II, dan mencatat pendaratan dari HMS Vidal.
+  - Di bawah bendera itu tak ada yang berubah. Tak ada kota, dan ombak tak peduli nama siapa di kuningan.
+  - Ingat itu. Bendera dan plakat gampang ditinggalkan. Tetapi apakah itu benar-benar membuat batu itu milik Anda?
+  - Lompat ke Desember 1971. Larut hari, parlemen Inggris membahas rancangan undang-undang yang sangat pendek soal
+    Rockall.
+  - Bahkan anggota partai pemerintah sendiri memprotes kebijakan besar yang dimunculkan mendadak di tengah malam.
+  - Seorang anggota bertanya, mengapa sekarang? Menteri balik bertanya, mengapa tidak?
+  - Pemerintah menyatakan itu murni aturan dalam negeri, agar pulau tersebut berada di bawah hukum Inggris.
+  - Undang-Undang Pulau Rockall disahkan Februari 1972. Batu itu menjadi bagian Skotlandia, dalam county Inverness.
+  - Mengapa sekarang? Petunjuknya ada di debat yang sama. Seorang anggota menyebut bukti kuat lapisan batuan yang
+    mengandung minyak.
+  - Ia bertanya apakah memiliki batu itu memberi Inggris hak tunggal atas kekayaan dasar laut di sekitarnya.
+  - 'Inilah klaim yang sering terdengar: batunya bukan tujuan. Hadiah sebenarnya ada di bawah laut.'
+  - Pada 1971, minyak terang-terangan dibicarakan. Untuk 1955, bukti yang kami temukan menunjuk rudal dan mata-mata,
+    bukan minyak.
+  - Perbedaan itu penting. Alasan yang muncul belakangan bisa nyata tanpa menjadi alasan awal. Pisahkan keduanya.
+  - Selagi politisi berdebat, beberapa orang mencoba hal yang lebih berat. Mereka tinggal di sana.
+  - Kembali ke Tom McClean, mantan pasukan terjun dan pasukan khusus. Ia mendarat Mei 1985 dan bertahan sampai Juli.
+  - 'Rumahnya kotak tripleks. Tugasnya sederhana dan aneh: berada di sana, dan menunjukkan klaim Inggris itu serius.'
+  - Di batu itu tak ada pantai atau tempat berlindung. Semua bawaan harus diikat, atau direbut laut.
+  - Lalu tahun 1997, 3 aktivis Greenpeace menempati batu itu 42 hari. Mereka ingin menghentikan pencarian minyak.
+  - Mereka menamainya Waveland dan mengumumkan negara baru sebagai lelucon. Plakatnya berbunyi agar minyak dibiarkan
+    di bawah ombak.
+  - Juni 2014, Nick Hancock datang membawa kapsul bertahan hidup. Rencananya tinggal 60 hari.
+  - Pada 1 Juli, badai datang. Ia menulis bahwa ombak menghantam kapsul tinggi di atas laut dan menggesernya.
+  - Tong berisi perlengkapan dan makanan terenggut. Ia berkata belum pernah setakut itu.
+  - Ia tetap bertahan, lalu memangkas perjalanannya di hari ke-45. Rekor sebelumnya tetap terlampaui.
+  - Tahun 2023, guru bernama Chris Cameron menargetkan 60 hari. Cuaca buruk mengakhirinya pada hari ke-30, dengan
+    penyelamatan penjaga pantai.
+  - Namun kekalahan terbesar batu ini bukan dari badai. Kekalahannya datang dari beberapa baris hukum.
+  - Sekarang kejutan terbesarnya. Negara bisa mengklaim ikan di zona yang sangat luas, jauh dari pantainya. Itu
+    mengubah nilai sebuah titik kecil di peta.
+  - Dekat pantai, negara menguasai sabuk laut yang sempit. Jauh di luar, ia bisa mengklaim hak khusus atas sumber
+    daya.
+  - Kuis cepat. Bisakah sebongkah batu gundul memberi negara lingkaran laut seluas itu? Ya atau tidak?
+  - Perjanjian laut PBB menjawab tidak. Batu yang tak bisa menopang manusia atau ekonomi sendiri tidak mendapat
+    zona seluas itu.
+  - Tahun 1997, Inggris bergabung. Jawaban pemerintah kepada parlemen menyatakan bahwa Rockall bukan titik dasar
+    yang sah untuk batas perikanan itu. Kata-kata itu datang dari pihak Inggris sendiri.
+  - Coba cermati lagi. Setelah puluhan tahun bendera dan undang-undang, penentunya sederhana. Bisakah orang hidup
+    di sana?
+  - Jadi Inggris menggambar ulang batasnya dari kepulauan St Kilda. Batunya tetap Inggris, tetapi lingkaran besarnya
+    menyusut.
+  - Inggris tetap mengklaim cincin 12 mil laut di sekeliling Rockall.
+  - Dan cincin itu masih menimbulkan masalah. Sejak 2021, kapal Uni Eropa dilarang masuk, termasuk kapal Irlandia.
+  - Irlandia memperkirakan kerugian armada ikannya mencapai 7 juta euro per tahun. Batunya kecil, tetapi perairan
+    di sekitarnya tidak.
+  - Jadi lingkarannya menyusut, tetapi pertengkarannya belum selesai. Siapa yang akhirnya berhak bicara di sini?
+  - Lihat petanya. Inggris menyatakan batu itu bagian Skotlandia.
+  - Irlandia tidak mengakuinya. Tetapi Irlandia juga tidak pernah mengklaim batu itu. Jadi Inggris dan Irlandia
+    melihat perairan yang sama dengan cara berbeda.
+  - Irlandia, Islandia, dan Denmark mewakili Kepulauan Faroe punya klaim sendiri atas bagian dasar laut di kawasan
+    yang lebih luas.
+  - Perhatikan bedanya. Perdebatan kecil soal batunya. Perdebatan yang lebih besar soal air dan dasar laut di sekitarnya.
+  - 'Jadi apa yang wajar disimpulkan? TERBUKTI: tahun 1955, kekhawatiran mata-mata dekat uji rudal mendorong Inggris
+    mengklaim batu itu.'
+  - Bagaimana dengan mata-matanya? Sumber kami tidak mencatat ada yang pernah ditemukan. Ketakutan saja cukup menggerakkan
+    kapal Angkatan Laut.
+  - 'KLAIM: ini sebenarnya soal minyak dan ikan. Debat dan protes belakangan menunjukkan kekayaan itu memang penting.'
+  - 'BELUM TERBUKTI: bahwa minyak adalah alasan tersembunyi pada 1955. Kami tidak menemukan dokumen yang menyatakan
+    itu.'
+  - Dan pria di dalam kotak? Tom McClean pulang setelah 40 hari dengan selamat, dan kisahnya masih melekat pada
+    batu ini.
+  - Rockall masih kosong. Ombak masih menghantamnya, dan perdebatan terus berjalan.
+  - Berikutnya, tonton cerita kami tentang ekspedisi Angkatan Laut AS ke Antarktika. Subscribe Mapwise.

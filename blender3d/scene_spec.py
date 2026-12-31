@@ -15,7 +15,7 @@ TEMPLATES = {
     "engine": {"x", "y", "z", "tx", "ty", "tz"},
 }
 MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter", "joyita",
-                "glomar", "moonpool", "claw", "wreck", "subs"}, "arctic": {"camp"}, "engine": {"leak", "bridge"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
+                "glomar", "moonpool", "claw", "wreck", "subs", "rockall"}, "arctic": {"camp"}, "engine": {"leak", "bridge"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
 
@@ -89,6 +89,14 @@ def validate(s: dict) -> dict:
                         err.append(f"items[{i}]: tracks butuh from dan to [x, y]")
                 elif len(it.get("at", [])) != 2:
                     err.append(f"items[{i}]: butuh at [x, y]")
+        if s.get("scene") == "rockall":
+            kinds = {"box", "pod", "barrels", "plaque", "flag", "person", "spy", "helicopter", "dinghy", "vessel", "reef"}
+            need = {"helicopter": ("from", "to"), "dinghy": ("from",), "vessel": ("from",), "reef": ("at",)}
+            for i, it in enumerate(s.get("items", [])):
+                if it.get("kind") not in kinds:
+                    err.append(f"items[{i}]: kind harus salah satu dari {sorted(kinds)}")
+                elif not all(k in it for k in need.get(it["kind"], ())):
+                    err.append(f"items[{i}]: {it['kind']} butuh {need[it['kind']]}")
         if s["markers"]:
             err.append(f"{tpl}: markers tidak didukung, adegannya bukan lokasi terukur")
     else:

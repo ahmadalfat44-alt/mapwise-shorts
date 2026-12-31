@@ -1,8 +1,8 @@
 # Rencana produksi L010_rockall
-Status: REVIEW
-Izin tayang: BELUM
+Status: SIAP PRODUKSI   <!-- disetujui Alfath 2026-12-30 13:54 WIB lewat kartu keputusan -->
+Izin tayang: 2026-12-31
 Siklus: 2026-12-30
-Riwayat: IDEA 2026-12-30, RESEARCH 2026-12-30, SCRIPT READY 2026-12-30, REVIEW 2026-12-30 (WIB)
+Riwayat: IDEA 2026-12-30, RESEARCH 2026-12-30, SCRIPT READY 2026-12-30, REVIEW 2026-12-30, SIAP PRODUKSI 2026-12-30 13:54 WIB, PRODUCTION 2026-12-31
 
 Video panjang 10-12 menit (8 bab, 16 adegan Blender berbeda). Pilar: history_maps (bukan misteri, supaya beda dari L007).
 
@@ -145,9 +145,9 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 **14.** Blender `L010_norge` (template sea, drifter): kapal penumpang umum di kabut, karang di bawah permukaan. Label: 3D RECONSTRUCTION, generic ship
 
-> EN: The sea around it is dangerous. In 1904, the liner Norge struck a nearby reef in fog. More than 635 of about 750 people died.
+> EN: The sea around it is dangerous. In 1904, the liner Norge struck a nearby reef in fog. More than 635 of its 750 passengers were lost.
 >
-> ID: Laut di sekitarnya berbahaya. Tahun 1904, kapal penumpang Norge menabrak karang di dekatnya saat berkabut. Lebih dari 635 dari sekitar 750 orang meninggal.
+> ID: Laut di sekitarnya berbahaya. Tahun 1904, kapal penumpang Norge menabrak karang di dekatnya saat berkabut. Lebih dari 635 dari 750 penumpangnya hilang.
 
 **15.** anim: kapal kayu 1686, pulau St Kilda
 
@@ -189,9 +189,9 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 **21.** anim: siluet rudal generik, label CORPORAL
 
-> EN: The weapon was called Corporal. It was Britain's first guided missile built to carry a nuclear warhead.
+> EN: The weapon was an American-made missile called Corporal. It was Britain's first guided nuclear weapon.
 >
-> ID: Senjatanya bernama Corporal. Itu rudal kendali pertama Inggris yang dirancang membawa hulu ledak nuklir.
+> ID: Senjatanya rudal buatan Amerika bernama Corporal. Itu senjata nuklir kendali pertama milik Inggris.
 
 **22.** anim: peta Hebrides, South Uist disorot
 
@@ -251,7 +251,7 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 **31.** anim: kertas perintah, teks asli muncul kata demi kata
 
-> EN: "On arrival at Rockall you will effect a landing and hoist the Union flag on whatever spot appears most suitable."
+> EN: "On arrival at Rockall you will effect a landing and hoist the Union flag on whatever spot appears most suitable or practicable."
 >
 > ID: "Setibanya di Rockall, lakukan pendaratan dan kibarkan bendera Union di titik yang paling cocok."
 
@@ -319,9 +319,9 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 **42.** anim: kutipan debat
 
-> EN: An opposition speaker complained that ministers were "springing a major new policy on us" late at night.
+> EN: Even a government backbencher complained that ministers were "springing a major new policy on us" late at night.
 >
-> ID: Seorang anggota oposisi memprotes kebijakan besar yang dimunculkan mendadak di tengah malam.
+> ID: Bahkan anggota partai pemerintah sendiri memprotes kebijakan besar yang dimunculkan mendadak di tengah malam.
 
 **43.** anim: kutipan tanya jawab
 
@@ -449,9 +449,9 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 **63.** anim: lingkaran 200 mil laut membesar dari Rockall
 
-> EN: Now the biggest surprise. Countries can claim the fish and the seabed far out from their coasts, up to 200 sea miles for fishing.
+> EN: Now the biggest surprise. Countries can claim the fish in a very wide zone, far out from their coasts.
 >
-> ID: Sekarang kejutan terbesarnya. Negara bisa mengklaim ikan jauh dari pantainya, sampai 200 mil laut.
+> ID: Sekarang kejutan terbesarnya. Negara bisa mengklaim ikan di zona yang sangat luas, jauh dari pantainya.
 
 **64.** anim: diagram 12 mil dan 200 mil dari pantai
 
@@ -549,7 +549,7 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 > EN: What about the spy? Our sources do not record any spy ever being found there. The fear was enough to move a navy ship.
 >
-> ID: Bagaimana dengan mata-matanya? Sumber kami tidak mencatat ada yang pernah ditemukan. Ketakutan saja cukup menggerakkan kapal perang.
+> ID: Bagaimana dengan mata-matanya? Sumber kami tidak mencatat ada yang pernah ditemukan. Ketakutan saja cukup menggerakkan kapal Angkatan Laut.
 
 **80.** anim: cap CLAIM
 
@@ -604,6 +604,8 @@ Narasi per scene (EN + ID) ada di STEP 3.
 
 Jumlah: 16 adegan, sekitar 145 dtk. Pembuka (scene 1-2), lokasi (12), klimaks paruh kedua (58).
 
+**Durasi final klip (setelah spec, menggantikan tabel di atas, 30 Des):** template baru `sea` `scene: rockall` (blender3d/rockall.py); box 11,5; globe 8; rock 12; norge 12; range 9,5; spy 11; vidal 11; wind 10; winch 11; plaque 9; greenpeace 9; pod 10; storm 10; boats 10; claims 9; outro 9,5 dtk. Spec: scripts/approved/L010_rockall.yaml.
+
 ## STEP 4 — Prompt visual sinematik
 Lensa 24-35 mm, abu-biru Atlantik, buih putih, satu sumber hangat (lampu di kotak/kapsul). Orang jauh atau dari belakang, tanpa wajah. Label "3D reconstruction".
 
@@ -640,15 +642,15 @@ RENCANA, belum dikerjakan. Panjang 16:9. Dua Short 9:16 (20-27 dtk), tanpa ajaka
 
 ### Short 1: "A Storm Hit His Tiny Home on a Rock"
 Sampul: kapsul kuning dihantam ombak. Klip: L010_storm, L010_pod (versi tegak), L010_globe.
-> EN: A wall of water just hit this man's tiny pod. He is on a bare rock, far out in the Atlantic. His food barrels are being torn away. Nick Hancock came to stay 60 days. Can he hold on after a night like this?
+> EN: A wall of water just hit this man's tiny pod. Then the waves start tearing his food barrels away. He is on a bare rock, far out in the Atlantic. Nick Hancock came to stay 60 days. He wrote that he had never been so scared. Can his small home survive another wall of water?
 >
-> ID: Dinding air menghantam kapsul kecil pria ini. Ia berada di batu gundul, jauh di Atlantik. Tong makanannya terenggut. Nick Hancock datang untuk tinggal 60 hari. Sanggupkah ia bertahan setelah malam seperti ini?
+> ID: Dinding air menghantam kapsul kecil pria ini. Lalu ombak mulai merenggut tong makanannya. Ia berada di batu gundul, jauh di Atlantik. Nick Hancock datang untuk tinggal 60 hari. Ia menulis belum pernah setakut itu. Sanggupkah rumah kecilnya menahan dinding air berikutnya?
 
 ### Short 2: "Why Did a Navy Claim This Tiny Rock?"
 Sampul: orang tergantung di kabel helikopter. Klip: L010_winch, L010_plaque, L010_spy, L010_range.
-> EN: In 1955, a man hung from a helicopter over this tiny rock. The British navy had orders to claim it. There was no town, no harbour and no people. So why did London care? The secret worry was about who else might use it.
+> EN: In 1955, a man hung from a helicopter over this tiny rock. The British navy had orders to claim it. There was no town, no harbour and no people. Yet officials had a secret worry. So why did London care about a rock where nobody could live?
 >
-> ID: Tahun 1955, seorang pria tergantung dari helikopter di atas batu kecil ini. Angkatan Laut Inggris diperintahkan mengklaimnya. Tak ada kota, pelabuhan, atau penduduk. Jadi mengapa London peduli? Kekhawatiran rahasianya: siapa lagi yang bisa memakainya.
+> ID: Tahun 1955, seorang pria tergantung dari helikopter di atas batu kecil ini. Angkatan Laut Inggris diperintahkan mengklaimnya. Tak ada kota, pelabuhan, atau penduduk. Namun para pejabat punya kekhawatiran rahasia. Jadi mengapa London peduli pada batu yang tak bisa dihuni?
 
 ## STEP 9 — QC
 Belum ada render. Cek sebelum REVIEW (arahan-penulis.md):

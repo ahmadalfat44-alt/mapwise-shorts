@@ -35,6 +35,9 @@ Kamera berupa kunci waktu `t` (detik), digerakkan halus di antaranya. Koordinat 
 `globe` juga menerima `dot` (ukuran penanda), `clouds: false`, dan `route.width`.
 `terrain` menerima `sea_color` (elevasi 0 diwarnai laut) dan `snowline_end` (musim berganti selama klip).
 
+`sea` dengan `scene: rockall` (`rockall.py`) = batu karang Rockall di laut lepas, batu di titik nol; `items`: `box`, `pod`, `barrels`, `plaque`,
+`flag`, `person`, `spy`, `helicopter`, `dinghy`, `vessel`, `reef`; `hits [[detik, tinggi, arah]]` = empasan ombak; `rock: false` = tanpa batu.
+
 `sea` dan `polar` seluruhnya buatan kode (`ships.py`, `plane.py`): bentuk umum tahun 1940-an tanpa lambang, bukan unit tertentu.
 `note` wajib menyebut reconstruction dan `markers` tidak dipakai.
 

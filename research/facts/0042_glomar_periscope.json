@@ -1,0 +1,42 @@
+{
+  "id": "0042_glomar_periscope",
+  "generated_at": "2026-12-31T00:20:16+00:00",
+  "facts": {
+    "sub": {
+      "kind": "text",
+      "raw": "K-129",
+      "display": "K-129",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"K-129 reached deep water\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/K-129"
+    },
+    "crew": {
+      "kind": "text",
+      "raw": "98",
+      "display": "98",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"with all 98 hands\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/K-129"
+    },
+    "lost_year": {
+      "kind": "text",
+      "raw": "1968",
+      "display": "1968",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/K-129 (diverifikasi 2026-12-26): \"during which she sank on 8 March 1968\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/K-129"
+    },
+    "toon_year": {
+      "kind": "text",
+      "raw": "1993",
+      "display": "1993",
+      "method": "dikutip dari https://www.usni.org/magazines/proceedings/2010/december/wake-sunken-soviet-submarine (diverifikasi 2026-12-26): \"the U.S. had nothing to do with the loss of the submarine\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://www.usni.org/magazines/proceedings/2010/december/wake-sunken-soviet-submarine"
+    }
+  }
+}

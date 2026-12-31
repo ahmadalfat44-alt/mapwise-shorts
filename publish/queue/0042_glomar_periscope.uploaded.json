@@ -1,0 +1,29 @@
+{
+  "id": "0042_glomar_periscope",
+  "youtube_video_id": "_TDp7Nk8rw8",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-06T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/_TDp7Nk8rw8/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "id"
+  ],
+  "publish_at": "2027-01-06T00:00:00Z",
+  "requested_publish_at": "2027-01-06T00:00:00Z",
+  "uploaded_at": "2026-12-31T00:21:27+00:00",
+  "sha256": "ce718e0d81252ab548c9fc9cac89f14eacde123083c48f8119168d946bd7f44d"
+}

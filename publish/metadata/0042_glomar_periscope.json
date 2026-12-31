@@ -1,0 +1,48 @@
+{
+  "id": "0042_glomar_periscope",
+  "title": "A bent periscope and a lost submarine #mystery #history",
+  "description": "An American submarine came back with a bent periscope the month K-129 was lost. The full story is on our channel.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.\n- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #submarine",
+  "hashtags": [
+    "#Shorts",
+    "#mystery",
+    "#history",
+    "#submarine"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Periskop bengkok dan kapal selam yang hilang #misteri #sejarah",
+      "description": "Kapal selam Amerika pulang dengan periskop bengkok pada bulan K-129 hilang. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), articles K-129, Azorian and Glomar Explorer.\n- CIA.gov pages on Project Azorian; National Security Archive (EBB 305); USNI Proceedings (December 2010).\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #mystery #history #submarine"
+    }
+  },
+  "pillar": "geopolitics",
+  "format": "short",
+  "derived_from": "L007_glomar",
+  "sources_used": [
+    "wikipedia",
+    "cited_reference",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "Did an American sub ram this one? In March 1968, Swordfish docked, periscope bent.",
+    "The Navy blamed ice. That same month, K-129 sank with 98 men.",
+    "Some Russians saw a link. A Naval Institute account puts Swordfish far away, off Vladivostok.",
+    "In 1993, a US ambassador said America did not know why it sank. So who hit what?"
+  ],
+  "screen_texts": [
+    "Bent periscope",
+    "98 men",
+    "CLAIM",
+    "Who hit what?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

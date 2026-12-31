@@ -21,3 +21,5 @@ wittmer: [whitmer]
 wittmers: [whitmers]
 # L010: "Vidal" dieja "Vidahl" untuk mesin suara (spec `say`); variasi ejaan Whisper untuk bunyi yang sama.
 vidal: [vidahl, viddle, vedal, veedal]
+# L010: "Waveland" lolos di uji (run 52787740632), lalu di run 52995923392 Whisper menulis audio yang sama "wavelength".
+waveland: [wavelength]

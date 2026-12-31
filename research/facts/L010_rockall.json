@@ -1,0 +1,285 @@
+{
+  "id": "L010_rockall",
+  "generated_at": "2026-12-31T16:05:21+00:00",
+  "facts": {
+    "mc_year": {
+      "kind": "text",
+      "raw": "1985",
+      "display": "1985",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Tom_McClean (diverifikasi 2026-12-30): \"lived on the island of Rockall from 26 May to 4 July 1985\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Tom_McClean"
+    },
+    "mc_days": {
+      "kind": "text",
+      "raw": "40",
+      "display": "40",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"This solo visit set a new record stay of 40 days.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "dist_soay": {
+      "kind": "text",
+      "raw": "301",
+      "display": "301",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"Soay, 301.3 kilometres (162.7 nmi) east\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "height": {
+      "kind": "text",
+      "raw": "17",
+      "display": "17",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"Rockall rises sheer to a height of 17.15 m\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "dist_uist": {
+      "kind": "text",
+      "raw": "367",
+      "display": "367",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"367 kilometres (228 mi; 198 nmi) east in Scotland's Outer Hebrides\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "width": {
+      "kind": "text",
+      "raw": "25",
+      "display": "25",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"Rockall is about 25 metres (80 ft) wide\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "length": {
+      "kind": "text",
+      "raw": "31",
+      "display": "31",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"31 m (102 ft) long at its base\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "hall": {
+      "kind": "text",
+      "raw": "1810",
+      "display": "1810",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"often dated 8 July 1810\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "norge_year": {
+      "kind": "text",
+      "raw": "1904",
+      "display": "1904",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"SS Norge 1904\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "norge_lost": {
+      "kind": "text",
+      "raw": "635",
+      "display": "635",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"the loss of more than 635 of its 750 passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "norge_all": {
+      "kind": "text",
+      "raw": "750",
+      "display": "750",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"the loss of more than 635 of its 750 passengers\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "wreck": {
+      "kind": "text",
+      "raw": "1686",
+      "display": "1686",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"1686\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "helen": {
+      "kind": "text",
+      "raw": "1824",
+      "display": "1824",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"Helen of Dundee, bound for Quebec, shipwrecked with fatalities\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "annex": {
+      "kind": "text",
+      "raw": "18 September 1955",
+      "display": "18 September 1955",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"On 18 September 1955, Rockall was annexed by the British Crown.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "announce": {
+      "kind": "text",
+      "raw": "21 September",
+      "display": "21 September",
+      "method": "dikutip dari http://secretscotland.org.uk/index.php/Secrets/Rockall (diverifikasi 2026-12-30): \"announced by the Admiralty on September 21, 1955\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "http://secretscotland.org.uk/index.php/Secrets/Rockall"
+    },
+    "wind": {
+      "kind": "text",
+      "raw": "3",
+      "display": "3",
+      "method": "dikutip dari https://www.royalmarineshistory.com/post/annexation-of-rockall (diverifikasi 2026-12-30): \"high winds kept the team from landing for three days\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://www.royalmarineshistory.com/post/annexation-of-rockall"
+    },
+    "debate": {
+      "kind": "text",
+      "raw": "December 1971",
+      "display": "December 1971",
+      "method": "dikutip dari https://api.parliament.uk/historic-hansard/commons/1971/dec/13/island-of-rockall-bill-lords (diverifikasi 2026-12-30): \"13 December 1971, Second Reading\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1971/dec/13/island-of-rockall-bill-lords"
+    },
+    "debate_quote": {
+      "kind": "text",
+      "raw": "10",
+      "display": "10",
+      "method": "dikutip dari https://api.parliament.uk/historic-hansard/commons/1971/dec/13/island-of-rockall-bill-lords (diverifikasi 2026-12-30): \"there is sizable evidence of important oil-bearing strata\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1971/dec/13/island-of-rockall-bill-lords"
+    },
+    "act": {
+      "kind": "text",
+      "raw": "February 1972",
+      "display": "February 1972",
+      "method": "dikutip dari https://www.legislation.gov.uk/ukpga/1972/2/enacted (diverifikasi 2026-12-30): \"10th February 1972\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/2/enacted"
+    },
+    "gp_year": {
+      "kind": "text",
+      "raw": "1997",
+      "display": "1997",
+      "method": "dikutip dari https://api.parliament.uk/historic-hansard/written-answers/1997/jul/21/law-of-the-sea-convention (diverifikasi 2026-12-30): \"Rockall is not a valid base point for such limits under article 121(3)\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1997/jul/21/law-of-the-sea-convention"
+    },
+    "gp_people": {
+      "kind": "text",
+      "raw": "3",
+      "display": "3",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"occupied the islet for 42 days\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "gp_days": {
+      "kind": "text",
+      "raw": "42",
+      "display": "42",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"occupied the islet for 42 days\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "nh_year": {
+      "kind": "text",
+      "raw": "June 2014",
+      "display": "June 2014",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"On 5 June 2014, Hancock landed on Rockall\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "nh_plan": {
+      "kind": "text",
+      "raw": "60",
+      "display": "60",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"to begin his 60-day attempt\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "nh_storm": {
+      "kind": "text",
+      "raw": "1 July",
+      "display": "1 July",
+      "method": "dikutip dari https://www.inmarsat.com/en/news/latest-news/enterprise/2014/inmarsat-helps-sets-new-record-rockall.html (diverifikasi 2026-12-30): \"The storm that hit on 1 July was the worst experience of my life\"",
+      "source": "cited_reference",
+      "accessed": "2026-12-31",
+      "url": "https://www.inmarsat.com/en/news/latest-news/enterprise/2014/inmarsat-helps-sets-new-record-rockall.html"
+    },
+    "nh_days": {
+      "kind": "text",
+      "raw": "45",
+      "display": "45",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"he left Rockall after 45 days\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "cc_year": {
+      "kind": "text",
+      "raw": "2023",
+      "display": "2023",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"The attempt ended after 30 days\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "cc_days": {
+      "kind": "text",
+      "raw": "30",
+      "display": "30",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"The attempt ended after 30 days\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "nm": {
+      "kind": "text",
+      "raw": "12",
+      "display": "12",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"12 nautical miles\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "eu_year": {
+      "kind": "text",
+      "raw": "2021",
+      "display": "2021",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"Since 2021, fishing licences issued by the UK to EU vessels have excluded access\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    },
+    "cost": {
+      "kind": "text",
+      "raw": "7,000,000",
+      "display": "7,000,000",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"costing the Irish fishing industry up to €7 million per year\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    }
+  }
+}

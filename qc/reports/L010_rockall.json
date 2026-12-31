@@ -1,0 +1,580 @@
+{
+  "id": "L010_rockall",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L010_rockall.mp4",
+  "checked_at": "2026-12-31T16:21:08+00:00",
+  "passed_automatic": false,
+  "n_checks": 37,
+  "n_failed": 1,
+  "n_warnings": 0,
+  "n_info": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1920x1080",
+      "ok": true,
+      "value": "1920x1080",
+      "expected": "1920x1080",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 600-720 dtk",
+      "ok": true,
+      "value": 610.07,
+      "expected": "600-720",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 8 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 8 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -2.4,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.2,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -2.4,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "subtitle di dalam frame",
+      "ok": true,
+      "value": 1011,
+      "expected": "<= 1072px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.0116,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": false,
+      "value": [
+        "waveland -> wavelength (… oil they called the rock waveland and announced a joke new …)"
+      ],
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 31,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tidak ada angka dalam bentuk kata (tak terlacak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5",
+      "ok": true,
+      "value": "0.25 (vs L007_glomar)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 10 bit (vs L006_joyita)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "pilar berbeda dari video sebelumnya",
+      "ok": true,
+      "value": "history_maps (sebelumnya L007_glomar: mystery)",
+      "expected": "berbeda",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "natural_earth",
+        "own_media",
+        "wikipedia",
+        "cited_reference",
+        "inter_font",
+        "kokoro_tts"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 57,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 3,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": true,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "rotasi econ_geo (maks 1 per 5 video)",
+      "ok": true,
+      "value": "bukan econ_geo",
+      "expected": "n/a",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "kesegaran data econ_geo",
+      "ok": true,
+      "value": "bukan econ_geo",
+      "expected": "n/a",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": [
+        "Abkhazia",
+        "Abyei",
+        "Aksai Chin",
+        "Artsakh",
+        "Arunachal Pradesh",
+        "Bara Hotii Valleys",
+        "Br. Indian Ocean Ter.",
+        "Courantyne Headwaters",
+        "Crimea",
+        "Demchok",
+        "Donetsk People's Republic",
+        "Gilgit-Baltistan",
+        "Golan Heights",
+        "Ilemi Triangle",
+        "Jammu and Kashmir",
+        "Junagadh and Manavadar",
+        "Kosovo",
+        "Kuril Is.",
+        "Lawa Headwaters",
+        "Luhansk People's Republic",
+        "N. Cyprus",
+        "North Borneo",
+        "Palestine",
+        "Samdu Valleys",
+        "Shaksam Valley",
+        "Siachen Glacier",
+        "Somaliland",
+        "South Ossetia",
+        "Tirpani Valleys",
+        "Transnistria",
+        "W. Sahara"
+      ],
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    },
+    {
+      "group": "video panjang",
+      "check": "chapter valid (00:00, >= 3, tiap >= 10 dtk, ada di deskripsi)",
+      "ok": true,
+      "value": "8 chapter",
+      "expected": "valid",
+      "severity": "error"
+    },
+    {
+      "group": "video panjang",
+      "check": "visual tidak diam > 8 dtk (subtitle tidak dihitung)",
+      "ok": true,
+      "value": "7.37 dtk (scene 35)",
+      "expected": "<= 8",
+      "severity": "error"
+    },
+    {
+      "group": "video panjang",
+      "check": "thumbnail 1280x720 < 2 MB",
+      "ok": true,
+      "value": "1280x720, 137 KB",
+      "expected": "1280x720",
+      "severity": "error"
+    },
+    {
+      "group": "video panjang",
+      "check": "isi baru vs Short asal",
+      "ok": true,
+      "value": "tidak diturunkan dari Short",
+      "expected": "n/a",
+      "severity": "error"
+    }
+  ],
+  "technical": {
+    "duration": 610.067,
+    "lufs": -14.2,
+    "true_peak": -2.4,
+    "max_volume": -2.4,
+    "size_bytes": 533878528,
+    "bit_rate": 7000920
+  },
+  "speech": {
+    "wer": 0.0116,
+    "errors": [
+      {
+        "type": "replace",
+        "script": "ocean",
+        "heard": "oceans",
+        "script_words": [
+          "ocean"
+        ],
+        "context": "the atlantic around him open ocean stretched in every direction the",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "kilometres",
+        "heard": "kilometers",
+        "script_words": [
+          "kilometres"
+        ],
+        "context": "is about three hundred one kilometres from the nearest small scottish",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "seventeen metres",
+        "heard": "seventy meters",
+        "script_words": [
+          "17",
+          "metres"
+        ],
+        "context": "scottish island it is about seventeen metres tall nobody lives there and",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "kilometres",
+        "heard": "km",
+        "script_words": [
+          "kilometres"
+        ],
+        "context": "about three hundred sixty seven kilometres away on north uist at",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "metres",
+        "heard": "meters",
+        "script_words": [
+          "metres"
+        ],
+        "context": "rockall is about twenty five metres wide and thirty one metres",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "metres",
+        "heard": "meters",
+        "script_words": [
+          "metres"
+        ],
+        "context": "metres wide and thirty one metres long it would easily fit",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1810,"
+        ],
+        "context": "did get there around one thousand eight hundred ten a royal",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "haze",
+        "heard": "hayes",
+        "script_words": [
+          "haze."
+        ],
+        "context": "was briefly cut off by haze the sea around it is",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "minke",
+        "heard": "mink",
+        "script_words": [
+          "minke"
+        ],
+        "context": "remembered watching gannets dive and minke whales surface around it so",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "watched",
+        "heard": "watch",
+        "script_words": [
+          "watched"
+        ],
+        "context": "set up on rockall and watched the tests records later released",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "be careful",
+        "heard": "",
+        "script_words": [
+          "Be",
+          "careful"
+        ],
+        "context": "mainly meant the soviet union be careful here the worry is documented",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "effect",
+        "heard": "affect",
+        "script_words": [
+          "effect"
+        ],
+        "context": "arrival at rockall you will effect a landing and hoist the",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "fraser",
+        "heard": "freiser",
+        "script_words": [
+          "Fraser,"
+        ],
+        "context": "marines brian peel and a fraser and the naturalist james fisher",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "roman",
+        "script_words": [],
+        "context": "the authority of queen elizabeth ii and recorded that a",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "ask",
+        "heard": "asked",
+        "script_words": [
+          "ask"
+        ],
+        "context": "now the minister answered i ask him why not the government",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "sole",
+        "heard": "soul",
+        "script_words": [
+          "sole"
+        ],
+        "context": "rock would give britain the sole right to the riches of",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "waveland",
+        "heard": "wavelength",
+        "script_words": [
+          "Waveland"
+        ],
+        "context": "oil they called the rock waveland and announced a joke new",
+        "proper_noun": true
+      },
+      {
+        "type": "replace",
+        "script": "bare",
+        "heard": "bear",
+        "script_words": [
+          "bare"
+        ],
+        "context": "resources quick quiz can a bare rock give a country that",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "sea",
+        "heard": "c",
+        "script_words": [
+          "sea"
+        ],
+        "context": "claims a ring of twelve sea miles around rockall itself and",
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 31,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.25,
+    "text_sim_vs": "L007_glomar",
+    "phash_min_dist": 10
+  },
+  "keyframe_phash": [
+    "66b01b254c5d28df",
+    "5ea07d209adb207e",
+    "1ba1cc223b7b20de"
+  ],
+  "manual_review": [
+    "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",
+    "Dengarkan pelafalan semua nama tempat",
+    "Cocokkan angka di layar dengan facts.json dan sumbernya",
+    "Pastikan peta/visual tidak menyesatkan (proyeksi, warna, skala)",
+    "Judul jujur dan sesuai isi (bukan clickbait)",
+    "Retensi: hook tidak membocorkan jawaban di detik pertama; detik 4-9 berisi reveal visual, bukan penjelasan",
+    "Deskripsi: sumber + atribusi benar, hashtag relevan",
+    "Bila ada area sengketa di peta: pastikan arsiran + label netral, tanpa klaim kepemilikan",
+    "Untuk econ_geo: cek tahun data, sumber, dan bahasa netral (tanpa opini politik)",
+    "Putuskan label konten AI (umumnya tidak perlu untuk grafis peta; suara AI dicantumkan di deskripsi)",
+    "Setujui atau tolak untuk upload (upload hanya setelah persetujuan pemilik)"
+  ],
+  "format": "long"
+}

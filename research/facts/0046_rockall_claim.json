@@ -1,0 +1,15 @@
+{
+  "id": "0046_rockall_claim",
+  "generated_at": "2026-12-31T21:44:14+00:00",
+  "facts": {
+    "annex_year": {
+      "kind": "text",
+      "raw": "1955",
+      "display": "1955",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Rockall (diverifikasi 2026-12-30): \"On 18 September 1955, Rockall was annexed by the British Crown.\"",
+      "source": "wikipedia",
+      "accessed": "2026-12-31",
+      "url": "https://en.wikipedia.org/wiki/Rockall"
+    }
+  }
+}

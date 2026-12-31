@@ -1,0 +1,48 @@
+{
+  "id": "0046_rockall_claim",
+  "title": "Why did a navy claim this tiny rock? #history #geography",
+  "description": "In 1955 Britain put men on a tiny Atlantic rock by helicopter. The full story is on our channel.\n\nSources:\n- Facts: Wikipedia (CC BY-SA 4.0), article Rockall.\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #geography #rockall",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#geography",
+    "#rockall"
+  ],
+  "localizations": {
+    "id": {
+      "title": "Mengapa angkatan laut mengklaim batu kecil ini? #sejarah #geografi",
+      "description": "Tahun 1955 Inggris menurunkan orang ke batu kecil di Atlantik dengan helikopter. Cerita lengkapnya ada di channel kami.\n\nSumber:\n- Facts: Wikipedia (CC BY-SA 4.0), article Rockall.\n- Map data: Natural Earth (public domain) - naturalearthdata.com\n- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.\n- 3D reconstruction: Mapwise\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #geography #rockall"
+    }
+  },
+  "pillar": "history_maps",
+  "format": "short",
+  "derived_from": "L010_rockall",
+  "sources_used": [
+    "wikipedia",
+    "cited_reference",
+    "own_media",
+    "inter_font",
+    "natural_earth",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "In 1955, a man hung from a helicopter over this tiny rock.",
+    "The British navy had orders to claim it. There was no town, no harbour and no people. Waves broke against it, again and again.",
+    "Yet officials had a secret worry.",
+    "So why did London care about a rock where nobody could live?"
+  ],
+  "screen_texts": [
+    "1955",
+    "Claim it",
+    "A secret worry",
+    "Why care?"
+  ],
+  "voice": "af_heart",
+  "encoder": "x264",
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "reason": "Ada rekonstruksi 3D (ilustrasi, bukan rekaman asli), diberi label di layar.",
+    "flag_for_review": true
+  },
+  "status": "draft - belum diupload"
+}

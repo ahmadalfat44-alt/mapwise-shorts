@@ -532,15 +532,15 @@ scenes:
     - at: 2.4
       do: pin
       lonlat:
-      - -6.4
-      - 58.2
+      - -6.3
+      - 57.85
       label: Lewis
       color: teal
     - at: 3.6
       do: label
-      xy:
-      - 960
-      - 190
+      lonlat:
+      - -7.2
+      - 57.55
       text: a light for passing ships
       size: 46
 - narration: Supplies came by boat to landings cut below the cliffs. From there, a track and cranes carried them
@@ -594,22 +594,22 @@ scenes:
     - at: 2.4
       do: pin
       lonlat:
-      - -6.4
-      - 58.2
+      - -6.3
+      - 57.85
       label: Lewis
       color: teal
     - at: 3.6
       do: label
-      xy:
-      - 960
-      - 190
+      lonlat:
+      - -7.2
+      - 57.55
       text: hard to reach
       size: 46
     - at: 6.0
       do: label
-      xy:
-      - 960
-      - 290
+      lonlat:
+      - -7.2
+      - 57.269999999999996
       text: hard to leave
       size: 46
 - narration: At night, the lamp told passing crews that a rocky island was out there in the dark.
@@ -1026,22 +1026,22 @@ scenes:
     - at: 2.4
       do: pin
       lonlat:
-      - -6.4
-      - 58.2
+      - -6.3
+      - 57.85
       label: Lewis
       color: teal
     - at: 3.6
       do: label
-      xy:
-      - 960
-      - 190
+      lonlat:
+      - -7.2
+      - 57.55
       text: relief due 20 December
       size: 46
     - at: 6.0
       do: label
-      xy:
-      - 960
-      - 290
+      lonlat:
+      - -7.2
+      - 57.269999999999996
       text: held back by weather
       size: 46
 - narration: The tender Hesperus finally arrived on 26 December. Nobody greeted it, and no keeper waited at the

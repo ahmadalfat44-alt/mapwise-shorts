@@ -55,9 +55,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 **BUTUH TEMPLATE BARU:** adegan laut `flannan` (pulau bertebing, mercusuar, dermaga tangga + rel derek + pagar, ruang dalam stasiun, 3 sosok dari belakang). Yang bisa pakai template ada: L011_globe (`globe`), L011_island (`terrain` citra Sentinel-2). Alternatif per adegan di STEP 4.
 ### Bab 1. Kail: lampu yang mati
 **1.** Blender `L011_arrival` (template sea/flannan (BUTUH TEMPLATE BARU: flannan), 12 dtk): Kapal suplai mendekati tebing gelap saat fajar kelabu; menara di puncak tanpa cahaya. Label: 3D RECONSTRUCTION
-> EN: Joseph Moore climbed toward a dark lighthouse. James Ducat and 2 other keepers should have been there to meet him.
+> EN: Joseph Moore climbed toward a dark lighthouse. James Ducat and 2 other keepers were meant to be there to meet him.
 >
-> ID: Joseph Moore mendaki menuju mercusuar yang gelap. James Ducat dan 2 penjaga lain seharusnya ada untuk menyambutnya.
+> ID: Joseph Moore mendaki menuju mercusuar yang gelap. James Ducat dan 2 penjaga lain mestinya ada untuk menyambutnya.
 **2.** Blender `L011_door` (template sea/flannan (BUTUH TEMPLATE BARU: flannan), 12 dtk): Moore dari belakang membuka pintu; ruang dalam kosong, jam diam. Label: 3D RECONSTRUCTION
 > EN: The gate was closed. The main door was closed. The beds were unmade, and the clock had run down. Nobody answered.
 >
@@ -170,9 +170,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 > ID: Ingat rutinitas itu. Catatan terakhir mereka menunjukkan sampai di mana mereka pada pagi terakhir.
 ### Bab 4. Lampu padam
 **29.** Blender `L011_steamer` (template sea/flannan (BUTUH TEMPLATE BARU: flannan), 12 dtk): Malam; kapal uap generik lewat, mercusuar gelap di kejauhan. Label: 3D RECONSTRUCTION
-> EN: Around midnight on 15 December 1900, a steamer called the Archtor passed and saw no light.
+> EN: Around midnight on 15 December 1900, a passing steamer saw no light from the tower.
 >
-> ID: Sekitar tengah malam 15 Desember 1900, kapal uap Archtor lewat dan tidak melihat cahaya.
+> ID: Sekitar tengah malam 15 Desember 1900, sebuah kapal uap lewat dan tidak melihat cahaya dari menara.
 **30.** anim: pesan berhenti di pelabuhan, tanda silang
 > EN: But that report did not reach the lighthouse officials. So for days, nothing happened.
 >
@@ -186,9 +186,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 >
 > ID: Kapal tender Hesperus akhirnya tiba 26 Desember. Tak ada sambutan, dan tak ada penjaga menunggu di dermaga.
 **33.** anim: Moore naik, peta jalur di pulau
-> EN: Moore, the relief keeper, was sent ashore to find out why.
+> EN: The relief keeper was sent ashore to find out why.
 >
-> ID: Moore, penjaga pengganti, dikirim ke darat untuk mencari tahu.
+> ID: Penjaga pengganti dikirim ke darat untuk mencari tahu.
 **34.** Blender `L011_inside` (template sea/flannan (BUTUH TEMPLATE BARU: flannan), 12 dtk): Interior: lampu terisi, lensa bersih, dapur rapi, gantungan mantel. Label: 3D RECONSTRUCTION
 > EN: Inside, Moore found something odd. The lamps were trimmed and ready, the lens was clean, and the kitchen was tidy.
 >
@@ -198,9 +198,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 >
 > ID: Tetapi 2 set pakaian luar hilang. Mantel McArthur masih tergantung di gantungannya.
 **36.** anim: sepatu bot dan jas hujan
-> EN: Ducat had taken sea boots and a waterproof. Marshall had taken sea boots and oilskins.
+> EN: The head keeper had taken sea boots and a waterproof. Marshall had taken sea boots and oilskins.
 >
-> ID: Ducat membawa sepatu bot laut dan jas hujan. Marshall membawa sepatu bot dan pakaian tahan air.
+> ID: Penjaga kepala membawa sepatu bot laut dan jas hujan. Marshall membawa sepatu bot dan pakaian tahan air.
 **37.** anim: timeline 15 sampai 26 Desember, hari menyala satu per satu
 > EN: Count the gap. The light was seen dark on 15 December. Help did not land until 26 December.
 >
@@ -210,9 +210,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 >
 > ID: Saat itu, sudah 11 hari sejak lampu padam terlihat. Jejaknya sudah dingin.
 **39.** anim: denah stasiun dengan jejak pencarian
-> EN: Moore reported that the station was deserted. A search of a small island does not offer many hiding places.
+> EN: The relief keeper reported that the station was deserted. A search of a small island does not offer many hiding places.
 >
-> ID: Moore melaporkan stasiun itu kosong. Pulau sekecil itu tidak menyediakan banyak tempat bersembunyi.
+> ID: Penjaga pengganti melaporkan stasiun itu kosong. Pulau sekecil itu tidak menyediakan banyak tempat bersembunyi.
 **40.** anim: pertanyaan di pintu
 > EN: Moore said men wore that gear only to go down to the landings. So why would McArthur leave without a coat?
 >
@@ -251,7 +251,7 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 >
 > ID: Cerita tumbuh paling cepat saat fakta habis. Stasiun yang kosong memberi banyak ruang untuk mengarang.
 **49.** anim: kertas koran menumpuk
-> EN: That does not make every idea false. It means each one must show its proof before we accept it.
+> EN: That does not make every idea false. It means each one needs proof before we accept it.
 >
 > ID: Itu bukan berarti semua gagasan salah. Artinya tiap gagasan harus menunjukkan bukti sebelum kita terima.
 **50.** anim: tiga pintu tertutup
@@ -345,9 +345,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 >
 > ID: Bayangkan air mencapai setinggi gedung sekitar 10 lantai.
 **72.** Blender `L011_wave` (template sea/flannan (BUTUH TEMPLATE BARU: flannan), 12 dtk): Ombak raksasa naik ke tebing menuju 2 sosok jauh dari belakang; potong sebelum benturan. Label: 3D RECONSTRUCTION
-> EN: Muirhead concluded that the men went down and were swept into the sea by a large, unexpected wave.
+> EN: The investigator concluded that the men went down and were swept into the sea by a large, unexpected wave.
 >
-> ID: Muirhead menyimpulkan para pria itu turun, lalu tersapu ke laut oleh ombak besar yang tak terduga.
+> ID: Penyelidik menyimpulkan para pria itu turun, lalu tersapu ke laut oleh ombak besar yang tak terduga.
 **73.** anim: Marshall, denda 5 shilling, label REPORTED
 > EN: One more detail is reported: Marshall had earlier been fined 5 shillings when equipment was washed away.
 >
@@ -361,9 +361,9 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 >
 > ID: Ombak besar yang menghantam pantai curam bisa memanjat batu, jauh di atas garis air biasa.
 **76.** anim: diagram 2 pria di dermaga
-> EN: Muirhead also thought Ducat and Marshall had gone to secure equipment, and that McArthur may have gone looking.
+> EN: The investigator also thought Ducat and Marshall had gone to secure equipment, and that McArthur may have gone looking.
 >
-> ID: Muirhead juga menduga Ducat dan Marshall pergi mengamankan peralatan, dan McArthur mungkin pergi mencari.
+> ID: Penyelidik juga menduga Ducat dan Marshall pergi mengamankan peralatan, dan McArthur mungkin pergi mencari.
 **77.** anim: label CLAIM pada skema
 > EN: Notice the difference. Damage is a fact we can point to. The exact steps of 3 men are a reconstruction.
 >
@@ -417,6 +417,43 @@ Narasi per scene (EN + ID) ada di STEP 3. 1553 kata, 89 scene. Angka ditulis seb
 > EN: Next, watch the Joyita, a ship found with nobody on board. Subscribe for more cases where the records surprise us.
 >
 > ID: Berikutnya, tonton Joyita, kapal yang ditemukan tanpa seorang pun. Berlangganan untuk kasus lain yang arsipnya mengejutkan.
+### Tambahan saat produksi (agar durasi 10-12 menit; uji pertama 546,8 dtk)
+> EN: Each of them points in a different direction. To be fair, we will test them all against what was written down.
+>
+> ID: Masing-masing menunjuk ke arah berbeda. Agar adil, semuanya kita uji dengan apa yang tertulis.
+
+> EN: That is why the weather mattered so much. A rough sea could delay the boat and leave the station waiting.
+>
+> ID: Karena itu cuaca sangat penting. Laut yang ganas bisa menunda kapal dan membuat stasiun menunggu.
+
+> EN: From the water, the island looked as it always did. Only the silence at the top told them something was wrong.
+>
+> ID: Dari laut, pulau itu tampak seperti biasa. Hanya keheningan di puncak yang memberi tanda ada yang salah.
+
+> EN: That single question matters. A good explanation has to account for the coat, not just the storm damage.
+>
+> ID: Satu pertanyaan itu penting. Penjelasan yang baik harus bisa menjelaskan mantel, bukan hanya kerusakan badai.
+
+> EN: This is how legends grow. A poem adds a detail, people repeat it, and soon it sounds like a record.
+>
+> ID: Begitulah legenda tumbuh. Puisi menambah satu detail, orang mengulanginya, lalu terdengar seperti catatan.
+
+> EN: That gives us a useful marker. On that morning, the ordinary work of the station was still being done.
+>
+> ID: Itu memberi penanda yang berguna. Pada pagi itu, pekerjaan rutin stasiun masih dikerjakan.
+
+> EN: That is far above where most people would expect the sea to reach, even on a very rough day.
+>
+> ID: Itu jauh di atas batas yang biasanya orang kira bisa dicapai laut, bahkan di hari yang sangat ganas.
+
+> EN: So we keep the damage as a warning about the place, and we leave the exact timing open.
+>
+> ID: Jadi kerusakan itu kita anggap peringatan tentang tempat tersebut, dan waktu persisnya kita biarkan terbuka.
+
+> EN: The landing, the slate and the coat remain the clues worth remembering, more than any dramatic diary.
+>
+> ID: Dermaga, papan batu, dan mantel tetap petunjuk yang layak diingat, lebih daripada catatan dramatis mana pun.
+
 ## STEP 4 — Prompt visual sinematik
 Lensa 24-35 mm, Atlantik musim dingin abu-biru, awan rendah, buih putih, 1 sumber cahaya hangat (lampu). Orang hanya dari belakang atau jauh, tanpa wajah, tanpa jenazah. Label "3D reconstruction". Terasa nyata lewat cuaca, skala tebing, dan benda kecil (mantel, papan batu). Tool: Blender di GitHub Actions dan animasi mapwise (gratis). Foto/arsip asli hanya setelah lisensi tiap berkas dicek. Tanpa vidIQ, tanpa tool berbayar.
 

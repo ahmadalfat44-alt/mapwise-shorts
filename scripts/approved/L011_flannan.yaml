@@ -7,7 +7,7 @@ title: 3 Keepers Vanished. Was Their Last Diary Real?
 youtube_title: 3 Keepers Vanished. Was Their Last Diary Real?
 pillar: mystery
 voice: af_heart
-speed: 0.98
+speed: 0.95
 say:
   Eilean Mor: Ellen More
 sources_used:
@@ -190,7 +190,7 @@ thumbnail:
   file: assets/thumbnails/L011_flannan.jpg
 scenes:
 - chapter: Intro
-  narration: Joseph Moore climbed toward a dark lighthouse. James Ducat and 2 other keepers should have been there
+  narration: Joseph Moore climbed toward a dark lighthouse. James Ducat and 2 other keepers were meant to be there
     to meet him.
   visual:
     type: footage
@@ -346,6 +346,32 @@ scenes:
       - 960
       - 490
       text: storm damage
+      size: 44
+- narration: Each of them points in a different direction. To be fair, we will test them all against what was written
+    down.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 4 clues
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: test them against the record
       size: 44
 - narration: Some of these clues are real. At least 1 famous part of this story may not be what you think.
   visual:
@@ -663,6 +689,24 @@ scenes:
       - 290
       text: then up the cliffs
       size: 44
+- narration: That is why the weather mattered so much. A rough sea could delay the boat and leave the station waiting.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_hesperus.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: rough sea, late boat
+      size: 52
 - narration: Remember those landings. The official answer to this mystery begins down there.
   visual:
     type: footage
@@ -953,7 +997,7 @@ scenes:
       size: 92
     clear_card: true
 - chapter: The light goes out
-  narration: Around midnight on 15 December 1900, a steamer called the Archtor passed and saw no light.
+  narration: Around midnight on 15 December 1900, a passing steamer saw no light from the tower.
   visual:
     type: footage
     media:
@@ -970,7 +1014,7 @@ scenes:
       - 190
       text: 15 DECEMBER 1900
       size: 52
-    - at: 3.2
+    - at: 3.0
       do: label
       xy:
       - 960
@@ -1069,7 +1113,8 @@ scenes:
       - 290
       text: no keeper at the landing
       size: 44
-- narration: Moore, the relief keeper, was sent ashore to find out why.
+- narration: From the water, the island looked as it always did. Only the silence at the top told them something
+    was wrong.
   visual:
     type: footage
     media:
@@ -1077,7 +1122,25 @@ scenes:
       path: blender3d/out/L011_arrival.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
-      start: 6.7
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: silence at the top
+      size: 52
+- narration: The relief keeper was sent ashore to find out why.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 7.0
     proj: europe_laea
     steps:
     - at: 0.3
@@ -1087,7 +1150,7 @@ scenes:
       - 190
       text: MOORE GOES ASHORE
       size: 52
-    - at: 2.2
+    - at: 2.0
       do: label
       xy:
       - 960
@@ -1144,7 +1207,7 @@ scenes:
       - 290
       text: McArthur's coat on its peg
       size: 44
-- narration: Ducat had taken sea boots and a waterproof. Marshall had taken sea boots and oilskins.
+- narration: The head keeper had taken sea boots and a waterproof. Marshall had taken sea boots and oilskins.
   visual:
     type: footage
     media:
@@ -1152,7 +1215,7 @@ scenes:
       path: blender3d/out/L011_coat.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
-      start: 1.7
+      start: 1.5
     proj: europe_laea
     steps:
     - at: 0.3
@@ -1162,7 +1225,7 @@ scenes:
       - 190
       text: 'Ducat: sea boots, waterproof'
       size: 52
-    - at: 3.0
+    - at: 3.3
       do: label
       xy:
       - 960
@@ -1219,8 +1282,8 @@ scenes:
       - 290
       text: the trail was cold
       size: 44
-- narration: Moore reported that the station was deserted. A search of a small island does not offer many hiding
-    places.
+- narration: The relief keeper reported that the station was deserted. A search of a small island does not offer
+    many hiding places.
   visual:
     type: footage
     media:
@@ -1228,7 +1291,7 @@ scenes:
       path: blender3d/out/L011_island.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
-      start: 1.2
+      start: 1.0
     proj: europe_laea
     steps:
     - at: 0.3
@@ -1271,6 +1334,24 @@ scenes:
       - 290
       text: why no coat?
       size: 44
+- narration: That single question matters. A good explanation has to account for the coat, not just the storm damage.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: explain the coat too
+      size: 52
 - chapter: Wild stories
   narration: 'With no bodies and no witness, people filled the gap. CLAIM: a sea serpent carried the men away.'
   visual:
@@ -1448,6 +1529,31 @@ scenes:
       - 290
       text: the kitchen was tidy
       size: 44
+- narration: This is how legends grow. A poem adds a detail, people repeat it, and soon it sounds like a record.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: poem, then retelling
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: soon it sounds like a record
+      size: 44
 - narration: Stories grow fastest where facts run out. An empty station gave people plenty of room to invent.
   visual:
     type: footage
@@ -1473,7 +1579,7 @@ scenes:
       - 290
       text: stories grow
       size: 44
-- narration: That does not make every idea false. It means each one must show its proof before we accept it.
+- narration: That does not make every idea false. It means each one needs proof before we accept it.
   visual:
     type: footage
     media:
@@ -1481,7 +1587,7 @@ scenes:
       path: blender3d/out/L011_arrival.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
-      start: 2.7
+      start: 3.2
     proj: europe_laea
     steps:
     - at: 0.3
@@ -1759,6 +1865,31 @@ scenes:
       - 290
       text: then the notes stop
       size: 44
+- narration: That gives us a useful marker. On that morning, the ordinary work of the station was still being done.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_lamp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: morning of 15 December
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: work still being done
+      size: 44
 - narration: There is also a handwriting problem. The popular entries are credited to Marshall, the Assistant Keeper.
   visual:
     type: footage
@@ -2024,7 +2155,26 @@ scenes:
       - 190
       text: about 10 floors high
       size: 52
-- narration: Muirhead concluded that the men went down and were swept into the sea by a large, unexpected wave.
+- narration: That is far above where most people would expect the sea to reach, even on a very rough day.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: far above the sea
+      size: 52
+- narration: The investigator concluded that the men went down and were swept into the sea by a large, unexpected
+    wave.
   visual:
     type: footage
     media:
@@ -2116,8 +2266,8 @@ scenes:
       - 290
       text: far above the normal line
       size: 44
-- narration: Muirhead also thought Ducat and Marshall had gone to secure equipment, and that McArthur may have gone
-    looking.
+- narration: The investigator also thought Ducat and Marshall had gone to secure equipment, and that McArthur may
+    have gone looking.
   visual:
     type: footage
     media:
@@ -2125,7 +2275,7 @@ scenes:
       path: blender3d/out/L011_damage.mp4
       credit: '3D reconstruction: Mapwise'
       license: own
-      start: 0.7
+      start: 0.6
     proj: europe_laea
     steps:
     - at: 0.3
@@ -2245,6 +2395,31 @@ scenes:
       - 290
       text: sources differ
       size: 44
+- narration: So we keep the damage as a warning about the place, and we leave the exact timing open.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a warning about the place
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'timing: open'
+      size: 44
 - narration: 'One idea: McArthur saw danger, ran out without a coat to warn the others, and was taken too. UNPROVEN.'
   visual:
     type: footage
@@ -2311,6 +2486,38 @@ scenes:
       - 960
       - 290
       text: no keepers living there
+      size: 44
+- narration: The landing, the slate and the coat remain the clues worth remembering, more than any dramatic diary.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the landing
+      size: 52
+    - at: 2.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: the slate
+      size: 44
+    - at: 4.4
+      do: label
+      xy:
+      - 960
+      - 390
+      text: the coat
       size: 44
 - narration: 'Our verdict: no serpent, no spies, no proven crime. Most likely the sea took them, though no one saw
     it.'
@@ -2478,13 +2685,14 @@ lang_id:
 
     '
   narration:
-  - Joseph Moore mendaki menuju mercusuar yang gelap. James Ducat dan 2 penjaga lain seharusnya ada untuk menyambutnya.
+  - Joseph Moore mendaki menuju mercusuar yang gelap. James Ducat dan 2 penjaga lain mestinya ada untuk menyambutnya.
   - Gerbang tertutup. Pintu utama tertutup. Ranjang belum dirapikan, dan jamnya sudah mati. Tak ada yang menyahut.
   - 3 pria lenyap dari sebuah pulau kecil di Atlantik. Tak satu pun jenazah pernah ditemukan.
   - Lalu menyebar cerita tentang catatan harian terakhir mereka. Isinya badai dahsyat, ketakutan, dan doa.
   - Jadi apa yang sebenarnya terjadi? Dan apakah catatan itu asli? Kita periksa dokumennya satu per satu.
   - Kita punya pertanyaan di sebuah pintu, mantel yang tertinggal di gantungan, catatan harian terkenal, dan kerusakan
     badai tinggi di atas laut.
+  - Masing-masing menunjuk ke arah berbeda. Agar adil, semuanya kita uji dengan apa yang tertulis.
   - Sebagian petunjuk ini nyata. Setidaknya 1 bagian terkenal dari kisah ini mungkin tidak seperti yang Anda kira.
   - Perhatikan labelnya. TERBUKTI berarti ada catatan. KLAIM berarti ada yang menyatakannya. BELUM TERBUKTI berarti
     buktinya belum ada.
@@ -2497,6 +2705,7 @@ lang_id:
   - Di peta, pulau itu hanya titik kecil. Bagi penghuninya, tempat itu sulit dicapai dan sulit ditinggalkan.
   - Pada malam hari, lampu itu memberi tahu pelaut yang lewat bahwa ada pulau berbatu di kegelapan.
   - Tak ada kota di sini. Para penjaga bergantung pada perbekalan yang harus menyeberangi laut lepas dan naik tebing.
+  - Karena itu cuaca sangat penting. Laut yang ganas bisa menunda kapal dan membuat stasiun menunggu.
   - Ingat dermaga itu. Jawaban resmi atas misteri ini berawal di bawah sana.
   - James Ducat adalah Penjaga Kepala, pemimpin di sana. Ducat punya istri dan 4 anak.
   - Thomas Marshall adalah Asisten Penjaga. Catatan menyebut Marshall belum menikah.
@@ -2509,18 +2718,20 @@ lang_id:
   - 'Jadi ada 3 peran berbeda: seorang pemimpin, seorang asisten tetap, dan seorang pengganti sementara.'
   - Tak ada dari peran itu yang memberi tanda bahaya. Misterinya datang dari apa yang tertinggal dan apa yang hilang.
   - Ingat rutinitas itu. Catatan terakhir mereka menunjukkan sampai di mana mereka pada pagi terakhir.
-  - Sekitar tengah malam 15 Desember 1900, kapal uap Archtor lewat dan tidak melihat cahaya.
+  - Sekitar tengah malam 15 Desember 1900, sebuah kapal uap lewat dan tidak melihat cahaya dari menara.
   - Namun laporan itu tidak sampai ke pengelola mercusuar. Jadi selama berhari-hari, tak ada yang terjadi.
   - Kapal pengganti dijadwalkan 20 Desember. Cuaca buruk menahannya di pelabuhan.
   - Kapal tender Hesperus akhirnya tiba 26 Desember. Tak ada sambutan, dan tak ada penjaga menunggu di dermaga.
-  - Moore, penjaga pengganti, dikirim ke darat untuk mencari tahu.
+  - Dari laut, pulau itu tampak seperti biasa. Hanya keheningan di puncak yang memberi tanda ada yang salah.
+  - Penjaga pengganti dikirim ke darat untuk mencari tahu.
   - Di dalam, Moore menemukan hal janggal. Lampu sudah siap, lensa bersih, dan dapur rapi.
   - Tetapi 2 set pakaian luar hilang. Mantel McArthur masih tergantung di gantungannya.
-  - Ducat membawa sepatu bot laut dan jas hujan. Marshall membawa sepatu bot dan pakaian tahan air.
+  - Penjaga kepala membawa sepatu bot laut dan jas hujan. Marshall membawa sepatu bot dan pakaian tahan air.
   - Hitung jaraknya. Lampu terlihat padam 15 Desember. Bantuan baru mendarat 26 Desember.
   - Saat itu, sudah 11 hari sejak lampu padam terlihat. Jejaknya sudah dingin.
-  - Moore melaporkan stasiun itu kosong. Pulau sekecil itu tidak menyediakan banyak tempat bersembunyi.
+  - Penjaga pengganti melaporkan stasiun itu kosong. Pulau sekecil itu tidak menyediakan banyak tempat bersembunyi.
   - Menurut Moore, perlengkapan itu hanya dipakai untuk turun ke dermaga. Lalu mengapa McArthur keluar tanpa mantel?
+  - Satu pertanyaan itu penting. Penjelasan yang baik harus bisa menjelaskan mantel, bukan hanya kerusakan badai.
   - 'Tanpa jenazah dan saksi, orang mengisi kekosongan itu. KLAIM: ular laut membawa mereka.'
   - Klaim lain menyebut mata-mata asing menculik mereka. Ada juga yang menyebut perahu berisi hantu.
   - Tak satu pun punya catatan, saksi, atau benda. Kita tandai BELUM TERBUKTI.
@@ -2529,6 +2740,7 @@ lang_id:
   - McArthur pernah digambarkan cepat marah. Tetapi watak bukan bukti, dan bukti pembunuhan tidak ditemukan.
   - Tahun 1912, penyair Wilfrid Gibson menulis tentang makanan tak tersentuh dan kursi terguling.
   - Gambarannya kuat. Tetapi catatan stasiun tidak mendukungnya. Dapurnya sudah dirapikan.
+  - Begitulah legenda tumbuh. Puisi menambah satu detail, orang mengulanginya, lalu terdengar seperti catatan.
   - Cerita tumbuh paling cepat saat fakta habis. Stasiun yang kosong memberi banyak ruang untuk mengarang.
   - Itu bukan berarti semua gagasan salah. Artinya tiap gagasan harus menunjukkan bukti sebelum kita terima.
   - Mari uji gagasannya satu per satu, mulai dari apa yang harus ada supaya tiap gagasan benar.
@@ -2543,6 +2755,7 @@ lang_id:
   - Catatan 14 dan 15 Desember ada di papan tulis batu, menunggu disalin ke buku.
   - 'Di papan itu: lampu sudah dibersihkan. Wadah minyak penuh. Tirai di jendela. Pekerjaan biasa yang tenang.'
   - Papan itu bahkan memuat angka pengamatan pukul 9 pagi, 15 Desember. Lalu catatannya berhenti.
+  - Itu memberi penanda yang berguna. Pada pagi itu, pekerjaan rutin stasiun masih dikerjakan.
   - Ada juga masalah tulisan tangan. Isian populer itu disebut berasal dari Marshall, Asisten Penjaga.
   - Padahal laporan Moore menunjukkan buku log asli ditulis tangan Ducat. Itu tidak cocok dengan kisah populernya.
   - Meski begitu, isian dramatis itu masih sering diulang, mungkin karena itu Anda pernah mendengarnya.
@@ -2554,18 +2767,21 @@ lang_id:
   - Sekitar 33 meter di atas laut, sebuah pelampung tercabik dari talinya.
   - Sekotak tali dermaga, disimpan di ketinggian yang hampir sama, hanyut.
   - Bayangkan air mencapai setinggi gedung sekitar 10 lantai.
-  - Muirhead menyimpulkan para pria itu turun, lalu tersapu ke laut oleh ombak besar yang tak terduga.
+  - Itu jauh di atas batas yang biasanya orang kira bisa dicapai laut, bahkan di hari yang sangat ganas.
+  - Penyelidik menyimpulkan para pria itu turun, lalu tersapu ke laut oleh ombak besar yang tak terduga.
   - 'Ada satu detail lagi: Marshall dikabarkan pernah didenda 5 shilling saat peralatan hanyut.'
   - Kuis cepat. Jika kotak tali di ketinggian itu hilang, apa yang bisa menjangkaunya? Pikirkan dulu.
   - Ombak besar yang menghantam pantai curam bisa memanjat batu, jauh di atas garis air biasa.
-  - Muirhead juga menduga Ducat dan Marshall pergi mengamankan peralatan, dan McArthur mungkin pergi mencari.
+  - Penyelidik juga menduga Ducat dan Marshall pergi mengamankan peralatan, dan McArthur mungkin pergi mencari.
   - Perhatikan bedanya. Kerusakan adalah fakta yang bisa ditunjuk. Langkah persis 3 pria itu adalah rekonstruksi.
   - Itu bisa menjelaskan mengapa mereka bergegas menyelamatkan peralatan. Masuk akal, tetapi BELUM TERBUKTI.
   - Teori ombak menjelaskan banyak hal, tetapi tidak semua. Tak ada yang melihatnya, dan jam pastinya tidak diketahui.
   - Sumber juga berbeda soal kapan kerusakan badai terjadi. Itu menunjukkan kekuatan laut, bukan menit kejadiannya.
+  - Jadi kerusakan itu kita anggap peringatan tentang tempat tersebut, dan waktu persisnya kita biarkan terbuka.
   - 'Satu gagasan: McArthur melihat bahaya, lari tanpa mantel untuk memperingatkan, lalu ikut terseret. BELUM TERBUKTI.'
   - 'Register kematian memakai ungkapan hati-hati: kemungkinan tenggelam.'
   - Lampunya masih menyala. Sejak 1971 ia bekerja otomatis, tanpa penjaga yang tinggal di sana.
+  - Dermaga, papan batu, dan mantel tetap petunjuk yang layak diingat, lebih daripada catatan dramatis mana pun.
   - 'Kesimpulan kita: tanpa ular laut, mata-mata, atau kejahatan terbukti. Kemungkinan besar laut merenggut mereka,
     meski tak ada saksi.'
   - 'TERBUKTI: 3 pria, lampu padam, dermaga rusak. KLAIM: catatan dramatis. BELUM TERBUKTI: cara persis mereka meninggal.'

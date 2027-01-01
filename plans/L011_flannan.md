@@ -500,7 +500,7 @@ Sampul: buku log terbuka di bawah lampu, halaman bergetar oleh angin. Klip: L011
 > ID: Catatan harian ini disebut memuat kata-kata terakhir 3 pria yang hilang. Isinya badai ganas, ketakutan, dan doa. Tetapi arsip stasiun menunjukkan hal yang sangat berbeda. Papan batu sederhana memuat catatan terakhir mereka: lampu sudah dibersihkan dan minyak penuh. Jadi siapa sebenarnya yang menulis catatan terkenal itu?
 
 ## STEP 9 — QC
-RENCANA, belum dikerjakan (belum ada render). Cek sebelum REVIEW (arahan-penulis.md):
+Uji build 2 Jan 2027 (run 53211207398, test_only): QC otomatis 37/37 lolos, 0 peringatan, durasi 614 dtk, 15 klip Blender lolos QC. Cek visual: 10 frame contoh; audio belum didengar orang. Cek sebelum REVIEW (arahan-penulis.md):
 - [x] Judul bisa dipahami orang asing. [x] Tokoh bernama di 15 dtk pertama (James Ducat, Joseph Moore). [x] Kalimat pertama membayar judul (penjaga hilang).
 - [x] Tiap bab ditutup dengan celah atau pengantar bab berikutnya. [x] Klaim disajikan adil lalu diuji.
 - [ ] Angka dan kutipan dibuka lewat alat baca web; cek kata demi kata masih wajib saat spec.

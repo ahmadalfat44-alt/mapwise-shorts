@@ -1,10 +1,10 @@
 {
   "id": "0046_rockall_claim",
   "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0046_rockall_claim.mp4",
-  "checked_at": "2026-12-31T21:45:04+00:00",
-  "passed_automatic": false,
+  "checked_at": "2027-01-01T07:35:42+00:00",
+  "passed_automatic": true,
   "n_checks": 37,
-  "n_failed": 1,
+  "n_failed": 0,
   "n_warnings": 0,
   "n_info": 1,
   "checks": [
@@ -76,7 +76,7 @@
       "group": "teknis",
       "check": "tanpa clipping",
       "ok": true,
-      "value": -2.5,
+      "value": -2.4,
       "expected": "< -0.1 dBFS",
       "severity": "error"
     },
@@ -163,8 +163,8 @@
     {
       "group": "keunikan",
       "check": "pilar berbeda dari video sebelumnya",
-      "ok": false,
-      "value": "history_maps (sebelumnya 0045_rockall_storm: history_maps)",
+      "ok": true,
+      "value": "geopolitics (sebelumnya 0045_rockall_storm: history_maps)",
       "expected": "berbeda",
       "severity": "error"
     },
@@ -316,9 +316,9 @@
     "duration": 20.367,
     "lufs": -14.1,
     "true_peak": -2.4,
-    "max_volume": -2.5,
-    "size_bytes": 20853578,
-    "bit_rate": 8191258
+    "max_volume": -2.4,
+    "size_bytes": 20832878,
+    "bit_rate": 8183127
   },
   "speech": {
     "wer": 0.0169,

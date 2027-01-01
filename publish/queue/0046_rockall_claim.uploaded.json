@@ -1,0 +1,30 @@
+{
+  "id": "0046_rockall_claim",
+  "youtube_video_id": "aDzN9fmodTM",
+  "privacy": "private",
+  "response_status": {
+    "uploadStatus": "uploaded",
+    "privacyStatus": "private",
+    "selfDeclaredMadeForKids": false,
+    "containsSyntheticMedia": true,
+    "license": "youtube",
+    "embeddable": true,
+    "publishAt": "2027-01-08T00:00:00Z"
+  },
+  "title_ok": true,
+  "description_ok": true,
+  "studio": "https://studio.youtube.com/video/aDzN9fmodTM/edit",
+  "requested_privacy": "private",
+  "thumbnail": null,
+  "captions": {
+    "id": "ok"
+  },
+  "localizations": [
+    "en",
+    "id"
+  ],
+  "publish_at": "2027-01-08T00:00:00Z",
+  "requested_publish_at": "2027-01-08T00:00:00Z",
+  "uploaded_at": "2027-01-01T07:35:48+00:00",
+  "sha256": "affd74e06be1299781d542bda16f2fb0d5c5ef28b4c4029c42e78f3b56a45ebd"
+}

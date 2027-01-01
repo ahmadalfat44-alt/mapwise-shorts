@@ -1,4 +1,4 @@
-# QC 0046_rockall_claim: GAGAL (1 cek)
+# QC 0046_rockall_claim: LOLOS
 
 Judul: Why did a navy claim this tiny rock? #history #geography  
 File: `/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0046_rockall_claim.mp4`  
@@ -14,7 +14,7 @@ Durasi 20.367 dtk · -14.1 LUFS · true peak -2.4 dB · WER 1.7% · kemiripan te
 | teknis | tanpa frame hitam | OK | 0 | 0 segmen |
 | teknis | tanpa gambar beku >= 3 dtk | OK | 0 | < 3 dtk |
 | teknis | tanpa jeda hening > 1.5 dtk | OK | 0 | <= 1.5 |
-| teknis | tanpa clipping | OK | -2.5 | < -0.1 dBFS |
+| teknis | tanpa clipping | OK | -2.4 | < -0.1 dBFS |
 | teknis | loudness -14 ±0,5 LUFS | OK | -14.1 | -14.5..-13.5 |
 | teknis | true peak <= -1,5 dBTP | OK | -2.4 | <= -1.5 |
 | teknis | teks di area aman (di atas 15% bawah) | OK | 1609 | < 1632px |
@@ -25,7 +25,7 @@ Durasi 20.367 dtk · -14.1 LUFS · true peak -2.4 dB · WER 1.7% · kemiripan te
 | fakta | tidak ada angka dalam bentuk kata (tak terlacak) | OK | tidak ada | 0 |
 | keunikan | kemiripan teks (TF-IDF cosine) < 0.5, di luar Short asal L010_rockall | OK | 0.242 (vs 0045_rockall_storm) | < 0.5 |
 | keunikan | frame kunci tidak hampir identik dengan video lain (pHash) | OK | jarak min 18 bit (vs 0040_joyita_mattress) | >= 6 |
-| keunikan | pilar berbeda dari video sebelumnya | **GAGAL** | history_maps (sebelumnya 0045_rockall_storm: history_maps) | berbeda |
+| keunikan | pilar berbeda dari video sebelumnya | OK | geopolitics (sebelumnya 0045_rockall_storm: history_maps) | berbeda |
 | lisensi | semua sumber/aset terdaftar di registri dengan lisensi | OK | wikipedia; cited_reference; own_media; inter_font; natural_earth; kokoro_tts | semua terdaftar |
 | lisensi | aset wajib tercatat (peta, font, suara) | OK | lengkap | lengkap |
 | lisensi | atribusi wajib ada di deskripsi | OK | lengkap | lengkap |

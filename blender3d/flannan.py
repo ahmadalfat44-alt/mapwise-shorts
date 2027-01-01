@@ -472,16 +472,19 @@ class Flannan(Rockall):
         self.rod((0, 0, .02), (.02, -.01, .09), .008, "chalk", hand)
         self.ball(.05, (.03, -.04, .09), "skin", scale=(1, 1.2, .7), parent=hand, n=10)
         self.rod((.04, -.06, .09), (.30, -.42, .40), .028, "coat", hand)
-        dur, n = self.s["duration"], len(strokes)
-        spots = [(o.location.x, o.location.y) for o in strokes]
-        start = n // 2
+        # baris terakhir ditulis: kapur tumbuh halus dari kiri ke kanan (tanpa loncatan antar-frame)
+        dur = self.s["duration"]
+        low = min(o.location.y for o in strokes)
+        row = [(o, o.location.x, float(np.ptp([v.co.x for v in o.data.vertices]))) for o in strokes if abs(o.location.y - low) < .01]
+        x0, x1 = row[0][1] - row[0][2] / 2, row[-1][1] + row[-1][2] / 2
 
         def write(t):
-            k = min(n - 1, start + int((n - start) * sp.smooth(t / (dur * .92))))
-            for i, o in enumerate(strokes):
-                o.hide_render = i > k
-            x, y = spots[k]
-            hand.location = (x + .012 * math.sin(17 * t), y + .008 * math.sin(23 * t), .87)
+            tip = x0 + (x1 - x0) * min(1.0, t / (dur * .95))
+            for o, x, w in row:
+                k = min(1.0, max(.001, (tip - (x - w / 2)) / w))
+                o.scale.x = k
+                o.location.x = x - w / 2 * (1 - k)
+            hand.location = (tip, low + .004 * math.sin(9 * t), .87)
         self.anim.append(write)
         self.oil_lamp((.82, .7, .82), 22)
         self.bulb((-1.4, 2.0, 1.9), 60, (.75, .82, 1), .4)

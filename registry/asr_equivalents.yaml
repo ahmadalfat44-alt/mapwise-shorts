@@ -23,3 +23,6 @@ wittmers: [whitmers]
 vidal: [vidahl, viddle, vedal, veedal]
 # L010: "Waveland" lolos di uji (run 52787740632), lalu di run 52995923392 Whisper menulis audio yang sama "wavelength".
 waveland: [wavelength]
+# L011: "McArthur" dan "MacArthur" bunyinya sama (run 53206260027).
+mcarthur: [macarthur]
+mcarthurs: [macarthurs]

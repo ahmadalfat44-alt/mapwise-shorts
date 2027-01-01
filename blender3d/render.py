@@ -557,6 +557,9 @@ def setup(s, scale):
     if s["template"] == "engine" or s.get("scene") == "joyita":
         import joyita
         return (joyita.Engine if s["template"] == "engine" else joyita.Joyita)(s, cam, sun, sc.world), cam
+    if s["template"] == "sea" and s.get("scene") == "flannan":
+        import flannan
+        return flannan.Flannan(s, cam, sun, sc.world), cam
     if s["template"] == "sea" and s.get("scene") == "rockall":
         import rockall
         return rockall.Rockall(s, cam, sun, sc.world), cam

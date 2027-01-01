@@ -1,8 +1,8 @@
 # Rencana produksi L011_flannan
-Status: REVIEW   <!-- alur di strategy/editorial.md; SIAP PRODUKSI (= APPROVED) hanya setelah pemilik setuju -->
+Status: SIAP PRODUKSI   <!-- disetujui Alfath 2027-01-01 20:39 WIB lewat kartu keputusan -->
 Izin tayang: BELUM   <!-- diganti tanggal YYYY-MM-DD hanya setelah pemilik menonton video jadi dan setuju -->
 Siklus: 2027-01-01
-Riwayat: IDEA 2027-01-01, RESEARCH 2027-01-01, SCRIPT READY 2027-01-01, REVIEW 2027-01-01
+Riwayat: IDEA 2027-01-01, RESEARCH 2027-01-01, SCRIPT READY 2027-01-01, REVIEW 2027-01-01, SIAP PRODUKSI 2027-01-01 20:39 WIB
 
 Video panjang 10-12 menit (8 bab, 15 adegan Blender, 1553 kata, perkiraan 10.4 menit). Pilar: mystery.
 

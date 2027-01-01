@@ -1,0 +1,596 @@
+{
+  "id": "L011_flannan",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/L011_flannan.mp4",
+  "checked_at": "2027-01-01T23:17:04+00:00",
+  "passed_automatic": true,
+  "n_checks": 37,
+  "n_failed": 0,
+  "n_warnings": 0,
+  "n_info": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1920x1080",
+      "ok": true,
+      "value": "1920x1080",
+      "expected": "1920x1080",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 600-720 dtk",
+      "ok": true,
+      "value": 614.37,
+      "expected": "600-720",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 8 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 8 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -2.3,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.2,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -2.3,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "subtitle di dalam frame",
+      "ok": true,
+      "value": 1011,
+      "expected": "<= 1072px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.0181,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": true,
+      "value": [],
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 25,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tidak ada angka dalam bentuk kata (tak terlacak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5",
+      "ok": true,
+      "value": "0.27 (vs L006_joyita)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 14 bit (vs L006_joyita)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "pilar berbeda dari video sebelumnya",
+      "ok": true,
+      "value": "mystery (sebelumnya L010_rockall: history_maps)",
+      "expected": "berbeda",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "natural_earth",
+        "own_media",
+        "wikipedia",
+        "cited_reference",
+        "inter_font",
+        "kokoro_tts"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 46,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 3,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": true,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "rotasi econ_geo (maks 1 per 5 video)",
+      "ok": true,
+      "value": "bukan econ_geo",
+      "expected": "n/a",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "kesegaran data econ_geo",
+      "ok": true,
+      "value": "bukan econ_geo",
+      "expected": "n/a",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": [
+        "Abkhazia",
+        "Abyei",
+        "Aksai Chin",
+        "Artsakh",
+        "Arunachal Pradesh",
+        "Bara Hotii Valleys",
+        "Courantyne Headwaters",
+        "Crimea",
+        "Demchok",
+        "Donetsk People's Republic",
+        "Gilgit-Baltistan",
+        "Golan Heights",
+        "Ilemi Triangle",
+        "Jammu and Kashmir",
+        "Junagadh and Manavadar",
+        "Kosovo",
+        "Kuril Is.",
+        "Lawa Headwaters",
+        "Luhansk People's Republic",
+        "N. Cyprus",
+        "North Borneo",
+        "Palestine",
+        "Samdu Valleys",
+        "Shaksam Valley",
+        "Siachen Glacier",
+        "Somaliland",
+        "South Ossetia",
+        "Tirpani Valleys",
+        "Transnistria",
+        "W. Sahara"
+      ],
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    },
+    {
+      "group": "video panjang",
+      "check": "chapter valid (00:00, >= 3, tiap >= 10 dtk, ada di deskripsi)",
+      "ok": true,
+      "value": "8 chapter",
+      "expected": "valid",
+      "severity": "error"
+    },
+    {
+      "group": "video panjang",
+      "check": "visual tidak diam > 8 dtk (subtitle tidak dihitung)",
+      "ok": true,
+      "value": "7.0 dtk (scene 12)",
+      "expected": "<= 8",
+      "severity": "error"
+    },
+    {
+      "group": "video panjang",
+      "check": "thumbnail 1280x720 < 2 MB",
+      "ok": true,
+      "value": "1280x720, 197 KB",
+      "expected": "1280x720",
+      "severity": "error"
+    },
+    {
+      "group": "video panjang",
+      "check": "isi baru vs Short asal",
+      "ok": true,
+      "value": "tidak diturunkan dari Short",
+      "expected": "n/a",
+      "severity": "error"
+    }
+  ],
+  "technical": {
+    "duration": 614.367,
+    "lufs": -14.2,
+    "true_peak": -2.3,
+    "max_volume": -2.3,
+    "size_bytes": 554968479,
+    "bit_rate": 7226544
+  },
+  "speech": {
+    "wer": 0.0181,
+    "errors": [
+      {
+        "type": "delete",
+        "script": "it told of a terrible",
+        "heard": "",
+        "script_words": [
+          "It",
+          "a",
+          "of",
+          "terrible",
+          "told"
+        ],
+        "context": "about their last diary entries it told of a terrible storm fear and prayer so",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "to be fair we",
+        "heard": "you",
+        "script_words": [
+          "To",
+          "be",
+          "fair,",
+          "we"
+        ],
+        "context": "points in a different direction to be fair we will test them all against",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "kilometres",
+        "heard": "kilometers",
+        "script_words": [
+          "kilometres"
+        ],
+        "context": "isles lie about thirty two kilometres west of lewis off the",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "north west",
+        "heard": "northwest",
+        "script_words": [
+          "north",
+          "west"
+        ],
+        "context": "west of lewis off the north west coast of scotland the largest",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "metres",
+        "heard": "meters",
+        "script_words": [
+          "metres"
+        ],
+        "context": "the tower stands twenty three metres tall it was built between",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1895"
+        ],
+        "context": "it was built between one thousand eight hundred ninety five and",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1899"
+        ],
+        "context": "hundred ninety five and one thousand eight hundred ninety nine for",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "thousand",
+        "heard": "",
+        "script_words": [
+          "1899."
+        ],
+        "context": "lit on seven december one thousand eight hundred ninety nine so",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "records",
+        "heard": "record",
+        "script_words": [
+          "records"
+        ],
+        "context": "was the assistant keeper the records say marshall was not married",
+        "proper_noun": false
+      },
+      {
+        "type": "delete",
+        "script": "the checks mattered",
+        "heard": "",
+        "script_words": [
+          "checks",
+          "mattered.",
+          "the"
+        ],
+        "context": "put ships in danger so the checks mattered these men were not strangers",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "harbour",
+        "heard": "harbor",
+        "script_words": [
+          "harbour."
+        ],
+        "context": "bad weather kept it in harbour the tender hesperus finally arrived",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "oilskins",
+        "heard": "oil skins",
+        "script_words": [
+          "oilskins."
+        ],
+        "context": "had taken sea boots and oilskins count the gap the light",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "writing",
+        "heard": "riding",
+        "script_words": [
+          "writing"
+        ],
+        "context": "the keepers or from someone writing later decide now research by",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "writer",
+        "heard": "ryder",
+        "script_words": [
+          "Writer"
+        ],
+        "context": "five by author vincent gaddis writer mike dash investigated the story",
+        "proper_noun": false
+      },
+      {
+        "type": "insert",
+        "script": "",
+        "heard": "deeper",
+        "script_words": [],
+        "context": "to marshall the assistant keeper yet moores report shows the",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "tale",
+        "heard": "tail",
+        "script_words": [
+          "tale."
+        ],
+        "context": "does not fit the popular tale even so the dramatic entries",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "tonne",
+        "heard": "ton",
+        "script_words": [
+          "tonne"
+        ],
+        "context": "stone weighing more than one tonne had been moved from higher",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "metres",
+        "heard": "meters",
+        "script_words": [
+          "metres"
+        ],
+        "context": "higher up about thirty three metres above the sea a life",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "life buoy",
+        "heard": "lifebuy",
+        "script_words": [
+          "buoy",
+          "life"
+        ],
+        "context": "metres above the sea a life buoy had been torn from its",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "too",
+        "heard": "to",
+        "script_words": [
+          "too."
+        ],
+        "context": "the others and was taken too unproven the death register gives",
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 25,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.27,
+    "text_sim_vs": "L006_joyita",
+    "phash_min_dist": 14
+  },
+  "keyframe_phash": [
+    "4fa0db203f3520db",
+    "4f20320c2ffb6077",
+    "4f64721a6d8429db"
+  ],
+  "manual_review": [
+    "Tonton video penuh dengan suara: tempo, transisi, tidak ada frame aneh",
+    "Dengarkan pelafalan semua nama tempat",
+    "Cocokkan angka di layar dengan facts.json dan sumbernya",
+    "Pastikan peta/visual tidak menyesatkan (proyeksi, warna, skala)",
+    "Judul jujur dan sesuai isi (bukan clickbait)",
+    "Retensi: hook tidak membocorkan jawaban di detik pertama; detik 4-9 berisi reveal visual, bukan penjelasan",
+    "Deskripsi: sumber + atribusi benar, hashtag relevan",
+    "Bila ada area sengketa di peta: pastikan arsiran + label netral, tanpa klaim kepemilikan",
+    "Untuk econ_geo: cek tahun data, sumber, dan bahasa netral (tanpa opini politik)",
+    "Putuskan label konten AI (umumnya tidak perlu untuk grafis peta; suara AI dicantumkan di deskripsi)",
+    "Setujui atau tolak untuk upload (upload hanya setelah persetujuan pemilik)"
+  ],
+  "format": "long"
+}

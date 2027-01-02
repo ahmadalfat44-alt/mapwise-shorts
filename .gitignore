@@ -36,3 +36,6 @@ previews/
 # tekstur dan hasil render Blender
 blender3d/cache/
 blender3d/out/
+
+# hasil dan cache modul visual
+visual/work/

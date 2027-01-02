@@ -70,6 +70,7 @@ Jangan langsung membuat video tanpa perencanaan. Urutan:
 3. Storyboard per adegan.
 4. Prompt video sinematik yang detail per adegan.
 5. Buat atau ambil footage dengan tools yang benar-benar tersedia (cek dulu ketersediaan, biaya, batas, kualitas; kredit dipakai hanya setelah Alfath setuju harganya).
+   Foto arsip lewat `visual/enhance.py` dulu, lalu lembar bandingnya dilihat sebelum dipakai (`visual/README.md`).
 6. Narasi dan subtitle. Dua bahasa selalu menempel di gambar: Inggris di atas, terjemahan Indonesia tepat di bawahnya
    (Alfath, 23 Des 2026; berlaku juga untuk Shorts). Terjemahan ditulis per scene di `lang_id.narration`.
 7. Edit, susun, sinkronkan audio.

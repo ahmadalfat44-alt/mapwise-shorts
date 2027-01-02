@@ -1,0 +1,33 @@
+{
+  "id": "0043_ada_bear",
+  "facts": {
+    "tiba": {
+      "kind": "text",
+      "display": "landed 15 September 1921; no ship in 1922",
+      "source": "ada_research",
+      "accessed": "2026-12-23",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md"
+    },
+    "keberangkatan": {
+      "kind": "text",
+      "display": "three men left 28 January 1923",
+      "source": "ada_research",
+      "accessed": "2026-12-23",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md"
+    },
+    "catatan": {
+      "kind": "text",
+      "display": "diary entries 2 April, 23 June, 28 June 1923",
+      "source": "ada_research",
+      "accessed": "2026-12-23",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md"
+    },
+    "tuduhan": {
+      "kind": "text",
+      "display": "Noice accusation, 11 February 1924; 10 torn pages; 2 sources for the retraction",
+      "source": "ada_research",
+      "accessed": "2026-12-23",
+      "method": "dibaca dari halaman sumber; rincian di plans/L005_ada_blackjack.md"
+    }
+  }
+}

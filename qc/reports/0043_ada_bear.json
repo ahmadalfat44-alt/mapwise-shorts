@@ -1,0 +1,307 @@
+{
+  "id": "0043_ada_bear",
+  "file": "/home/runner/work/mapwise-shorts/mapwise-shorts/renders/draft/0043_ada_bear.mp4",
+  "checked_at": "2026-12-30T03:25:04+00:00",
+  "passed_automatic": true,
+  "n_checks": 29,
+  "n_failed": 0,
+  "n_warnings": 0,
+  "n_info": 0,
+  "checks": [
+    {
+      "group": "teknis",
+      "check": "resolusi 1080x1920",
+      "ok": true,
+      "value": "1080x1920",
+      "expected": "1080x1920",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "30 fps",
+      "ok": true,
+      "value": "30/1",
+      "expected": "30/1",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "codec h264",
+      "ok": true,
+      "value": "h264",
+      "expected": "h264",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "audio AAC 48 kHz",
+      "ok": true,
+      "value": "aac 48000",
+      "expected": "aac 48000",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "durasi 20-27 dtk",
+      "ok": true,
+      "value": 26.73,
+      "expected": "20-27",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa frame hitam",
+      "ok": true,
+      "value": 0,
+      "expected": "0 segmen",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa gambar beku >= 3 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "< 3 dtk",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa jeda hening > 1.5 dtk",
+      "ok": true,
+      "value": 0,
+      "expected": "<= 1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "tanpa clipping",
+      "ok": true,
+      "value": -2.2,
+      "expected": "< -0.1 dBFS",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "loudness -14 ±0,5 LUFS",
+      "ok": true,
+      "value": -14.2,
+      "expected": "-14.5..-13.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "true peak <= -1,5 dBTP",
+      "ok": true,
+      "value": -2.2,
+      "expected": "<= -1.5",
+      "severity": "error"
+    },
+    {
+      "group": "teknis",
+      "check": "teks di area aman (di atas 15% bawah)",
+      "ok": true,
+      "value": 1620,
+      "expected": "< 1632px",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "WER transkrip vs naskah <= 10%",
+      "ok": true,
+      "value": 0.0286,
+      "expected": "<= 0.1",
+      "severity": "error"
+    },
+    {
+      "group": "ucapan",
+      "check": "nama tempat terucap benar",
+      "ok": true,
+      "value": [],
+      "expected": "tidak ada",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "tiap fakta punya nilai mentah, cara hitung, sumber terdaftar, tanggal akses",
+      "ok": true,
+      "value": 4,
+      "expected": "semua lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "fakta",
+      "check": "semua angka di naskah/layar/judul terhubung ke facts.json",
+      "ok": true,
+      "value": "semua cocok",
+      "expected": "0 angka tanpa sumber",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "kemiripan teks (TF-IDF cosine) < 0.5, di luar Short asal L005_ada_blackjack",
+      "ok": true,
+      "value": "0.407 (vs 0044_ada_accusation)",
+      "expected": "< 0.5",
+      "severity": "error"
+    },
+    {
+      "group": "keunikan",
+      "check": "frame kunci tidak hampir identik dengan video lain (pHash)",
+      "ok": true,
+      "value": "jarak min 16 bit (vs 0044_ada_accusation)",
+      "expected": ">= 6",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "semua sumber/aset terdaftar di registri dengan lisensi",
+      "ok": true,
+      "value": [
+        "ada_research",
+        "wikipedia",
+        "natural_earth",
+        "inter_font",
+        "kokoro_tts"
+      ],
+      "expected": "semua terdaftar",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "aset wajib tercatat (peta, font, suara)",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "lisensi",
+      "check": "atribusi wajib ada di deskripsi",
+      "ok": true,
+      "value": "lengkap",
+      "expected": "lengkap",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "judul <= 100 karakter",
+      "ok": true,
+      "value": 62,
+      "expected": "<= 100",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "deskripsi memuat sumber",
+      "ok": true,
+      "value": true,
+      "expected": "ada",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "3-5 hashtag",
+      "ok": true,
+      "value": 4,
+      "expected": "3-5",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status label konten AI tercatat",
+      "ok": true,
+      "value": true,
+      "expected": "tercatat",
+      "severity": "error"
+    },
+    {
+      "group": "metadata",
+      "check": "status draft (belum diupload)",
+      "ok": true,
+      "value": "draft - belum diupload",
+      "expected": "draft",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "topik sensitif (atau persetujuan .sensitive_ok)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 istilah dari sensitive_terms.yaml",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "area sengketa di peta diberi arsiran + label",
+      "ok": true,
+      "value": "tidak ada yang terlihat",
+      "expected": "semua scene dengan area sengketa diberi gaya",
+      "severity": "error"
+    },
+    {
+      "group": "kebijakan",
+      "check": "bahasa netral (kata opini/berpihak)",
+      "ok": true,
+      "value": "tidak ada",
+      "expected": "0 (peringatan saja)",
+      "severity": "warn"
+    }
+  ],
+  "not_run": {
+    "angka dalam bentuk kata": "narasi sejarah memakai angka dalam kata; tiap klaim ditelusuri di tabel fakta plans/<id>.md",
+    "retensi & longform": "mengukur struktur spec mapwise.build, yang tidak dipakai film ini",
+    "pilar berbeda (hanya Short turunan)": "keputusan pemilik 2026-12-22: tiap video panjang dipotong jadi 2 Short",
+    "rotasi/kesegaran econ_geo": "bukan econ_geo"
+  },
+  "technical": {
+    "duration": 26.733,
+    "lufs": -14.2,
+    "true_peak": -2.2,
+    "max_volume": -2.2,
+    "size_bytes": 18139164,
+    "bit_rate": 5428178
+  },
+  "speech": {
+    "wer": 0.0286,
+    "errors": [
+      {
+        "type": "replace",
+        "script": "and",
+        "heard": "in",
+        "script_words": [
+          "and"
+        ],
+        "context": "a polar bear and her cub are right outside",
+        "proper_noun": false
+      },
+      {
+        "type": "replace",
+        "script": "died",
+        "heard": "done",
+        "script_words": [
+          "died."
+        ],
+        "context": "blackjacks last companion has just died she came to sew not",
+        "proper_noun": false
+      }
+    ]
+  },
+  "facts": {
+    "n_facts": 4,
+    "unsourced": []
+  },
+  "uniqueness": {
+    "text_sim": 0.407,
+    "text_sim_vs": "0044_ada_accusation",
+    "phash_min_dist": 16
+  },
+  "keyframe_phash": [
+    "502d369269c5967e",
+    "38c6c73838c6c7b1",
+    "557c2ac295166ae9"
+  ],
+  "manual_review": [
+    "Ditonton dan disetujui pemilik (lihat qc/approvals)"
+  ],
+  "format": "short"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "0044_ada_accusation",
+  "title": "She survived the Arctic. Then she was accused of letting a man die. #history #mystery",
+  "description": "Harold Noice accused Ada Blackjack of not doing enough to save Lorne Knight. It is not a proven fact, and he later took it back.\n\nFull story: https://youtu.be/O09XYjqifFU\n\nSources:\n- Ada Blackjack's diary and papers, Dartmouth College Library: https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html\n- U.S. National Park Service: https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm\n- Wikipedia (CC BY-SA 4.0): https://en.wikipedia.org/wiki/Ada_Blackjack\n- Computer-made scenes are reconstructions. Cards are summaries made by Mapwise, not original pages.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #arctic #mystery",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#arctic",
+    "#mystery"
+  ],
+  "tags": [
+    "Ada Blackjack",
+    "Wrangel Island",
+    "Arctic survival",
+    "true story",
+    "history mystery"
+  ],
+  "pillar": "mystery",
+  "format": "short",
+  "sources_used": [
+    "ada_research",
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "This woman survived the Arctic. Then she was accused of letting a man die.",
+    "That claim is not proven fact.",
+    "Later, he took it back.",
+    "He was Harold Noice, her rescuer.",
+    "He claimed she could shoot, but did not hunt to save Lorne Knight.",
+    "And that she tore pages from his diary.",
+    "But Ada kept a diary too.",
+    "So what did it say?"
+  ],
+  "screen_texts": [
+    "THIS WOMAN\nSURVIVED",
+    "THE ARCTIC",
+    "THEN SHE\nWAS ACCUSED",
+    "OF LETTING",
+    "A MAN DIE",
+    "THAT CLAIM\nIS NOT",
+    "PROVEN FACT",
+    "LATER",
+    "HE TOOK\nIT BACK.",
+    "HE WAS\nHAROLD NOICE,",
+    "HER RESCUER",
+    "HE CLAIMED",
+    "SHE COULD\nSHOOT,",
+    "BUT DID\nNOT HUNT",
+    "TO SAVE\nLORNE KNIGHT.",
+    "AND THAT SHE\nTORE PAGES",
+    "FROM HIS DIARY",
+    "BUT ADA KEPT",
+    "A DIARY TOO",
+    "SO WHAT DID",
+    "IT SAY?",
+    "CLAIM",
+    "She let a man die",
+    "WITHDRAWN",
+    "Later taken back",
+    "Harold Noice, 1924",
+    "She did not hunt for him",
+    "HER OWN DIARY",
+    "Watch the full story on Mapwise"
+  ],
+  "voice": "am_michael",
+  "caption_bottom_max": 1620,
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "flag_for_review": false,
+    "reason": "Sosok, hewan, dan pulau adalah rekonstruksi 3D (berlabel di layar); suara narasi AI."
+  },
+  "status": "draft - belum diupload",
+  "derived_from": "L005_ada_blackjack",
+  "localizations": {
+    "id": {
+      "title": "Ia selamat dari Arktik, lalu dituduh membiarkan seorang pria meninggal #sejarah",
+      "description": "Harold Noice menuduh Ada Blackjack tidak berbuat cukup untuk menyelamatkan Lorne Knight. Tuduhan itu bukan fakta yang terbukti, dan belakangan ia menariknya.\n\nCerita lengkap: https://youtu.be/O09XYjqifFU\n\nSources:\n- Ada Blackjack's diary and papers, Dartmouth College Library: https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html\n- U.S. National Park Service: https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm\n- Wikipedia (CC BY-SA 4.0): https://en.wikipedia.org/wiki/Ada_Blackjack\n- Computer-made scenes are reconstructions. Cards are summaries made by Mapwise, not original pages.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #arctic #mystery"
+    }
+  }
+}

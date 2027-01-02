@@ -1,0 +1,78 @@
+{
+  "id": "0043_ada_bear",
+  "title": "A polar bear came to her camp. She was alone. #history #arctic",
+  "description": "Ada Blackjack went to Wrangel Island to sew and cook. In 1923 she was left alone there, with polar bears close to camp.\n\nFull story: https://youtu.be/O09XYjqifFU\n\nSources:\n- Ada Blackjack's diary and papers, Dartmouth College Library: https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html\n- U.S. National Park Service: https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm\n- Wikipedia (CC BY-SA 4.0): https://en.wikipedia.org/wiki/Ada_Blackjack\n- Computer-made scenes are reconstructions. Cards are summaries made by Mapwise, not original pages.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #arctic #mystery",
+  "hashtags": [
+    "#Shorts",
+    "#history",
+    "#arctic",
+    "#mystery"
+  ],
+  "tags": [
+    "Ada Blackjack",
+    "Wrangel Island",
+    "Arctic survival",
+    "true story",
+    "history mystery"
+  ],
+  "pillar": "mystery",
+  "format": "short",
+  "sources_used": [
+    "ada_research",
+    "wikipedia",
+    "natural_earth",
+    "inter_font",
+    "kokoro_tts"
+  ],
+  "narration_scenes": [
+    "A polar bear and her cub are right outside this camp.",
+    "The woman inside is terrified of bears.",
+    "And no one can help. Three men walked away and never came back.",
+    "The fourth man, Ada Blackjack's last companion, has just died.",
+    "She came to sew, not to hunt. But she taught herself to shoot.",
+    "So she raises the rifle and fires over their heads.",
+    "Would she ever make it home?"
+  ],
+  "screen_texts": [
+    "A POLAR BEAR",
+    "AND HER CUB",
+    "ARE RIGHT\nOUTSIDE",
+    "THIS CAMP",
+    "THE WOMAN\nINSIDE",
+    "IS TERRIFIED\nOF BEARS.",
+    "AND NO ONE",
+    "CAN HELP",
+    "THREE MEN\nWALKED AWAY",
+    "AND NEVER\nCAME BACK.",
+    "THE FOURTH MAN",
+    "ADA BLACKJACK'S",
+    "LAST COMPANION",
+    "HAS JUST DIED",
+    "SHE CAME\nTO SEW,",
+    "NOT TO HUNT",
+    "BUT SHE\nTAUGHT HERSELF",
+    "TO SHOOT",
+    "SO SHE RAISES\nTHE RIFLE",
+    "AND FIRES OVER",
+    "THEIR HEADS",
+    "WOULD SHE EVER",
+    "MAKE IT HOME?",
+    "FULL STORY",
+    "on Mapwise"
+  ],
+  "voice": "am_michael",
+  "caption_bottom_max": 1620,
+  "ai_disclosure": {
+    "altered_or_synthetic_realistic": true,
+    "flag_for_review": false,
+    "reason": "Sosok, hewan, dan pulau adalah rekonstruksi 3D (berlabel di layar); suara narasi AI."
+  },
+  "status": "draft - belum diupload",
+  "derived_from": "L005_ada_blackjack",
+  "localizations": {
+    "id": {
+      "title": "Perempuan ini datang untuk menjahit, lalu sendirian menghadapi beruang kutub #sejarah",
+      "description": "Ada Blackjack pergi ke Pulau Wrangel untuk menjahit dan memasak. Tahun 1923 ia ditinggal sendirian di sana, dengan beruang kutub di dekat perkemahan.\n\nCerita lengkap: https://youtu.be/O09XYjqifFU\n\nSources:\n- Ada Blackjack's diary and papers, Dartmouth College Library: https://collections.dartmouth.edu/archive/text/ada-blackjack/diplomatic/mss8-adablackjack-diary-diplomatic.html\n- U.S. National Park Service: https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm\n- Wikipedia (CC BY-SA 4.0): https://en.wikipedia.org/wiki/Ada_Blackjack\n- Computer-made scenes are reconstructions. Cards are summaries made by Mapwise, not original pages.\n- Narration: AI-generated voice (Kokoro TTS).\n\n#Shorts #history #arctic #mystery"
+    }
+  }
+}

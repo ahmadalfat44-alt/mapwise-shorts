@@ -1,6 +1,6 @@
 {
   "id": "L006_joyita",
-  "youtube_video_id": "YES4GQSNBkU",
+  "youtube_video_id": "HVZjEQ54vcU",
   "privacy": "private",
   "response_status": {
     "uploadStatus": "uploaded",
@@ -13,7 +13,7 @@
   },
   "title_ok": true,
   "description_ok": true,
-  "studio": "https://studio.youtube.com/video/YES4GQSNBkU/edit",
+  "studio": "https://studio.youtube.com/video/HVZjEQ54vcU/edit",
   "requested_privacy": "private",
   "thumbnail": "set",
   "captions": {
@@ -25,6 +25,6 @@
   ],
   "publish_at": "2027-01-01T00:00:00Z",
   "requested_publish_at": "2027-01-01T00:00:00Z",
-  "uploaded_at": "2026-12-27T16:20:42+00:00",
+  "uploaded_at": "2026-12-30T23:06:26+00:00",
   "sha256": "759c3d56826b2b5f65de7007d2f244289f2e6b5b8ae1c3ce86ccdb2ca918914a"
 }

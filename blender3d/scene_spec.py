@@ -15,7 +15,7 @@ TEMPLATES = {
     "engine": {"x", "y", "z", "tx", "ty", "tz"},
 }
 MADE = {"sea": {"icebreaker", "submarine", "under_ice", "schooner", "drifter", "joyita",
-                "glomar", "moonpool", "claw", "wreck", "subs", "rockall"}, "arctic": {"camp"}, "engine": {"leak", "bridge"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
+                "glomar", "moonpool", "claw", "wreck", "subs", "rockall", "flannan"}, "arctic": {"camp"}, "engine": {"leak", "bridge"}, "polar": {"flight", "wreck"}}     # adegan buatan kode, bukan lokasi terukur
 SIZES = {(1920, 1080), (1080, 1920)}
 MAX_SECONDS = 15      # adegan utama pendek: biaya render CPU puluhan detik per frame
 
@@ -97,6 +97,15 @@ def validate(s: dict) -> dict:
                     err.append(f"items[{i}]: kind harus salah satu dari {sorted(kinds)}")
                 elif not all(k in it for k in need.get(it["kind"], ())):
                     err.append(f"items[{i}]: {it['kind']} butuh {need[it['kind']]}")
+        if s.get("scene") == "flannan":
+            rooms = {"kitchen", "entry", "lamp", "desk", "slate", "coat"}
+            if s.get("room") is not None and s["room"] not in rooms:
+                err.append(f"room harus salah satu dari {sorted(rooms)}")
+            for i, it in enumerate(s.get("items", [])):
+                if it.get("kind") != "vessel" or "from" not in it:
+                    err.append(f"items[{i}]: flannan hanya menerima vessel dengan from")
+            if not all(len(p) >= 3 for p in s.get("people", [])):
+                err.append("people: tiap orang butuh [x, y, z]")
         if s["markers"]:
             err.append(f"{tpl}: markers tidak didukung, adegannya bukan lokasi terukur")
     else:

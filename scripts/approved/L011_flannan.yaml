@@ -1,0 +1,2793 @@
+# Video panjang L011: mercusuar Flannan. Rencana: plans/L011_flannan.md (naskah disetujui Alfath 2027-01-01).
+id: L011_flannan
+format: long
+anim: true
+synthetic_realistic: true
+title: 3 Keepers Vanished. Was Their Last Diary Real?
+youtube_title: 3 Keepers Vanished. Was Their Last Diary Real?
+pillar: mystery
+voice: af_heart
+speed: 0.95
+say:
+  Eilean Mor: Ellen More
+sources_used:
+- natural_earth
+- own_media
+- wikipedia
+- cited_reference
+- inter_font
+- kokoro_tts
+facts:
+  type: cited_only
+  cited:
+  - key: keepers
+    value: '3'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: In 1900, its three keepers disappeared
+    verified: '2027-01-01'
+  - key: disap
+    value: December 1900
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: on 15 December 1900
+    verified: '2027-01-01'
+  - key: west
+    value: '32'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: 32 kilometres (20 mi) west of Lewis
+    verified: '2027-01-01'
+  - key: tower
+    value: '23'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: The 23-metre (75 ft) lighthouse
+    verified: '2027-01-01'
+  - key: built
+    value: 1895 to 1899
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: Construction, between 1895 and 1899
+    verified: '2027-01-01'
+  - key: lit
+    value: 7 December 1899
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: The lighthouse was first lit on 7 December 1899.
+    verified: '2027-01-01'
+  - key: ducat_kids
+    value: '4'
+    source: cited_reference
+    url: https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/
+    phrase: survived by his wife and four children
+    verified: '2027-01-01'
+  - key: mc_kids
+    value: '2'
+    source: cited_reference
+    url: https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/
+    phrase: Donald McArthur was survived by his wife and two children.
+    verified: '2027-01-01'
+  - key: steamer
+    value: 15 December 1900
+    source: cited_reference
+    url: https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/
+    phrase: around midnight on the 15 December noted that the light was not lit
+    verified: '2027-01-01'
+  - key: relief
+    value: 20 December
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: as planned on 20 December due to adverse weather
+    verified: '2027-01-01'
+  - key: arrive
+    value: 26 December
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: she did not reach the island until noon on 26 December
+    verified: '2027-01-01'
+  - key: gap
+    value: '11'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: she did not reach the island until noon on 26 December
+    verified: '2027-01-01'
+  - key: sets
+    value: '2'
+    source: cited_reference
+    url: https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/
+    phrase: two sets of outdoor clothing
+    verified: '2027-01-01'
+  - key: poem
+    value: '1912'
+    source: cited_reference
+    url: https://www.gutenberg.org/ebooks/42677.html.images
+    phrase: M CM XII
+    verified: '2027-01-01'
+  - key: diary_days
+    value: 12 to 15 December
+    source: cited_reference
+    url: https://www.history.co.uk/articles/the-flannan-isle-mystery-the-three-lighthouse-keepers-who-vanished
+    phrase: between the 12th and 15th of December
+    verified: '2027-01-01'
+  - key: print
+    value: '1965'
+    source: cited_reference
+    url: https://skeptoid.com/episodes/610
+    phrase: their first confirmed appearance in print was 1965
+    verified: '2027-01-01'
+  - key: later
+    value: '65'
+    source: cited_reference
+    url: https://skeptoid.com/episodes/610
+    phrase: their first confirmed appearance in print was 1965
+    verified: '2027-01-01'
+  - key: last_log
+    value: 13 December
+    source: cited_reference
+    url: https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/
+    phrase: the last entries in the keeper's log were for the 13 December
+    verified: '2027-01-01'
+  - key: slate
+    value: 14 and 15 December, 9
+    source: cited_reference
+    url: https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/
+    phrase: were all noted on a slate for transferring to the log later
+    verified: '2027-01-01'
+  - key: report
+    value: 8 January 1901
+    source: cited_reference
+    url: https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/
+    phrase: on 8 January 1901
+    verified: '2027-01-01'
+  - key: stone
+    value: '1'
+    source: cited_reference
+    url: https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/
+    phrase: A large block of stone, weighing upwards of 20 cwt, had been dislodged
+    verified: '2027-01-01'
+  - key: height
+    value: '33'
+    source: cited_reference
+    url: https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html
+    phrase: 110 feet above sea level
+    verified: '2027-01-01'
+  - key: floors
+    value: '10'
+    source: cited_reference
+    url: https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html
+    phrase: 110 feet above sea level
+    verified: '2027-01-01'
+  - key: fine
+    value: '5'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: fined five shillings
+    verified: '2027-01-01'
+  - key: auto
+    value: '1971'
+    source: wikipedia
+    url: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+    phrase: On 28 September 1971, the lighthouse was automated.
+    verified: '2027-01-01'
+description: 'In December 1900, 3 lighthouse keepers vanished from a tiny Scottish island. We check the records,
+  the famous diary and the damaged landing to see what can really be known.
+
+  '
+sources:
+- 'Facts: Wikipedia (CC BY-SA 4.0), article Flannan Isles Lighthouse.'
+- National Records of Scotland (Open Book blog and lighthouse pages).
+- Skeptoid, HISTORY UK, Scotia newsletter reproduction of the Muirhead report, and W. W. Gibson, Fires (1912, Project
+  Gutenberg).
+- 'Map data: Natural Earth (public domain) - naturalearthdata.com'
+- 3D scenes made by Mapwise with Blender. They are illustrative reconstructions, not real footage.
+- 'Animation and the Pip mascot: original work by Mapwise.'
+hashtags:
+- '#mystery'
+- '#history'
+- '#scotland'
+thumbnail:
+  file: assets/thumbnails/L011_flannan.jpg
+scenes:
+- chapter: Intro
+  narration: Joseph Moore climbed toward a dark lighthouse. James Ducat and 2 other keepers were meant to be there
+    to meet him.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 26 DECEMBER 1900
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a dark lighthouse
+      size: 44
+- narration: The gate was closed. The main door was closed. The beds were unmade, and the clock had run down. Nobody
+    answered.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_door.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: gate closed
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: clock run down
+      size: 44
+- narration: 3 men had vanished from a small island in the Atlantic. No body was ever found.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 3 MEN VANISHED
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no body ever found
+      size: 44
+- narration: Then a story spread about their last diary entries. It told of a terrible storm, fear and prayer.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: last diary entries'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: storm, fear, prayer
+      size: 44
+- narration: So what really happened? And was that diary real? We will check the records, one by one.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_steamer.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: What happened?
+      sub: and was the diary real?
+      size: 92
+    clear_card: true
+- narration: We have an open question at a door, a coat left on its peg, a famous diary, and storm damage high above
+    the sea.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.4
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a door
+      size: 52
+    - at: 2.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a coat
+      size: 44
+    - at: 4.8
+      do: label
+      xy:
+      - 960
+      - 390
+      text: a diary
+      size: 44
+    - at: 7.1
+      do: label
+      xy:
+      - 960
+      - 490
+      text: storm damage
+      size: 44
+- narration: Each of them points in a different direction. To be fair, we will test them all against what was written
+    down.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 4 clues
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: test them against the record
+      size: 44
+- narration: Some of these clues are real. At least 1 famous part of this story may not be what you think.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_slate.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.7
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: some clues are real
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 1 famous part may not be
+      size: 44
+- narration: Watch the labels. VERIFIED means we have a record. CLAIM means someone says it. UNPROVEN means the
+    proof is missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.7
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: VERIFIED = on record
+      size: 52
+      color: '#06d6a0'
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: CLAIM = someone says it
+      size: 44
+    - at: 5.2
+      do: label
+      xy:
+      - 960
+      - 390
+      text: UNPROVEN = no proof yet
+      size: 44
+      color: '#ef476f'
+- chapter: An island at the edge
+  narration: The Flannan Isles lie about 32 kilometres west of Lewis, off the north west coast of Scotland.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_globe.mp4
+      credit: '3D reconstruction: Mapwise. Clouds illustrative.'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: FLANNAN ISLES
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 32 km west of Lewis
+      size: 44
+- narration: The largest is Eilean Mor. It has steep cliffs, an old chapel to Saint Flannan, and the lighthouse
+    near the top.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: EILEAN MOR
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: chapel and lighthouse
+      size: 44
+- narration: The tower stands 23 metres tall. It was built between 1895 and 1899 for the Northern Lighthouse Board.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 23 m tall
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: built 1895 to 1899
+      size: 44
+- narration: Its lamp was first lit on 7 December 1899. So when our story happens, the station was only about a
+    year old.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: first lit 7 December 1899
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: about a year old
+      size: 44
+- narration: 'Ships depended on that light. A keeper''s job was simple to say and hard to do: keep it burning.'
+  visual:
+    type: anim
+    proj: europe_laea
+    bright: 1.45
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -7.0
+      - 58.0
+      zoom: 7
+      dur: 5
+    steps:
+    - at: 0.6
+      do: pin
+      lonlat:
+      - -7.59
+      - 58.29
+      label: Flannan Isles
+    - at: 2.4
+      do: pin
+      lonlat:
+      - -6.3
+      - 57.85
+      label: Lewis
+      color: teal
+    - at: 3.6
+      do: label
+      lonlat:
+      - -7.2
+      - 57.55
+      text: a light for passing ships
+      size: 46
+- narration: Supplies came by boat to landings cut below the cliffs. From there, a track and cranes carried them
+    up.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: boats below
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: cranes and a track above
+      size: 44
+- narration: On a map, the island is a tiny mark. For the men living there, it was a hard place to reach and to
+    leave.
+  visual:
+    type: anim
+    proj: europe_laea
+    bright: 1.45
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -7.0
+      - 58.0
+      zoom: 7
+      dur: 5
+    steps:
+    - at: 0.6
+      do: pin
+      lonlat:
+      - -7.59
+      - 58.29
+      label: Flannan Isles
+    - at: 2.4
+      do: pin
+      lonlat:
+      - -6.3
+      - 57.85
+      label: Lewis
+      color: teal
+    - at: 3.6
+      do: label
+      lonlat:
+      - -7.2
+      - 57.55
+      text: hard to reach
+      size: 46
+    - at: 6.0
+      do: label
+      lonlat:
+      - -7.2
+      - 57.269999999999996
+      text: hard to leave
+      size: 46
+- narration: At night, the lamp told passing crews that a rocky island was out there in the dark.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_steamer.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.7
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the lamp at night
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: a rocky island ahead
+      size: 44
+- narration: Nothing grew into a town here. The keepers depended on supplies that had to cross open water and climb
+    the cliffs.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_hesperus.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: supplies by sea
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: then up the cliffs
+      size: 44
+- narration: That is why the weather mattered so much. A rough sea could delay the boat and leave the station waiting.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_hesperus.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: rough sea, late boat
+      size: 52
+- narration: Remember those landings. The official answer to this mystery begins down there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Remember the landings
+      sub: the official answer begins there
+      size: 92
+    clear_card: true
+- chapter: Who were they?
+  narration: James Ducat was the Principal Keeper, the man in charge. Ducat had a wife and 4 children.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_lamp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: JAMES DUCAT
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Principal Keeper
+      size: 44
+- narration: Thomas Marshall was the Assistant Keeper. The records say Marshall was not married.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_lamp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: THOMAS MARSHALL
+      size: 52
+    - at: 2.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Assistant Keeper
+      size: 44
+- narration: Donald McArthur was an Occasional Keeper, a stand in. McArthur was covering for William Ross, who was
+    on sick leave.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.7
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: DONALD McARTHUR
+      size: 52
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Occasional Keeper
+      size: 44
+    - at: 5.2
+      do: label
+      xy:
+      - 960
+      - 390
+      text: covering for William Ross
+      size: 44
+- narration: McArthur also left a wife and 2 children, although the records have not firmly identified them.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'McArthur: wife, 2 children'
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: not firmly identified
+      size: 44
+- narration: 'Their days followed a routine: trim the lamp, fill the oil, clean the glass, write down the weather.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_lamp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: trim the lamp
+      size: 52
+    - at: 2.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: fill the oil
+      size: 44
+    - at: 3.6
+      do: label
+      xy:
+      - 960
+      - 390
+      text: clean the glass
+      size: 44
+    - at: 5.2
+      do: label
+      xy:
+      - 960
+      - 490
+      text: write the weather
+      size: 44
+- narration: That work filled the day. A lamp that failed at night could put ships in danger, so the checks mattered.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_lamp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a failed lamp
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: ships in danger
+      size: 44
+- narration: These men were not strangers to the official who later investigated. He knew all 3 of them well.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the investigator knew them
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: all 3 men
+      size: 44
+- narration: 'So there were 3 different roles: a man in charge, a regular assistant and a temporary stand in.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 1 in charge
+      size: 52
+    - at: 2.5
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 1 regular assistant
+      size: 44
+    - at: 4.7
+      do: label
+      xy:
+      - 960
+      - 390
+      text: 1 stand in
+      size: 44
+- narration: Nothing in those roles warns us of trouble. The mystery comes from what was left behind, and what was
+    missing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no sign of trouble
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: what was left behind?
+      size: 44
+- narration: Keep that routine in mind. Their last notes tell us how far they got on their final morning.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_slate.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Their last notes
+      sub: how far did they get?
+      size: 92
+    clear_card: true
+- chapter: The light goes out
+  narration: Around midnight on 15 December 1900, a passing steamer saw no light from the tower.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_steamer.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 15 DECEMBER 1900
+      size: 52
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no light seen
+      size: 44
+- narration: But that report did not reach the lighthouse officials. So for days, nothing happened.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_steamer.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the report did not arrive
+      size: 52
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: days passed
+      size: 44
+- narration: The relief boat was due on 20 December. Bad weather kept it in harbour.
+  visual:
+    type: anim
+    proj: europe_laea
+    bright: 1.45
+    camera:
+    - at: 0
+      view: europe_atlantic
+    - at: 0.3
+      lonlat:
+      - -7.0
+      - 58.0
+      zoom: 7
+      dur: 5
+    steps:
+    - at: 0.6
+      do: pin
+      lonlat:
+      - -7.59
+      - 58.29
+      label: Flannan Isles
+    - at: 2.4
+      do: pin
+      lonlat:
+      - -6.3
+      - 57.85
+      label: Lewis
+      color: teal
+    - at: 3.6
+      do: label
+      lonlat:
+      - -7.2
+      - 57.55
+      text: relief due 20 December
+      size: 46
+    - at: 6.0
+      do: label
+      lonlat:
+      - -7.2
+      - 57.269999999999996
+      text: held back by weather
+      size: 46
+- narration: The tender Hesperus finally arrived on 26 December. Nobody greeted it, and no keeper waited at the
+    landing.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_hesperus.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 26 DECEMBER
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no keeper at the landing
+      size: 44
+- narration: From the water, the island looked as it always did. Only the silence at the top told them something
+    was wrong.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: silence at the top
+      size: 52
+- narration: The relief keeper was sent ashore to find out why.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 7.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: MOORE GOES ASHORE
+      size: 52
+    - at: 2.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: why no answer?
+      size: 44
+- narration: Inside, Moore found something odd. The lamps were trimmed and ready, the lens was clean, and the kitchen
+    was tidy.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: lamps ready
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: kitchen tidy
+      size: 44
+- narration: But 2 sets of outdoor clothing were gone. McArthur's coat was still on its peg.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 5.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 2 sets of outdoor clothes gone
+      size: 52
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: McArthur's coat on its peg
+      size: 44
+- narration: The head keeper had taken sea boots and a waterproof. Marshall had taken sea boots and oilskins.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'Ducat: sea boots, waterproof'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'Marshall: sea boots, oilskins'
+      size: 44
+- narration: Count the gap. The light was seen dark on 15 December. Help did not land until 26 December.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_steamer.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '15 December: light dark'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: '26 December: help lands'
+      size: 44
+- narration: By then, 11 days had passed since the dark lamp was seen. The trail was already cold.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 11 days later
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: the trail was cold
+      size: 44
+- narration: The relief keeper reported that the station was deserted. A search of a small island does not offer
+    many hiding places.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: station deserted
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: few places to hide
+      size: 44
+- narration: Moore said men wore that gear only to go down to the landings. So why would McArthur leave without
+    a coat?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: gear for the landings
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: why no coat?
+      size: 44
+- narration: That single question matters. A good explanation has to account for the coat, not just the storm damage.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: explain the coat too
+      size: 52
+- chapter: Wild stories
+  narration: 'With no bodies and no witness, people filled the gap. CLAIM: a sea serpent carried the men away.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: sea serpent'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no bodies, no witness
+      size: 44
+- narration: Another claim said foreign spies took them. Another spoke of a boat full of ghosts.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: foreign spies'
+      size: 52
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'CLAIM: ghost boat'
+      size: 44
+- narration: None of these comes with a record, a witness or an object. We mark them UNPROVEN.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no record, no witness
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: UNPROVEN
+      size: 44
+      color: '#ef476f'
+- narration: 'A darker idea stayed longer: a fight at the cliff edge, or one keeper killing the others.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.4
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'CLAIM: a fight'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'CLAIM: a killing'
+      size: 44
+- narration: McArthur has been described as quick tempered. But a temper is not evidence, and no evidence of a killing
+    has been found.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: temper is not evidence
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no evidence of a killing
+      size: 44
+- narration: In 1912 a poet named Wilfrid Gibson wrote about an untouched meal and a toppled chair.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: '1912: a famous poem'
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: an untouched meal, a fallen chair
+      size: 44
+- narration: It is a powerful picture. But the station records do not support it. The kitchen had been tidied.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_inside.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: not in the station records
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: the kitchen was tidy
+      size: 44
+- narration: This is how legends grow. A poem adds a detail, people repeat it, and soon it sounds like a record.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: poem, then retelling
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: soon it sounds like a record
+      size: 44
+- narration: Stories grow fastest where facts run out. An empty station gave people plenty of room to invent.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: where facts run out
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: stories grow
+      size: 44
+- narration: That does not make every idea false. It means each one needs proof before we accept it.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: not all false
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: show the proof first
+      size: 44
+- narration: Let us test the ideas one at a time, starting with what each would need in order to be true.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_door.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: test 1 idea at a time
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: what would it need?
+      size: 44
+- narration: A foreign ship would need a sighting, a landing or a motive on record. We have found none.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_spy.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a foreign ship?
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: UNPROVEN
+      size: 44
+      color: '#ef476f'
+- narration: And that brings us back to the diary, the most famous clue of all.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.4
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: The famous diary
+      sub: the best known clue
+      size: 92
+    clear_card: true
+- chapter: The famous diary
+  narration: The popular version runs from 12 to 15 December. It describes an awful storm, low spirits and praying.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 12 to 15 December
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'CLAIM: storm and prayer'
+      size: 44
+- narration: Quick guess. Did these entries come from the keepers, or from someone writing later? Decide now.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Quick guess
+      sub: keepers, or a later writer?
+      size: 92
+    clear_card: true
+- narration: Research by the Skeptoid podcast found their first confirmed print appearance in 1965, by author Vincent
+    Gaddis.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'first confirmed in print: 1965'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: author Vincent Gaddis
+      size: 44
+- narration: Writer Mike Dash investigated the story and found no evidence those entries ever existed.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: Mike Dash investigated
+      size: 52
+    - at: 2.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no evidence they existed
+      size: 44
+- narration: The records say the real log ends earlier. Its last full entries were for 13 December.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the real log
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'last full entries: 13 December'
+      size: 44
+- narration: Notes for 14 and 15 December were on a slate, waiting to be copied into the book.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_slate.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.4
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 14 and 15 December
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: on a slate
+      size: 44
+- narration: 'On the slate: the lamp was cleaned. The fountain full. Blinds on the windows. Calm, ordinary work.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_slate.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'VERIFIED: the slate'
+      size: 52
+      color: '#06d6a0'
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: calm, ordinary work
+      size: 44
+- narration: The slate even held the readings for 9 in the morning on 15 December. Then the notes stop.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_slate.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: readings at 9 in the morning
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: then the notes stop
+      size: 44
+- narration: That gives us a useful marker. On that morning, the ordinary work of the station was still being done.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_lamp.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: morning of 15 December
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: work still being done
+      size: 44
+- narration: There is also a handwriting problem. The popular entries are credited to Marshall, the Assistant Keeper.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: credited to Marshall?
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: Assistant Keeper
+      size: 44
+- narration: Yet Moore's report shows the real logbook was written in Ducat's hand. That does not fit the popular
+    tale.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'real log: Ducat''s handwriting'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: VERIFIED
+      size: 44
+      color: '#06d6a0'
+- narration: Even so, the dramatic entries are still repeated widely, which is why you may have heard them.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: still repeated widely
+      size: 52
+- narration: A source is strong when it was written close to the event. A story printed 65 years later needs extra
+    care.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_logbook.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.8
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: written close to the event?
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: '65 years later: extra care'
+      size: 44
+- narration: So the dramatic diary is a CLAIM that fails the test. The quiet slate is VERIFIED.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_slate.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'dramatic diary: CLAIM, fails'
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'quiet slate: VERIFIED'
+      size: 44
+- chapter: Under the cliffs
+  narration: Robert Muirhead, a Superintendent at the Board, came to investigate. Muirhead's report is dated 8 January
+    1901.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_arrival.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: ROBERT MUIRHEAD
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'report: 8 January 1901'
+      size: 44
+- narration: Near the west landing, iron railings were pushed out of place and twisted.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: WEST LANDING
+      size: 52
+    - at: 2.6
+      do: label
+      xy:
+      - 960
+      - 290
+      text: railings twisted
+      size: 44
+- narration: A block of stone weighing more than 1 tonne had been moved from higher up.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.7
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: more than 1 tonne
+      size: 52
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: moved from higher up
+      size: 44
+- narration: About 33 metres above the sea, a life buoy had been torn from its ropes.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 33 m above the sea
+      size: 52
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: life buoy torn away
+      size: 44
+- narration: A box of landing ropes, stored at about the same height, had been washed away.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: rope box washed away
+      size: 52
+    - at: 3.0
+      do: label
+      xy:
+      - 960
+      - 290
+      text: about the same height
+      size: 44
+- narration: Imagine water reaching as high as a building of about 10 floors.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: about 10 floors high
+      size: 52
+- narration: That is far above where most people would expect the sea to reach, even on a very rough day.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.0
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: far above the sea
+      size: 52
+- narration: The investigator concluded that the men went down and were swept into the sea by a large, unexpected
+    wave.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'Muirhead: a large wave'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: not seen by anyone
+      size: 44
+- narration: 'One more detail is reported: Marshall had earlier been fined 5 shillings when equipment was washed
+    away.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.7
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'REPORTED: fined 5 shillings'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: gear washed away before
+      size: 44
+- narration: Quick quiz. If a rope box is gone from that height, what could have reached it? Think before we answer.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Quick quiz
+      sub: what could reach that box?
+      size: 92
+    clear_card: true
+- narration: A large wave that hits a steep shore can run up the rock, far above the normal water line.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: water climbs the rock
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: far above the normal line
+      size: 44
+- narration: The investigator also thought Ducat and Marshall had gone to secure equipment, and that McArthur may
+    have gone looking.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'Ducat and Marshall: the gear?'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'McArthur: went looking?'
+      size: 44
+- narration: Notice the difference. Damage is a fact we can point to. The exact steps of 3 men are a reconstruction.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.9
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'damage: a fact'
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'their steps: a reconstruction'
+      size: 44
+- narration: That could explain a rush to save the gear. It is a reasonable idea, but UNPROVEN.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 4.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a rush to save gear?
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: UNPROVEN
+      size: 44
+      color: '#ef476f'
+- chapter: What is still unknown
+  narration: The wave explains a lot, but not everything. Nobody saw it, and the exact hour is unknown.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_wave.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: nobody saw it
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: exact hour unknown
+      size: 44
+- narration: Accounts also differ on when the storm damage happened. It shows what this sea can do, not the exact
+    minute.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_hesperus.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: when was the damage?
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: sources differ
+      size: 44
+- narration: So we keep the damage as a warning about the place, and we leave the exact timing open.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.1
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: a warning about the place
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'timing: open'
+      size: 44
+- narration: 'One idea: McArthur saw danger, ran out without a coat to warn the others, and was taken too. UNPROVEN.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: ran out to warn them?
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: UNPROVEN
+      size: 44
+      color: '#ef476f'
+- narration: 'The death register gives a careful phrase: probably drowning.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 7.4
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: probably drowning
+      sub: the death register
+      size: 92
+    clear_card: true
+- narration: The light still shines. Since 1971 it has run by itself, with no keepers living there.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: automated in 1971
+      size: 52
+    - at: 3.2
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no keepers living there
+      size: 44
+- narration: The landing, the slate and the coat remain the clues worth remembering, more than any dramatic diary.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.3
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: the landing
+      size: 52
+    - at: 2.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: the slate
+      size: 44
+    - at: 4.4
+      do: label
+      xy:
+      - 960
+      - 390
+      text: the coat
+      size: 44
+- narration: 'Our verdict: no serpent, no spies, no proven crime. Most likely the sea took them, though no one saw
+    it.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no serpent, no spies
+      size: 52
+    - at: 3.3
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'most likely: the sea'
+      size: 44
+- narration: 'VERIFIED: 3 men, a dark lamp, damaged landings. CLAIM: a dramatic diary. UNPROVEN: exactly how they
+    died.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_island.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 3.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: 'VERIFIED: 3 men, dark lamp'
+      size: 52
+      color: '#06d6a0'
+    - at: 2.4
+      do: label
+      xy:
+      - 960
+      - 290
+      text: 'CLAIM: a dramatic diary'
+      size: 44
+    - at: 4.4
+      do: label
+      xy:
+      - 960
+      - 390
+      text: 'UNPROVEN: how they died'
+      size: 44
+      color: '#ef476f'
+- narration: 'For the wave: damaged landings, missing outdoor gear, and an investigator who knew the station.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_damage.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: damaged landings
+      size: 52
+    - at: 2.1
+      do: label
+      xy:
+      - 960
+      - 290
+      text: missing gear
+      size: 44
+    - at: 3.9
+      do: label
+      xy:
+      - 960
+      - 390
+      text: an investigator who knew the station
+      size: 44
+- narration: 'Against certainty: no witness, no bodies, and a coat that still needs explaining.'
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_coat.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 2.6
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: label
+      xy:
+      - 960
+      - 190
+      text: no witness
+      size: 52
+    - at: 1.8
+      do: label
+      xy:
+      - 960
+      - 290
+      text: no bodies
+      size: 44
+    - at: 3.4
+      do: label
+      xy:
+      - 960
+      - 390
+      text: the coat
+      size: 44
+- narration: Now you have the same clues. Which explanation do you find strongest, and what would change your mind?
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 0.2
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: Your verdict?
+      sub: which explanation is strongest?
+      size: 92
+    clear_card: true
+- narration: Next, watch the Joyita, a ship found with nobody on board. Subscribe for more cases where the records
+    surprise us.
+  visual:
+    type: footage
+    media:
+      source: local
+      path: blender3d/out/L011_outro.mp4
+      credit: '3D reconstruction: Mapwise'
+      license: own
+      start: 1.5
+    proj: europe_laea
+    steps:
+    - at: 0.3
+      do: card
+      title: 'NEXT: Joyita'
+      sub: Subscribe to Mapwise
+      size: 92
+    clear_card: true
+lang_id:
+  title: 3 penjaga hilang. Apakah catatan terakhir mereka asli?
+  description: 'Desember 1900, 3 penjaga mercusuar hilang dari pulau kecil Skotlandia. Kami cek arsip, catatan terkenal,
+    dan dermaga yang rusak.
+
+    '
+  narration:
+  - Joseph Moore mendaki menuju mercusuar yang gelap. James Ducat dan 2 penjaga lain mestinya ada untuk menyambutnya.
+  - Gerbang tertutup. Pintu utama tertutup. Ranjang belum dirapikan, dan jamnya sudah mati. Tak ada yang menyahut.
+  - 3 pria lenyap dari sebuah pulau kecil di Atlantik. Tak satu pun jenazah pernah ditemukan.
+  - Lalu menyebar cerita tentang catatan harian terakhir mereka. Isinya badai dahsyat, ketakutan, dan doa.
+  - Jadi apa yang sebenarnya terjadi? Dan apakah catatan itu asli? Kita periksa dokumennya satu per satu.
+  - Kita punya pertanyaan di sebuah pintu, mantel yang tertinggal di gantungan, catatan harian terkenal, dan kerusakan
+    badai tinggi di atas laut.
+  - Masing-masing menunjuk ke arah berbeda. Agar adil, semuanya kita uji dengan apa yang tertulis.
+  - Sebagian petunjuk ini nyata. Setidaknya 1 bagian terkenal dari kisah ini mungkin tidak seperti yang Anda kira.
+  - Perhatikan labelnya. TERBUKTI berarti ada catatan. KLAIM berarti ada yang menyatakannya. BELUM TERBUKTI berarti
+    buktinya belum ada.
+  - Kepulauan Flannan terletak sekitar 32 kilometer di barat Lewis, di lepas pantai barat laut Skotlandia.
+  - Yang terbesar adalah Eilean Mor. Ada tebing curam, kapel tua Santo Flannan, dan mercusuar di dekat puncaknya.
+  - Menaranya setinggi 23 meter. Dibangun antara 1895 dan 1899 untuk Badan Mercusuar Utara.
+  - Lampunya pertama menyala 7 Desember 1899. Jadi saat kisah ini terjadi, stasiunnya baru berumur sekitar setahun.
+  - 'Kapal bergantung pada lampu itu. Tugas penjaga mudah diucapkan dan berat dijalankan: jaga agar tetap menyala.'
+  - Perbekalan datang dengan perahu ke dermaga di bawah tebing. Dari sana, rel dan derek mengangkutnya ke atas.
+  - Di peta, pulau itu hanya titik kecil. Bagi penghuninya, tempat itu sulit dicapai dan sulit ditinggalkan.
+  - Pada malam hari, lampu itu memberi tahu pelaut yang lewat bahwa ada pulau berbatu di kegelapan.
+  - Tak ada kota di sini. Para penjaga bergantung pada perbekalan yang harus menyeberangi laut lepas dan naik tebing.
+  - Karena itu cuaca sangat penting. Laut yang ganas bisa menunda kapal dan membuat stasiun menunggu.
+  - Ingat dermaga itu. Jawaban resmi atas misteri ini berawal di bawah sana.
+  - James Ducat adalah Penjaga Kepala, pemimpin di sana. Ducat punya istri dan 4 anak.
+  - Thomas Marshall adalah Asisten Penjaga. Catatan menyebut Marshall belum menikah.
+  - Donald McArthur adalah Penjaga Cadangan. McArthur menggantikan William Ross yang sedang cuti sakit.
+  - McArthur juga meninggalkan istri dan 2 anak, meski catatan belum mengenali mereka secara pasti.
+  - 'Hari mereka punya rutinitas: rapikan sumbu, isi minyak, bersihkan kaca, catat cuaca.'
+  - Pekerjaan itu mengisi hari mereka. Lampu yang gagal di malam hari bisa membahayakan kapal, jadi pemeriksaan
+    itu penting.
+  - Mereka bukan orang asing bagi petugas yang kemudian menyelidiki. Ia mengenal ketiganya dengan baik.
+  - 'Jadi ada 3 peran berbeda: seorang pemimpin, seorang asisten tetap, dan seorang pengganti sementara.'
+  - Tak ada dari peran itu yang memberi tanda bahaya. Misterinya datang dari apa yang tertinggal dan apa yang hilang.
+  - Ingat rutinitas itu. Catatan terakhir mereka menunjukkan sampai di mana mereka pada pagi terakhir.
+  - Sekitar tengah malam 15 Desember 1900, sebuah kapal uap lewat dan tidak melihat cahaya dari menara.
+  - Namun laporan itu tidak sampai ke pengelola mercusuar. Jadi selama berhari-hari, tak ada yang terjadi.
+  - Kapal pengganti dijadwalkan 20 Desember. Cuaca buruk menahannya di pelabuhan.
+  - Kapal tender Hesperus akhirnya tiba 26 Desember. Tak ada sambutan, dan tak ada penjaga menunggu di dermaga.
+  - Dari laut, pulau itu tampak seperti biasa. Hanya keheningan di puncak yang memberi tanda ada yang salah.
+  - Penjaga pengganti dikirim ke darat untuk mencari tahu.
+  - Di dalam, Moore menemukan hal janggal. Lampu sudah siap, lensa bersih, dan dapur rapi.
+  - Tetapi 2 set pakaian luar hilang. Mantel McArthur masih tergantung di gantungannya.
+  - Penjaga kepala membawa sepatu bot laut dan jas hujan. Marshall membawa sepatu bot dan pakaian tahan air.
+  - Hitung jaraknya. Lampu terlihat padam 15 Desember. Bantuan baru mendarat 26 Desember.
+  - Saat itu, sudah 11 hari sejak lampu padam terlihat. Jejaknya sudah dingin.
+  - Penjaga pengganti melaporkan stasiun itu kosong. Pulau sekecil itu tidak menyediakan banyak tempat bersembunyi.
+  - Menurut Moore, perlengkapan itu hanya dipakai untuk turun ke dermaga. Lalu mengapa McArthur keluar tanpa mantel?
+  - Satu pertanyaan itu penting. Penjelasan yang baik harus bisa menjelaskan mantel, bukan hanya kerusakan badai.
+  - 'Tanpa jenazah dan saksi, orang mengisi kekosongan itu. KLAIM: ular laut membawa mereka.'
+  - Klaim lain menyebut mata-mata asing menculik mereka. Ada juga yang menyebut perahu berisi hantu.
+  - Tak satu pun punya catatan, saksi, atau benda. Kita tandai BELUM TERBUKTI.
+  - 'Gagasan yang lebih kelam bertahan lebih lama: perkelahian di tepi tebing, atau seorang penjaga membunuh yang
+    lain.'
+  - McArthur pernah digambarkan cepat marah. Tetapi watak bukan bukti, dan bukti pembunuhan tidak ditemukan.
+  - Tahun 1912, penyair Wilfrid Gibson menulis tentang makanan tak tersentuh dan kursi terguling.
+  - Gambarannya kuat. Tetapi catatan stasiun tidak mendukungnya. Dapurnya sudah dirapikan.
+  - Begitulah legenda tumbuh. Puisi menambah satu detail, orang mengulanginya, lalu terdengar seperti catatan.
+  - Cerita tumbuh paling cepat saat fakta habis. Stasiun yang kosong memberi banyak ruang untuk mengarang.
+  - Itu bukan berarti semua gagasan salah. Artinya tiap gagasan harus menunjukkan bukti sebelum kita terima.
+  - Mari uji gagasannya satu per satu, mulai dari apa yang harus ada supaya tiap gagasan benar.
+  - Kapal asing butuh catatan penampakan, pendaratan, atau motif. Kami tidak menemukannya.
+  - Dan itu membawa kita kembali ke catatan harian, petunjuk yang paling terkenal.
+  - Versi populernya berjalan dari 12 sampai 15 Desember. Isinya badai mengerikan, semangat merosot, dan doa.
+  - Tebak cepat. Apakah catatan ini dari para penjaga, atau dari orang yang menulis belakangan? Putuskan sekarang.
+  - Riset podcast Skeptoid menemukan kemunculan cetak pertama yang terkonfirmasi pada 1965, lewat penulis Vincent
+    Gaddis.
+  - Penulis Mike Dash menelusuri kisah ini dan tidak menemukan bukti catatan itu pernah ada.
+  - Menurut arsip, catatan asli berakhir lebih awal. Isian lengkap terakhirnya untuk 13 Desember.
+  - Catatan 14 dan 15 Desember ada di papan tulis batu, menunggu disalin ke buku.
+  - 'Di papan itu: lampu sudah dibersihkan. Wadah minyak penuh. Tirai di jendela. Pekerjaan biasa yang tenang.'
+  - Papan itu bahkan memuat angka pengamatan pukul 9 pagi, 15 Desember. Lalu catatannya berhenti.
+  - Itu memberi penanda yang berguna. Pada pagi itu, pekerjaan rutin stasiun masih dikerjakan.
+  - Ada juga masalah tulisan tangan. Isian populer itu disebut berasal dari Marshall, Asisten Penjaga.
+  - Padahal laporan Moore menunjukkan buku log asli ditulis tangan Ducat. Itu tidak cocok dengan kisah populernya.
+  - Meski begitu, isian dramatis itu masih sering diulang, mungkin karena itu Anda pernah mendengarnya.
+  - Sumber itu kuat bila ditulis dekat dengan kejadiannya. Cerita yang dicetak 65 tahun kemudian perlu ekstra hati-hati.
+  - Jadi catatan dramatis itu KLAIM yang tidak lolos uji. Papan batu yang tenang itu TERBUKTI.
+  - Robert Muirhead, pengawas dari Badan Mercusuar, datang menyelidiki. Laporan Muirhead bertanggal 8 Januari 1901.
+  - Di dekat dermaga barat, pagar besi terdorong dari tempatnya dan melintir.
+  - Sebongkah batu seberat lebih dari 1 ton telah tergeser dari posisi di atas.
+  - Sekitar 33 meter di atas laut, sebuah pelampung tercabik dari talinya.
+  - Sekotak tali dermaga, disimpan di ketinggian yang hampir sama, hanyut.
+  - Bayangkan air mencapai setinggi gedung sekitar 10 lantai.
+  - Itu jauh di atas batas yang biasanya orang kira bisa dicapai laut, bahkan di hari yang sangat ganas.
+  - Penyelidik menyimpulkan para pria itu turun, lalu tersapu ke laut oleh ombak besar yang tak terduga.
+  - 'Ada satu detail lagi: Marshall dikabarkan pernah didenda 5 shilling saat peralatan hanyut.'
+  - Kuis cepat. Jika kotak tali di ketinggian itu hilang, apa yang bisa menjangkaunya? Pikirkan dulu.
+  - Ombak besar yang menghantam pantai curam bisa memanjat batu, jauh di atas garis air biasa.
+  - Penyelidik juga menduga Ducat dan Marshall pergi mengamankan peralatan, dan McArthur mungkin pergi mencari.
+  - Perhatikan bedanya. Kerusakan adalah fakta yang bisa ditunjuk. Langkah persis 3 pria itu adalah rekonstruksi.
+  - Itu bisa menjelaskan mengapa mereka bergegas menyelamatkan peralatan. Masuk akal, tetapi BELUM TERBUKTI.
+  - Teori ombak menjelaskan banyak hal, tetapi tidak semua. Tak ada yang melihatnya, dan jam pastinya tidak diketahui.
+  - Sumber juga berbeda soal kapan kerusakan badai terjadi. Itu menunjukkan kekuatan laut, bukan menit kejadiannya.
+  - Jadi kerusakan itu kita anggap peringatan tentang tempat tersebut, dan waktu persisnya kita biarkan terbuka.
+  - 'Satu gagasan: McArthur melihat bahaya, lari tanpa mantel untuk memperingatkan, lalu ikut terseret. BELUM TERBUKTI.'
+  - 'Register kematian memakai ungkapan hati-hati: kemungkinan tenggelam.'
+  - Lampunya masih menyala. Sejak 1971 ia bekerja otomatis, tanpa penjaga yang tinggal di sana.
+  - Dermaga, papan batu, dan mantel tetap petunjuk yang layak diingat, lebih daripada catatan dramatis mana pun.
+  - 'Kesimpulan kita: tanpa ular laut, mata-mata, atau kejahatan terbukti. Kemungkinan besar laut merenggut mereka,
+    meski tak ada saksi.'
+  - 'TERBUKTI: 3 pria, lampu padam, dermaga rusak. KLAIM: catatan dramatis. BELUM TERBUKTI: cara persis mereka meninggal.'
+  - 'Yang mendukung ombak: dermaga rusak, pakaian luar hilang, dan penyelidik yang mengenal stasiun itu.'
+  - 'Yang menghalangi kepastian: tak ada saksi, tak ada jenazah, dan mantel yang masih perlu dijelaskan.'
+  - Sekarang Anda punya petunjuk yang sama. Penjelasan mana yang paling kuat, dan apa yang bisa mengubah pendapat
+    Anda?
+  - Berikutnya, tonton Joyita, kapal yang ditemukan tanpa seorang pun. Berlangganan untuk kasus lain yang arsipnya
+    mengejutkan.

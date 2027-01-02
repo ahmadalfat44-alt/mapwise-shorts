@@ -1,0 +1,231 @@
+{
+  "id": "L011_flannan",
+  "generated_at": "2027-01-02T05:23:22+00:00",
+  "facts": {
+    "keepers": {
+      "kind": "text",
+      "raw": "3",
+      "display": "3",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"In 1900, its three keepers disappeared\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "disap": {
+      "kind": "text",
+      "raw": "December 1900",
+      "display": "December 1900",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"on 15 December 1900\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "west": {
+      "kind": "text",
+      "raw": "32",
+      "display": "32",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"32 kilometres (20 mi) west of Lewis\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "tower": {
+      "kind": "text",
+      "raw": "23",
+      "display": "23",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"The 23-metre (75 ft) lighthouse\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "built": {
+      "kind": "text",
+      "raw": "1895 to 1899",
+      "display": "1895 to 1899",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"Construction, between 1895 and 1899\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "lit": {
+      "kind": "text",
+      "raw": "7 December 1899",
+      "display": "7 December 1899",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"The lighthouse was first lit on 7 December 1899.\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "ducat_kids": {
+      "kind": "text",
+      "raw": "4",
+      "display": "4",
+      "method": "dikutip dari https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/ (diverifikasi 2027-01-01): \"survived by his wife and four children\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"
+    },
+    "mc_kids": {
+      "kind": "text",
+      "raw": "2",
+      "display": "2",
+      "method": "dikutip dari https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/ (diverifikasi 2027-01-01): \"Donald McArthur was survived by his wife and two children.\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"
+    },
+    "steamer": {
+      "kind": "text",
+      "raw": "15 December 1900",
+      "display": "15 December 1900",
+      "method": "dikutip dari https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/ (diverifikasi 2027-01-01): \"around midnight on the 15 December noted that the light was not lit\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"
+    },
+    "relief": {
+      "kind": "text",
+      "raw": "20 December",
+      "display": "20 December",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"as planned on 20 December due to adverse weather\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "arrive": {
+      "kind": "text",
+      "raw": "26 December",
+      "display": "26 December",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"she did not reach the island until noon on 26 December\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "gap": {
+      "kind": "text",
+      "raw": "11",
+      "display": "11",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"she did not reach the island until noon on 26 December\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "sets": {
+      "kind": "text",
+      "raw": "2",
+      "display": "2",
+      "method": "dikutip dari https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/ (diverifikasi 2027-01-01): \"two sets of outdoor clothing\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"
+    },
+    "poem": {
+      "kind": "text",
+      "raw": "1912",
+      "display": "1912",
+      "method": "dikutip dari https://www.gutenberg.org/ebooks/42677.html.images (diverifikasi 2027-01-01): \"M CM XII\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://www.gutenberg.org/ebooks/42677.html.images"
+    },
+    "diary_days": {
+      "kind": "text",
+      "raw": "12 to 15 December",
+      "display": "12 to 15 December",
+      "method": "dikutip dari https://www.history.co.uk/articles/the-flannan-isle-mystery-the-three-lighthouse-keepers-who-vanished (diverifikasi 2027-01-01): \"between the 12th and 15th of December\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://www.history.co.uk/articles/the-flannan-isle-mystery-the-three-lighthouse-keepers-who-vanished"
+    },
+    "print": {
+      "kind": "text",
+      "raw": "1965",
+      "display": "1965",
+      "method": "dikutip dari https://skeptoid.com/episodes/610 (diverifikasi 2027-01-01): \"their first confirmed appearance in print was 1965\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://skeptoid.com/episodes/610"
+    },
+    "later": {
+      "kind": "text",
+      "raw": "65",
+      "display": "65",
+      "method": "dikutip dari https://skeptoid.com/episodes/610 (diverifikasi 2027-01-01): \"their first confirmed appearance in print was 1965\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://skeptoid.com/episodes/610"
+    },
+    "last_log": {
+      "kind": "text",
+      "raw": "13 December",
+      "display": "13 December",
+      "method": "dikutip dari https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/ (diverifikasi 2027-01-01): \"the last entries in the keeper's log were for the 13 December\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/"
+    },
+    "slate": {
+      "kind": "text",
+      "raw": "14 and 15 December, 9",
+      "display": "14 and 15 December, 9",
+      "method": "dikutip dari https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/ (diverifikasi 2027-01-01): \"were all noted on a slate for transferring to the log later\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/"
+    },
+    "report": {
+      "kind": "text",
+      "raw": "8 January 1901",
+      "display": "8 January 1901",
+      "method": "dikutip dari https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/ (diverifikasi 2027-01-01): \"on 8 January 1901\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"
+    },
+    "stone": {
+      "kind": "text",
+      "raw": "1",
+      "display": "1",
+      "method": "dikutip dari https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/ (diverifikasi 2027-01-01): \"A large block of stone, weighing upwards of 20 cwt, had been dislodged\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/"
+    },
+    "height": {
+      "kind": "text",
+      "raw": "33",
+      "display": "33",
+      "method": "dikutip dari https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html (diverifikasi 2027-01-01): \"110 feet above sea level\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html"
+    },
+    "floors": {
+      "kind": "text",
+      "raw": "10",
+      "display": "10",
+      "method": "dikutip dari https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html (diverifikasi 2027-01-01): \"110 feet above sea level\"",
+      "source": "cited_reference",
+      "accessed": "2027-01-02",
+      "url": "https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html"
+    },
+    "fine": {
+      "kind": "text",
+      "raw": "5",
+      "display": "5",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"fined five shillings\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    },
+    "auto": {
+      "kind": "text",
+      "raw": "1971",
+      "display": "1971",
+      "method": "dikutip dari https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse (diverifikasi 2027-01-01): \"On 28 September 1971, the lighthouse was automated.\"",
+      "source": "wikipedia",
+      "accessed": "2027-01-02",
+      "url": "https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse"
+    }
+  }
+}

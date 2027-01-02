@@ -7,7 +7,7 @@ relativeRetentionPerformance), sumber trafik. Hasil: analytics/retention/<tangga
 Hanya membaca; tidak mengubah video/channel.
 """
 import json
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 from . import QUEUE, _clients, _err
 from ..paths import ROOT
@@ -19,6 +19,11 @@ BASE = "views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageVi
 def _rows(r):
     cols = [h["name"] for h in r.get("columnHeaders", [])]
     return [dict(zip(cols, row)) for row in r.get("rows", [])]
+
+
+def _pt_start(day: str) -> str:
+    """Analytics membagi hari menurut waktu Pasifik; video yang tayang dini hari UTC masih "kemarin" di sana."""
+    return (date.fromisoformat(day) - timedelta(days=1)).isoformat()
 
 
 def one(ya, vid: str, start: str, end: str) -> dict:
@@ -58,10 +63,10 @@ def run() -> dict:
         v = {"id": r["id"], "youtube_video_id": r["youtube_video_id"], "title": m["snippet"]["title"],
              "publishedAt": m["snippet"]["publishedAt"], "duration": m["contentDetails"]["duration"],
              "statistics": m.get("statistics", {})}
-        v.update(one(ya, r["youtube_video_id"], m["snippet"]["publishedAt"][:10], end))
+        v.update(one(ya, r["youtube_video_id"], _pt_start(m["snippet"]["publishedAt"][:10]), end))
         videos.append(v)
     channel = {}
-    start = min((v["publishedAt"][:10] for v in videos), default=end)
+    start = _pt_start(min((v["publishedAt"][:10] for v in videos), default=end))
     for key, kw in (("days", dict(metrics="views,engagedViews,averageViewPercentage,subscribersGained", dimensions="day", sort="day")),
                     ("days_by_type", dict(metrics="views,engagedViews", dimensions="day,insightTrafficSourceType", sort="day")),
                     ("countries", dict(metrics="views,engagedViews,averageViewPercentage,subscribersGained", dimensions="country",
